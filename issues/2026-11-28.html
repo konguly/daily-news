@@ -95,6 +95,23 @@ details p{margin:8px 0 0;color:var(--blue)}
 .tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
 .src{font-size:15px}.src li{margin-bottom:4px}
 .src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:14px 0 4px;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.w.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.w.w-on{background:#9d8de6;color:#fff}
+.reading .w{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
 footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
 @media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
@@ -120,10 +137,21 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   <span class="lvl" id="lvl"></span>
 </div>
 
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint zh">朗讀中點任一個英文字，就從那個字繼續唸</span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+
 <section class="hero">
   <div>
-    <h2>Can a Dry Land Feed Thirsty AI?</h2>
-    <p class="sub">Big Tech is building giant data centers in one of Spain's driest regions.</p>
+    <h2 id="hl">Can a Dry Land Feed Thirsty AI?</h2>
+    <p class="sub" id="sub">Big Tech is building giant data centers in one of Spain's driest regions.</p>
     <p class="subzh zh">乾旱之地，養得起「口渴」的人工智慧嗎？</p>
     <div class="lead" id="lead"></div>
   </div>
@@ -343,13 +371,144 @@ function render(){
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small>${q[1]}</small></summary><p>${q[2]}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');
+  setNotes();
+  build();
+}
+function setNotes(){
   document.body.classList.toggle('notes',notes);
   $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
 }
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+function pickVoice(){
+  if(!synth)return;
+  const v=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
+  voice=v.find(x=>/en[-_]US/i.test(x.lang)&&x.localService)||v.find(x=>/en[-_]US/i.test(x.lang))||v.find(x=>x.localService)||v[0]||null;
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='w';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[$('hl'),$('sub'),$('lead'),...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.w,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('w'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('w'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  time();
+}
+function time(){
+  if(!$('tc'))return;
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),top=document.querySelector('.player').getBoundingClientRect().bottom;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;time()}
+function speakFrom(i){
+  if(!synth||!T.length)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayS(T[i].s,i,g);
+}
+function sayS(s,from,g){
+  const ids=S[s].filter(k=>k>=from),st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang='en-US';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0;mark(ids[0]);
+  const step=()=>{
+    if(g!==gen||got||pos>=ids.length-1)return;
+    tmr=setTimeout(()=>{if(g!==gen||got)return;pos++;mark(ids[pos]);step()},(T[ids[pos]].text.length+1)/cps()*1000);
+  };
+  u.onstart=()=>{if(g===gen)step()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{if(g!==gen)return;clearTimeout(tmr);if(s+1<S.length)sayS(s+1,S[s+1][0],g);else done()};
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function seekFrac(f){
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){
+  pickVoice();synth.onvoiceschanged=pickVoice;
+  $('pp').addEventListener('click',()=>{if(playing)stop();else speakFrom(cur>=T.length-1?0:cur)});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.w');
+    if(w&&playing){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+  addEventListener('pagehide',()=>synth.cancel());
+}else{
+  $('prow').outerHTML='<div class="nospeech">這個瀏覽器不支援朗讀功能，請改用 Chrome、Edge 或 Safari。</div>';
+}
+
 function fromHash(){lv=location.hash==='#grade8'?'B':'A';render()}
 $('bA').addEventListener('click',()=>{location.hash='grade6'});
 $('bB').addEventListener('click',()=>{location.hash='grade8'});
-$('bN').addEventListener('click',()=>{notes=!notes;render()});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
 window.addEventListener('hashchange',fromHash);
 fromHash();
 }
