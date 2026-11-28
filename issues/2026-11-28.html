@@ -149,6 +149,8 @@ td .ex b{font-style:normal;color:var(--terra)}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 @media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
 @media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
 footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
 @media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
@@ -160,22 +162,22 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 <div class="wrap">
 <header class="mast">
   <div class="top">
-    <h1><span class="zh">今日新知</span> · Today's News</h1>
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
     <div class="meta">Saturday, 28 November 2026 · Spain · Technology · Environment</div>
   </div>
 </header>
 
 <div class="controls" role="group" aria-label="Reading level">
   <div class="seg">
-    <button id="bA" aria-pressed="true">小六版</button>
-    <button id="bB" aria-pressed="false">國二版</button>
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
   </div>
   <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
   <span class="lvl" id="lvl"></span>
 </div>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint zh">朗讀或暫停時點任一個英文字，就從那個字開始唸</span><label class="vsel zh">聲音 <select id="vs" aria-label="Voice"></select></label><span class="vsel zh" id="vlab" hidden></span></div>
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <span class="tm" id="tc">0:00</span>
@@ -212,8 +214,8 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
       <path d="M262 262 q118 -40 236 0" stroke="#e8c49a" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
       <g class="drop"><path d="M380 214c-9 13-14 20-14 27a14 14 0 0 0 28 0c0-7-5-14-14-27z" fill="#2f86ab"/><path d="M374 238a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2" fill="none"/></g>
       <path d="M210 228 C260 240 300 250 316 262" stroke="#2f86ab" stroke-width="4" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
-      <rect x="14" y="300" width="156" height="26" rx="13" fill="#13222b" opacity=".75"/>
-      <text x="92" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration · 示意圖</text>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#13222b" opacity=".75"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
     </svg>
   </div>
 </section>
@@ -246,13 +248,13 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
           <div class="box a">More data centers<small>需要更多資料中心</small></div>
           <div class="box a">Investment &amp; jobs<small>投資與工作機會</small></div>
         </div>
-        <div class="lbl">↓ but also 但也帶來</div>
+        <div class="lbl">↓ but also<span class="zh"> 但也帶來</span></div>
         <div class="row">
           <div class="box b">More electricity<small>大量用電</small></div>
           <div class="box b">Water for cooling<small>冷卻用水</small></div>
           <div class="box b">Worry in a dry region<small>乾旱地區的擔憂</small></div>
         </div>
-        <div class="lbl">↓ so 因此</div>
+        <div class="lbl">↓ so<span class="zh"> 因此</span></div>
         <div class="row" style="grid-template-columns:minmax(0,1fr)">
           <div class="box a">Spain debates stricter rules<small>西班牙討論更嚴格的規範</small></div>
         </div>
@@ -293,14 +295,14 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 <section class="band">
   <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
   <div id="quiz" class="mcq"></div>
-  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">重新作答 Try again</button></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
 </section>
 
 <section class="band">
   <h3>Vocab Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
-  <p class="zh" style="color:var(--soft);margin:-6px 0 12px">先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。</p>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
   <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
-  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">重新洗牌 Shuffle</button></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
 </section>
 
 <section class="band cols2">
@@ -325,7 +327,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
       </ol>
     </div>
     <div class="tip">
-      <b>Small Fact · 小知識</b><br>
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
       When you ask an AI chatbot a question, a computer in a data center — maybe thousands of kilometres away — does the work. Scientists still disagree about how much water one AI question uses, because companies measure it in different ways.
       <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">你問 AI 一個問題，真正回答的是遠方資料中心裡的電腦。每問一題用掉多少水，科學家的估算差很多，因為各公司的計算方式不同。</div>
     </div>
@@ -345,7 +347,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   </ol>
 </section>
 
-<footer>今日新知 · Made for readers aged 11–14 · 小六版 ≈ CEFR A2–B1（KET–PET） · 國二版 ≈ B1–B2（PET–FCE） · The illustration is a drawing, not a news photo.</footer>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–14 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · The illustration is a drawing, not a news photo.</footer>
 </div>
 
 <script>
@@ -438,16 +440,18 @@ const $=id=>document.getElementById(id);
 function render(){
   const d=L[lv];
   $('lead').textContent=d.lead;
-  $('lvl').textContent=d.name;
+  $('lvl').innerHTML='<span class="en-only">Grade '+(lv==='A'?6:8)+'</span>'+zw(d.name);
   $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}">${v[5]==='A'?'小六':'國二'}</span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}"><span class="zh keep-tag">${v[5]==='A'?'小六':'國二'}</span><span class="en-only">${v[5]==='A'?'G6':'G8'}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
-  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small>${q[1]}</small></summary><p>${q[2]}</p></details>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');
   mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
   setNotes();
   build();
 }
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
 const ABC='ABCD';
 let qState={};
 function mcq(id,items,scored){
@@ -465,7 +469,7 @@ function mcq(id,items,scored){
   };
   if(scored)score();
 }
-function score(){$('qsc').textContent=qState.done<qState.n?`已作答 ${qState.done} / ${qState.n}`:`得分 Score: ${qState.right} / ${qState.n}`+(qState.right===qState.n?' 🎉 全對！':'')}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 let mSel=null,mDone=0,mTry=0,mN=0;
 function buildMatch(){
@@ -475,7 +479,7 @@ function buildMatch(){
   $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
   mscore();
 }
-function mscore(){$('msc').textContent=mDone<mN?`配對 ${mDone} / ${mN}　嘗試 ${mTry} 次`:`全部完成！共嘗試 ${mTry} 次`+(mTry===mN?' 🎉 一次全對！':'')}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
 function mClick(e){
   const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
   if(!mSel||mSel.dataset.side===b.dataset.side){
@@ -689,7 +693,7 @@ function align(words){
 }
 function audioUI(){
   const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
-  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.textContent='聲音：'+AUD.label+'・預錄';}
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
   else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
 }
 async function loadAudio(level,ver){
