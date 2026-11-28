@@ -119,6 +119,36 @@ html{scroll-padding-top:140px}
 .pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
 .pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
 .pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
 footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
 @media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
@@ -195,6 +225,16 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   <div><b>€49 bn</b><span>Aragón's whole yearly economy (GDP)</span><small>Ara newspaper</small></div>
 </section>
 
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>中文</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
 <div class="grid">
   <main id="article"></main>
   <aside>
@@ -241,11 +281,6 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </div>
 
 <section class="band">
-  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
-  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning</th><th>中文</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
-</section>
-
-<section class="band">
   <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
   <div class="cols3" id="grammar"></div>
 </section>
@@ -253,6 +288,19 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 <section class="band">
   <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
   <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">重新作答 Try again</button></div>
+</section>
+
+<section class="band">
+  <h3>Vocab Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p class="zh" style="color:var(--soft);margin:-6px 0 12px">先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。</p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">重新洗牌 Shuffle</button></div>
 </section>
 
 <section class="band cols2">
@@ -324,7 +372,16 @@ qs:[
 ['What is a data center?','什麼是資料中心？','A big building full of computers that do work for the internet and AI. 裝滿電腦、替網路和 AI 工作的大樓。'],
 ['Why do data centers need water?','資料中心為什麼需要水？','The computers get very hot, so water helps keep them cool. 電腦很熱，需要水來降溫。'],
 ['Why is the local government happy?','地方政府為什麼高興？','It thinks the centers will bring money and jobs. 認為能帶來錢和工作。'],
-['Name one thing people are worried about.','說出一項居民擔心的事。','Water, energy, noise or heat. 用水、用電、噪音或熱。']]},
+['Name one thing people are worried about.','說出一項居民擔心的事。','Water, energy, noise or heat. 用水、用電、噪音或熱。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new AI game for children','Big computer buildings in a very dry place','A football match in Spain','How to cook Spanish food'],a:1,why:'The title says “Dry Land” and “Thirsty AI”, and the picture shows computer buildings next to a small lake.',wzh:'標題有「乾旱之地」和「口渴的 AI」，圖片畫的是電腦大樓和一座小水庫。'},
+{q:'Why might a building full of computers need water?',zh:'裝滿電腦的大樓為什麼可能需要水？',o:['To clean the windows','To keep the computers cool','To make drinking water','To grow plants inside'],a:1,why:'Computers get hot when they work. Water helps cool them down.',wzh:'電腦運作時會發熱，水可以幫忙降溫。'}],
+quiz:[
+{q:'Where is Aragón?',zh:'亞拉岡在哪裡？',o:['In the south of France','In north-east Spain','In Portugal','In the middle of Madrid'],a:1,why:'The article says Aragón is a region in north-east Spain.',wzh:'文章說亞拉岡位於西班牙東北部。'},
+{q:'What do the computers in data centers need to stay cool?',zh:'資料中心的電腦需要什麼來降溫？',o:['Music','Water','Sunlight','Paper'],a:1,why:'They need a lot of electricity and often water to stay cool.',wzh:'它們需要大量電力，常常也需要水來降溫。'},
+{q:'How big will one of Amazon\'s sites be?',zh:'亞馬遜的一個園區有多大？',o:['As big as one house','As big as six schools','As big as 600 football fields','As big as all of Spain'],a:2,why:'One of its sites will be as big as 600 football fields.',wzh:'其中一個園區有 600 座美式足球場那麼大。'},
+{q:'Why is the local government happy?',zh:'地方政府為什麼高興？',o:['The centers will bring money and jobs','The centers will make it rain','The centers are very quiet','The centers use no water at all'],a:0,why:'It says the centers will bring money and new jobs.',wzh:'政府認為資料中心會帶來錢和新工作。'},
+{q:'What do we NOT know yet?',zh:'哪一件事我們還不知道？',o:['Where Aragón is','How much water each center will really use','What a data center is','Which companies want to build there'],a:1,why:'Nobody knows yet exactly how much water each center will really use.',wzh:'每座中心到底會用多少水，目前還沒有人知道。'}]},
 B:{name:'國二版 · B1–B2 · about 380 words',
 lead:'Aragón, one of Spain’s driest regions, is attracting billions of dollars for AI data centers. Officials see a “new economy”; many residents see a threat to their water. Spain is now debating tougher rules.',
 secs:[
@@ -345,21 +402,30 @@ qs:[
 ['Why do data centers need water and electricity?','資料中心為何需要水和電？','Their servers produce a lot of heat; electricity runs them and water is often used for cooling. 伺服器運作需電，發熱需水冷卻。'],
 ['Why might the 48% figure worry farmers?','為什麼「增加 48% 用水」會讓農民擔心？','Farms and towns depend on the same reservoirs in a drought-prone region. 在常乾旱的地區，農田與城鎮共用同一水庫。'],
 ['Which claim needs to be attributed, and why?','哪個說法必須註明來源？為什麼？','“All power can be renewable” — it is Amazon’s own promise, not an independent measurement. 這是亞馬遜自己的承諾，不是獨立測量。'],
-['What information is still missing?','還缺少哪些資訊？','Exact water use for each center and reliable job numbers. 每座中心的確切用水量與可靠的就業數字。']]}
+['What information is still missing?','還缺少哪些資訊？','Exact water use for each center and reliable job numbers. 每座中心的確切用水量與可靠的就業數字。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main issue in this article?',zh:'根據標題和圖片，這篇文章的主要議題是什麼？',o:['Whether AI can write better news than people','Whether a region short of water should host water-hungry data centers','Why Spanish football clubs use AI','How farmers use AI to grow more crops'],a:1,why:'“Dry Land” and “Thirsty AI” point to a conflict between scarce water and data centers that use a lot of it.',wzh:'「乾旱之地」對上「口渴的 AI」，點出缺水地區與耗水資料中心之間的衝突。'},
+{q:'The word “thirsty” in the headline is used figuratively. What does “thirsty AI” most likely mean?',zh:'標題的 thirsty 是比喻用法，thirsty AI 最可能是什麼意思？',o:['AI robots that drink water','AI systems whose computers need large amounts of water and energy','AI that is popular in hot countries','AI that helps people find water'],a:1,why:'AI does not drink, but the data centers that run it use lots of water for cooling.',wzh:'AI 不會喝水，但運行 AI 的資料中心需要大量的水來冷卻。'}],
+quiz:[
+{q:'Why do some officials call Aragón the “Virginia of southern Europe”?',zh:'為什麼官員稱亞拉岡為「南歐的維吉尼亞」？',o:['It has the same weather as Virginia','It hopes to become a major data-center hub, like Virginia','Many Americans live there','It grows the same crops as Virginia'],a:1,why:'Virginia has the most data centers in the world, and Aragón wants to become a similar hub.',wzh:'維吉尼亞州是全球資料中心最多的地方，亞拉岡想成為類似的聚落。'},
+{q:'Which statement is a claim made by Amazon itself?',zh:'哪一句是亞馬遜自己的說法？',o:['Aragón has repeated droughts','All its power can come from renewable sources','Around 30 projects have been announced','Residents complain about noise and heat'],a:1,why:'The article attributes the renewable-power promise to Amazon, so it is a claim, not an independent fact.',wzh:'文章註明「用電可全部來自再生能源」是亞馬遜的說法，不是獨立查證的事實。'},
+{q:'Why are critics worried about the reservoirs?',zh:'批評者為什麼擔心水庫？',o:['The reservoirs are too deep','Towns, farms and data centers would share the same limited water','Data centers will build new reservoirs','Tourists are polluting the reservoirs'],a:1,why:'Towns and farms depend on the same reservoirs, and one report says Amazon asked for 48% more water.',wzh:'城鎮和農田依賴同一座水庫，而且報告指出亞馬遜申請增加 48% 用水。'},
+{q:'According to critics, why might data centers create few long-term jobs?',zh:'批評者認為資料中心為何長期工作機會不多？',o:['Workers do not want to live there','Once built, the buildings are highly automated','The companies only hire Americans','The centers close at night'],a:1,why:'Critics argue that finished data centers are highly automated.',wzh:'批評者認為完工後的資料中心高度自動化，需要的人力少。'},
+{q:'What does the industry warn about the new regulations?',zh:'業界對新法規提出什麼警告？',o:['They could delay or even cancel some investment','They will make electricity free','They will cause more droughts','They are already law'],a:0,why:'The industry warns that stricter rules could delay or even cancel some investment.',wzh:'業界警告更嚴格的規範可能延後甚至取消部分投資。'}]}
 };
 const V=[
-['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A'],
-['region','n.','/ˈriːdʒən/','a large area of a country','地區','A'],
-['data center','n.','/ˈdeɪtə ˌsentə/','a building full of computers that store and process data','資料中心','A'],
-['electricity','n.','/ɪˌlekˈtrɪsəti/','power used to run machines and lights','電力','A'],
-['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','A'],
-['rule','n.','/ruːl/','something that tells you what you must or must not do','規定','A'],
-['investment','n.','/ɪnˈvestmənt/','money spent to get a profit later','投資','B'],
-['cooling','n.','/ˈkuːlɪŋ/','making something less hot','冷卻','B'],
-['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B'],
-['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B'],
-['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B'],
-['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B']];
+['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A','Aragón often has {droughts}.'],
+['region','n.','/ˈriːdʒən/','a large area of a country','地區','A','Aragón is a {region} in north-east Spain.'],
+['data center','n.','/ˈdeɪtə ˌsentə/','a building full of computers that store and process data','資料中心','A','A {data center} is a big building full of computers.'],
+['electricity','n.','/ɪˌlekˈtrɪsəti/','power used to run machines and lights','電力','A','These computers need a lot of {electricity}.'],
+['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','A','Many people who live there are {worried}.'],
+['rule','n.','/ruːl/','something that tells you what you must or must not do','規定','A','Spain\'s government wants stricter {rules}.'],
+['investment','n.','/ɪnˈvestmənt/','money spent to get a profit later','投資','B','Big companies have announced {investments} worth billions of euros.'],
+['cooling','n.','/ˈkuːlɪŋ/','making something less hot','冷卻','B','Many data centers use water for {cooling}.'],
+['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B','Amazon says all its power can come from {renewable} sources.'],
+['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B','Towns and farms depend on the same {reservoirs}.'],
+['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B','Once they are finished, the buildings are highly {automated}.'],
+['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B','Spain is preparing stricter {regulations} for data centers.']];
 const GR={
 A:[['so','結果：所以','These computers get very hot, <b>so</b> they need water to stay cool.','「so」連接原因與結果。'],
 ['as big as','比較：和……一樣大','One site will be <b>as big as</b> 600 football fields.','as + 形容詞 + as：兩者程度相同。'],
@@ -374,13 +440,62 @@ function render(){
   $('lead').textContent=d.lead;
   $('lvl').textContent=d.name;
   $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}</td><td class="zh">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}">${v[5]==='A'?'小六':'國二'}</span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}">${v[5]==='A'?'小六':'國二'}</span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small>${q[1]}</small></summary><p>${q[2]}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
   setNotes();
   build();
 }
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').textContent=qState.done<qState.n?`已作答 ${qState.done} / ${qState.n}`:`得分 Score: ${qState.right} / ${qState.n}`+(qState.right===qState.n?' 🎉 全對！':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').textContent=mDone<mN?`配對 ${mDone} / ${mN}　嘗試 ${mTry} 次`:`全部完成！共嘗試 ${mTry} 次`+(mTry===mN?' 🎉 一次全對！':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
 function setNotes(){
   document.body.classList.toggle('notes',notes);
   $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
