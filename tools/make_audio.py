@@ -5,6 +5,7 @@ For every issues/YYYY-MM-DD.html that has no audio yet, this writes
   audio/YYYY-MM-DD-B.mp3 + .json   (國二版)
   audio/YYYY-MM-DD-C.mp3 + .json   (進階版)
   audio/YYYY-MM-DD-vocab.mp3 + .json  (each vocabulary word, read a bit slower)
+  audio/YYYY-MM-DD-examples.mp3 + .json  (each vocabulary example sentence)
 The .json holds [word, start_seconds, end_seconds] for every spoken word, which
 the page uses to move the highlight exactly with the voice, and "blocks":
 [start, end] for each text block (used to play one vocabulary word).
@@ -50,6 +51,9 @@ def narrate(pipe, blocks, speed=1.0):
     for text in blocks:
         b0 = t
         text = text.replace("’", "'").replace("‘", "'")
+        if not text.strip():
+            spans.append([round(t, 3), round(t, 3)])
+            continue
         for r in pipe(text, voice=VOICE, speed=speed):
             audio = to_np(getattr(r, "audio", None))
             dur = len(audio) / SR
@@ -108,7 +112,7 @@ def main():
                     continue
             if pipe is None:
                 pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
-            wav, words, spans, dur = narrate(pipe, blocks, 0.85 if level == "vocab" else 1.0)
+            wav, words, spans, dur = narrate(pipe, blocks, {"vocab": 0.85, "examples": 0.95}.get(level, 1.0))
             with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
                 sf.write(tmp.name, wav, SR)
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name,

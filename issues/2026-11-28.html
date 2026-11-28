@@ -152,6 +152,17 @@ td .ex b{font-style:normal;color:var(--terra)}
 @media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
 body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
 .notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
 footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
 @media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
@@ -224,11 +235,6 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   <div id="warm" class="mcq"></div>
 </section>
 
-<section class="band">
-  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
-  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>中文</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
-</section>
-
 <section class="player" aria-label="Listen to the article">
   <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
   <div class="row" id="prow">
@@ -283,6 +289,11 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
     </div>
   </aside>
 </div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>中文</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
 
 <section class="band">
   <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
@@ -354,22 +365,22 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 
 <script>
 {
-const G=s=>s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,'<span class="g" data-zh="$2">$1</span>');
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
 const L={
 A:{name:'小六版 · A2–B1 · about 220 words',
 lead:'Aragón in Spain is very dry. Now big tech companies want to build huge computer buildings there. Some people are happy, and some people are worried about water.',
 secs:[
 ['Background','背景',
- 'Aragón is a [[region|地區]] in north-east Spain. It is one of the driest parts of the country, and it often has [[droughts|乾旱]]. Now big American tech companies, like Amazon and Microsoft, want to build huge [[data centers|資料中心]] there.',
+ 'Aragón is a [[region|地區|a large area of a country]] in north-east Spain. It is one of the driest parts of the country, and it often has [[droughts|乾旱|long periods with little or no rain]]. Now big American tech companies, like Amazon and Microsoft, want to build huge [[data centers|資料中心|big buildings full of computers that store and process data]] there.',
  '亞拉岡位於西班牙東北部，非常乾燥、常鬧乾旱。現在美國大型科技公司想在那裡蓋巨大的資料中心。'],
 ['What is happening','事件經過',
- 'A data center is a big building full of computers. When you use AI or watch videos online, computers in data centers do the work. These computers get very hot, so they need a lot of [[electricity|電力]] and often water to stay cool. Amazon plans to spend almost 40 billion US dollars in Aragón. One of its sites will be as big as 600 football fields!',
+ 'A data center is a big building full of computers. When you use AI or watch videos online, computers in data centers do the work. These computers get very hot, so they need a lot of [[electricity|電力|power used to run machines and lights]] and often water to stay cool. Amazon plans to spend almost 40 billion US dollars in Aragón. One of its sites will be as big as 600 football fields!',
  '資料中心是裝滿電腦的大樓。電腦運作會發熱，所以需要大量電力，常常還需要水來降溫。亞馬遜計畫投入將近 400 億美元，其中一個園區有 600 座美式足球場那麼大。'],
 ['Two sides','兩種看法',
- 'The local government is happy. It says the centers will bring money and new jobs. But many people who live there are [[worried|擔心]]. They say the centers use too much water and energy, and they also make noise and heat.',
+ 'The local government is happy. It says the centers will bring money and new jobs. But many people who live there are [[worried|擔心|feeling that something bad may happen]]. They say the centers use too much water and energy, and they also make noise and heat.',
  '地方政府很歡迎，認為會帶來錢和工作；但許多居民擔心用水、用電太多，還會帶來噪音和熱。'],
 ['What we do not know yet','還不知道的事',
- "Spain's national government wants stricter [[rules|規定]]. Big data centers may have to use clean energy, like wind and sun. Nobody knows yet exactly how much water each center will really use.",
+ "Spain's national government wants stricter [[rules|規定|things that tell you what you must or must not do]]. Big data centers may have to use clean energy, like wind and sun. Nobody knows yet exactly how much water each center will really use.",
  '中央政府想訂更嚴格的規定，例如必須使用風力、太陽能等乾淨能源。每座中心到底會用多少水，目前還不清楚。']],
 qs:[
 ['Where is Aragón?','亞拉岡在哪裡？','In north-east Spain. 在西班牙東北部。'],
@@ -390,16 +401,16 @@ B:{name:'國二版 · B1–B2 · about 380 words',
 lead:'Aragón, one of Spain’s driest regions, is attracting billions of dollars for AI data centers. Officials see a “new economy”; many residents see a threat to their water. Spain is now debating tougher rules.',
 secs:[
 ['Background','背景',
- "Aragón, in north-east Spain, is one of the country's driest regions, and climate change has brought repeated [[droughts|乾旱]]. Yet it has become one of Europe's fastest-growing hubs for [[data centers|資料中心]]. Amazon, Microsoft and the [[investment|投資]] firm Blackstone have all announced projects worth billions of euros. Local officials even call the region the “Virginia of southern Europe”, after the US state with the most data centers in the world.",
+ "Aragón, in north-east Spain, is one of the country's driest regions, and climate change has brought repeated [[droughts|乾旱|long periods with little or no rain]]. Yet it has become one of Europe's fastest-growing hubs for [[data centers|資料中心|big buildings full of computers that store and process data]]. Amazon, Microsoft and the [[investment|投資|money spent to get a profit later]] firm Blackstone have all announced projects worth billions of euros. Local officials even call the region the “Virginia of southern Europe”, after the US state with the most data centers in the world.",
  '亞拉岡乾旱頻繁，卻成為歐洲成長最快的資料中心聚落之一。官員自稱是「南歐的維吉尼亞」——維吉尼亞州是全球資料中心最密集的地方。'],
 ['What is happening','事件經過',
- 'Data centers are the “factories” of the internet: every AI answer, video and online game is processed there. Their servers produce so much heat that they need huge amounts of [[electricity|電力]], and many use water for [[cooling|冷卻]]. Amazon Web Services has promised to spend almost $40 billion in Aragón, and one of its complexes will be as large as 600 American football fields. Around 30 projects have been announced, and some single investments are larger than the region’s entire yearly economy of about €49 billion. On 27 November, NPR reported that regional authorities were preparing land for even more construction.',
+ 'Data centers are the “factories” of the internet: every AI answer, video and online game is processed there. Their servers produce so much heat that they need huge amounts of [[electricity|電力|power used to run machines and lights]], and many use water for [[cooling|冷卻|making something less hot]]. Amazon Web Services has promised to spend almost $40 billion in Aragón, and one of its complexes will be as large as 600 American football fields. Around 30 projects have been announced, and some single investments are larger than the region’s entire yearly economy of about €49 billion. On 27 November, NPR reported that regional authorities were preparing land for even more construction.',
  '資料中心像網路的「工廠」，伺服器發熱量大，耗電又常需用水冷卻。約 30 個計畫已公布，部分單筆投資甚至超過亞拉岡一年的經濟總產值（約 490 億歐元）。'],
 ['Why opinions differ','為何看法分歧',
- "[[Supporters|支持者]] say the projects will bring jobs and investment, and that the region's strong wind power can supply clean energy; Amazon says all its power can come from [[renewable|可再生的]] sources. [[Critics|批評者]], however, point out that towns and farms depend on the same [[reservoirs|水庫]]. One university report says Amazon asked for 48% more water for its three centers. Residents also complain about noise and heat, and critics argue that once the buildings are finished, they are highly [[automated|自動化的]] and create few long-term jobs.",
+ "[[Supporters|支持者|people who agree with an idea and want it to succeed]] say the projects will bring jobs and investment, and that the region's strong wind power can supply clean energy; Amazon says all its power can come from [[renewable|可再生的|(energy) that does not run out, like wind or sun]] sources. [[Critics|批評者|people who say what they think is wrong with something]], however, point out that towns and farms depend on the same [[reservoirs|水庫|lakes used to store water for people and farms]]. One university report says Amazon asked for 48% more water for its three centers. Residents also complain about noise and heat, and critics argue that once the buildings are finished, they are highly [[automated|自動化的|done by machines, not people]] and create few long-term jobs.",
  '支持者看重就業、投資與風力發電；批評者則擔心城鎮、農田與資料中心搶同一座水庫的水，也質疑完工後高度自動化、長期工作機會不多。'],
 ['What remains uncertain','仍不確定的資訊',
- "Spain's national government is preparing stricter [[regulations|法規]] that would require large data centers to meet tough renewable-energy conditions. The industry warns that this could delay or even cancel some investment. Meanwhile, the exact amount of water each center will use is not fully public, and job numbers are still only estimates. A careful reader should ask: who measured these numbers, and when?",
+ "Spain's national government is preparing stricter [[regulations|法規|official rules made by a government]] that would require large data centers to meet tough renewable-energy conditions. The industry warns that this could delay or even cancel some investment. Meanwhile, the exact amount of water each center will use is not fully public, and job numbers are still only estimates. A careful reader should ask: who measured these numbers, and when?",
  '中央政府擬訂新法規，要求大型資料中心符合嚴格的再生能源條件；業界警告投資可能延後。每座中心的確切用水量未完整公開，就業人數也只是估計。']],
 qs:[
 ['Why is Aragón called the “Virginia of southern Europe”?','為什麼亞拉岡被稱為「南歐的維吉尼亞」？','Because Virginia has the most data centers in the world, and Aragón wants to become a similar hub. 因為維吉尼亞州資料中心最多，亞拉岡想成為類似的聚落。'],
@@ -420,16 +431,16 @@ C:{name:'進階版 · B2–C1 · about 500 words',
 lead:'Aragón, a drought-prone region of north-east Spain, has become an unlikely magnet for the data centers that power artificial intelligence. The boom promises investment on a scale the region has never seen, but it also raises a hard question: who gets priority when water runs short?',
 secs:[
 ['Background','背景',
- "Aragón is one of Spain's most arid regions, and climate change has made [[droughts|乾旱]] there increasingly frequent. On paper, it is an unlikely home for some of the most [[resource-intensive|耗用大量資源的]] facilities of the digital age. Yet the region offers what technology companies prize: plenty of wind power and a regional government eager for [[investment|投資]]. Amazon, Microsoft and the investment firm Blackstone have all announced projects worth billions of euros, prompting local officials to describe Aragón as the “Virginia of southern Europe”, a reference to the US state that hosts more data centers than anywhere else on Earth.",
+ "Aragón is one of Spain's most arid regions, and climate change has made [[droughts|乾旱|long periods with little or no rain]] there increasingly frequent. On paper, it is an unlikely home for some of the most [[resource-intensive|耗用大量資源的|using large amounts of energy, water or materials]] facilities of the digital age. Yet the region offers what technology companies prize: plenty of wind power and a regional government eager for [[investment|投資|money spent to get a profit later]]. Amazon, Microsoft and the investment firm Blackstone have all announced projects worth billions of euros, prompting local officials to describe Aragón as the “Virginia of southern Europe”, a reference to the US state that hosts more data centers than anywhere else on Earth.",
  '亞拉岡極為乾旱，卻因風力資源與積極招商的地方政府，吸引亞馬遜、微軟與黑石集團投入數十億歐元，被官員稱為「南歐的維吉尼亞」。'],
 ['What is happening','事件經過',
- 'Data centers are, in effect, the factories of the internet: every AI response, video stream and online game is processed by servers inside them. Those servers generate so much heat that they consume vast amounts of electricity, and many rely on water-based [[cooling|冷卻]] systems to stay within safe temperatures. Amazon Web Services alone has pledged almost $40 billion in the region, and one of its complexes is expected to cover an area as large as 600 American football fields. Around 30 projects have been announced, and taken together they are worth more than Aragón’s entire annual economic output of roughly €49 billion. As NPR reported on 27 November, regional authorities are now preparing land for further construction, which suggests the boom is far from over.',
+ 'Data centers are, in effect, the factories of the internet: every AI response, video stream and online game is processed by servers inside them. Those servers generate so much heat that they consume vast amounts of electricity, and many rely on water-based [[cooling|冷卻|making something less hot]] systems to stay within safe temperatures. Amazon Web Services alone has pledged almost $40 billion in the region, and one of its complexes is expected to cover an area as large as 600 American football fields. Around 30 projects have been announced, and taken together they are worth more than Aragón’s entire annual economic output of roughly €49 billion. As NPR reported on 27 November, regional authorities are now preparing land for further construction, which suggests the boom is far from over.',
  '資料中心耗電又常需用水冷卻。亞馬遜承諾投入近 400 億美元；約 30 個計畫合計超過亞拉岡一年約 490 億歐元的經濟產值，而且地方政府仍在為更多工程整地。'],
 ['The debate','爭議焦點',
- "Supporters argue that the projects will bring jobs and much-needed investment, and that the region's wind farms can supply clean energy; Amazon maintains that all of its power can come from [[renewable|可再生的]] sources. Critics, however, frame the issue as one of [[scarcity|稀缺]]. Towns, farms and data centers would all draw on the same [[reservoirs|水庫]], and one university report claims that Amazon has requested 48% more water for its three facilities. Residents have also complained about noise and heat. Perhaps most pointedly, critics question the long-term benefit: once construction ends, data centers are highly [[automated|自動化的]], so the number of permanent jobs may be modest compared with the resources they consume. At its heart, then, the dispute is less about whether technology is good or bad than about the [[trade-off|取捨]] between short-term investment and long-term [[sustainability|永續性]].",
+ "Supporters argue that the projects will bring jobs and much-needed investment, and that the region's wind farms can supply clean energy; Amazon maintains that all of its power can come from [[renewable|可再生的|(energy) that does not run out, like wind or sun]] sources. Critics, however, frame the issue as one of [[scarcity|稀缺|a situation in which there is not enough of something]]. Towns, farms and data centers would all draw on the same [[reservoirs|水庫|lakes used to store water for people and farms]], and one university report claims that Amazon has requested 48% more water for its three facilities. Residents have also complained about noise and heat. Perhaps most pointedly, critics question the long-term benefit: once construction ends, data centers are highly [[automated|自動化的|done by machines, not people]], so the number of permanent jobs may be modest compared with the resources they consume. At its heart, then, the dispute is less about whether technology is good or bad than about the [[trade-off|取捨|a balance between two things you cannot have at the same time]] between short-term investment and long-term [[sustainability|永續性|using resources in a way that can continue for a long time]].",
  '支持者看重投資、就業與風電；批評者把議題定位為水資源稀缺，並質疑高度自動化的資料中心能創造多少長期工作。核心是短期投資與長期永續之間的取捨。'],
 ['What remains uncertain','仍不確定的資訊',
- "Spain's national government is drafting stricter [[regulations|法規]] that would require large data centers to meet demanding renewable-energy conditions. The industry has warned that such rules could delay or even [[deter|使打消念頭]] investment. Crucially, the exact amount of water each facility will consume has not been fully [[disclosed|公開]], and job projections remain estimates rather than guarantees. Readers should therefore treat both corporate promises and worst-case warnings with caution, and ask who produced each figure, when, and by what method.",
+ "Spain's national government is drafting stricter [[regulations|法規|official rules made by a government]] that would require large data centers to meet demanding renewable-energy conditions. The industry has warned that such rules could delay or even [[deter|使打消念頭|to make someone decide not to do something]] investment. Crucially, the exact amount of water each facility will consume has not been fully [[disclosed|公開|made known to the public]], and job projections remain estimates rather than guarantees. Readers should therefore treat both corporate promises and worst-case warnings with caution, and ask who produced each figure, when, and by what method.",
  '中央政府擬訂新法規，業界警告可能延後或嚇阻投資。每座設施的確切用水量尚未完整公開，就業數字也只是估計；讀者應追問每個數字由誰、何時、用什麼方法得出。']],
 qs:[
 ['Why is Aragón described as an “unlikely” home for data centers?','為什麼說亞拉岡是資料中心「意想不到」的落腳處？','Because it is one of Spain\'s driest regions, while data centers need large amounts of water and energy. 因為它是西班牙最乾旱的地區之一，而資料中心需要大量水電。'],
@@ -479,11 +490,12 @@ C:[['in effect','實際上；等於是','Data centers are, <b>in effect</b>, the
 let lv='A',notes=false;
 const $=id=>document.getElementById(id);
 function render(){
+  if(typeof gClose==='function')gClose();
   const d=L[lv];
   $('lead').textContent=d.lead;
   $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
   $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
@@ -763,41 +775,78 @@ function loop(){
   if(k!==lastW)mark(k);else time();
   raf=requestAnimationFrame(loop);
 }
-/* ---- vocabulary word pronunciation ---- */
-let VA=null,vraf=0,vbtn=null;
-async function loadVocab(){
-  if(!DATE||location.protocol==='file:')return;
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
   try{
-    const r=await fetch('../audio/'+DATE+'-vocab.json',{cache:'no-cache'});if(!r.ok)return;
-    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return;
-    const el=new Audio('../audio/'+DATE+'-vocab.mp3');el.preload='auto';
-    el.addEventListener('error',()=>{VA=null});
-    VA={el,blocks:j.blocks};
-  }catch(e){}
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
 }
-function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null}
-function sayWord(k,btn){
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
   if(playing)stop();
-  sayOff();if(VA)VA.el.pause();if(synth)synth.cancel();
+  sayOff();if(synth)synth.cancel();
   vbtn=btn;btn.classList.add('on');
-  if(VA&&VA.blocks[k]){
-    const [a,b]=VA.blocks[k],el=VA.el;
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
     el.playbackRate=1;el.currentTime=a;
     const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
-    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{VA=null;sayWord(k,btn)});
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
     return;
   }
   if(!synth){sayOff();return}
-  const u=new SpeechSynthesisUtterance(V[k][0]);
-  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=0.85;
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
   u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
   synth.speak(u);
 }
+function sayWord(k,btn){sayClip('w',k,btn)}
 $('vocab').addEventListener('click',e=>{
   const b=e.target.closest('.pron');if(!b)return;
-  e.preventDefault();e.stopPropagation();sayWord(+b.dataset.v,b);
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
 });
 loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
 
 function seekFrac(f){
   if(AUD&&isFinite(AUD.el.duration)){
@@ -836,7 +885,7 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
   });
   document.addEventListener('click',e=>{
     const w=e.target.closest&&e.target.closest('.rw');
-    if(w&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
   });
 }
 
