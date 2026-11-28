@@ -140,7 +140,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </div>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint zh">朗讀中點任一個英文字，就從那個字繼續唸</span><label class="vsel zh">聲音 <select id="vs" aria-label="Voice"></select></label></div>
+  <div class="hd"><b>Listen</b><span class="hint zh">朗讀或暫停時點任一個英文字，就從那個字開始唸</span><label class="vsel zh">聲音 <select id="vs" aria-label="Voice"></select></label></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <span class="tm" id="tc">0:00</span>
@@ -451,7 +451,7 @@ function time(){
   $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
 }
 function setIcon(){
-  document.body.classList.toggle('reading',playing);
+  document.body.classList.toggle('reading',playing||lastW>=0);
   if(!$('ppi'))return;
   $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
   $('pp').setAttribute('aria-label',playing?'Pause':'Play');
@@ -469,7 +469,7 @@ function mark(i){
   if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
 }
 function stop(){gen++;clearTimeout(tmr);if(synth)synth.cancel();playing=false;setIcon()}
-function done(){stop();clearMarks();cur=0;time()}
+function done(){stop();clearMarks();cur=0;time();setIcon()}
 function speakFrom(i){
   if(!synth||!T.length)return;
   gen++;const g=gen;clearTimeout(tmr);synth.cancel();
@@ -520,7 +520,7 @@ if(synth){
   });
   document.addEventListener('click',e=>{
     const w=e.target.closest&&e.target.closest('.w');
-    if(w&&playing){e.preventDefault();speakFrom(+w.dataset.i)}
+    if(w&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
   });
   addEventListener('pagehide',()=>synth.cancel());
 }else{
