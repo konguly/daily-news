@@ -366,7 +366,7 @@ function render(){
   const d=L[lv];
   $('lead').textContent=d.lead;
   $('lvl').textContent=d.name;
-  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span>${s[0]} <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
   $('vocab').innerHTML=V.filter(v=>lv==='B'||v[5]==='A').map(v=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}</td><td class="zh">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}">${v[5]==='A'?'小六':'國二'}</span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small>${q[1]}</small></summary><p>${q[2]}</p></details>`).join('');
