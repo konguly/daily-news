@@ -441,7 +441,7 @@ function render(){
   const d=L[lv];
   $('lead').textContent=d.lead;
   $('lvl').innerHTML='<span class="en-only">Grade '+(lv==='A'?6:8)+'</span>'+zw(d.name);
-  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
   $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}"><span class="zh keep-tag">${v[5]==='A'?'小六':'國二'}</span><span class="en-only">${v[5]==='A'?'G6':'G8'}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
