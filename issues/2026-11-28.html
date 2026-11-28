@@ -31,6 +31,7 @@ header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
 .seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
 .seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
 .tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
 .tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
 button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
@@ -171,6 +172,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   <div class="seg">
     <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
     <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
   </div>
   <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
   <span class="lvl" id="lvl"></span>
@@ -347,7 +349,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
   </ol>
 </section>
 
-<footer><span class="zh">今日新知 · </span>Made for readers aged 11–14 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · The illustration is a drawing, not a news photo.</footer>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–14 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
 </div>
 
 <script>
@@ -413,7 +415,37 @@ quiz:[
 {q:'Which statement is a claim made by Amazon itself?',zh:'哪一句是亞馬遜自己的說法？',o:['Aragón has repeated droughts','All its power can come from renewable sources','Around 30 projects have been announced','Residents complain about noise and heat'],a:1,why:'The article attributes the renewable-power promise to Amazon, so it is a claim, not an independent fact.',wzh:'文章註明「用電可全部來自再生能源」是亞馬遜的說法，不是獨立查證的事實。'},
 {q:'Why are critics worried about the reservoirs?',zh:'批評者為什麼擔心水庫？',o:['The reservoirs are too deep','Towns, farms and data centers would share the same limited water','Data centers will build new reservoirs','Tourists are polluting the reservoirs'],a:1,why:'Towns and farms depend on the same reservoirs, and one report says Amazon asked for 48% more water.',wzh:'城鎮和農田依賴同一座水庫，而且報告指出亞馬遜申請增加 48% 用水。'},
 {q:'According to critics, why might data centers create few long-term jobs?',zh:'批評者認為資料中心為何長期工作機會不多？',o:['Workers do not want to live there','Once built, the buildings are highly automated','The companies only hire Americans','The centers close at night'],a:1,why:'Critics argue that finished data centers are highly automated.',wzh:'批評者認為完工後的資料中心高度自動化，需要的人力少。'},
-{q:'What does the industry warn about the new regulations?',zh:'業界對新法規提出什麼警告？',o:['They could delay or even cancel some investment','They will make electricity free','They will cause more droughts','They are already law'],a:0,why:'The industry warns that stricter rules could delay or even cancel some investment.',wzh:'業界警告更嚴格的規範可能延後甚至取消部分投資。'}]}
+{q:'What does the industry warn about the new regulations?',zh:'業界對新法規提出什麼警告？',o:['They could delay or even cancel some investment','They will make electricity free','They will cause more droughts','They are already law'],a:0,why:'The industry warns that stricter rules could delay or even cancel some investment.',wzh:'業界警告更嚴格的規範可能延後甚至取消部分投資。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'Aragón, a drought-prone region of north-east Spain, has become an unlikely magnet for the data centers that power artificial intelligence. The boom promises investment on a scale the region has never seen, but it also raises a hard question: who gets priority when water runs short?',
+secs:[
+['Background','背景',
+ "Aragón is one of Spain's most arid regions, and climate change has made [[droughts|乾旱]] there increasingly frequent. On paper, it is an unlikely home for some of the most [[resource-intensive|耗用大量資源的]] facilities of the digital age. Yet the region offers what technology companies prize: plenty of wind power and a regional government eager for [[investment|投資]]. Amazon, Microsoft and the investment firm Blackstone have all announced projects worth billions of euros, prompting local officials to describe Aragón as the “Virginia of southern Europe”, a reference to the US state that hosts more data centers than anywhere else on Earth.",
+ '亞拉岡極為乾旱，卻因風力資源與積極招商的地方政府，吸引亞馬遜、微軟與黑石集團投入數十億歐元，被官員稱為「南歐的維吉尼亞」。'],
+['What is happening','事件經過',
+ 'Data centers are, in effect, the factories of the internet: every AI response, video stream and online game is processed by servers inside them. Those servers generate so much heat that they consume vast amounts of electricity, and many rely on water-based [[cooling|冷卻]] systems to stay within safe temperatures. Amazon Web Services alone has pledged almost $40 billion in the region, and one of its complexes is expected to cover an area as large as 600 American football fields. Around 30 projects have been announced, and taken together they are worth more than Aragón’s entire annual economic output of roughly €49 billion. As NPR reported on 27 November, regional authorities are now preparing land for further construction, which suggests the boom is far from over.',
+ '資料中心耗電又常需用水冷卻。亞馬遜承諾投入近 400 億美元；約 30 個計畫合計超過亞拉岡一年約 490 億歐元的經濟產值，而且地方政府仍在為更多工程整地。'],
+['The debate','爭議焦點',
+ "Supporters argue that the projects will bring jobs and much-needed investment, and that the region's wind farms can supply clean energy; Amazon maintains that all of its power can come from [[renewable|可再生的]] sources. Critics, however, frame the issue as one of [[scarcity|稀缺]]. Towns, farms and data centers would all draw on the same [[reservoirs|水庫]], and one university report claims that Amazon has requested 48% more water for its three facilities. Residents have also complained about noise and heat. Perhaps most pointedly, critics question the long-term benefit: once construction ends, data centers are highly [[automated|自動化的]], so the number of permanent jobs may be modest compared with the resources they consume. At its heart, then, the dispute is less about whether technology is good or bad than about the [[trade-off|取捨]] between short-term investment and long-term [[sustainability|永續性]].",
+ '支持者看重投資、就業與風電；批評者把議題定位為水資源稀缺，並質疑高度自動化的資料中心能創造多少長期工作。核心是短期投資與長期永續之間的取捨。'],
+['What remains uncertain','仍不確定的資訊',
+ "Spain's national government is drafting stricter [[regulations|法規]] that would require large data centers to meet demanding renewable-energy conditions. The industry has warned that such rules could delay or even [[deter|使打消念頭]] investment. Crucially, the exact amount of water each facility will consume has not been fully [[disclosed|公開]], and job projections remain estimates rather than guarantees. Readers should therefore treat both corporate promises and worst-case warnings with caution, and ask who produced each figure, when, and by what method.",
+ '中央政府擬訂新法規，業界警告可能延後或嚇阻投資。每座設施的確切用水量尚未完整公開，就業數字也只是估計；讀者應追問每個數字由誰、何時、用什麼方法得出。']],
+qs:[
+['Why is Aragón described as an “unlikely” home for data centers?','為什麼說亞拉岡是資料中心「意想不到」的落腳處？','Because it is one of Spain\'s driest regions, while data centers need large amounts of water and energy. 因為它是西班牙最乾旱的地區之一，而資料中心需要大量水電。'],
+['What evidence suggests that the boom is far from over?','哪項證據顯示這波熱潮還沒結束？','NPR reported that regional authorities are preparing land for further construction. NPR 報導地方政府正為更多工程整地。'],
+['How do critics reframe the debate?','批評者如何重新定位這場爭論？','As a question of water scarcity and long-term benefit rather than investment alone. 他們把它看成水資源稀缺與長期效益的問題，而不只是投資。'],
+['Why might permanent jobs be modest?','為什麼長期工作機會可能不多？','Once construction ends, data centers are highly automated. 完工後資料中心高度自動化。'],
+['Which three questions does the article suggest asking about any figure?','文章建議對任何數字提出哪三個問題？','Who produced it, when, and by what method. 誰提出、何時提出、用什麼方法。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['The environmental cost of AI infrastructure in a water-stressed region','A rivalry between Spanish and American AI start-ups','A new machine that turns seawater into drinking water','How AI helps farmers predict rainfall'],a:0,why:'“Dry Land” and “Thirsty AI” signal a tension between scarce water and resource-hungry AI facilities.',wzh:'「乾旱之地」與「口渴的 AI」暗示缺水地區與耗資源的 AI 設施之間的緊張關係。'},
+{q:'Which of these is most likely to cause conflict between data centers and local communities?',zh:'下列哪一項最可能造成資料中心與當地社區的衝突？',o:['Disagreements over internet speed','Arguments about the colour of the buildings','Competition for limited water and electricity','Complaints about too many tourists'],a:2,why:'Data centers use large amounts of electricity and often water, which communities also need.',wzh:'資料中心大量用電、常需用水，而這些也是社區生活所需。'}],
+quiz:[
+{q:'According to the article, what does Aragón offer technology companies?',zh:'根據文章，亞拉岡能提供科技公司什麼？',o:['Abundant rainfall','Wind power and a regional government eager for investment','A large local workforce of software engineers','Cool summer temperatures'],a:1,why:'The article says the region offers plenty of wind power and an eager regional government.',wzh:'文章指出當地風力充足，地方政府也積極招商。'},
+{q:'What does the comparison with Aragón’s annual economic output (€49 billion) show?',zh:'拿亞拉岡一年 490 億歐元的經濟產值來比較，是要說明什麼？',o:['That Aragón is already very wealthy','That data centers pay very high taxes','That Amazon is the region’s largest employer','How enormous the announced investment is compared with the regional economy'],a:3,why:'Taken together, the projects are worth more than the whole regional economy produces in a year.',wzh:'所有計畫加起來，超過當地一整年的經濟產值，凸顯規模之大。'},
+{q:'Which statement should be treated as a claim rather than an established fact?',zh:'哪一句應視為「說法」，而不是已確立的事實？',o:['Aragón has experienced repeated droughts','Regional authorities are preparing land for construction','Amazon’s power can come entirely from renewable sources','Data centers generate a lot of heat'],a:2,why:'It is Amazon’s own statement about itself and has not been independently verified in the article.',wzh:'這是亞馬遜自己的說法，文章中沒有獨立查證。'},
+{q:'In “The debate”, what does “trade-off” mean?',zh:'在「爭議焦點」段中，trade-off 是什麼意思？',o:['A situation where gaining one benefit means giving up another','A business deal between two companies','A tax on imported technology','A type of renewable energy'],a:0,why:'Investment now may come at the cost of long-term water sustainability.',wzh:'現在得到投資，可能要付出長期水資源永續的代價。'},
+{q:'Why does the article advise caution towards both corporate promises and worst-case warnings?',zh:'文章為何建議對企業承諾與最壞情況的警告都保持謹慎？',o:['Companies are always dishonest','Journalists usually exaggerate warnings','Each side may present figures that support its own position','Numbers are never useful in the news'],a:2,why:'Both supporters and critics have interests, so readers should check who produced each figure and how.',wzh:'雙方都有立場，讀者應查證數字的來源與方法。'}]}
 };
 const V=[
 ['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A','Aragón often has {droughts}.'],
@@ -427,25 +459,34 @@ const V=[
 ['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B','Amazon says all its power can come from {renewable} sources.'],
 ['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B','Towns and farms depend on the same {reservoirs}.'],
 ['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B','Once they are finished, the buildings are highly {automated}.'],
-['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B','Spain is preparing stricter {regulations} for data centers.']];
+['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B','Spain is preparing stricter {regulations} for data centers.'],
+['resource-intensive','adj.','/rɪˌzɔːs ɪnˈtensɪv/','using large amounts of energy, water or materials','耗用大量資源的','C','Data centers are some of the most {resource-intensive} buildings of the digital age.'],
+['scarcity','n.','/ˈskeəsəti/','a situation in which there is not enough of something','稀缺','C','Critics frame the issue as one of water {scarcity}.'],
+['trade-off','n.','/ˈtreɪd ɒf/','a balance between two things you cannot have at the same time','取捨；權衡','C','The dispute is about the {trade-off} between investment and sustainability.'],
+['sustainability','n.','/səˌsteɪnəˈbɪləti/','using resources in a way that can continue for a long time','永續性','C','Long-term {sustainability} matters more in a region short of water.'],
+['deter','v.','/dɪˈtɜː/','to make someone decide not to do something','使打消念頭；嚇阻','C','The industry warns that stricter rules could {deter} investment.'],
+['disclose','v.','/dɪsˈkləʊz/','to make information known to the public','公開；揭露','C','The exact water use has not been fully {disclosed}.']];
 const GR={
 A:[['so','結果：所以','These computers get very hot, <b>so</b> they need water to stay cool.','「so」連接原因與結果。'],
 ['as big as','比較：和……一樣大','One site will be <b>as big as</b> 600 football fields.','as + 形容詞 + as：兩者程度相同。'],
 ['may have to','可能必須','Big data centers <b>may have to</b> use clean energy.','may have to + 原形動詞：「可能得要」。']],
 B:[['Yet + clause','轉折：然而','It is very dry. <b>Yet</b> it has become a data-center hub.','Yet 表示出乎意料的對比，比 but 更正式。'],
 ['so … that','結果：如此……以致於','Servers produce <b>so</b> much heat <b>that</b> they need water.','so + 形容詞/much + 名詞 + that + 子句。'],
-['would require','假設/未來規範','New rules <b>would require</b> centers to use clean energy.','would 描述「若通過就會」的結果。']]};
+['would require','假設/未來規範','New rules <b>would require</b> centers to use clean energy.','would 描述「若通過就會」的結果。']],
+C:[['in effect','實際上；等於是','Data centers are, <b>in effect</b>, the factories of the internet.','in effect 用來說明「實質上就是」，常搭配類比。'],
+['taken together','綜合來看','<b>Taken together</b>, the projects are worth more than the region\u2019s annual output.','分詞片語開頭，把多項資訊合起來下結論。'],
+['less about A than about B','與其說是 A，不如說是 B','The dispute is <b>less about</b> technology <b>than about</b> a trade-off.','重新界定議題焦點，議論文常用句型。']]};
 let lv='A',notes=false;
 const $=id=>document.getElementById(id);
 function render(){
   const d=L[lv];
   $('lead').textContent=d.lead;
-  $('lvl').innerHTML='<span class="en-only">Grade '+(lv==='A'?6:8)+'</span>'+zw(d.name);
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
   $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>lv==='B'||v[5]==='A').map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}"><span class="zh keep-tag">${v[5]==='A'?'小六':'國二'}</span><span class="en-only">${v[5]==='A'?'G6':'G8'}</span></span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="ex">${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td class="zh keep">${v[4]}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
-  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
   mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
   setNotes();
   build();
@@ -800,9 +841,10 @@ if(synth){
   $('vs').parentElement.remove();$('prow').outerHTML='<div class="nospeech">這個瀏覽器不支援朗讀功能，請改用 Chrome、Edge 或 Safari。</div>';
 }
 
-function fromHash(){lv=location.hash==='#grade8'?'B':'A';render()}
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
 $('bA').addEventListener('click',()=>{location.hash='grade6'});
 $('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
 $('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
 window.addEventListener('hashchange',fromHash);
 fromHash();

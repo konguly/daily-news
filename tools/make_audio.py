@@ -3,6 +3,7 @@
 For every issues/YYYY-MM-DD.html that has no audio yet, this writes
   audio/YYYY-MM-DD-A.mp3 + .json   (小六版)
   audio/YYYY-MM-DD-B.mp3 + .json   (國二版)
+  audio/YYYY-MM-DD-C.mp3 + .json   (進階版)
   audio/YYYY-MM-DD-vocab.mp3 + .json  (each vocabulary word, read a bit slower)
 The .json holds [word, start_seconds, end_seconds] for every spoken word, which
 the page uses to move the highlight exactly with the voice, and "blocks":
@@ -11,6 +12,7 @@ the page uses to move the highlight exactly with the voice, and "blocks":
 Voice: Kokoro-82M (open-weight, Apache-2.0), British female voice bf_emma.
 Usage: python tools/make_audio.py [--force] [DATE ...]
 """
+import hashlib
 import json
 import pathlib
 import re
@@ -94,8 +96,16 @@ def main():
         for level, blocks in levels.items():
             js = ROOT / "audio" / f"{date}-{level}.json"
             mp3 = ROOT / "audio" / f"{date}-{level}.mp3"
+            src = hashlib.sha1("\n".join(blocks).encode()).hexdigest()[:12]
             if js.exists() and mp3.exists() and not force:
-                continue
+                try:
+                    old = json.loads(js.read_text())
+                except ValueError:
+                    old = {}
+                same = old.get("src") == src if "src" in old else (
+                    len(old.get("blocks", blocks)) == len(blocks))
+                if same:
+                    continue
             if pipe is None:
                 pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
             wav, words, spans, dur = narrate(pipe, blocks, 0.85 if level == "vocab" else 1.0)
@@ -104,7 +114,8 @@ def main():
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name,
                                 "-ac", "1", "-b:a", "48k", str(mp3)], check=True)
             js.write_text(json.dumps({"voice": VOICE, "voice_label": VOICE_LABEL,
-                                      "duration": dur, "words": words, "blocks": spans},
+                                      "duration": dur, "words": words, "blocks": spans,
+                                      "src": src},
                                      ensure_ascii=False))
             print(f"{date}-{level}: {dur:.1f}s, {len(words)} timed words")
 
