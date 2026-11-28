@@ -473,26 +473,54 @@ function done(){stop();clearMarks();cur=0;time();setIcon()}
 function speakFrom(i){
   if(!synth||!T.length)return;
   gen++;const g=gen;clearTimeout(tmr);synth.cancel();
-  playing=true;setIcon();mark(i);sayS(T[i].s,i,g);
+  playing=true;setIcon();mark(i);sayU(i,g);
 }
-function sayS(s,from,g){
-  const ids=S[s].filter(k=>k>=from),st=[];let txt='';
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
   for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
   const u=new SpeechSynthesisUtterance(txt.trim());
   u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
-  let got=false,pos=0;mark(ids[0]);
-  const step=()=>{
-    if(g!==gen||got||pos>=ids.length-1)return;
-    tmr=setTimeout(()=>{if(g!==gen||got)return;pos++;mark(ids[pos]);step()},(T[ids[pos]].text.length+1)/cps()*1000);
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
   };
-  u.onstart=()=>{if(g===gen)step()};
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
   u.onboundary=e=>{
     if(g!==gen||(e.name&&e.name!=='word'))return;
     got=true;clearTimeout(tmr);
     let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
     pos=p;mark(ids[p]);
   };
-  u.onend=()=>{if(g!==gen)return;clearTimeout(tmr);if(s+1<S.length)sayS(s+1,S[s+1][0],g);else done()};
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
   u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
   synth.speak(u);
 }
