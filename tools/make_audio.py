@@ -1,0 +1,109 @@
+"""Record a British-English narration for each 今日新知 issue, with word timings.
+
+For every issues/YYYY-MM-DD.html that has no audio yet, this writes
+  audio/YYYY-MM-DD-A.mp3 + .json   (小六版)
+  audio/YYYY-MM-DD-B.mp3 + .json   (國二版)
+The .json holds [word, start_seconds, end_seconds] for every spoken word, which
+the page uses to move the highlight exactly with the voice.
+
+Voice: Kokoro-82M (open-weight, Apache-2.0), British female voice bf_emma.
+Usage: python tools/make_audio.py [--force] [DATE ...]
+"""
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import tempfile
+
+import numpy as np
+import soundfile as sf
+from kokoro import KPipeline
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+VOICE = "bf_emma"
+VOICE_LABEL = "Emma (UK)"
+SR = 24000
+GAP = 0.45  # seconds of silence between title, lead, headings and paragraphs
+
+
+def extract(page: pathlib.Path) -> dict:
+    out = subprocess.run(["node", str(ROOT / "tools" / "extract.js"), str(page)],
+                         capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def to_np(a):
+    if a is None:
+        return np.zeros(0, dtype=np.float32)
+    if hasattr(a, "detach"):
+        a = a.detach().cpu().numpy()
+    return np.asarray(a, dtype=np.float32).reshape(-1)
+
+
+def narrate(pipe, blocks):
+    chunks, words, t = [], [], 0.0
+    for text in blocks:
+        text = text.replace("’", "'").replace("‘", "'")
+        for r in pipe(text, voice=VOICE, speed=1.0):
+            audio = to_np(getattr(r, "audio", None))
+            dur = len(audio) / SR
+            got = False
+            for tk in (getattr(r, "tokens", None) or []):
+                s, e = getattr(tk, "start_ts", None), getattr(tk, "end_ts", None)
+                if s is None or e is None or not re.search(r"\w", tk.text or ""):
+                    continue
+                words.append([tk.text, round(t + s, 3), round(t + e, 3)])
+                got = True
+            if not got and dur > 0:  # no timestamps: spread words by length
+                ws = (getattr(r, "graphemes", "") or "").split()
+                total = sum(len(w) + 1 for w in ws) or 1
+                c = 0
+                for w in ws:
+                    words.append([w, round(t + c / total * dur, 3),
+                                  round(t + (c + len(w)) / total * dur, 3)])
+                    c += len(w) + 1
+            chunks.append(audio)
+            t += dur
+        chunks.append(np.zeros(int(SR * GAP), dtype=np.float32))
+        t += GAP
+    return np.concatenate(chunks), words, round(t, 3)
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    force = "--force" in sys.argv
+    pages = sorted((ROOT / "issues").glob("*.html"))
+    if args:
+        pages = [p for p in pages if p.stem in args]
+    (ROOT / "audio").mkdir(exist_ok=True)
+    pipe = None
+    for page in pages:
+        date = page.stem
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+            continue
+        try:
+            levels = extract(page)
+        except subprocess.CalledProcessError as e:
+            print(f"skip {date}: could not read text ({e.stderr.strip()[:200]})")
+            continue
+        for level, blocks in levels.items():
+            js = ROOT / "audio" / f"{date}-{level}.json"
+            mp3 = ROOT / "audio" / f"{date}-{level}.mp3"
+            if js.exists() and mp3.exists() and not force:
+                continue
+            if pipe is None:
+                pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
+            wav, words, dur = narrate(pipe, blocks)
+            with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+                sf.write(tmp.name, wav, SR)
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name,
+                                "-ac", "1", "-b:a", "48k", str(mp3)], check=True)
+            js.write_text(json.dumps({"voice": VOICE, "voice_label": VOICE_LABEL,
+                                      "duration": dur, "words": words},
+                                     ensure_ascii=False))
+            print(f"{date}-{level}: {dur:.1f}s, {len(words)} timed words")
+
+
+if __name__ == "__main__":
+    main()

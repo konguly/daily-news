@@ -1,0 +1,77 @@
+name: Record narration
+
+on:
+  push:
+    branches: [main]
+    paths: ["issues/**", "tools/**"]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-record every issue (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: narration
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: System packages
+        run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+
+      - name: Cache Python packages and voice model
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: kokoro-v1-${{ runner.os }}
+
+      - name: Install Kokoro
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "kokoro>=0.9.4" soundfile numpy
+          python -m spacy download en_core_web_sm
+
+      - name: Record missing narrations
+        run: |
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            python tools/make_audio.py --force
+          else
+            python tools/make_audio.py
+          fi
+
+      - name: Commit audio
+        run: |
+          git add audio
+          if git diff --cached --quiet; then
+            echo "No new audio."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add narration audio"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            sleep 5
+          done
+
+      - name: Rebuild GitHub Pages
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
