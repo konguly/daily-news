@@ -107,6 +107,8 @@ html{scroll-padding-top:140px}
 .bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
 .bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
 .rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
 .nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
 .w.s-on,.sp.s-on{background:#fff35c;color:#13222b}
 .w.w-on{background:#9d8de6;color:#fff}
@@ -138,7 +140,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </div>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint zh">朗讀中點任一個英文字，就從那個字繼續唸</span></div>
+  <div class="hd"><b>Listen</b><span class="hint zh">朗讀中點任一個英文字，就從那個字繼續唸</span><label class="vsel zh">聲音 <select id="vs" aria-label="Voice"></select></label></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <span class="tm" id="tc">0:00</span>
@@ -384,10 +386,26 @@ const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const RATES=[1,0.85,0.7];
 let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
 function pickVoice(){
   if(!synth)return;
-  const v=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
-  voice=v.find(x=>/en[-_]US/i.test(x.lang)&&x.localService)||v.find(x=>/en[-_]US/i.test(x.lang))||v.find(x=>x.localService)||v[0]||null;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  sel.parentElement.style.display=VL.length>1?'':'none';
 }
 const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const cps=()=>14*rate;
@@ -461,7 +479,7 @@ function sayS(s,from,g){
   const ids=S[s].filter(k=>k>=from),st=[];let txt='';
   for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
   const u=new SpeechSynthesisUtterance(txt.trim());
-  u.lang='en-US';if(voice)u.voice=voice;u.rate=rate;
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
   let got=false,pos=0;mark(ids[0]);
   const step=()=>{
     if(g!==gen||got||pos>=ids.length-1)return;
@@ -492,6 +510,10 @@ if(synth){
     const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
     if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
   });
+  $('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
   $('rt').addEventListener('click',()=>{
     rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
     if(playing)speakFrom(cur);else time();
@@ -502,7 +524,7 @@ if(synth){
   });
   addEventListener('pagehide',()=>synth.cancel());
 }else{
-  $('prow').outerHTML='<div class="nospeech">這個瀏覽器不支援朗讀功能，請改用 Chrome、Edge 或 Safari。</div>';
+  $('vs').parentElement.remove();$('prow').outerHTML='<div class="nospeech">這個瀏覽器不支援朗讀功能，請改用 Chrome、Edge 或 Safari。</div>';
 }
 
 function fromHash(){lv=location.hash==='#grade8'?'B':'A';render()}
