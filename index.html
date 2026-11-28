@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 Today's News</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a22);--ink:light-dark(#13222b,#e8eef1);--soft:light-dark(#5a6b75,#9fb1bb);--blue:light-dark(#0b4f6c,#6cc0e3);--blueBg:light-dark(#e6f1f6,#13303f);--terra:light-dark(#b8452c,#f08a6c);--line:light-dark(#d5dfe4,#26404d)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans TC",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px max(4vw,16px) 48px}
+h1{font:800 clamp(32px,6vw,48px)/1.1 Archivo,"Noto Sans TC",sans-serif;margin:0;border-bottom:3px solid var(--ink);padding-bottom:10px}
+.intro{color:var(--soft);margin:10px 0 24px}
+.latest{display:block;text-decoration:none;color:inherit;background:var(--blueBg);border-radius:16px;padding:22px;border:2px solid var(--blue)}
+.latest .k{font-weight:700;color:var(--terra);font-size:15px}
+.latest h2{font:800 clamp(26px,4vw,36px)/1.15 Archivo,"Noto Sans TC",sans-serif;margin:6px 0}
+.latest .go{display:inline-block;margin-top:10px;font-weight:700;color:var(--blue)}
+h3{margin:32px 0 8px;font-size:20px}
+ul{list-style:none;padding:0;margin:0}
+li a{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:44px}
+li a:hover b{color:var(--blue)}
+li .d{color:var(--soft);white-space:nowrap}
+li small{display:block;color:var(--soft)}
+footer{margin-top:32px;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>今日新知 · Today's News</h1>
+<p class="intro">每天一則國際新聞，給小六到國二的英文讀者。分小六版和國二版，可開關中文註解。</p>
+<div id="latest"></div>
+<h3>過去各期 Archive</h3>
+<ul id="list"></ul>
+<footer>每天早上 6:30 更新 · 文章由 AI 依多家媒體報導整理，來源附在每一期頁面底部。</footer>
+</div>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('issues.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{
+  a.sort((x,y)=>y.date.localeCompare(x.date));
+  const t=a[0];
+  if(t)document.getElementById('latest').innerHTML=`<a class="latest" href="${esc(t.path)}"><span class="k">最新一期 · ${esc(t.date)} · ${esc(t.tags)}</span><h2>${esc(t.title)}</h2><div>${esc(t.title_zh)}</div><span class="go">開始閱讀 →</span></a>`;
+  document.getElementById('list').innerHTML=a.map(i=>`<li><a href="${esc(i.path)}"><span class="d">${esc(i.date)}</span><span><b>${esc(i.title)}</b><small>${esc(i.title_zh)}</small></span></a></li>`).join('');
+}).catch(()=>{document.getElementById('list').innerHTML='<li>目錄載入失敗，請重新整理。</li>'});
+}
+</script>
+</body>
+</html>

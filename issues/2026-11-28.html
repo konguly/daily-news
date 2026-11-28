@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-11-28</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, two reading levels
+   PICTURE: dry plain with data-center blocks beside a shrinking reservoir
+   COLOUR and TYPE: white paper, deep water blue, sun-baked terracotta accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1a22);--ink:light-dark(#13222b,#e8eef1);--soft:light-dark(#5a6b75,#9fb1bb);
+--blue:light-dark(#0b4f6c,#6cc0e3);--blueBg:light-dark(#e6f1f6,#13303f);
+--terra:light-dark(#b8452c,#f08a6c);--terraBg:light-dark(#fbece7,#3a2019);
+--line:light-dark(#d5dfe4,#26404d);--card:light-dark(#f6f9fa,#112530)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知</span> · Today's News</h1>
+    <div class="meta">Saturday, 28 November 2026 · Spain · Technology · Environment</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true">小六版</button>
+    <button id="bB" aria-pressed="false">國二版</button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="true">中文註解：開</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+<section class="hero">
+  <div>
+    <h2>Can a Dry Land Feed Thirsty AI?</h2>
+    <p class="sub">Big Tech is building giant data centers in one of Spain's driest regions.</p>
+    <p class="subzh zh">乾旱之地，養得起「口渴」的人工智慧嗎？</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: data center buildings on a dry plain next to a low reservoir">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd3ea"/><stop offset="1" stop-color="#f7e4c4"/></linearGradient>
+        <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a066"/><stop offset="1" stop-color="#b8743f"/></linearGradient>
+        <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86ab"/><stop offset="1" stop-color="#0b4f6c"/></linearGradient>
+        <g id="dc"><rect x="0" y="0" width="70" height="38" fill="#eef2f4"/><rect x="0" y="0" width="70" height="6" fill="#c9d3d8"/><rect x="70" y="4" width="16" height="34" fill="#a9b6bd"/><g fill="#5b7c8c"><rect x="8" y="14" width="10" height="5"/><rect x="24" y="14" width="10" height="5"/><rect x="40" y="14" width="10" height="5"/><rect x="56" y="14" width="8" height="5"/><rect x="8" y="25" width="10" height="5"/><rect x="24" y="25" width="10" height="5"/><rect x="40" y="25" width="10" height="5"/></g></g>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <circle cx="430" cy="64" r="34" fill="#ffd27a"/><circle cx="430" cy="64" r="48" fill="#ffd27a" opacity=".25"/>
+      <path d="M0 180 L90 150 L170 172 L260 140 L360 168 L450 146 L520 160 L520 200 L0 200Z" fill="#c98a55" opacity=".7"/>
+      <rect y="190" width="520" height="150" fill="url(#land)"/>
+      <g fill="#a3602f" opacity=".5"><path d="M30 260l20 6-14 4z"/><path d="M200 300l26 4-18 6z"/><path d="M460 280l18 5-12 4z"/><path d="M120 320l30 2-20 6z"/></g>
+      <use href="#dc" x="40" y="176"/><use href="#dc" x="140" y="186"/><use href="#dc" x="60" y="222" transform="translate(30 0)"/>
+      <g opacity=".55"><path d="M80 176c0-12 10-14 6-26" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M180 186c0-12 10-14 6-26" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+      <ellipse cx="380" cy="262" rx="120" ry="38" fill="#9a6a3e"/>
+      <ellipse cx="380" cy="268" rx="78" ry="20" fill="url(#water)"/>
+      <path d="M262 262 q118 -40 236 0" stroke="#e8c49a" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+      <g class="drop"><path d="M380 214c-9 13-14 20-14 27a14 14 0 0 0 28 0c0-7-5-14-14-27z" fill="#2f86ab"/><path d="M374 238a6 6 0 0 0 6 6" stroke="#fff" stroke-width="2" fill="none"/></g>
+      <path d="M210 228 C260 240 300 250 316 262" stroke="#2f86ab" stroke-width="4" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>
+      <rect x="14" y="300" width="156" height="26" rx="13" fill="#13222b" opacity=".75"/>
+      <text x="92" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration · 示意圖</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>~30</b><span>data center projects announced in Aragón</span><small>Ara newspaper</small></div>
+  <div><b>$40 bn</b><span>Amazon's planned spending (almost)</span><small>NPR</small></div>
+  <div><b>€6.7 bn</b><span>Microsoft's total plan in the region</span><small>AFP via IBTimes</small></div>
+  <div><b>€49 bn</b><span>Aragón's whole yearly economy (GDP)</span><small>Ara newspaper</small></div>
+</section>
+
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">More AI use<small>AI 使用增加</small></div>
+          <div class="box a">More data centers<small>需要更多資料中心</small></div>
+          <div class="box a">Investment &amp; jobs<small>投資與工作機會</small></div>
+        </div>
+        <div class="lbl">↓ but also 但也帶來</div>
+        <div class="row">
+          <div class="box b">More electricity<small>大量用電</small></div>
+          <div class="box b">Water for cooling<small>冷卻用水</small></div>
+          <div class="box b">Worry in a dry region<small>乾旱地區的擔憂</small></div>
+        </div>
+        <div class="lbl">↓ so 因此</div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Spain debates stricter rules<small>西班牙討論更嚴格的規範</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Aragón is a dry region with repeated droughts<small>亞拉岡是常鬧乾旱的地區</small></li>
+        <li>Amazon, Microsoft and Blackstone are investing there<small>三家美國公司在當地投資</small></li>
+        <li>The regional government welcomes the projects<small>地方政府歡迎這些計畫</small></li>
+        <li>Many residents and activists are worried<small>許多居民與團體表示擔憂</small></li>
+        <li>Spain's national government is weighing new rules<small>中央政府正在考慮新規範</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Amazon:</b> all its power can come from renewable sources<small>亞馬遜：用電可全部來自再生能源</small></li>
+        <li><b>Regional official:</b> a “new economy” is coming with AI<small>地方官員：AI 將帶來「新經濟」</small></li>
+        <li><b>A university report:</b> Amazon asked for 48% more water<small>大學報告：亞馬遜申請增加 48% 用水</small></li>
+        <li><b>Industry:</b> stricter rules could delay investment<small>業界：新規範可能延後投資</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning</th><th>中文</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Who is speaking?</b> A company's promise is a claim, not a proven fact.<small>公司的承諾是「說法」，不是已證實的事實。</small></li>
+      <li><b>Check the date.</b> Some money figures were announced in 2024 and may have changed.<small>部分金額是 2024 年公布的，可能已改變。</small></li>
+      <li><b>Compare big numbers.</b> “More than the region's whole economy” helps you feel the size.<small>拿熟悉的東西比較，才知道數字有多大。</small></li>
+      <li><b>Notice what is missing.</b> Exact water use for each center is not fully public.<small>注意報導「沒有」告訴你的：每座中心的確切用水量並未完整公開。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should a dry region welcome AI data centers?</b><br><span class="zh" style="color:var(--soft)">乾旱地區應該歡迎 AI 資料中心嗎？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “The government should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact · 小知識</b><br>
+      When you ask an AI chatbot a question, a computer in a data center — maybe thousands of kilometres away — does the work. Scientists still disagree about how much water one AI question uses, because companies measure it in different ways.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">你問 AI 一個問題，真正回答的是遠方資料中心裡的電腦。每問一題用掉多少水，科學家的估算差很多，因為各公司的計算方式不同。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.npr.org/2026/10/22/nx-s1-5991641/ai-data-centers-spain-environmental-impact">NPR — See how Big Tech is transforming Spain's landscape (22 Oct 2026)</a></li>
+    <li><a href="https://www.npr.org/sections/news/">NPR — What happens when the AI construction boom lands in one of Spain's driest regions? (27 Nov 2026)</a></li>
+    <li><a href="https://www.cnbc.com/2026/11/17/spain-data-center-decree-election.html">CNBC — Spain data center decree (17 Nov 2026)</a></li>
+    <li><a href="https://en.ara.cat/politics/data-centers-the-new-gold-rush-in-aragon_130_5641964.html">Ara — Data centers: the new gold rush in Aragon</a></li>
+    <li><a href="https://www.ibtimes.com/spains-aragon-europes-new-cloud-storage-oasis-3737155">IBTimes / AFP — Spain's Aragon, Europe's new cloud storage oasis</a></li>
+    <li><a href="https://www.aol.com/news/blackstone-plans-5-billion-expansion-115552758.html">Reuters — Blackstone plans $5 billion expansion of Spanish data centre project</a></li>
+    <li><a href="https://blogs.upm.es/puma/2026/01/12/the-double-edged-sword-of-data-center-growth-in-spain/">Universidad Politécnica de Madrid blog — The double-edged sword of data center growth in Spain (Jan 2026)</a></li>
+  </ol>
+</section>
+
+<footer>今日新知 · Made for readers aged 11–14 · 小六版 ≈ CEFR A2–B1（KET–PET） · 國二版 ≈ B1–B2（PET–FCE） · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,'<span class="g" data-zh="$2">$1</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 220 words',
+lead:'Aragón in Spain is very dry. Now big tech companies want to build huge computer buildings there. Some people are happy, and some people are worried about water.',
+secs:[
+['Background','背景',
+ 'Aragón is a [[region|地區]] in north-east Spain. It is one of the driest parts of the country, and it often has [[droughts|乾旱]]. Now big American tech companies, like Amazon and Microsoft, want to build huge [[data centers|資料中心]] there.',
+ '亞拉岡位於西班牙東北部，非常乾燥、常鬧乾旱。現在美國大型科技公司想在那裡蓋巨大的資料中心。'],
+['What is happening','事件經過',
+ 'A data center is a big building full of computers. When you use AI or watch videos online, computers in data centers do the work. These computers get very hot, so they need a lot of [[electricity|電力]] and often water to stay cool. Amazon plans to spend almost 40 billion US dollars in Aragón. One of its sites will be as big as 600 football fields!',
+ '資料中心是裝滿電腦的大樓。電腦運作會發熱，所以需要大量電力，常常還需要水來降溫。亞馬遜計畫投入將近 400 億美元，其中一個園區有 600 座美式足球場那麼大。'],
+['Two sides','兩種看法',
+ 'The local government is happy. It says the centers will bring money and new jobs. But many people who live there are [[worried|擔心]]. They say the centers use too much water and energy, and they also make noise and heat.',
+ '地方政府很歡迎，認為會帶來錢和工作；但許多居民擔心用水、用電太多，還會帶來噪音和熱。'],
+['What we do not know yet','還不知道的事',
+ "Spain's national government wants stricter [[rules|規定]]. Big data centers may have to use clean energy, like wind and sun. Nobody knows yet exactly how much water each center will really use.",
+ '中央政府想訂更嚴格的規定，例如必須使用風力、太陽能等乾淨能源。每座中心到底會用多少水，目前還不清楚。']],
+qs:[
+['Where is Aragón?','亞拉岡在哪裡？','In north-east Spain. 在西班牙東北部。'],
+['What is a data center?','什麼是資料中心？','A big building full of computers that do work for the internet and AI. 裝滿電腦、替網路和 AI 工作的大樓。'],
+['Why do data centers need water?','資料中心為什麼需要水？','The computers get very hot, so water helps keep them cool. 電腦很熱，需要水來降溫。'],
+['Why is the local government happy?','地方政府為什麼高興？','It thinks the centers will bring money and jobs. 認為能帶來錢和工作。'],
+['Name one thing people are worried about.','說出一項居民擔心的事。','Water, energy, noise or heat. 用水、用電、噪音或熱。']]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:'Aragón, one of Spain’s driest regions, is attracting billions of dollars for AI data centers. Officials see a “new economy”; many residents see a threat to their water. Spain is now debating tougher rules.',
+secs:[
+['Background','背景',
+ "Aragón, in north-east Spain, is one of the country's driest regions, and climate change has brought repeated [[droughts|乾旱]]. Yet it has become one of Europe's fastest-growing hubs for [[data centers|資料中心]]. Amazon, Microsoft and the [[investment|投資]] firm Blackstone have all announced projects worth billions of euros. Local officials even call the region the “Virginia of southern Europe”, after the US state with the most data centers in the world.",
+ '亞拉岡乾旱頻繁，卻成為歐洲成長最快的資料中心聚落之一。官員自稱是「南歐的維吉尼亞」——維吉尼亞州是全球資料中心最密集的地方。'],
+['What is happening','事件經過',
+ 'Data centers are the “factories” of the internet: every AI answer, video and online game is processed there. Their servers produce so much heat that they need huge amounts of [[electricity|電力]], and many use water for [[cooling|冷卻]]. Amazon Web Services has promised to spend almost $40 billion in Aragón, and one of its complexes will be as large as 600 American football fields. Around 30 projects have been announced, and some single investments are larger than the region’s entire yearly economy of about €49 billion. On 27 November, NPR reported that regional authorities were preparing land for even more construction.',
+ '資料中心像網路的「工廠」，伺服器發熱量大，耗電又常需用水冷卻。約 30 個計畫已公布，部分單筆投資甚至超過亞拉岡一年的經濟總產值（約 490 億歐元）。'],
+['Why opinions differ','為何看法分歧',
+ "[[Supporters|支持者]] say the projects will bring jobs and investment, and that the region's strong wind power can supply clean energy; Amazon says all its power can come from [[renewable|可再生的]] sources. [[Critics|批評者]], however, point out that towns and farms depend on the same [[reservoirs|水庫]]. One university report says Amazon asked for 48% more water for its three centers. Residents also complain about noise and heat, and critics argue that once the buildings are finished, they are highly [[automated|自動化的]] and create few long-term jobs.",
+ '支持者看重就業、投資與風力發電；批評者則擔心城鎮、農田與資料中心搶同一座水庫的水，也質疑完工後高度自動化、長期工作機會不多。'],
+['What remains uncertain','仍不確定的資訊',
+ "Spain's national government is preparing stricter [[regulations|法規]] that would require large data centers to meet tough renewable-energy conditions. The industry warns that this could delay or even cancel some investment. Meanwhile, the exact amount of water each center will use is not fully public, and job numbers are still only estimates. A careful reader should ask: who measured these numbers, and when?",
+ '中央政府擬訂新法規，要求大型資料中心符合嚴格的再生能源條件；業界警告投資可能延後。每座中心的確切用水量未完整公開，就業人數也只是估計。']],
+qs:[
+['Why is Aragón called the “Virginia of southern Europe”?','為什麼亞拉岡被稱為「南歐的維吉尼亞」？','Because Virginia has the most data centers in the world, and Aragón wants to become a similar hub. 因為維吉尼亞州資料中心最多，亞拉岡想成為類似的聚落。'],
+['Why do data centers need water and electricity?','資料中心為何需要水和電？','Their servers produce a lot of heat; electricity runs them and water is often used for cooling. 伺服器運作需電，發熱需水冷卻。'],
+['Why might the 48% figure worry farmers?','為什麼「增加 48% 用水」會讓農民擔心？','Farms and towns depend on the same reservoirs in a drought-prone region. 在常乾旱的地區，農田與城鎮共用同一水庫。'],
+['Which claim needs to be attributed, and why?','哪個說法必須註明來源？為什麼？','“All power can be renewable” — it is Amazon’s own promise, not an independent measurement. 這是亞馬遜自己的承諾，不是獨立測量。'],
+['What information is still missing?','還缺少哪些資訊？','Exact water use for each center and reliable job numbers. 每座中心的確切用水量與可靠的就業數字。']]}
+};
+const V=[
+['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A'],
+['region','n.','/ˈriːdʒən/','a large area of a country','地區','A'],
+['data center','n.','/ˈdeɪtə ˌsentə/','a building full of computers that store and process data','資料中心','A'],
+['electricity','n.','/ɪˌlekˈtrɪsəti/','power used to run machines and lights','電力','A'],
+['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','A'],
+['rule','n.','/ruːl/','something that tells you what you must or must not do','規定','A'],
+['investment','n.','/ɪnˈvestmənt/','money spent to get a profit later','投資','B'],
+['cooling','n.','/ˈkuːlɪŋ/','making something less hot','冷卻','B'],
+['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B'],
+['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B'],
+['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B'],
+['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B']];
+const GR={
+A:[['so','結果：所以','These computers get very hot, <b>so</b> they need water to stay cool.','「so」連接原因與結果。'],
+['as big as','比較：和……一樣大','One site will be <b>as big as</b> 600 football fields.','as + 形容詞 + as：兩者程度相同。'],
+['may have to','可能必須','Big data centers <b>may have to</b> use clean energy.','may have to + 原形動詞：「可能得要」。']],
+B:[['Yet + clause','轉折：然而','It is very dry. <b>Yet</b> it has become a data-center hub.','Yet 表示出乎意料的對比，比 but 更正式。'],
+['so … that','結果：如此……以致於','Servers produce <b>so</b> much heat <b>that</b> they need water.','so + 形容詞/much + 名詞 + that + 子句。'],
+['would require','假設/未來規範','New rules <b>would require</b> centers to use clean energy.','would 描述「若通過就會」的結果。']]};
+let lv='A',notes=true;
+const $=id=>document.getElementById(id);
+function render(){
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').textContent=d.name;
+  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span>${s[0]} <span class="t2">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.filter(v=>lv==='B'||v[5]==='A').map(v=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}</td><td class="zh">${v[4]}</td><td><span class="tag ${v[5]==='B'?'b':''}">${v[5]==='A'?'小六':'國二'}</span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small>${q[1]}</small></summary><p>${q[2]}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+function fromHash(){lv=location.hash==='#grade8'?'B':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bN').addEventListener('click',()=>{notes=!notes;render()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
