@@ -170,7 +170,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
     <button id="bA" aria-pressed="true">小六版</button>
     <button id="bB" aria-pressed="false">國二版</button>
   </div>
-  <button class="tog" id="bN" aria-pressed="true">中文註解：開</button>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
   <span class="lvl" id="lvl"></span>
 </div>
 
@@ -433,7 +433,7 @@ A:[['so','結果：所以','These computers get very hot, <b>so</b> they need wa
 B:[['Yet + clause','轉折：然而','It is very dry. <b>Yet</b> it has become a data-center hub.','Yet 表示出乎意料的對比，比 but 更正式。'],
 ['so … that','結果：如此……以致於','Servers produce <b>so</b> much heat <b>that</b> they need water.','so + 形容詞/much + 名詞 + that + 子句。'],
 ['would require','假設/未來規範','New rules <b>would require</b> centers to use clean energy.','would 描述「若通過就會」的結果。']]};
-let lv='A',notes=true;
+let lv='A',notes=false;
 const $=id=>document.getElementById(id);
 function render(){
   const d=L[lv];
