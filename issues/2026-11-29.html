@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-11-29</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, two reading levels
+   PICTURE: a satellite beaming radar at a sinking coastal city beside a rising sea
+   COLOUR and TYPE: white paper, deep water blue, sun-baked terracotta accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1a22);--ink:light-dark(#13222b,#e8eef1);--soft:light-dark(#5a6b75,#9fb1bb);
+--blue:light-dark(#0b4f6c,#6cc0e3);--blueBg:light-dark(#e6f1f6,#13303f);
+--terra:light-dark(#b8452c,#f08a6c);--terraBg:light-dark(#fbece7,#3a2019);
+--line:light-dark(#d5dfe4,#26404d);--card:light-dark(#f6f9fa,#112530)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Sunday, 29 November 2026 · Africa · Science · Environment</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">The Ground Is Sinking Under Africa's Coastal Cities</h2>
+    <p class="sub" id="sub">Satellites show some cities are going down a few millimetres a year, and that adds to the risk of floods.</p>
+    <p class="subzh zh">腳下的地在下沉：衛星揭露非洲沿海城市的淹水風險</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a satellite sends radar waves down to a coastal city whose ground is sinking toward a rising sea">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4e6e"/><stop offset="1" stop-color="#a9d6e8"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f86ab"/><stop offset="1" stop-color="#0b4f6c"/></linearGradient>
+        <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a066"/><stop offset="1" stop-color="#8f5a30"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <g fill="#fff" opacity=".7"><circle cx="40" cy="30" r="1.5"/><circle cx="120" cy="18" r="1.2"/><circle cx="210" cy="40" r="1.4"/><circle cx="470" cy="22" r="1.3"/></g>
+      <g transform="translate(330 46) rotate(-18)">
+        <rect x="-10" y="-8" width="20" height="16" rx="2" fill="#e8eef1"/>
+        <rect x="-46" y="-6" width="32" height="12" fill="#6cc0e3" stroke="#e8eef1" stroke-width="1.5"/>
+        <rect x="14" y="-6" width="32" height="12" fill="#6cc0e3" stroke="#e8eef1" stroke-width="1.5"/>
+        <path d="M-4 8 L0 16 L4 8" fill="#e8eef1"/>
+      </g>
+      <g fill="none" stroke="#ffd27a" stroke-width="3" stroke-linecap="round" opacity=".9">
+        <path d="M300 92 q-12 10 -4 22"/><path d="M286 118 q-14 12 -4 26"/><path d="M270 148 q-16 14 -4 30"/>
+      </g>
+      <path d="M0 236 L520 236 L520 340 L0 340Z" fill="url(#sea)"/>
+      <path class="drop" d="M300 232 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 L520 250 L300 250Z" fill="#5fb3d6" opacity=".8"/>
+      <path d="M0 220 L300 236 L300 340 L0 340Z" fill="url(#soil)"/>
+      <g fill="#eef2f4">
+        <rect x="30" y="160" width="34" height="62"/><rect x="72" y="140" width="28" height="84"/><rect x="108" y="172" width="40" height="54"/>
+        <rect x="156" y="150" width="26" height="78"/><rect x="190" y="182" width="44" height="48"/><rect x="242" y="196" width="34" height="36"/>
+      </g>
+      <g fill="#5b7c8c">
+        <rect x="38" y="170" width="6" height="6"/><rect x="50" y="170" width="6" height="6"/><rect x="38" y="186" width="6" height="6"/><rect x="50" y="186" width="6" height="6"/>
+        <rect x="79" y="152" width="6" height="6"/><rect x="89" y="152" width="6" height="6"/><rect x="79" y="168" width="6" height="6"/><rect x="89" y="168" width="6" height="6"/><rect x="79" y="184" width="6" height="6"/>
+        <rect x="116" y="182" width="7" height="6"/><rect x="132" y="182" width="7" height="6"/><rect x="163" y="162" width="5" height="6"/><rect x="172" y="162" width="5" height="6"/><rect x="163" y="178" width="5" height="6"/>
+        <rect x="198" y="192" width="7" height="6"/><rect x="214" y="192" width="7" height="6"/><rect x="250" y="206" width="6" height="6"/>
+      </g>
+      <g stroke="#b8452c" stroke-width="4" stroke-linecap="round" fill="#b8452c">
+        <path d="M70 254 v28"/><path d="M62 276 l8 10 l8 -10z"/>
+        <path d="M170 262 v28"/><path d="M162 284 l8 10 l8 -10z"/>
+        <path d="M250 270 v28"/><path d="M242 292 l8 10 l8 -10z"/>
+      </g>
+      <g fill="#4d8fb0" opacity=".55"><circle cx="110" cy="310" r="5"/><circle cx="128" cy="318" r="4"/><circle cx="210" cy="314" r="5"/></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#13222b" opacity=".75"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>20</b><span>African coastal cities studied</span><small>Virginia Tech; Premium Times</small></div>
+  <div><b>~6 mm</b><span>Alexandria's median sinking per year</span><small>Virginia Tech; Forbes</small></div>
+  <div><b>7 m+</b><span>people who could be exposed by 2050 (all 20 cities)</span><small>Virginia Tech; Nairametrics</small></div>
+  <div><b>$180 bn</b><span>assets that could be exposed by 2050 (all 20 cities)</span><small>Virginia Tech; Premium Times</small></div>
+</section>
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Pumping groundwater<small>抽取地下水</small></div>
+          <div class="box a">Heavy buildings on soft ground<small>軟土上的重建築</small></div>
+          <div class="box a">Reclaimed land settles<small>填海造地沉降</small></div>
+        </div>
+        <div class="lbl">↓ may cause<span class="zh"> 可能造成</span></div>
+        <div class="row">
+          <div class="box b">The land sinks<small>地層下陷</small></div>
+          <div class="box b">The sea rises<small>海平面上升</small></div>
+          <div class="box b">Extreme high water<small>極端高水位</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 因此</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">More people and buildings at flood risk<small>更多人和建築面臨淹水風險</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The study covered 20 African coastal cities, using Sentinel-1 radar satellites<small>研究以 Sentinel-1 雷達衛星測量 20 座非洲沿海城市</small></li>
+        <li>Alexandria sinks about 6 mm a year, Lagos about 5 mm (median rates)<small>亞歷山大港每年約下沉 6 毫米，拉哥斯約 5 毫米（中位數）</small></li>
+        <li>By 2050: 7 million+ people, 1 million+ buildings, about $180 billion in assets exposed<small>2050 年：逾 700 萬人、逾 100 萬棟建築、約 1,800 億美元資產暴露於風險</small></li>
+        <li>It was published in Science Advances on 27 November<small>研究於 11 月 27 日發表於《科學進展》</small></li>
+        <li>Some cities sink faster than the IPCC's 2021 estimates<small>部分城市下沉速度比 IPCC 2021 年的估計更快</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>The researchers:</b> groundwater pumping, construction and reclaimed land are likely causes<small>研究團隊：抽地下水、營建與填海地可能是原因</small></li>
+        <li><b>Manoochehr Shirzaei:</b> many causes are local and can be tackled with targeted policies<small>西爾札伊：許多成因是地方性的，可用針對性政策處理</small></li>
+        <li><b>Shirzaei:</b> some cities may need flood defences or to move key infrastructure<small>西爾札伊：有些城市可能需要防洪設施或遷移重要設施</small></li>
+        <li><b>Oluwaseyi Dasho:</b> the changes are invisible day to day but add up over decades<small>達修：日常看不出來，但幾十年下來影響很大</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>中文</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocab Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Could be exposed” is not “will flood”.</b> The study left out sea walls, so it shows possible risk.<small>「可能暴露於風險」不等於「一定會淹」；研究沒有把海堤算進去。</small></li>
+      <li><b>Check the scenario.</b> Some numbers use an “intermediate-emissions” scenario, one of several futures.<small>注意情境：部分數字採用「中等排放」情境，只是幾種可能的未來之一。</small></li>
+      <li><b>A median is a middle value.</b> Some parts of a city sink faster, some slower.<small>中位數是中間值：城市有些地方沉得比較快，有些比較慢。</small></li>
+      <li><b>Know the source type.</b> A university press release is written by the researchers' own school; news reports help check it.<small>大學新聞稿出自研究者的學校，最好再對照其他新聞報導。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>What should a sinking coastal city do first?</b><br><span class="zh" style="color:var(--soft)">一座正在下沉的海邊城市，應該先做什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “The city should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Satellite radar works a little like an echo. “The satellite transmits the radar signal, which hits the ground and bounces back to the satellite,” Professor Shirzaei told the BBC. Sentinel-1 passes over the same places every 6 to 12 days, so scientists can compare many echoes and see the ground move by millimetres.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">衛星雷達有點像回音：訊號打到地面再反彈回衛星。Sentinel-1 每 6 到 12 天經過同一地點一次，比較多次「回音」，就能看出地面移動了幾毫米。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://news.vt.edu/articles/2026/11/science-sinking-african-coastal-cities.html">Virginia Tech News — Africa's coastal cities are sinking (27 Nov 2026)</a></li>
+    <li><a href="https://doi.org/10.1126/sciadv.aeh6538">Science Advances — Sinking Cities: Latent Flood Risk in Africa's Coastal Megacities (27 Nov 2026)</a></li>
+    <li><a href="https://www.forbes.com/sites/lauriewinkless/2026/11/28/africas-coastal-cities-are-sinking-satellites-reveal-how-fast/">Forbes — Africa's Coastal Cities Are Sinking. Satellites Reveal How Fast. (Nov 2026)</a></li>
+    <li><a href="https://premiumtimesng.com/news/headlines/928616-lagos-is-sinking-putting-millions-at-risk-of-coastal-flooding-study.html">Premium Times (Nigeria) — Lagos is sinking, putting millions at risk of coastal flooding (28 Nov 2026)</a></li>
+    <li><a href="https://nairametrics.com/2026/11/28/lagos-among-african-cities-sinking-faster-than-previously-estimated-report">Nairametrics — Lagos among African cities sinking faster than previously estimated (28 Nov 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 210 words',
+lead:"Many big cities in Africa are next to the sea. Scientists used satellites and found that the ground under some of them is slowly going down. This can make floods more dangerous.",
+secs:[
+['Background','背景',
+ "Many big cities in Africa are on the coast, next to the sea. Scientists have found a new problem there. The ground under some of these cities is slowly going down. This is called [[sinking|下沉|slowly going down]]. A team from Virginia Tech, a university in the United States, studied 20 [[coastal|沿海的|next to the sea]] cities in Africa.",
+ '非洲許多大城市靠海。科學家發現，其中一些城市底下的地面正在慢慢下沉。美國維吉尼亞理工大學的團隊研究了 20 座非洲沿海城市。'],
+['What the scientists found','科學家的發現',
+ "The team used [[satellites|衛星|machines in space that go around the Earth]] to measure the ground. The satellites send radar signals down, and the signals bounce back. In Alexandria, Egypt, the ground is going down about 6 millimetres every year. In Lagos, Nigeria, it is going down about 5 millimetres a year. That is very small, but it adds up over many years.",
+ '團隊用衛星雷達測量地面。埃及亞歷山大港每年約下沉 6 毫米，奈及利亞拉哥斯約 5 毫米。數字很小，但年年累積起來就很可觀。'],
+['Why it matters','為什麼重要',
+ "When the land goes down and the sea goes up, big storms and very high water can [[flood|淹水|cover a place with water]] more homes. The scientists say that by 2050, more than 7 million people and over 1 million buildings in these 20 cities could be in danger from very high sea levels.",
+ '地面下沉、海平面上升，暴風和高水位就可能淹到更多房子。科學家說，到 2050 年，這 20 座城市可能有超過 700 萬人、100 萬棟建築面臨危險。'],
+['What cities can do','城市能做什麼',
+ "The scientists think one reason is that people take too much [[groundwater|地下水|water under the ground]] out of the ground. Heavy buildings on soft ground may also be a reason. The good news is that cities can [[protect|保護|keep safe from harm]] themselves. They can use less groundwater, build flood walls, and move important buildings to higher ground.",
+ '科學家認為原因之一是抽太多地下水，軟土上的重建築也可能有關。好消息是城市可以保護自己：少抽地下水、蓋防洪牆、把重要設施移到高處。']],
+qs:[
+['How many cities did the team study?','團隊研究了幾座城市？','Twenty African coastal cities. 20 座非洲沿海城市。'],
+['What did the team use to measure the ground?','團隊用什麼測量地面？','Satellites that send radar signals down to the ground. 會向地面發出雷達訊號的衛星。'],
+['Which city is sinking about 6 millimetres a year?','哪座城市每年約下沉 6 毫米？','Alexandria, in Egypt. 埃及的亞歷山大港。'],
+['Why is sinking land dangerous for a city by the sea?','對海邊城市來說，地面下沉為什麼危險？','Storms and very high water can flood more homes. 暴風和高水位會淹到更多房子。'],
+['Name one thing cities can do.','說出一件城市可以做的事。','Use less groundwater, build flood walls, or move important buildings to higher ground. 少抽地下水、蓋防洪牆，或把重要建築移到高處。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new beach holiday in Africa','A football game in Lagos','The ground going down in cities by the sea','How to build a robot'],a:2,why:'The title says “The Ground Is Sinking”, and the picture shows a city by the sea with arrows pointing down.',wzh:'標題說「地面在下沉」，圖片畫的是海邊城市和往下的箭頭。'},
+{q:'What can happen to a city that is very low and next to the sea?',zh:'一座地勢很低又靠海的城市，可能會發生什麼事？',o:['It can flood more easily','It gets more snow','It gets more birds','It moves to the mountains'],a:0,why:'Low land near the sea can be covered by water during storms and very high tides.',wzh:'靠海的低地在暴風或大潮時容易被水淹。'}],
+quiz:[
+{q:'How many cities did the team study?',zh:'團隊研究了幾座城市？',o:['5','12','20','100'],a:2,why:'A team from Virginia Tech studied 20 coastal cities in Africa.',wzh:'維吉尼亞理工大學的團隊研究了 20 座非洲沿海城市。'},
+{q:'What did the team use to measure the ground?',zh:'團隊用什麼來測量地面？',o:['Satellites','Rulers','Boats','Kites'],a:0,why:'The team used satellites that send radar signals down.',wzh:'團隊使用會向下發出雷達訊號的衛星。'},
+{q:'How fast is the ground in Alexandria going down?',zh:'亞歷山大港的地面下沉得多快？',o:['About 6 metres a year','About 6 millimetres a year','About 6 centimetres a day','It is not going down'],a:1,why:'In Alexandria, the ground is going down about 6 millimetres every year.',wzh:'亞歷山大港每年約下沉 6 毫米。'},
+{q:'What may be one reason the ground is sinking?',zh:'地面下沉的可能原因之一是什麼？',o:['Too many trees','Cold weather','Loud music','People take too much groundwater'],a:3,why:'The scientists think people take too much groundwater out of the ground.',wzh:'科學家認為人們抽了太多地下水。'},
+{q:'Which is one way cities can protect themselves?',zh:'下列哪一項是城市保護自己的方法？',o:['Build flood walls','Put more heavy buildings on soft ground','Take more groundwater','Stop measuring the ground'],a:0,why:'Cities can use less groundwater, build flood walls and move important buildings higher.',wzh:'城市可以少抽地下水、蓋防洪牆、把重要建築移到高處。'}]},
+B:{name:'國二版 · B1–B2 · about 350 words',
+lead:"A new satellite study of 20 African coastal cities shows that the land under some of them is sinking by several millimetres a year. Combined with rising seas, that could put millions more people at risk of flooding.",
+secs:[
+['Background','背景',
+ "Africa’s coastal cities are growing fast, and many of them sit on low land beside the sea. Climate change is already pushing sea levels higher. Now a new study, published on 27 November in the journal Science Advances, shows that in some cities the land itself is going down too. Scientists call this [[subsidence|地層下陷|the slow sinking of the ground]]. The team, led by researchers at Virginia Tech in the United States, measured land movement in 20 large African coastal cities.",
+ '非洲沿海城市成長快速，許多建在海邊低地。11 月 27 日發表於《科學進展》的研究顯示，部分城市的地面本身也在下沉，也就是「地層下陷」。'],
+['What the study found','研究發現',
+ "To do this, the researchers used thousands of radar images from the European Space Agency’s Sentinel-1 [[satellites|衛星|machines in space that go around the Earth]], which pass over the same places every 6 to 12 days. The ground was sinking fastest in Alexandria, Egypt, at a [[median|中位數|the middle value in a set of numbers]] rate of about 6 millimetres a year, and in Lagos, Nigeria, at about 5 millimetres a year. Luanda in Angola was also sinking, while Durban in South Africa was fairly stable. In Lagos, the centre was quite stable, but the eastern and western edges were sinking faster.",
+ '研究用歐洲太空總署 Sentinel-1 衛星的數千張雷達影像。亞歷山大港下沉中位數約每年 6 毫米、拉哥斯約 5 毫米；安哥拉的羅安達也在下沉，南非德班則相對穩定。'],
+['Why it matters','為什麼重要',
+ "A few millimetres may sound tiny, but the effect adds up. The team found that in some cities the land is sinking faster than the 2021 estimates of the IPCC, the UN’s climate science panel. According to the study, by 2050 an [[extreme|極端的|very great or much more than usual]] sea-level event could [[affect|影響|to change or have an effect on]] more than 7 million people, over 1 million buildings and about 180 billion dollars’ worth of property across the 20 cities. In Lagos alone, about 2.6 million people already lived in areas [[exposed|暴露於（危險）的|not protected from something harmful]] to extreme coastal water levels in 2020. However, these figures do not include existing sea walls, so they show possible risk, not certain floods.",
+ '有些城市下沉得比 IPCC 2021 年的估計更快。到 2050 年，極端高海平面事件可能影響逾 700 萬人、逾 100 萬棟建築、約 1,800 億美元財產。但這些數字沒算入海堤，代表的是「可能的風險」。'],
+['What happens next','接下來呢',
+ "The researchers suggest that pumping too much groundwater, heavy construction on soft ground and land made by filling in parts of the sea may all play a part. But they say the exact cause is hard to prove because there are few measurements on the ground. Senior author Manoochehr Shirzaei says many of these causes are local and can be tackled through [[targeted|針對性的|aimed at one clear problem]] policies. Where sinking cannot be stopped, he says, cities may need flood defences or may have to move important [[infrastructure|基礎設施|basic systems such as roads, power lines and water pipes]] to higher ground.",
+ '研究者認為抽地下水、軟土上的營建和填海造地都可能有關，但地面測量資料少，難以證實。資深作者西爾札伊說許多成因是地方性的，可以用針對性政策處理；無法阻止下沉的地方，可能需要防洪設施或遷移重要設施。']],
+qs:[
+['What is subsidence?','什麼是 subsidence？','The slow sinking of the ground. 地面緩慢下沉，也就是地層下陷。'],
+['How did the researchers measure the land?','研究者如何測量地面？','With thousands of radar images from the Sentinel-1 satellites. 用 Sentinel-1 衛星的數千張雷達影像。'],
+['How was Lagos different from Durban?','拉哥斯和德班有什麼不同？','Lagos was sinking about 5 mm a year, while Durban was fairly stable. 拉哥斯每年約下沉 5 毫米，德班則相當穩定。'],
+['Why do the 2050 figures not mean certain floods?','為什麼 2050 年的數字不代表一定會淹水？','They do not include existing sea walls, so they show possible risk. 數字沒算入現有海堤，只代表可能的風險。'],
+['Which claim must be attributed to Shirzaei?','哪個說法必須註明是西爾札伊說的？','That many causes are local and can be tackled through targeted policies. 許多成因是地方性的，可用針對性政策處理。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main issue in this article?',zh:'根據標題和圖片，這篇文章的主要議題是什麼？',o:['A new satellite that will land in Africa','How sinking ground may raise flood risk in coastal cities','Why African cities are good for tourists','A beach clean-up project'],a:1,why:'The headline says the ground is sinking, and the picture shows a satellite, a city and the sea.',wzh:'標題說地面在下沉，圖片有衛星、城市和海。'},
+{q:'Which of these would make coastal flooding worse?',zh:'下列哪一項會讓海岸淹水更嚴重？',o:['More birds on the beach','Cooler winters','Fewer cars on the road','Land that sinks while the sea rises'],a:3,why:'If the land goes down while the sea comes up, the water can reach further inland.',wzh:'陸地下沉、海平面上升，海水就能淹得更遠。'}],
+quiz:[
+{q:'Where was the study published?',zh:'這項研究發表在哪裡？',o:['In a BBC report','In the journal Science Advances','In an IPCC report','In a Nigerian newspaper'],a:1,why:'The study was published on 27 November in the journal Science Advances.',wzh:'研究於 11 月 27 日發表於《科學進展》期刊。'},
+{q:'What did the study find about Lagos?',zh:'研究對拉哥斯有什麼發現？',o:['The whole city sank at the same rate','The city was rising','The centre was quite stable, but the edges sank faster','It was not part of the study'],a:2,why:'In Lagos, the centre was quite stable, but the eastern and western edges were sinking faster.',wzh:'拉哥斯市中心相當穩定，東西兩側邊緣沉得較快。'},
+{q:'Who says many causes can be tackled through targeted policies?',zh:'誰說許多成因可以用針對性政策處理？',o:['The IPCC','The government of Egypt','The European Space Agency','Senior author Manoochehr Shirzaei'],a:3,why:'The article attributes this view to the senior author, Manoochehr Shirzaei.',wzh:'文章註明這是資深作者西爾札伊的看法。'},
+{q:'Why do the 2050 figures show possible risk, not certain floods?',zh:'為什麼 2050 年的數字是「可能的風險」，而不是一定會淹？',o:['They do not include existing sea walls','They were made up by journalists','The satellites were broken','The sea is not rising'],a:0,why:'The figures do not include existing sea walls.',wzh:'這些數字沒有把現有的海堤算進去。'},
+{q:'In “Why it matters”, what does “exposed” mean?',zh:'在「為什麼重要」段中，exposed 是什麼意思？',o:['Hidden under the ground','Not protected from something harmful','Very rich','Moving quickly'],a:1,why:'People in exposed areas are not protected from extreme water levels.',wzh:'住在 exposed 地區的人，沒有受到保護、可能遭受極端水位影響。'}]},
+C:{name:'進階版 · B2–C1 · about 480 words',
+lead:"Rising seas are usually blamed on the ocean alone. A new satellite study of 20 African coastal cities suggests that, in several of them, the ground is quietly sinking too, adding a largely unmeasured layer of flood risk.",
+secs:[
+['Background','背景',
+ "Sea-level rise is usually told as a story about the ocean: warming water expands and melting ice adds to it. A study published on 27 November in Science Advances suggests that, for many African coastal cities, part of the story lies beneath residents’ feet. Led by geoscientists at Virginia Tech, with partners including United Nations University, the research mapped vertical land motion across 20 major coastal cities, from Dakar and Lagos to Alexandria, Mombasa and Cape Town. Its central finding is that [[subsidence|地層下陷|the gradual sinking of the ground]] in several of them is both faster and more uneven than global climate assessments have assumed.",
+ '海平面上升通常被視為海洋的問題。11 月 27 日發表於《科學進展》的研究指出，對許多非洲沿海城市而言，問題有一部分在腳下：數座城市的地層下陷比全球氣候評估假設的更快、更不均勻。'],
+['Measuring the invisible','測量看不見的變化',
+ "The team relied on a technique known as InSAR, in which radar signals from the European Space Agency’s Sentinel-1 satellites bounce off the ground and back, revealing changes in height of just a few millimetres. Because the satellites revisit the same locations every 6 to 12 days, thousands of images can be combined into detailed maps. The results were striking. Alexandria was sinking at a [[median|中位數|the middle value in a set of numbers]] rate of about 6 millimetres a year, and Lagos at about 5 millimetres; Luanda also showed substantial subsidence, whereas Durban was broadly stable. Within Lagos, the picture was far from [[uniform|一致的；均勻的|the same everywhere]], with central districts relatively steady and the eastern and western [[peripheries|外圍地區|the outer edges of an area]] sinking faster.",
+ '團隊使用 InSAR 技術，以 Sentinel-1 衛星雷達偵測毫米級的高度變化。亞歷山大港下沉中位數約每年 6 毫米、拉哥斯約 5 毫米，羅安達也明顯下沉，德班大致穩定；拉哥斯市中心穩定、外圍沉得較快。'],
+['Why it matters','為什麼重要',
+ "Millimetres may seem trivial, but in effect they [[compound|加劇；使惡化|to make a problem worse by adding to it]] the threat posed by rising seas. In Alexandria, taking subsidence into account increases projected relative sea-level rise by about 36% by 2050 under an intermediate-emissions scenario, and expands the area exposed to coastal flooding by roughly 15%. Across all 20 cities, the authors estimate that an extreme sea-level event in 2050 could affect more than 7 million people, over 1 million buildings and some 180 billion dollars in assets. Crucially, these are estimates of undefended exposure: existing and planned sea walls were left out, and population was held at 2020 levels. They describe [[latent|潛在的|present but not yet seen or active]] risk, not a forecast that particular streets will flood. As lead author Oluwaseyi Dasho put it, “These changes are often invisible in everyday life, but over decades they can substantially increase flood exposure.”",
+ '在中等排放情境下，把下陷算進去後，亞歷山大港 2050 年的相對海平面上升預估增加約 36%，淹水暴露面積增加約 15%。20 城合計可能影響逾 700 萬人。但這是「未設防」的潛在風險，不是淹水預報。'],
+['What can be done','可以怎麼做',
+ "Why, then, is the ground sinking? Satellite data show where land is moving but not why, and the researchers stress that ground-based measurements in Africa are [[scarce|稀少的|not enough; hard to find]]. They suggest that unregulated [[groundwater extraction|抽取地下水|pumping water out from under the ground]], the weight of construction on loose sediments and the settling of reclaimed land are likely contributors. That diagnosis carries a hopeful [[implication|含意；可能的影響|a possible result that is suggested by something]]. Unlike global sea-level rise, which no single city can halt, much human-driven subsidence is local; senior author Manoochehr Shirzaei argues that it can be addressed through targeted policies, such as reducing excessive pumping and providing alternative water supplies. Where sinking cannot be stopped, he says, flood defences or moving critical infrastructure may be necessary. The question for city planners, then, is less about whether the sea will rise than about how quickly they can measure, and manage, the ground beneath them.",
+ '衛星只能看出哪裡在動，看不出原因；研究者推測與抽地下水、軟土上的營建和填海地沉降有關。好消息是，人為造成的下陷多半是地方性的，西爾札伊認為可用針對性政策處理。']],
+qs:[
+['According to the article, how is sea-level rise “usually told”?','文章說，海平面上升「通常」被怎麼描述？','As a story about the ocean: warming water expands and melting ice adds to it. 被當成海洋的故事：海水變暖膨脹、冰融化加水。'],
+['How does InSAR work?','InSAR 如何運作？','Radar signals from satellites bounce off the ground and back, revealing tiny changes in height. 衛星雷達訊號打到地面反彈，顯示微小的高度變化。'],
+['What does the 36% figure for Alexandria describe?','亞歷山大港的 36% 指的是什麼？','The increase in projected relative sea-level rise by 2050 when subsidence is included, under an intermediate-emissions scenario. 中等排放情境下，計入下陷後 2050 年相對海平面上升預估的增幅。'],
+['Why are the exposure numbers called “undefended”?','為什麼暴露數字被稱為「未設防」？','Because existing and planned sea walls were left out of the calculation. 因為計算時沒有納入現有和規劃中的海堤。'],
+['Why is the local nature of subsidence described as hopeful?','為什麼說下陷是地方性的，反而帶來希望？','Unlike global sea-level rise, local causes such as over-pumping can be addressed by city policies. 不像全球海平面上升，過度抽水等地方成因可以靠政策處理。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A competition between African space agencies','Why Africa’s beaches attract tourists','How sinking land adds to coastal flood risk in African cities','A plan to build cities underwater'],a:2,why:'The headline and the picture link a satellite, a sinking city and the sea.',wzh:'標題與圖片把衛星、下沉的城市和海連結在一起。'},
+{q:'Besides rising seas, what else could increase flood risk for a coastal city?',zh:'除了海平面上升，還有什麼會增加海邊城市的淹水風險？',o:['More satellites in orbit','The ground beneath the city sinking','Cooler ocean currents','Taller trees in the parks'],a:1,why:'If the land itself goes down, the sea is effectively higher compared with the city.',wzh:'如果陸地本身下沉，相對於城市來說，海水就等於更高了。'}],
+quiz:[
+{q:'Why does the article describe the risk as “latent”?',zh:'文章為什麼用 latent 形容這個風險？',o:['The risk has already passed','The risk is present but not yet visible as actual floods','The risk exists only in Egypt','The risk was invented by the media'],a:1,why:'“Latent” means present but not yet seen; the study shows possible exposure, not a flood forecast.',wzh:'latent 指「存在但還沒顯現」；研究呈現的是潛在暴露，不是淹水預報。'},
+{q:'What does the 36% figure for Alexandria refer to?',zh:'亞歷山大港的 36% 指的是什麼？',o:['The share of the city that is underwater today','The fall in the city’s population','The rise in yearly rainfall','The increase in projected relative sea-level rise by 2050 once subsidence is included'],a:3,why:'Taking subsidence into account raises projected relative sea-level rise by about 36% by 2050.',wzh:'計入地層下陷後，2050 年的相對海平面上升預估增加約 36%。'},
+{q:'Which statement is attributed to Manoochehr Shirzaei rather than reported as a measurement?',zh:'哪一句是西爾札伊的看法，而不是測量結果？',o:['Alexandria sinks about 6 mm a year','Sentinel-1 revisits the same places every 6 to 12 days','Much subsidence can be addressed through targeted policies','The study covered 20 cities'],a:2,why:'The article says Shirzaei “argues” this; the other options are measurements or facts about the study.',wzh:'文章用「argues」表示這是西爾札伊的主張；其他選項是測量結果或研究事實。'},
+{q:'Why does the author point out that sea walls were left out?',zh:'作者為什麼要指出研究沒有把海堤算進去？',o:['To explain that the figures show undefended exposure, not a flood forecast','To prove the study is useless','To make the danger sound bigger','To criticise engineers'],a:0,why:'The author wants readers to understand what the numbers do and do not mean.',wzh:'作者希望讀者了解這些數字代表什麼、不代表什麼。'},
+{q:'In “Why it matters”, what does “compound” most nearly mean?',zh:'第三段的 compound 最接近什麼意思？',o:['To build a wall around','To make a problem worse by adding to it','To measure carefully','To solve completely'],a:1,why:'Sinking land adds to, and so worsens, the threat from rising seas.',wzh:'地面下沉讓海平面上升的威脅更加嚴重。'}]}
+};
+const V=[
+['sink','v.','/sɪŋk/','to go down slowly','下沉','A','The ground under some cities is {sinking}.'],
+['coastal','adj.','/ˈkəʊstl/','next to the sea','沿海的','A','The team studied 20 {coastal} cities in Africa.'],
+['satellite','n.','/ˈsætəlaɪt/','a machine in space that goes around the Earth','衛星','A','The team used {satellites} to measure the ground.'],
+['flood','v.','/flʌd/','to cover a place with water','淹水','A','Very high water can {flood} more homes.'],
+['groundwater','n.','/ˈɡraʊndwɔːtə/','water under the ground','地下水','A','People take too much {groundwater} out of the ground.'],
+['protect','v.','/prəˈtekt/','to keep safe from harm','保護','A','Cities can {protect} themselves with flood walls.'],
+['subsidence','n.','/səbˈsaɪdns/','the slow sinking of the ground','地層下陷','B','Scientists call this {subsidence}.'],
+['median','adj.','/ˈmiːdiən/','being the middle value in a set of numbers','中位數的','B','Alexandria sank at a {median} rate of about 6 millimetres a year.'],
+['extreme','adj.','/ɪkˈstriːm/','very great or much more than usual','極端的','B','An {extreme} sea-level event could affect millions of people.'],
+['exposed','adj.','/ɪkˈspəʊzd/','not protected from something harmful','暴露於（危險）的','B','About 2.6 million people lived in areas {exposed} to extreme water levels.'],
+['targeted','adj.','/ˈtɑːɡɪtɪd/','aimed at one clear problem','針對性的','B','Many causes can be tackled through {targeted} policies.'],
+['infrastructure','n.','/ˈɪnfrəstrʌktʃə/','basic systems such as roads, power lines and water pipes','基礎設施','B','Cities may have to move important {infrastructure} to higher ground.'],
+['uniform','adj.','/ˈjuːnɪfɔːm/','the same everywhere','一致的；均勻的','C','Within Lagos, the picture was far from {uniform}.'],
+['periphery','n.','/pəˈrɪfəri/','the outer edge of an area','外圍；周邊','C','The eastern and western {peripheries} of Lagos were sinking faster.'],
+['compound','v.','/kəmˈpaʊnd/','to make a problem worse by adding to it','加劇；使惡化','C','Sinking land can {compound} the threat posed by rising seas.'],
+['latent','adj.','/ˈleɪtnt/','present but not yet seen or active','潛在的','C','The numbers describe {latent} risk, not a forecast.'],
+['scarce','adj.','/skeəs/','not enough; hard to find','稀少的','C','Ground-based measurements in Africa are {scarce}.'],
+['implication','n.','/ˌɪmplɪˈkeɪʃn/','a possible result that is suggested by something','含意；可能的影響','C','That diagnosis carries a hopeful {implication}.']];
+const GR={
+A:[['is / are + -ing','現在進行式：正在……','The ground <b>is going</b> down about 6 millimetres every year.','be 動詞 + V-ing，表示「正在發生」、還沒停止的事。'],
+['could','可能（推測）','More than 7 million people <b>could</b> be in danger.','could + 原形動詞：表示「有可能」，不是一定。'],
+['too much','太多（不可數名詞）','People take <b>too much</b> groundwater out of the ground.','too much + 不可數名詞；可數名詞要用 too many。']],
+B:[[', which …','非限定關係子句','Sentinel-1 satellites, <b>which</b> pass over the same places every 6 to 12 days','逗號 + which 補充說明前面的名詞。'],
+['while','對比：而……','Luanda was sinking, <b>while</b> Durban was fairly stable.','while 連接兩個對比的事實。'],
+['According to …','根據……（註明來源）','<b>According to</b> the study, millions of people could be affected.','用來說明資訊出處，新聞寫作常用。']],
+C:[['in effect','實際上；等於是','Millimetres may seem trivial, but <b>in effect</b> they compound the threat.','in effect 說明事情的實質影響。'],
+['Unlike A, which …, B','對比：不像 A，B……','<b>Unlike</b> global sea-level rise, <b>which</b> no single city can halt, much subsidence is local.','先用 Unlike 帶出對照，再補充說明 A 的特點。'],
+['less about A than about B','與其說是 A，不如說是 B','The question is <b>less about</b> whether the sea will rise <b>than about</b> how quickly they can measure the ground.','重新界定議題焦點，議論文常用句型。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[$('hl'),$('sub'),$('lead'),...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD)AUD.el.pause();if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+function speakFrom(i){
+  if(!T.length)return;
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null)AUD.el.currentTime=Math.max(0,T[i].a-0.05);
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
