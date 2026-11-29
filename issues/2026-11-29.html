@@ -886,7 +886,8 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
     if(playing){stop();return}
     if(vbtn){sayOff();if(VA)VA.el.pause()}
     const wb=$('warm');if(wb){wb.classList.add('fold');wb.querySelectorAll('.qcard.open').forEach(c=>c.classList.remove('open'))}
-    speakFrom(ART0);
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
   });
   $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
   $('bar').addEventListener('keydown',e=>{
