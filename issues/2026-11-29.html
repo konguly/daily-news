@@ -54,6 +54,9 @@ button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
 .sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
 .sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
 .sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
 .g{border-bottom:2px dotted var(--terra);cursor:help}
 .notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
 .sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
@@ -66,8 +69,8 @@ button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
 .flow .box small{font:13px "Noto Sans TC";opacity:.85}
 .flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
 .flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
-.flow .row:has(>.box:nth-child(3)){border:2px solid var(--line);border-radius:14px;padding:8px}
-.flow .row:has(>.box.a:nth-child(3)){border-color:var(--blue)}.flow .row:has(>.box.b:nth-child(3)){border-color:var(--terra)}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
 ul.ck{list-style:none;padding:0;margin:0}
 ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
 ul.ck li:last-child{border:0}
@@ -135,10 +138,6 @@ html{scroll-padding-top:140px}
 .opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
 .opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
 .fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
-.mcq.fold .opts{display:none}.mcq.fold .qcard.open .opts{display:grid}
-.mcq.fold .qcard .qq{cursor:pointer}
-.mcq.fold .qcard .qq::after{content:" \25B8";color:var(--soft);font-weight:400}
-.mcq.fold .qcard.open .qq::after{content:" \25BE"}
 .fb .zh{display:block;color:var(--soft);font-size:15px}
 .qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
 .ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
@@ -515,7 +514,9 @@ function render(){
   const d=L[lv];
   $('lead').textContent=d.lead;
   $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
-  $('article').innerHTML=d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
   $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
@@ -571,7 +572,6 @@ function mClick(e){
   }
   mscore();
 }
-$('warm').addEventListener('click',e=>{const w=$('warm');if(!w.classList.contains('fold')||e.target.closest('.opt'))return;const c=e.target.closest('.qcard');if(c)c.classList.toggle('open')});
 $('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
 $('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
 $('mreset').addEventListener('click',buildMatch);
@@ -629,7 +629,7 @@ function build(){
   stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
   T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
   for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
-  const blocks=[$('hl'),$('sub'),$('lead'),...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
   for(const b of blocks){
     const a=T.length,s0=S.length;wrap(b);
     let cs=[];
@@ -887,7 +887,6 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
   $('pp').addEventListener('click',()=>{
     if(playing){stop();return}
     if(vbtn){sayOff();if(VA)VA.el.pause()}
-    const wb=$('warm');if(wb){wb.classList.add('fold');wb.querySelectorAll('.qcard.open').forEach(c=>c.classList.remove('open'))}
     if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
     speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
   });
