@@ -679,9 +679,10 @@ function mark(i){
   const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
   if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
 }
-function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD)AUD.el.pause();if(synth)synth.cancel();playing=false;setIcon()}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
 function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
-let floorK=-1;
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
 function speakFrom(i){
   if(!T.length)return;
   if(vbtn){sayOff();if(VA)VA.el.pause()}
@@ -689,10 +690,14 @@ function speakFrom(i){
     gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
     AUD.el.playbackRate=rate;
     if(T[i]&&T[i].a!=null){
-      // start a little early so a short first word ("The") is not lost after the seek;
-      // after a pause there is silence to spare, mid-sentence only a few ms
-      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0;
-      AUD.el.currentTime=i===0?0:Math.max(0,a-(gap>0.15?Math.min(0.3,gap-0.02):0.08));floorK=i;
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
     }
     playing=true;setIcon();mark(i);
     AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
@@ -802,6 +807,7 @@ async function loadAudio(level,ver){
 function loop(){
   cancelAnimationFrame(raf);
   if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
   const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
   while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
   if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
