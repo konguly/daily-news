@@ -29,6 +29,7 @@ li .art{aspect-ratio:16/10;border-radius:10px}
 li a:hover b{color:var(--blue)}
 li .d{display:block;color:var(--soft);font-size:15px;white-space:nowrap}
 li b{display:block;line-height:1.35}
+li small{display:block;color:var(--soft)}
 footer{margin-top:32px;color:var(--soft);font-size:14px}
 </style>
 </head>
@@ -48,8 +49,8 @@ fetch('issues.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{
   a.sort((x,y)=>y.date.localeCompare(x.date));
   const t=a[0];
   const art=i=>`<div class="art" data-p="${esc(i.path)}" data-d="${esc(i.date)}" aria-hidden="true"></div>`;
-  if(t)document.getElementById('latest').innerHTML=`<a class="latest" href="${esc(t.path)}"><div class="txt"><span class="k">最新一期 · ${esc(t.date)} · ${esc(t.tags)}</span><h2>${esc(t.title)}</h2><span class="go">開始閱讀 →</span></div>${art(t)}</a>`;
-  document.getElementById('list').innerHTML=a.map(i=>`<li><a href="${esc(i.path)}">${art(i)}<span><span class="d">${esc(i.date)}</span><b>${esc(i.title)}</b></span></a></li>`).join('');
+  if(t)document.getElementById('latest').innerHTML=`<a class="latest" href="${esc(t.path)}"><div class="txt"><span class="k">最新一期 · ${esc(t.date)} · ${esc(t.tags)}</span><h2>${esc(t.title)}</h2><div>${esc(t.title_zh||'')}</div><span class="go">開始閱讀 →</span></div>${art(t)}</a>`;
+  document.getElementById('list').innerHTML=a.map(i=>`<li><a href="${esc(i.path)}">${art(i)}<span><span class="d">${esc(i.date)}</span><b>${esc(i.title)}</b><small>${esc(i.title_zh||'')}</small></span></a></li>`).join('');
   // Each issue's own illustration, taken from its page; ids are prefixed so gradients don't clash.
   const svgs={};
   const getSvg=(path,date)=>svgs[path]||(svgs[path]=fetch(path).then(r=>r.ok?r.text():'').then(h=>{
