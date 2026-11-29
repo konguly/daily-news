@@ -30,6 +30,7 @@ VOICE = "bf_emma"
 VOICE_LABEL = "Emma (UK)"
 SR = 24000
 GAP = 0.45  # seconds of silence between title, lead, headings and paragraphs
+LEAD = 0.35  # seconds of silence before each trimmed vocabulary word
 
 
 def extract(page: pathlib.Path) -> dict:
@@ -68,8 +69,10 @@ def narrate(pipe, blocks, speed=1.0, trim_lead=False):
                     audio = audio[int(shift * SR):].copy()
                     n = min(len(audio), int(0.008 * SR))
                     audio[:n] *= np.linspace(0.0, 1.0, n, dtype=np.float32)
-                    audio = np.concatenate([np.zeros(int(0.08 * SR), dtype=np.float32), audio])
-                    shift -= 0.08
+                    # Lead-in silence: phone browsers often start a seeked clip ~0.1 s late,
+                    # which would swallow a soft first sound (the /ɪk/ of "extreme").
+                    audio = np.concatenate([np.zeros(int(LEAD * SR), dtype=np.float32), audio])
+                    shift -= LEAD
             dur = len(audio) / SR
             got = False
             for tk in toks:
