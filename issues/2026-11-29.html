@@ -681,13 +681,19 @@ function mark(i){
 }
 function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD)AUD.el.pause();if(synth)synth.cancel();playing=false;setIcon()}
 function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1;
 function speakFrom(i){
   if(!T.length)return;
   if(vbtn){sayOff();if(VA)VA.el.pause()}
   if(AUD){
     gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
     AUD.el.playbackRate=rate;
-    if(T[i]&&T[i].a!=null)AUD.el.currentTime=Math.max(0,T[i].a-0.05);
+    if(T[i]&&T[i].a!=null){
+      // start a little early so a short first word ("The") is not lost after the seek;
+      // after a pause there is silence to spare, mid-sentence only a few ms
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(gap>0.15?Math.min(0.3,gap-0.02):0.08));floorK=i;
+    }
     playing=true;setIcon();mark(i);
     AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
     return;
@@ -750,16 +756,16 @@ function align(words){
   const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
   let j=0;
   for(const t of T){
-    t.a=null;const n=nz(t.text);if(!n)continue;
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
     let hit=-1;
     for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
       let cat='';
       for(let m=0;m<5&&j+d+m<W.length;m++){
         cat+=W[j+d+m][0];
-        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;break}
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
         if(cat.length>=n.length)break;
       }
-      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1}
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
     }
   }
   let prev=-1;
@@ -798,6 +804,7 @@ function loop(){
   if(!AUD||!playing)return;
   const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
   while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
   if(k!==lastW)mark(k);else time();
   raf=requestAnimationFrame(loop);
 }
