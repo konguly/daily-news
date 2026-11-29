@@ -46,7 +46,7 @@ def to_np(a):
     return np.asarray(a, dtype=np.float32).reshape(-1)
 
 
-def narrate(pipe, blocks, speed=1.0):
+def narrate(pipe, blocks, speed=1.0, trim_lead=False):
     chunks, words, spans, t = [], [], [], 0.0
     for text in blocks:
         b0 = t
@@ -56,13 +56,27 @@ def narrate(pipe, blocks, speed=1.0):
             continue
         for r in pipe(text, voice=VOICE, speed=speed):
             audio = to_np(getattr(r, "audio", None))
+            toks = getattr(r, "tokens", None) or []
+            shift = 0.0
+            if trim_lead:
+                # Kokoro voices a short schwa ("uh") before a word read on its own.
+                # Cut everything before the first timed word (keeping 5 ms) and fade in.
+                starts = [tk.start_ts for tk in toks
+                          if getattr(tk, "start_ts", None) is not None and re.search(r"\w", tk.text or "")]
+                if starts and starts[0] > 0.03:
+                    shift = starts[0] - 0.005
+                    audio = audio[int(shift * SR):].copy()
+                    n = min(len(audio), int(0.008 * SR))
+                    audio[:n] *= np.linspace(0.0, 1.0, n, dtype=np.float32)
+                    audio = np.concatenate([np.zeros(int(0.08 * SR), dtype=np.float32), audio])
+                    shift -= 0.08
             dur = len(audio) / SR
             got = False
-            for tk in (getattr(r, "tokens", None) or []):
+            for tk in toks:
                 s, e = getattr(tk, "start_ts", None), getattr(tk, "end_ts", None)
                 if s is None or e is None or not re.search(r"\w", tk.text or ""):
                     continue
-                words.append([tk.text, round(t + s, 3), round(t + e, 3)])
+                words.append([tk.text, round(t + s - shift, 3), round(t + e - shift, 3)])
                 got = True
             if not got and dur > 0:  # no timestamps: spread words by length
                 ws = (getattr(r, "graphemes", "") or "").split()
@@ -112,7 +126,8 @@ def main():
                     continue
             if pipe is None:
                 pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
-            wav, words, spans, dur = narrate(pipe, blocks, {"vocab": 0.85, "examples": 0.95}.get(level, 1.0))
+            wav, words, spans, dur = narrate(pipe, blocks, {"vocab": 0.85, "examples": 0.95}.get(level, 1.0),
+                                             trim_lead=(level == "vocab"))
             with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
                 sf.write(tmp.name, wav, SR)
                 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name,
