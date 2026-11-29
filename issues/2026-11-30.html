@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-11-30</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a rocket rising from Earth while a small cargo ship heads to a space station
+   COLOUR and TYPE: white paper, night-sky navy, rocket-flame orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Monday, 30 November 2026 · Space · Science · Technology</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">A Space Delivery Heads to the Space Station</h2>
+    <p class="sub" id="sub">A cargo ship full of fresh fruit, holiday treats and science experiments is on its way to the astronauts.</p>
+    <p class="subzh zh">太空快遞出發！貨運太空船載著新鮮水果、節日點心和科學實驗飛向太空站</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a rocket rises from Earth while a small cargo ship flies towards a space station in orbit">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b1f"/><stop offset="1" stop-color="#1f2f6b"/></linearGradient>
+        <radialGradient id="earth" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#4fa3e0"/><stop offset=".6" stop-color="#1d5fa6"/><stop offset="1" stop-color="#0f3566"/></radialGradient>
+        <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#fb923c"/><stop offset="1" stop-color="#c2410c" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <g fill="#fff"><circle cx="30" cy="30" r="1.4"/><circle cx="96" cy="64" r="1"/><circle cx="150" cy="22" r="1.5"/><circle cx="240" cy="48" r="1.1"/><circle cx="300" cy="18" r="1.3"/><circle cx="470" cy="150" r="1.2"/><circle cx="500" cy="40" r="1.5"/><circle cx="60" cy="140" r="1.1"/><circle cx="200" cy="120" r="1"/></g>
+      <ellipse cx="260" cy="420" rx="420" ry="150" fill="url(#earth)"/>
+      <ellipse cx="260" cy="420" rx="424" ry="154" fill="none" stroke="#9fd3ff" stroke-width="3" opacity=".45"/>
+      <g fill="#4caf7a" opacity=".55"><path d="M120 300 q30 -14 60 -4 q-10 18 -40 20z"/><path d="M330 292 q36 -10 70 4 q-20 16 -54 14z"/></g>
+      <path d="M90 300 C 160 220, 250 150, 360 86" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="6 7" opacity=".8"/>
+      <g transform="translate(372 78)">
+        <rect x="-70" y="-5" width="140" height="10" rx="2" fill="#cfd8e3"/>
+        <rect x="-62" y="-34" width="30" height="24" fill="#2f5fb0" stroke="#cfd8e3" stroke-width="1.5"/>
+        <rect x="-62" y="10" width="30" height="24" fill="#2f5fb0" stroke="#cfd8e3" stroke-width="1.5"/>
+        <rect x="32" y="-34" width="30" height="24" fill="#2f5fb0" stroke="#cfd8e3" stroke-width="1.5"/>
+        <rect x="32" y="10" width="30" height="24" fill="#2f5fb0" stroke="#cfd8e3" stroke-width="1.5"/>
+        <rect x="-18" y="-12" width="36" height="24" rx="6" fill="#e8eef1"/>
+        <rect x="-6" y="12" width="12" height="16" rx="3" fill="#e8eef1"/>
+      </g>
+      <g transform="translate(300 128) rotate(-30)"><g class="drop">
+        <rect x="-16" y="-10" width="32" height="20" rx="8" fill="#f5f5f0"/>
+        <rect x="-16" y="-3" width="32" height="6" fill="#fb923c"/>
+        <rect x="-44" y="-7" width="24" height="14" fill="#f2b84b" stroke="#fff" stroke-width="1"/>
+        <rect x="20" y="-7" width="24" height="14" fill="#f2b84b" stroke="#fff" stroke-width="1"/>
+      </g></g>
+      <g transform="translate(92 250) rotate(28)">
+        <path d="M0 -46 q9 12 9 30 v44 h-18 v-44 q0 -18 9 -30z" fill="#f4f6f8"/>
+        <rect x="-9" y="6" width="18" height="6" fill="#1f2f6b"/>
+        <path d="M-9 20 l-8 12 h8z M9 20 l8 12 h-8z" fill="#9aa6b8"/>
+        <path d="M-7 28 q7 40 0 56 q7 -10 14 -56z" fill="url(#flame)"/>
+      </g>
+      <g fill="#ffd27a"><circle cx="190" cy="170" r="3"/><circle cx="214" cy="184" r="2"/></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#070b1f" opacity=".75"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>29 Nov</b><span>launch day from Florida (10:47 a.m. local time)</span><span class="zh fzh">從美國佛州發射的日期（當地時間上午 10:47，台灣時間 23:47）</span><small>CBS News; Space.com</small></div>
+  <div><b>~5,000 kg</b><span>cargo on this one trip (about 11,000 lb)</span><span class="zh fzh">這一趟載運的貨物（約 11,000 磅）</span><small>Space.com; Spaceflight Now</small></div>
+  <div><b>25th</b><span>Cygnus resupply mission to the station</span><span class="zh fzh">天鵝座號第 25 次補給太空站任務</span><small>Space.com; Spaceflight Now</small></div>
+  <div><b>~2 days</b><span>trip to the station; arrival due 1 Dec</span><span class="zh fzh">飛往太空站的航程；預定 12 月 1 日抵達</span><small>CBS News; Spaceflight Now</small></div>
+</section>
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">The crew needs food<small>太空人需要食物</small></div>
+          <div class="box a">Experiments need equipment<small>實驗需要設備</small></div>
+          <div class="box a">Parts wear out<small>零件會損耗</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row">
+          <div class="box b">A rocket launches Cygnus<small>火箭發射天鵝座號</small></div>
+          <div class="box b">~5,000 kg of cargo<small>約 5,000 公斤貨物</small></div>
+          <div class="box b">A robotic arm catches it<small>機械手臂抓住它</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 因此</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">People can keep living and doing science in space<small>人類可以繼續在太空生活、做研究</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>A Falcon 9 rocket launched Cygnus from Cape Canaveral, Florida, on 29 November at 10:47 a.m. local time<small>獵鷹 9 號火箭於 11 月 29 日當地時間上午 10:47 從佛州卡納維爾角發射天鵝座號</small></li>
+        <li>The ship carries about 11,000 lb (about 5,000 kg) of cargo<small>太空船載運約 11,000 磅（約 5,000 公斤）貨物</small></li>
+        <li>The booster, on its ninth flight, landed near the pad about eight minutes after launch<small>第九度飛行的助推器在發射約八分鐘後降落在發射台附近</small></li>
+        <li>It is named after astronaut Jim Lovell and is the 25th Cygnus resupply mission<small>太空船以太空人吉姆．洛威爾命名，是天鵝座號第 25 次補給任務</small></li>
+        <li>Arrival is planned for Tuesday 1 December; the Canadarm2 robotic arm will catch it<small>預定 12 月 1 日（週二）抵達，由加拿大臂 2 號機械手臂抓取</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Gaurang Patel (NASA):</b> fresh food is on board “for the crew to enjoy, especially ahead of this holiday season”<small>NASA 的帕特爾：船上有新鮮食物，讓太空人在節日前享用</small></li>
+        <li><b>CBS News:</b> holiday cookies and gingerbread house kits are also on board<small>CBS 新聞報導：船上也有節日餅乾和薑餅屋材料包</small></li>
+        <li><b>NASA (mission description):</b> experiments aim to improve drug delivery for cancer and osteoarthritis<small>NASA 任務說明：實驗目標包括改善癌症與骨關節炎的藥物輸送</small></li>
+        <li><b>Space.com:</b> Cygnus will stay until May 2027, then burn up in the atmosphere with rubbish<small>Space.com：天鵝座號將停留到 2027 年 5 月，之後載著垃圾在大氣層燒毀</small></li>
+        <li><b>Jared Metter (SpaceX):</b> these are “critical missions” for science, food and supplies<small>SpaceX 的梅特：這些是運送科學實驗、食物和補給的「關鍵任務」</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Check the units.</b> American reports say “11,000 pounds”; that is about 5,000 kilograms.<small>注意單位：美國媒體寫「11,000 磅」，約等於 5,000 公斤。</small></li>
+      <li><b>Check the time zone.</b> 10:47 a.m. in Florida was 11:47 p.m. in Taiwan.<small>注意時區：佛州上午 10:47 是台灣晚上 11:47。</small></li>
+      <li><b>“Due to arrive” is a plan, not a fact yet.</b> Space plans can change.<small>「預定抵達」是計畫，還不是已發生的事實；太空任務的計畫可能改變。</small></li>
+      <li><b>Notice single-source details.</b> The holiday cookies came from one report (CBS News), so we say who reported it.<small>注意只有一家來源的細節：節日餅乾只見於 CBS 報導，所以要註明出處。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>If you could send one thing to the astronauts, what would it be?</b><br><span class="zh" style="color:var(--soft)">如果你能寄一樣東西給太空人，你會寄什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “NASA should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      “Cygnus” is the Latin word for “swan”. It is also the name of a star pattern, or constellation, in the night sky, sometimes called the Northern Cross. Many spacecraft and rockets are named after stars, myths or famous people, like this ship's name for astronaut Jim Lovell.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">Cygnus 是拉丁文的「天鵝」，也是夜空中「天鵝座」的名字，又稱「北十字」。許多太空船和火箭會以星座、神話或名人命名，像這艘船就以太空人吉姆．洛威爾命名。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.cbsnews.com/news/spacex-northrop-grumman-cargo-ship-international-space-station/">CBS News — SpaceX launches Northrop Grumman cargo ship to the International Space Station (29 Nov 2026)</a></li>
+    <li><a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25">Space.com — SpaceX Falcon 9 launches Cygnus XL cargo spacecraft (NG-25) (29 Nov 2026)</a></li>
+    <li><a href="https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/">Spaceflight Now — NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the ISS (28–29 Nov 2026)</a></li>
+    <li><a href="https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/">NASA Space Station Blog — Preps on track for Sunday cargo launch (27 Nov 2026)</a></li>
+    <li><a href="https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25">Northrop Grumman — NASA Commercial Resupply Mission NG-25 (mission page)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 240 words',
+lead:"On Sunday, a rocket left Florida in the United States. It carried a cargo ship full of food, supplies and science experiments to the International Space Station.",
+secs:[
+['Background','背景',
+ "The International Space Station is a big [[laboratory|實驗室|a place where scientists do tests]] that goes around the Earth. Astronauts live and work there for months. They need food, clothes and tools, but there are no shops in space. So [[cargo|貨物|things that a ship or plane carries]] ships bring them what they need. Right now, one of these ships is flying to the station.",
+ '國際太空站是一座繞著地球轉的大型實驗室，太空人在那裡生活好幾個月。太空中沒有商店，所以要靠貨運太空船送來需要的東西。'],
+['The launch','發射',
+ "On Sunday, 29 November, a Falcon 9 rocket [[launched|發射|went up into the sky]] from Florida. It carried a cargo ship called Cygnus. The ship is named after Jim Lovell, a famous American astronaut. About eight minutes later, the bottom part of the rocket came back and landed near the launch pad. It can fly again.",
+ '11 月 29 日，獵鷹 9 號火箭從佛州發射，載著名為「天鵝座號」的貨運太空船。太空船以太空人吉姆．洛威爾命名。約八分鐘後，火箭下半部飛回來降落，可以再次使用。'],
+['What is inside','裡面有什麼',
+ "The ship is carrying about 5,000 kilograms of things. There is fresh food, like apples, carrots, oranges and blueberries. A NASA manager said the food is for the crew to enjoy before the holidays. There are also science experiments. Some may help doctors find better ways to [[treat|治療|to give care to make someone well]] illnesses. Others will test how to grow food in space.",
+ '太空船載了約 5,000 公斤的東西，有蘋果、紅蘿蔔、柳橙和藍莓等新鮮食物，NASA 的主管說是讓太空人在節日前享用的。也有科學實驗，有的可能幫醫生找到更好的治病方法，有的研究如何在太空種食物。'],
+['What happens next','接下來',
+ "The trip takes about two days. The ship is [[due|預定的|planned to happen at a certain time]] to arrive on Tuesday, 1 December. A big [[robotic|機器（人）的|moved by a machine, not by a person]] arm on the station will catch it. When it arrives, the astronauts can take out their food and experiments. Cygnus will stay at the station for months, until about May 2027.",
+ '航程約兩天，預定 12 月 1 日（週二）抵達。太空站上的大型機械手臂會抓住它。天鵝座號會停留好幾個月，大約到 2027 年 5 月。']],
+qs:[
+['What is the International Space Station?','國際太空站是什麼？','A big laboratory that goes around the Earth, where astronauts live and work. 一座繞著地球轉、太空人在裡面生活和工作的大型實驗室。'],
+['Why do astronauts need cargo ships?','太空人為什麼需要貨運太空船？','There are no shops in space, so ships bring food, clothes and tools. 太空中沒有商店，要靠太空船送來食物、衣服和工具。'],
+['Who is the ship named after?','這艘太空船以誰命名？','Jim Lovell, a famous American astronaut. 美國知名太空人吉姆．洛威爾。'],
+['Name two kinds of fresh food on the ship.','說出兩種船上的新鮮食物。','For example, apples and blueberries (also carrots and oranges). 例如蘋果和藍莓（還有紅蘿蔔、柳橙）。'],
+['What will catch the ship at the station?','到了太空站，什麼會抓住太空船？','A big robotic arm on the station. 太空站上的大型機械手臂。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A pizza shop on the Moon','A rocket taking things to the space station','A new airport in Taiwan','A storm at sea'],a:1,why:'The title says “A Space Delivery”, and the picture shows a rocket and a space station.',wzh:'標題寫「太空快遞」，圖片有火箭和太空站。'},
+{q:'Astronauts live in space for months. What do they need most from Earth?',zh:'太空人在太空住好幾個月，他們最需要地球送去什麼？',o:['Bicycles','Snow','Food and supplies','Pet dogs'],a:2,why:'People in space cannot go to a shop, so food and supplies must be sent to them.',wzh:'太空中不能去商店買東西，所以食物和補給要從地球送去。'}],
+quiz:[
+{q:'Where did the rocket launch from?',zh:'火箭從哪裡發射？',o:['Florida','Taiwan','The Moon','Canada'],a:0,why:'A Falcon 9 rocket launched from Florida in the United States.',wzh:'獵鷹 9 號火箭從美國佛州發射。'},
+{q:'What happened to the bottom part of the rocket?',zh:'火箭的下半部後來怎麼了？',o:['It fell into the sea','It went to the space station','It came back and landed','It stayed in space'],a:2,why:'About eight minutes later, it came back and landed near the launch pad.',wzh:'大約八分鐘後，它飛回來降落在發射台附近。'},
+{q:'About how much is the ship carrying?',zh:'太空船大約載了多少東西？',o:['50 kilograms','500 kilograms','50,000 kilograms','5,000 kilograms'],a:3,why:'The ship is carrying about 5,000 kilograms of things.',wzh:'太空船載了約 5,000 公斤的東西。'},
+{q:'What may some of the experiments help doctors do?',zh:'有些實驗可能幫醫生做什麼？',o:['Find better ways to treat illnesses','Build new hospitals','Drive rockets','Make new shops'],a:0,why:'Some experiments may help doctors find better ways to treat illnesses.',wzh:'有些實驗可能幫醫生找到更好的治病方法。'},
+{q:'When is the ship due to arrive?',zh:'太空船預定什麼時候抵達？',o:['Today','On Tuesday, 1 December','Next year','In May 2027'],a:1,why:'The trip takes about two days, so it is due on Tuesday, 1 December.',wzh:'航程約兩天，預定 12 月 1 日週二抵達。'}]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:"A rocket launched a Cygnus cargo ship towards the International Space Station on Sunday. It is carrying about 5,000 kilograms of food, equipment and experiments, including fresh fruit for the holiday season.",
+secs:[
+['Background','背景',
+ "The International Space Station (ISS) is a science laboratory that travels around the Earth. The astronauts on board cannot buy food or spare parts, so robotic cargo ships bring them regular [[supplies|補給品|food, tools and other things people need]]. Cygnus is one of these ships. It is built by the American company Northrop Grumman, and this is its 25th resupply mission to the station for NASA. This ship is named after Jim Lovell, the astronaut who commanded the Apollo 13 Moon mission.",
+ '國際太空站是繞地球運行的實驗室，太空人無法自己買食物或零件，要靠無人貨運船定期送補給。天鵝座號由美國諾斯洛普．格魯曼公司製造，這是它第 25 次為 NASA 補給太空站；這艘船以阿波羅 13 號指揮官吉姆．洛威爾命名。'],
+['The launch','發射',
+ "The SpaceX Falcon 9 rocket lifted off from Cape Canaveral, Florida, at 10:47 a.m. local time on 29 November. In Taiwan, it was 11:47 p.m. The rocket’s first stage, or [[booster|助推器|the lower part of a rocket that pushes it up first]], was flying for the ninth time. About eight minutes after launch, it landed back near the launch pad, so it can be [[reused|重複使用|used again]]. Space.com reported that everything went well. Less than 15 minutes after liftoff, Cygnus separated from the rocket and continued on its own.",
+ '獵鷹 9 號於當地時間 11 月 29 日上午 10:47（台灣晚上 11:47）從佛州卡納維爾角升空。第九度飛行的助推器在約八分鐘後降落，可以重複使用。不到 15 分鐘，天鵝座號與火箭分離。'],
+['What is on board','船上載了什麼',
+ "Cygnus is carrying about 11,000 pounds, or roughly 5,000 kilograms, of cargo. Gaurang Patel, a NASA space station manager, said the ship had “a number of fresh food items for the crew to enjoy, especially ahead of this holiday season.” He listed apples, carrots, sweet peppers, oranges, tomatoes and blueberries. Patel also said the ship would deliver 42 bags of standard menu food. CBS News reported that gingerbread house kits and holiday cookies were also on board. The ship also carries research [[equipment|設備|the tools and machines needed for a job]]. According to NASA, some experiments aim to improve the way medicine is delivered for cancer and [[osteoarthritis|骨關節炎|an illness that makes joints painful and stiff]], and others will study how to grow food on long missions.",
+ '船上約有 11,000 磅（約 5,000 公斤）貨物。NASA 主管帕特爾說有新鮮食物讓太空人在節日前享用；CBS 報導還有薑餅屋材料包和節日餅乾。NASA 表示，部分實驗要改善癌症和骨關節炎的藥物輸送，也有研究長期任務中如何種植食物。'],
+['What happens next','接下來',
+ "Cygnus is due to reach the station on Tuesday, 1 December, after a trip of about two days. The station’s robotic arm, Canadarm2, will [[capture|抓住|to catch and hold something]] the ship and attach it to a part of the station called the Unity module. After that, the crew can open the hatch and start to unpack the supplies. According to Space.com, Cygnus will stay until May 2027. Then it will be packed with rubbish and will burn up when it falls back into Earth’s [[atmosphere|大氣層|the layer of air around the Earth]].",
+ '天鵝座號預定約兩天後、12 月 1 日抵達，由機械手臂「加拿大臂 2 號」抓住並接上「團結號」節點艙。據 Space.com 報導，它將停留到 2027 年 5 月，之後裝滿垃圾，在落回大氣層時燒毀。']],
+qs:[
+['Why does the ISS need cargo ships?','國際太空站為什麼需要貨運船？','The astronauts cannot buy food or spare parts, so cargo ships bring regular supplies. 太空人買不到食物或零件，要靠貨運船定期送補給。'],
+['What time was the launch in Taiwan?','發射時是台灣時間幾點？','11:47 p.m. on 29 November. 11 月 29 日晚上 11:47。'],
+['Why did the booster land near the launch pad?','助推器為什麼要降落在發射台附近？','So it can be reused. 這樣它可以重複使用。'],
+['Which claim must be attributed to CBS News?','哪個說法必須註明是 CBS 新聞報導的？','That gingerbread house kits and holiday cookies were on board. 船上有薑餅屋材料包和節日餅乾。'],
+['What will happen to Cygnus in the end, according to Space.com?','根據 Space.com，天鵝座號最後會怎樣？','It will be packed with rubbish and burn up in Earth’s atmosphere. 它會裝滿垃圾，在大氣層中燒毀。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main topic of this article?',zh:'根據標題和圖片，這篇文章的主題是什麼？',o:['A new planet that scientists found','A trip to the Moon by tourists','A cargo ship taking supplies to the space station','A rocket race between two countries'],a:2,why:'The headline talks about a “space delivery”, and the picture shows a rocket, a small ship and a station.',wzh:'標題講「太空快遞」，圖片有火箭、小太空船和太空站。'},
+{q:'Why might a rocket company want its booster to come back to Earth safely?',zh:'火箭公司為什麼希望助推器能安全回到地球？',o:['So it can be used again','So people can live in it','So it can become a museum','So it can catch fish'],a:0,why:'A booster that lands safely can be reused for another launch.',wzh:'安全降落的助推器可以用在下一次發射。'}],
+quiz:[
+{q:'Which company builds the Cygnus ship?',zh:'哪家公司製造天鵝座號？',o:['NASA','CBS News','Space.com','Northrop Grumman'],a:3,why:'Cygnus is built by the American company Northrop Grumman.',wzh:'天鵝座號由美國的諾斯洛普．格魯曼公司製造。'},
+{q:'Who said the fresh food was “for the crew to enjoy”?',zh:'誰說新鮮食物是「讓太空人享用的」？',o:['Jim Lovell','Gaurang Patel of NASA','CBS News','The Space.com reporter'],a:1,why:'The article quotes Gaurang Patel, a NASA space station manager.',wzh:'文章引用的是 NASA 太空站主管帕特爾的話。'},
+{q:'How many times had the booster flown, including this launch?',zh:'包括這次，助推器飛了幾次？',o:['Nine','Once','Twenty-five','Fifteen'],a:0,why:'The booster was flying for the ninth time.',wzh:'這是助推器第九次飛行。'},
+{q:'What will capture Cygnus at the station?',zh:'在太空站，什麼會抓住天鵝座號？',o:['A net held by astronauts','The Falcon 9 booster','The robotic arm Canadarm2','The Unity module itself'],a:2,why:'The station’s robotic arm, Canadarm2, will capture the ship.',wzh:'太空站的機械手臂「加拿大臂 2 號」會抓住太空船。'},
+{q:'In “What happens next”, what does “atmosphere” mean?',zh:'在「接下來」段中，atmosphere 是什麼意思？',o:['A kind of rocket fuel','The layer of air around the Earth','A room in the space station','A type of fresh fruit'],a:1,why:'Cygnus burns up when it falls back into the air around the Earth.',wzh:'天鵝座號落回地球周圍的空氣層時會燒毀。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:"Sunday’s launch of a Cygnus cargo ship looked routine, and that is precisely the point. Carrying about 5,000 kilograms of supplies and experiments, it showed how a steady chain of commercial deliveries keeps people living in orbit.",
+secs:[
+['A supply chain in orbit','軌道上的補給線',
+ "Living in space depends less on dramatic launches than on dull, reliable [[logistics|後勤；物流|the planning and moving of supplies to where they are needed]]. The International Space Station cannot produce most of what its crew needs, so it relies on uncrewed cargo ships to deliver food, spare parts and scientific equipment. One of these is Cygnus, built by the American company Northrop Grumman and flying for NASA. Sunday’s mission, known as NG-25, was the company’s 25th resupply flight to the station. This spacecraft was named after Jim Lovell, the NASA astronaut who commanded Apollo 13. According to Space.com, four kinds of robotic ships currently serve the station: Russia’s Progress, Japan’s HTV-X, SpaceX’s Dragon and Cygnus, and only Dragon is designed to return to Earth.",
+ '太空生活靠的與其說是壯觀的發射，不如說是可靠的後勤。太空站仰賴無人貨運船運送物資；這次 NG-25 任務是諾斯洛普．格魯曼第 25 次補給飛行，太空船以阿波羅 13 號指揮官洛威爾命名。'],
+['A launch, then a landing','發射，然後降落',
+ "The Falcon 9 rocket, built by SpaceX, lifted off from Cape Canaveral Space Force Station in Florida at 10:47 a.m. Eastern time, just before midnight in Taiwan. Its [[booster|助推器|the reusable first stage that lifts a rocket off the ground]], making its ninth flight, returned to land near the pad roughly eight minutes later, while the upper stage carried Cygnus on towards orbit. Having separated from the rocket less than a quarter of an hour after liftoff, the cargo ship began a two-day chase to catch up with the station. SpaceX’s Jared Metter described such flights as “critical missions that help provide the necessary science, food, supplies, and equipment.”",
+ '獵鷹 9 號於美東時間上午 10:47（台灣將近午夜）升空，第九度飛行的助推器約八分鐘後降落。天鵝座號在升空後不到 15 分鐘分離，展開兩天的追趕。SpaceX 的梅特稱這類飛行是「關鍵任務」。'],
+['More than groceries','不只是食物',
+ "Of the roughly 5,000 kilograms on board, food is the most [[relatable|容易產生共鳴的|easy to understand because it connects with your own life]] part. Gaurang Patel, a NASA operations manager for the station, said Cygnus carried “a number of fresh food items for the crew to enjoy, especially ahead of this holiday season,” naming apples, carrots, grapefruit and blueberries, among others, and adding that it would deliver 42 bags of standard menu food. CBS News also reported holiday cookies and gingerbread house kits. Yet the cargo is less about treats than about research. According to NASA’s mission description, experiments on board aim to “improve drug delivery for cancer and osteoarthritis, predict cancer spread, and advance treatments for muscle loss.” Other studies will look at [[radiation|輻射|energy from space that can harm living things]] and at ways of growing food on long missions, a question that becomes more [[pressing|緊迫的|needing to be dealt with soon]] the further crews travel from Earth.",
+ '食物最容易引起共鳴：NASA 的帕特爾說船上有讓太空人節日前享用的新鮮食物，CBS 也報導有節日餅乾。但貨物重點與其說是點心，不如說是研究：包括藥物輸送、癌症擴散、肌肉流失、輻射和太空種植等實驗。'],
+['Why it matters','為什麼重要',
+ "Cygnus is scheduled to arrive on Tuesday, 1 December, when the station’s Canadarm2 robotic arm will [[capture|捕捉；抓住|to catch and hold something that is moving]] it and attach it to the Unity module. Space.com reports that it will remain there until May 2027 before being loaded with rubbish and allowed to burn up in the atmosphere, a [[disposable|一次性的|made to be used once and then thrown away]] design that contrasts with SpaceX’s reusable booster. Taken together, the mission shows how [[routine|例行的|normal and regular; done often]] this kind of spaceflight has become: a ship built by one company, launched on a rocket built by another and caught by the station’s own robotic arm. In that sense, NG-25 is less a single event than one link in a long chain. Whether that routine keeps working may matter as much to life in orbit as any single headline-grabbing launch.",
+ '天鵝座號預定 12 月 1 日由機械手臂抓取。Space.com 報導它將停留到 2027 年 5 月，再裝滿垃圾燒毀，這種一次性設計和可重複使用的助推器形成對比。整體來看，這類太空飛行已成例行公事，而例行能否持續，對太空生活可能和任何轟動的發射一樣重要。']],
+qs:[
+['According to the article, what does living in space depend on most?','根據文章，太空生活最依賴什麼？','Less on dramatic launches than on dull, reliable logistics. 與其說是壯觀的發射，不如說是可靠的後勤。'],
+['What happened to the booster after launch?','發射後助推器怎麼了？','It returned to land near the pad about eight minutes later, on its ninth flight. 它在約八分鐘後降落在發射台附近，這是它第九次飛行。'],
+['Which parts of the cargo description come from a single named source?','貨物描述中哪些來自單一具名來源？','The holiday cookies and gingerbread kits (CBS News) and the fresh-food quote (Gaurang Patel). 節日餅乾和薑餅屋材料包（CBS 新聞）以及新鮮食物的說法（帕特爾）。'],
+['How does Cygnus’s design contrast with the booster?','天鵝座號的設計和助推器有何對比？','Cygnus is disposable and burns up, while the booster is reusable. 天鵝座號是一次性的、最後燒毀，助推器則可重複使用。'],
+['What point does the writer make in the final sentence?','作者在最後一句提出什麼觀點？','That keeping routine deliveries working may matter as much as any famous launch. 讓例行補給持續運作，可能和任何轟動的發射一樣重要。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A cargo ship carrying supplies to the space station','The discovery of a new space station','A rocket accident over the ocean','A plan to send tourists to Mars'],a:0,why:'The headline mentions a “space delivery”, and the picture shows a rocket, a cargo ship and a station.',wzh:'標題提到「太空快遞」，圖片有火箭、貨運船和太空站。'},
+{q:'Why might a space agency use rockets that land and fly again?',zh:'太空機構為什麼要用可以降落、再次飛行的火箭？',o:['Because they are louder','Because reused parts do not have to be built again for every launch','Because they can carry passengers to the Moon only','Because they cannot reach orbit'],a:1,why:'If a booster can fly again, a new one does not have to be built for each launch.',wzh:'助推器若能再飛，就不必每次發射都造一個新的。'}],
+quiz:[
+{q:'In the first paragraph, what does “logistics” refer to?',zh:'第一段的 logistics 指的是什麼？',o:['The science of rocket engines','The history of Apollo 13','Planning and moving supplies to where they are needed','The food astronauts eat'],a:2,why:'The paragraph explains that the station relies on ships to deliver food, parts and equipment.',wzh:'該段說明太空站仰賴貨運船運送食物、零件和設備，也就是後勤。'},
+{q:'Which statement is attributed to CBS News rather than to several sources?',zh:'哪一項是 CBS 新聞的報導，而非多家來源共同確認？',o:['The booster was on its ninth flight','Holiday cookies and gingerbread kits are on board','The rocket launched from Florida','The cargo weighs about 5,000 kilograms'],a:1,why:'The article says “CBS News also reported” the holiday treats; the others are confirmed facts.',wzh:'文章寫「CBS 也報導」節日點心；其他選項是已確認的事實。'},
+{q:'Why does the writer say the cargo is “less about treats than about research”?',zh:'作者為什麼說貨物「與其說是點心，不如說是研究」？',o:['Because there was no food on board','Because NASA banned cookies','Because the fruit was not fresh','Because much of the cargo supports experiments, not just holiday food'],a:3,why:'The writer shifts focus from the relatable food to the experiments on health, radiation and growing food.',wzh:'作者把焦點從容易引起共鳴的食物，轉到健康、輻射和種植等實驗。'},
+{q:'What contrast does the word “disposable” help the writer make?',zh:'disposable 這個字幫助作者做出什麼對比？',o:['Cygnus is used once, while the booster is reused','Cygnus is bigger than the station','NASA pays more than SpaceX','The crew is larger than before'],a:0,why:'Cygnus burns up after one mission, unlike SpaceX’s reusable booster.',wzh:'天鵝座號用一次就燒毀，不像 SpaceX 可重複使用的助推器。'},
+{q:'What is the writer’s main purpose in the final paragraph?',zh:'作者在最後一段的主要目的是什麼？',o:['To warn that the station is in danger','To criticise Northrop Grumman','To show that routine teamwork between companies keeps life in orbit going','To advertise SpaceX rockets'],a:2,why:'The writer sums up how several companies’ parts work together and why that routine matters.',wzh:'作者總結多家公司如何分工合作，以及這種例行運作為何重要。'}]}
+};
+const V=[
+['launch','v.','/lɔːntʃ/','to send a rocket up into the sky','發射','A','On Sunday, a Falcon 9 rocket {launched} from Florida.','星期天，一枚獵鷹 9 號火箭從佛州{發射}。'],
+['cargo','n.','/ˈkɑːɡəʊ/','things that a ship or plane carries','貨物','A','{Cargo} ships bring the astronauts what they need.','{貨運}太空船把太空人需要的東西送過去。'],
+['laboratory','n.','/ləˈbɒrətri/','a place where scientists do tests','實驗室','A','The space station is a big {laboratory} that goes around the Earth.','太空站是一座繞著地球轉的大型{實驗室}。'],
+['treat','v.','/triːt/','to give care to make someone well','治療','A','Some experiments may help doctors find better ways to {treat} illnesses.','有些實驗可能幫助醫生找到更好的方法來{治療}疾病。'],
+['robotic','adj.','/rəʊˈbɒtɪk/','moved by a machine, not by a person','機器（人）的','A','A big {robotic} arm on the station will catch the ship.','太空站上一支大型{機械}手臂會抓住太空船。'],
+['due','adj.','/djuː/','planned to happen at a certain time','預定的','A','The ship is {due} to arrive on Tuesday.','太空船{預定}在星期二抵達。'],
+['supplies','n.','/səˈplaɪz/','food, tools and other things people need','補給品','B','Robotic cargo ships bring the astronauts regular {supplies}.','無人貨運船定期為太空人送來{補給品}。'],
+['booster','n.','/ˈbuːstə/','the lower part of a rocket that pushes it up first','助推器','B','The rocket’s {booster} was flying for the ninth time.','這枚火箭的{助推器}是第九次飛行。'],
+['reuse','v.','/ˌriːˈjuːz/','to use something again','重複使用','B','The booster landed near the pad, so it can be {reused}.','助推器降落在發射台附近，所以可以{重複使用}。'],
+['equipment','n.','/ɪˈkwɪpmənt/','the tools and machines needed for a job','設備','B','The ship also carries research {equipment}.','太空船也載著研究{設備}。'],
+['capture','v.','/ˈkæptʃə/','to catch and hold something','抓住；捕捉','B','The robotic arm will {capture} the ship.','機械手臂會{抓住}太空船。'],
+['atmosphere','n.','/ˈætməsfɪə/','the layer of air around the Earth','大氣層','B','It will burn up when it falls back into Earth’s {atmosphere}.','它落回地球{大氣層}時會燒毀。'],
+['logistics','n.','/ləˈdʒɪstɪks/','the planning and moving of supplies to where they are needed','後勤；物流','C','Living in space depends on dull, reliable {logistics}.','太空生活依賴平凡而可靠的{後勤}。'],
+['relatable','adj.','/rɪˈleɪtəbl/','easy to understand because it connects with your own life','容易產生共鳴的','C','Food is the most {relatable} part of the cargo.','食物是貨物中最{容易引起共鳴}的部分。'],
+['radiation','n.','/ˌreɪdiˈeɪʃn/','energy from space that can harm living things','輻射','C','Other studies will look at {radiation} on long missions.','其他研究會探討長期任務中的{輻射}。'],
+['pressing','adj.','/ˈpresɪŋ/','needing to be dealt with soon','緊迫的','C','Growing food becomes more {pressing} the further crews travel.','太空人飛得越遠，種植食物的問題就越{緊迫}。'],
+['disposable','adj.','/dɪˈspəʊzəbl/','made to be used once and then thrown away','一次性的','C','Cygnus has a {disposable} design and burns up at the end.','天鵝座號採用{一次性}設計，最後會燒毀。'],
+['routine','adj.','/ruːˈtiːn/','normal and regular; done often','例行的','C','The mission shows how {routine} this kind of spaceflight has become.','這次任務顯示這類太空飛行已經變得多麼{例行}。']];
+const GR={
+A:[['Past simple (-ed)','過去式：已經發生的事','A Falcon 9 rocket <b>launched</b> from Florida.','規則動詞加 -ed 表示過去；came 是 come 的不規則過去式。'],
+['be due to + verb','預定要……','The ship <b>is due to arrive</b> on Tuesday.','be due to + 原形動詞：表示「按計畫預定」要發生的事。'],
+['There is / There are','有……（存在）','<b>There are</b> no shops in space.','後面接單數用 there is，接複數用 there are。']],
+B:[['Passive: is built by','被動語態','It <b>is built by</b> the American company Northrop Grumman.','be + 過去分詞 + by：強調「東西」而不是「做的人」。'],
+['so + can (result)','所以能……（結果）','It landed back near the pad, <b>so it can be reused</b>.','so 引出結果；can be + 過去分詞是被動的「能被……」。'],
+['Reported speech','轉述別人的話','Patel <b>said</b> the ship <b>had</b> fresh food.','轉述時動詞常往過去退一格：has → had。']],
+C:[['Having + p.p., …','完成式分詞片語','<b>Having separated</b> from the rocket, the cargo ship began a two-day chase.','表示「先做完 A，再做 B」，兩個動作主詞相同。'],
+['less about A than about B','與其說是 A，不如說是 B','The cargo is <b>less about</b> treats <b>than about</b> research.','重新界定重點，議論文常用。'],
+['Whether … (noun clause as subject)','以 whether 子句當主詞','<b>Whether that routine keeps working</b> may matter as much as any launch.','whether 子句當主詞時，動詞用單數。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
