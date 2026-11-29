@@ -133,6 +133,10 @@ html{scroll-padding-top:140px}
 .opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
 .opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
 .fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.mcq.fold .opts{display:none}.mcq.fold .qcard.open .opts{display:grid}
+.mcq.fold .qcard .qq{cursor:pointer}
+.mcq.fold .qcard .qq::after{content:" \25B8";color:var(--soft);font-weight:400}
+.mcq.fold .qcard.open .qq::after{content:" \25BE"}
 .fb .zh{display:block;color:var(--soft);font-size:15px}
 .qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
 .ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
@@ -565,6 +569,7 @@ function mClick(e){
   }
   mscore();
 }
+$('warm').addEventListener('click',e=>{const w=$('warm');if(!w.classList.contains('fold')||e.target.closest('.opt'))return;const c=e.target.closest('.qcard');if(c)c.classList.toggle('open')});
 $('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
 $('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
 $('mreset').addEventListener('click',buildMatch);
@@ -880,8 +885,8 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
   $('pp').addEventListener('click',()=>{
     if(playing){stop();return}
     if(vbtn){sayOff();if(VA)VA.el.pause()}
-    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
-    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+    const wb=$('warm');if(wb){wb.classList.add('fold');wb.querySelectorAll('.qcard.open').forEach(c=>c.classList.remove('open'))}
+    speakFrom(ART0);
   });
   $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
   $('bar').addEventListener('keydown',e=>{
