@@ -143,6 +143,7 @@ html{scroll-padding-top:140px}
 .ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
 td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
 td .ex b{font-style:normal;color:var(--terra)}
 .match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
 .mcol{display:grid;gap:8px;align-content:start}
@@ -464,24 +465,24 @@ quiz:[
 {q:'Why does the article advise caution towards both corporate promises and worst-case warnings?',zh:'文章為何建議對企業承諾與最壞情況的警告都保持謹慎？',o:['Companies are always dishonest','Journalists usually exaggerate warnings','Each side may present figures that support its own position','Numbers are never useful in the news'],a:2,why:'Both supporters and critics have interests, so readers should check who produced each figure and how.',wzh:'雙方都有立場，讀者應查證數字的來源與方法。'}]}
 };
 const V=[
-['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A','Aragón often has {droughts}.'],
-['region','n.','/ˈriːdʒən/','a large area of a country','地區','A','Aragón is a {region} in north-east Spain.'],
-['data center','n.','/ˈdeɪtə ˌsentə/','a building full of computers that store and process data','資料中心','A','A {data center} is a big building full of computers.'],
-['electricity','n.','/ɪˌlekˈtrɪsəti/','power used to run machines and lights','電力','A','These computers need a lot of {electricity}.'],
-['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','A','Many people who live there are {worried}.'],
-['rule','n.','/ruːl/','something that tells you what you must or must not do','規定','A','Spain\'s government wants stricter {rules}.'],
-['investment','n.','/ɪnˈvestmənt/','money spent to get a profit later','投資','B','Big companies have announced {investments} worth billions of euros.'],
-['cooling','n.','/ˈkuːlɪŋ/','making something less hot','冷卻','B','Many data centers use water for {cooling}.'],
-['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B','Amazon says all its power can come from {renewable} sources.'],
-['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B','Towns and farms depend on the same {reservoirs}.'],
-['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B','Once they are finished, the buildings are highly {automated}.'],
-['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B','Spain is preparing stricter {regulations} for data centers.'],
-['resource-intensive','adj.','/rɪˌzɔːs ɪnˈtensɪv/','using large amounts of energy, water or materials','耗用大量資源的','C','Data centers are some of the most {resource-intensive} buildings of the digital age.'],
-['scarcity','n.','/ˈskeəsəti/','a situation in which there is not enough of something','稀缺','C','Critics frame the issue as one of water {scarcity}.'],
-['trade-off','n.','/ˈtreɪd ɒf/','a balance between two things you cannot have at the same time','取捨；權衡','C','The dispute is about the {trade-off} between investment and sustainability.'],
-['sustainability','n.','/səˌsteɪnəˈbɪləti/','using resources in a way that can continue for a long time','永續性','C','Long-term {sustainability} matters more in a region short of water.'],
-['deter','v.','/dɪˈtɜː/','to make someone decide not to do something','使打消念頭；嚇阻','C','The industry warns that stricter rules could {deter} investment.'],
-['disclose','v.','/dɪsˈkləʊz/','to make information known to the public','公開；揭露','C','The exact water use has not been fully {disclosed}.']];
+['drought','n.','/draʊt/','a long time with little or no rain','乾旱','A','Aragón often has {droughts}.','亞拉岡常常發生乾旱。'],
+['region','n.','/ˈriːdʒən/','a large area of a country','地區','A','Aragón is a {region} in north-east Spain.','亞拉岡是西班牙東北部的一個地區。'],
+['data center','n.','/ˈdeɪtə ˌsentə/','a building full of computers that store and process data','資料中心','A','A {data center} is a big building full of computers.','資料中心是一棟裝滿電腦的大建築。'],
+['electricity','n.','/ɪˌlekˈtrɪsəti/','power used to run machines and lights','電力','A','These computers need a lot of {electricity}.','這些電腦需要大量電力。'],
+['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','A','Many people who live there are {worried}.','許多住在那裡的人很擔心。'],
+['rule','n.','/ruːl/','something that tells you what you must or must not do','規定','A','Spain\'s government wants stricter {rules}.','西班牙政府想要更嚴格的規定。'],
+['investment','n.','/ɪnˈvestmənt/','money spent to get a profit later','投資','B','Big companies have announced {investments} worth billions of euros.','大公司已宣布價值數十億歐元的投資。'],
+['cooling','n.','/ˈkuːlɪŋ/','making something less hot','冷卻','B','Many data centers use water for {cooling}.','許多資料中心用水來冷卻。'],
+['renewable','adj.','/rɪˈnjuːəbl/','(energy) that does not run out, like wind or sun','可再生的','B','Amazon says all its power can come from {renewable} sources.','亞馬遜說它所有的電力都可以來自可再生能源。'],
+['reservoir','n.','/ˈrezəvwɑː/','a lake used to store water for people and farms','水庫','B','Towns and farms depend on the same {reservoirs}.','城鎮和農場仰賴同樣的水庫。'],
+['automated','adj.','/ˈɔːtəmeɪtɪd/','done by machines, not people','自動化的','B','Once they are finished, the buildings are highly {automated}.','這些建築完工後，高度自動化。'],
+['regulation','n.','/ˌreɡjuˈleɪʃn/','an official rule made by a government','法規','B','Spain is preparing stricter {regulations} for data centers.','西班牙正在準備更嚴格的資料中心法規。'],
+['resource-intensive','adj.','/rɪˌzɔːs ɪnˈtensɪv/','using large amounts of energy, water or materials','耗用大量資源的','C','Data centers are some of the most {resource-intensive} buildings of the digital age.','資料中心是數位時代最耗用資源的建築之一。'],
+['scarcity','n.','/ˈskeəsəti/','a situation in which there is not enough of something','稀缺','C','Critics frame the issue as one of water {scarcity}.','批評者把這個問題看成是缺水的問題。'],
+['trade-off','n.','/ˈtreɪd ɒf/','a balance between two things you cannot have at the same time','取捨；權衡','C','The dispute is about the {trade-off} between investment and sustainability.','這場爭議關乎投資與永續之間的取捨。'],
+['sustainability','n.','/səˌsteɪnəˈbɪləti/','using resources in a way that can continue for a long time','永續性','C','Long-term {sustainability} matters more in a region short of water.','在缺水的地區，長期的永續性更加重要。'],
+['deter','v.','/dɪˈtɜː/','to make someone decide not to do something','使打消念頭；嚇阻','C','The industry warns that stricter rules could {deter} investment.','業界警告，更嚴格的規定可能讓投資卻步。'],
+['disclose','v.','/dɪsˈkləʊz/','to make information known to the public','公開；揭露','C','The exact water use has not been fully {disclosed}.','確切的用水量還沒有被完整公開。']];
 const GR={
 A:[['so','結果：所以','These computers get very hot, <b>so</b> they need water to stay cool.','「so」連接原因與結果。'],
 ['as big as','比較：和……一樣大','One site will be <b>as big as</b> 600 football fields.','as + 形容詞 + as：兩者程度相同。'],
@@ -502,7 +503,7 @@ function render(){
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
   $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7]}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');

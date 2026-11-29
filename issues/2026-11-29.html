@@ -143,6 +143,7 @@ html{scroll-padding-top:140px}
 .ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
 .ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
 td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
 td .ex b{font-style:normal;color:var(--terra)}
 .match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
 .mcol{display:grid;gap:8px;align-content:start}
@@ -479,24 +480,24 @@ quiz:[
 {q:'In “Why it matters”, what does “compound” most nearly mean?',zh:'第三段的 compound 最接近什麼意思？',o:['To build a wall around','To make a problem worse by adding to it','To measure carefully','To solve completely'],a:1,why:'Sinking land adds to, and so worsens, the threat from rising seas.',wzh:'地面下沉讓海平面上升的威脅更加嚴重。'}]}
 };
 const V=[
-['sink','v.','/sɪŋk/','to go down slowly','下沉','A','The ground under some cities is {sinking}.'],
-['coastal','adj.','/ˈkəʊstl/','next to the sea','沿海的','A','The team studied 20 {coastal} cities in Africa.'],
-['satellite','n.','/ˈsætəlaɪt/','a machine in space that goes around the Earth','衛星','A','The team used {satellites} to measure the ground.'],
-['flood','v.','/flʌd/','to cover a place with water','淹水','A','Very high water can {flood} more homes.'],
-['groundwater','n.','/ˈɡraʊndwɔːtə/','water under the ground','地下水','A','People take too much {groundwater} out of the ground.'],
-['protect','v.','/prəˈtekt/','to keep safe from harm','保護','A','Cities can {protect} themselves with flood walls.'],
-['subsidence','n.','/səbˈsaɪdns/','the slow sinking of the ground','地層下陷','B','Scientists call this {subsidence}.'],
-['median','adj.','/ˈmiːdiən/','being the middle value in a set of numbers','中位數的','B','Alexandria sank at a {median} rate of about 6 millimetres a year.'],
-['extreme','adj.','/ɪkˈstriːm/','very great or much more than usual','極端的','B','An {extreme} sea-level event could affect millions of people.'],
-['exposed','adj.','/ɪkˈspəʊzd/','not protected from something harmful','暴露於（危險）的','B','About 2.6 million people lived in areas {exposed} to extreme water levels.'],
-['targeted','adj.','/ˈtɑːɡɪtɪd/','aimed at one clear problem','針對性的','B','Many causes can be tackled through {targeted} policies.'],
-['infrastructure','n.','/ˈɪnfrəstrʌktʃə/','basic systems such as roads, power lines and water pipes','基礎設施','B','Cities may have to move important {infrastructure} to higher ground.'],
-['uniform','adj.','/ˈjuːnɪfɔːm/','the same everywhere','一致的；均勻的','C','Within Lagos, the picture was far from {uniform}.'],
-['periphery','n.','/pəˈrɪfəri/','the outer edge of an area','外圍；周邊','C','The eastern and western {peripheries} of Lagos were sinking faster.'],
-['compound','v.','/kəmˈpaʊnd/','to make a problem worse by adding to it','加劇；使惡化','C','Sinking land can {compound} the threat posed by rising seas.'],
-['latent','adj.','/ˈleɪtnt/','present but not yet seen or active','潛在的','C','The numbers describe {latent} risk, not a forecast.'],
-['scarce','adj.','/skeəs/','not enough; hard to find','稀少的','C','Ground-based measurements in Africa are {scarce}.'],
-['implication','n.','/ˌɪmplɪˈkeɪʃn/','a possible result that is suggested by something','含意；可能的影響','C','That diagnosis carries a hopeful {implication}.']];
+['sink','v.','/sɪŋk/','to go down slowly','下沉','A','The ground under some cities is {sinking}.','有些城市底下的地面正在下沉。'],
+['coastal','adj.','/ˈkəʊstl/','next to the sea','沿海的','A','The team studied 20 {coastal} cities in Africa.','研究團隊調查了非洲 20 座沿海城市。'],
+['satellite','n.','/ˈsætəlaɪt/','a machine in space that goes around the Earth','衛星','A','The team used {satellites} to measure the ground.','研究團隊用衛星測量地面。'],
+['flood','v.','/flʌd/','to cover a place with water','淹水','A','Very high water can {flood} more homes.','非常高的水位可能讓更多房屋淹水。'],
+['groundwater','n.','/ˈɡraʊndwɔːtə/','water under the ground','地下水','A','People take too much {groundwater} out of the ground.','人們從地下抽取太多地下水。'],
+['protect','v.','/prəˈtekt/','to keep safe from harm','保護','A','Cities can {protect} themselves with flood walls.','城市可以用防洪牆保護自己。'],
+['subsidence','n.','/səbˈsaɪdns/','the slow sinking of the ground','地層下陷','B','Scientists call this {subsidence}.','科學家把這種現象稱為地層下陷。'],
+['median','adj.','/ˈmiːdiən/','being the middle value in a set of numbers','中位數的','B','Alexandria sank at a {median} rate of about 6 millimetres a year.','亞歷山卓下沉的中位數速度約為每年 6 公釐。'],
+['extreme','adj.','/ɪkˈstriːm/','very great or much more than usual','極端的','B','An {extreme} sea-level event could affect millions of people.','一次極端的海平面事件可能影響數百萬人。'],
+['exposed','adj.','/ɪkˈspəʊzd/','not protected from something harmful','暴露於（危險）的','B','About 2.6 million people lived in areas {exposed} to extreme water levels.','約有 260 萬人住在暴露於極端水位的地區。'],
+['targeted','adj.','/ˈtɑːɡɪtɪd/','aimed at one clear problem','針對性的','B','Many causes can be tackled through {targeted} policies.','許多成因可以透過針對性的政策來處理。'],
+['infrastructure','n.','/ˈɪnfrəstrʌktʃə/','basic systems such as roads, power lines and water pipes','基礎設施','B','Cities may have to move important {infrastructure} to higher ground.','城市可能必須把重要的基礎設施移到地勢較高的地方。'],
+['uniform','adj.','/ˈjuːnɪfɔːm/','the same everywhere','一致的；均勻的','C','Within Lagos, the picture was far from {uniform}.','在拉哥斯市內，情況遠不是處處一致的。'],
+['periphery','n.','/pəˈrɪfəri/','the outer edge of an area','外圍；周邊','C','The eastern and western {peripheries} of Lagos were sinking faster.','拉哥斯東部和西部的外圍地區下沉得比較快。'],
+['compound','v.','/kəmˈpaʊnd/','to make a problem worse by adding to it','加劇；使惡化','C','Sinking land can {compound} the threat posed by rising seas.','地層下陷可能加劇海平面上升帶來的威脅。'],
+['latent','adj.','/ˈleɪtnt/','present but not yet seen or active','潛在的','C','The numbers describe {latent} risk, not a forecast.','這些數字描述的是潛在風險，而不是預測。'],
+['scarce','adj.','/skeəs/','not enough; hard to find','稀少的','C','Ground-based measurements in Africa are {scarce}.','非洲的地面實測資料很稀少。'],
+['implication','n.','/ˌɪmplɪˈkeɪʃn/','a possible result that is suggested by something','含意；可能的影響','C','That diagnosis carries a hopeful {implication}.','這個診斷帶有一個令人懷抱希望的含意。']];
 const GR={
 A:[['is / are + -ing','現在進行式：正在……','The ground <b>is going</b> down about 6 millimetres every year.','be 動詞 + V-ing，表示「正在發生」、還沒停止的事。'],
 ['could','可能（推測）','More than 7 million people <b>could</b> be in danger.','could + 原形動詞：表示「有可能」，不是一定。'],
@@ -517,7 +518,7 @@ function render(){
   const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
   $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
-  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span></td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td class="zh keep">${v[4]}</td><td>${v[3]}<span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7]}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
   $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
   $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
   $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
