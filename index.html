@@ -12,16 +12,23 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans TC"
 .wrap{max-width:860px;margin:0 auto;padding:24px max(4vw,16px) 48px}
 h1{font:800 clamp(32px,6vw,48px)/1.1 Archivo,"Noto Sans TC",sans-serif;margin:0;border-bottom:3px solid var(--ink);padding-bottom:10px}
 .intro{color:var(--soft);margin:10px 0 24px}
-.latest{display:block;text-decoration:none;color:inherit;background:var(--blueBg);border-radius:16px;padding:22px;border:2px solid var(--blue)}
+.latest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);text-decoration:none;color:inherit;background:var(--blueBg);border-radius:16px;border:2px solid var(--blue);overflow:hidden}
+.latest .txt{padding:22px}
+.art{position:relative;overflow:hidden;background:var(--line)}
+.art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.latest .art{min-height:220px}
+@media(max-width:640px){.latest{grid-template-columns:1fr}.latest .art{order:-1;min-height:0;aspect-ratio:16/9}}
 .latest .k{font-weight:700;color:var(--terra);font-size:15px}
 .latest h2{font:800 clamp(26px,4vw,36px)/1.15 Archivo,"Noto Sans TC",sans-serif;margin:6px 0}
 .latest .go{display:inline-block;margin-top:10px;font-weight:700;color:var(--blue)}
 h3{margin:32px 0 8px;font-size:20px}
 ul{list-style:none;padding:0;margin:0}
-li a{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:44px}
+li a{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:44px}
+li .art{aspect-ratio:16/10;border-radius:10px}
+@media(max-width:480px){li a{grid-template-columns:96px minmax(0,1fr)}}
 li a:hover b{color:var(--blue)}
-li .d{color:var(--soft);white-space:nowrap}
-li small{display:block;color:var(--soft)}
+li .d{display:block;color:var(--soft);font-size:15px;white-space:nowrap}
+li b{display:block;line-height:1.35}
 footer{margin-top:32px;color:var(--soft);font-size:14px}
 </style>
 </head>
@@ -40,8 +47,21 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 fetch('issues.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{
   a.sort((x,y)=>y.date.localeCompare(x.date));
   const t=a[0];
-  if(t)document.getElementById('latest').innerHTML=`<a class="latest" href="${esc(t.path)}"><span class="k">最新一期 · ${esc(t.date)} · ${esc(t.tags)}</span><h2>${esc(t.title)}</h2><div>${esc(t.title_zh)}</div><span class="go">開始閱讀 →</span></a>`;
-  document.getElementById('list').innerHTML=a.map(i=>`<li><a href="${esc(i.path)}"><span class="d">${esc(i.date)}</span><span><b>${esc(i.title)}</b><small>${esc(i.title_zh)}</small></span></a></li>`).join('');
+  const art=i=>`<div class="art" data-p="${esc(i.path)}" data-d="${esc(i.date)}" aria-hidden="true"></div>`;
+  if(t)document.getElementById('latest').innerHTML=`<a class="latest" href="${esc(t.path)}"><div class="txt"><span class="k">最新一期 · ${esc(t.date)} · ${esc(t.tags)}</span><h2>${esc(t.title)}</h2><span class="go">開始閱讀 →</span></div>${art(t)}</a>`;
+  document.getElementById('list').innerHTML=a.map(i=>`<li><a href="${esc(i.path)}">${art(i)}<span><span class="d">${esc(i.date)}</span><b>${esc(i.title)}</b></span></a></li>`).join('');
+  // Each issue's own illustration, taken from its page; ids are prefixed so gradients don't clash.
+  const svgs={};
+  const getSvg=(path,date)=>svgs[path]||(svgs[path]=fetch(path).then(r=>r.ok?r.text():'').then(h=>{
+    const s=new DOMParser().parseFromString(h,'text/html').querySelector('.fig svg');if(!s)return '';
+    const p='i'+date.replace(/\W/g,'')+'_';s.removeAttribute('role');
+    return s.outerHTML.replace(/\bid="([^"]+)"/g,(m,x)=>`id="${p}${x}"`).replace(/url\(#([^)]+)\)/g,(m,x)=>`url(#${p}${x})`).replace(/href="#([^"]+)"/g,(m,x)=>`href="#${p}${x}"`);
+  }).catch(()=>''));
+  const fill=el=>getSvg(el.dataset.p,el.dataset.d).then(x=>{el.innerHTML=x;const v=el.querySelector('svg');
+    if(v&&el.closest('.latest'))v.setAttribute('preserveAspectRatio','xMinYMid slice')});
+  const els=document.querySelectorAll('.art[data-p]');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);fill(e.target)}}),{rootMargin:'300px'});els.forEach(el=>io.observe(el))}
+  else els.forEach(fill);
 }).catch(()=>{document.getElementById('list').innerHTML='<li>目錄載入失敗，請重新整理。</li>'});
 }
 </script>
