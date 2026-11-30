@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: broken sea ice on a dark ocean, two penguins on a floe, a satellite watching from above
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Tuesday, 1 December 2026 · Environment · Science · Antarctica</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Antarctica’s Sea Ice Hits a Record Low</h2>
+    <p class="sub" id="sub">The frozen sea around Antarctica shrank fast in October, and penguins and krill depend on it.</p>
+    <p class="subzh zh">南極海冰創十月新低：環繞南極的冰封海面快速縮小，企鵝和磷蝦都仰賴它生存</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: broken pieces of sea ice float on a dark ocean near Antarctica while two penguins stand on a floe and a satellite passes overhead">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc4e8"/><stop offset="1" stop-color="#e6f1fb"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4f86"/><stop offset="1" stop-color="#0b2547"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <circle cx="430" cy="70" r="26" fill="#fff6d0"/>
+      <path d="M0 150 L60 118 L120 140 L190 104 L260 136 L330 112 L400 138 L470 116 L520 130 L520 170 L0 170z" fill="#f4f8fc" stroke="#c7d8ea" stroke-width="1.5"/>
+      <rect y="165" width="520" height="175" fill="url(#sea)"/>
+      <g fill="#ffffff" stroke="#bcd3ea" stroke-width="1.5">
+        <path d="M20 190 l70 -6 l14 14 l-60 8z"/>
+        <path d="M150 196 l50 -4 l10 10 l-48 6z"/>
+        <path d="M250 186 l90 -4 l18 12 l-96 8z"/>
+        <path d="M400 200 l60 -2 l8 12 l-62 4z"/>
+        <path d="M70 240 l40 -3 l8 9 l-42 4z"/>
+        <path d="M330 250 l34 -2 l6 8 l-36 3z"/>
+        <path d="M200 270 l24 -2 l5 7 l-26 2z"/>
+        <path d="M450 262 l22 -1 l4 6 l-24 2z"/>
+      </g>
+      <g class="drop">
+        <path d="M120 292 l150 -8 l26 22 l-170 12z" fill="#ffffff" stroke="#bcd3ea" stroke-width="1.5"/>
+        <g transform="translate(180 262)">
+          <ellipse cx="0" cy="18" rx="11" ry="20" fill="#1b2433"/>
+          <ellipse cx="0" cy="22" rx="7" ry="14" fill="#f7f7f2"/>
+          <circle cx="0" cy="-4" r="7" fill="#1b2433"/>
+          <path d="M5 -3 l7 2 l-7 2z" fill="#f2a33a"/>
+          <circle cx="-5" cy="2" r="3" fill="#f2c94c" opacity=".9"/>
+        </g>
+        <g transform="translate(212 272) scale(.72)">
+          <ellipse cx="0" cy="18" rx="11" ry="20" fill="#5d6675"/>
+          <ellipse cx="0" cy="22" rx="7" ry="14" fill="#e9ecef"/>
+          <circle cx="0" cy="-4" r="7" fill="#5d6675"/>
+          <circle cx="-2" cy="-5" r="3" fill="#fff"/>
+        </g>
+      </g>
+      <g transform="translate(110 54) rotate(-18)">
+        <rect x="-10" y="-7" width="20" height="14" rx="2" fill="#d9dee6" stroke="#5d6675" stroke-width="1"/>
+        <rect x="-40" y="-5" width="26" height="10" fill="#2f5fb0" stroke="#fff" stroke-width="1"/>
+        <rect x="14" y="-5" width="26" height="10" fill="#2f5fb0" stroke="#fff" stroke-width="1"/>
+      </g>
+      <path d="M118 66 L170 150" stroke="#fb923c" stroke-width="2" stroke-dasharray="5 6" opacity=".8"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b2547" opacity=".75"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>17.72M km²</b><span>winter peak on 11 Sep, the 3rd lowest since 1979</span><span class="zh fzh">9 月 11 日的冬季最大面積，是 1979 年有紀錄以來第三低</span><small>AAD; Xinhua; Gizmodo</small></div>
+  <div><b>1.3M km²</b><span>of ice lost in about four weeks after the peak</span><span class="zh fzh">冬季高峰後約四週內減少的海冰面積（約 36 個台灣大）</span><small>AAD; Xinhua; Gizmodo</small></div>
+  <div><b>12%</b><span>below the mid-October average (about 2.3M km²)</span><span class="zh fzh">比十月中旬的長期平均少 12%（約 230 萬平方公里）</span><small>AAD; Xinhua</small></div>
+  <div><b>~20%</b><span>of emperor penguin colonies had breeding failure in 2023</span><span class="zh fzh">2023 年約兩成皇帝企鵝群落繁殖失敗</span><small>AAD; Gizmodo</small></div>
+</section>
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Warmer upper ocean<small>上層海水變暖</small></div>
+          <div class="box a">Changing winds<small>風向改變</small></div>
+          <div class="box a">Changing air temperatures<small>氣溫改變</small></div>
+        </div>
+        <div class="lbl">↓ linked to<span class="zh"> 與之相關</span></div>
+        <div class="row">
+          <div class="box b">Less sea ice<small>海冰變少</small></div>
+          <div class="box b">Record lows in October<small>十月創新低</small></div>
+          <div class="box b">Shorter ice season<small>結冰季節變短</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 因此</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Less food and shelter for krill and penguins, and less sunlight reflected<small>磷蝦和企鵝的食物與棲身處變少，反射回太空的陽光也變少</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The winter maximum was 17.72 million km² on 11 September, the third lowest since satellite records began in 1979<small>9 月 11 日冬季最大面積為 1,772 萬平方公里，是 1979 年衛星紀錄開始以來第三低</small></li>
+        <li>Extent then fell by about 1.3 million km² in roughly four weeks<small>之後約四週內減少約 130 萬平方公里</small></li>
+        <li>In October, satellite data showed record daily lows, below October 2023<small>十月衛星資料顯示創下每日新低，比 2023 年十月更低</small></li>
+        <li>By mid-October, extent was about 2.3 million km² below the long-term average<small>十月中旬比長期平均少約 230 萬平方公里</small></li>
+        <li>The four lowest winter maximums since 1979 have all come in the last four years<small>1979 年以來最低的四次冬季最大值，全都出現在最近四年</small></li>
+        <li>About 20% of emperor penguin colonies had breeding failure in 2023<small>2023 年約兩成皇帝企鵝群落繁殖失敗</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Australian Antarctic Division (AAD):</b> the decline since 2015 is “broadly linked” to more heat in the upper ocean, plus changing winds and air temperatures<small>澳洲南極局：2015 年以來的減少與上層海洋變暖、風和氣溫變化「大致相關」</small></li>
+        <li><b>Rob Massom (AAD):</b> “Antarctic sea ice is in trouble.”<small>AAD 的馬森：「南極海冰有麻煩了。」</small></li>
+        <li><b>Krystyna Saunders (AAD):</b> the change is “startling in its abruptness, rapidity and scale”<small>AAD 的桑德斯：這個變化在突然性、速度和規模上都令人震驚</small></li>
+        <li><b>Klaus Meiners (AAD):</b> less winter ice means less of a “critical early season food source”<small>AAD 的邁納斯：冬季海冰減少，代表重要的早季食物來源也變少</small></li>
+        <li><b>AAD:</b> in many areas the sea ice season is up to 3–4 months shorter<small>AAD：許多地區的海冰季節縮短了多達 3 到 4 個月</small></li>
+        <li><b>Gizmodo (not confirmed elsewhere):</b> with a strong El Niño expected, more records could fall in the year ahead<small>Gizmodo（未見其他來源證實）：預期將有強烈聖嬰現象，明年可能再破紀錄</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Know what is measured.</b> “Sea ice extent” means how much ocean is covered by ice, not how thick the ice is.<small>弄清楚測量的是什麼：「海冰範圍」指冰覆蓋多少海面，不是冰有多厚。</small></li>
+      <li><b>Two different records.</b> October’s daily lows were records; the September winter peak was “only” the third lowest.<small>分清兩種紀錄：十月的每日數值創新低；九月的冬季高峰則是「第三低」。</small></li>
+      <li><b>Three reports, one source.</b> Xinhua and Gizmodo both based their numbers on the AAD statement, so they are not three separate measurements.<small>三篇報導、一個源頭：新華社和 Gizmodo 的數字都來自澳洲南極局的聲明，並不是三次獨立測量。</small></li>
+      <li><b>Check the original when reports differ.</b> Gizmodo says the decline began in 2016; the AAD says 2015. We follow the AAD. “36 times the size of Taiwan” is our own calculation (Taiwan ≈ 36,000 km²).<small>報導不一致時查原始資料：Gizmodo 說 2016 年開始減少，AAD 說 2015 年，本文採用 AAD。「約 36 個台灣大」是本報自行換算（台灣約 3.6 萬平方公里）。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Why should people in Taiwan care about ice at the bottom of the world?</b><br><span class="zh" style="color:var(--soft)">為什麼住在台灣的人，也應該關心地球最南端的冰？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Sea water does not freeze at 0 °C like fresh water. Because of the salt in it, it freezes at about −1.8 °C. When sea ice forms, much of the salt is pushed out, so old sea ice is much less salty than the ocean around it.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">海水不像淡水在 0°C 結冰；因為含鹽，大約要到 −1.8°C 才會結冰。海冰形成時會把大部分鹽分排出，所以老的海冰比周圍海水淡得多。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.antarctica.gov.au/news/2026/antarctic-sea-ice-extent-hits-new-october-low/">Australian Antarctic Division — Antarctic sea ice extent hits new low (27 Nov 2026)</a></li>
+    <li><a href="https://english.news.cn/20261127/e7aff53591db441b8300914a9b0a7283/c.html">Xinhua — Antarctic sea ice hits record low in October: scientists (27 Nov 2026)</a></li>
+    <li><a href="https://gizmodo.com/antarctica-lost-500000-square-miles-of-sea-ice-in-a-month-and-it-just-hit-a-record-low-2000846809">Gizmodo — Antarctica lost 500,000 square miles of sea ice in a month, and it just hit a record low (30 Nov 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"Scientists in Australia say the sea ice around Antarctica fell to a record low in October. This ice is very important for penguins, tiny sea animals and the whole planet.",
+secs:[
+['Background','背景',
+ "Antarctica is the cold, icy land at the bottom of the Earth. Around it, the sea freezes every winter and makes a huge layer of [[sea ice|海冰|ice that forms when sea water freezes]]. In summer, much of this ice melts. Then it grows again the next winter. Scientists have watched it from space with [[satellites|人造衛星|machines that go around the Earth and take pictures]] since 1979.",
+ '南極是地球最南端寒冷的冰雪大陸。每年冬天，周圍的海水會結成一大片海冰，夏天大多融化，隔年冬天再長回來。科學家從 1979 年起就用人造衛星從太空觀察它。'],
+['What happened','發生了什麼事',
+ "On 11 September 2026, the sea ice reached its biggest size of the year. But it was the third smallest winter size since 1979. Then, in about four weeks, it lost 1.3 million square kilometres of ice. That is about 36 times the size of Taiwan! In October, the ice was at a [[record|紀錄|the highest or lowest ever measured]] low for that time of year.",
+ '2026 年 9 月 11 日海冰達到全年最大，但這是 1979 年以來第三小。接著約四週內少了 130 萬平方公里，大約是 36 個台灣大。十月時，海冰面積創下同時期的最低紀錄。'],
+['Why it matters','為什麼重要',
+ "Sea ice is like a white blanket on the ocean. It [[reflects|反射|sends light back]] sunlight back into space, so it helps keep the Earth cool. Animals need it too. Emperor penguins raise their chicks on ice near the coast. Baby [[krill|磷蝦|very small sea animals that look like shrimp]] hide under the ice and eat tiny plants there in winter.",
+ '海冰像海上的一條白毯子，把陽光反射回太空，幫地球降溫。動物也需要它：皇帝企鵝在海岸邊的冰上養育小企鵝，小磷蝦冬天躲在冰下吃微小的植物。'],
+['What scientists say','科學家怎麼說',
+ "Rob Massom, a scientist at the Australian Antarctic Division, said, “Antarctic sea ice is in trouble.” He also said the four smallest winter sizes since 1979 all came in the last four years. The scientists say the loss is [[linked|有關聯的|connected]] to warmer ocean water and changes in the wind and air. They plan to [[study|研究|to look at something carefully to learn about it]] the ice on a ship trip in 2028.",
+ '澳洲南極局的科學家馬森說：「南極海冰有麻煩了。」1979 年以來最小的四次冬季海冰，都出現在最近四年。科學家說，這和海水變暖以及風和空氣的變化有關，他們計畫 2028 年搭船去研究。']],
+qs:[
+['What is sea ice?','什麼是海冰？','Ice that forms when sea water freezes, like the huge layer around Antarctica. 海水結冰形成的冰，例如環繞南極的那一大片。'],
+['How do scientists watch the sea ice?','科學家怎麼觀察海冰？','With satellites in space, since 1979. 從 1979 年起用太空中的人造衛星觀察。'],
+['How much ice was lost in about four weeks?','大約四週內少了多少海冰？','About 1.3 million square kilometres, about 36 times the size of Taiwan. 約 130 萬平方公里，大約 36 個台灣大。'],
+['How does sea ice help keep the Earth cool?','海冰怎麼幫地球保持涼爽？','It reflects sunlight back into space. 它把陽光反射回太空。'],
+['Name two animals that need sea ice.','說出兩種需要海冰的動物。','Emperor penguins and krill. 皇帝企鵝和磷蝦。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new zoo for penguins','Ice around Antarctica getting smaller','A ski trip in Japan','A hot summer in Taiwan'],a:1,why:'The title says the sea ice “hits a record low”, and the picture shows broken ice and penguins.',wzh:'標題說海冰「創新低」，圖片有碎裂的海冰和企鵝。'},
+{q:'What happens to sea water when it gets very, very cold?',zh:'海水變得非常非常冷時，會發生什麼事？',o:['It turns into ice','It turns into sand','It becomes sweet','It flies up into space'],a:0,why:'Very cold sea water freezes and becomes sea ice.',wzh:'非常冷的海水會結冰，變成海冰。'}],
+quiz:[
+{q:'How do scientists watch the sea ice?',zh:'科學家怎麼觀察海冰？',o:['With boats only','With satellites in space','With cameras on penguins','With mobile phones'],a:1,why:'Scientists have watched the ice from space with satellites since 1979.',wzh:'科學家從 1979 年起用人造衛星從太空觀察海冰。'},
+{q:'How much ice was lost in about four weeks?',zh:'大約四週內少了多少海冰？',o:['13 square kilometres','36 square kilometres','1,979 square kilometres','1.3 million square kilometres'],a:3,why:'In about four weeks, it lost 1.3 million square kilometres of ice.',wzh:'大約四週內少了 130 萬平方公里的冰。'},
+{q:'What does sea ice do with sunlight?',zh:'海冰對陽光做了什麼？',o:['It eats it','It keeps it in the water','It reflects it back into space','It makes it hotter'],a:2,why:'Like a white blanket, sea ice reflects sunlight back into space.',wzh:'海冰像白毯子一樣，把陽光反射回太空。'},
+{q:'Where do emperor penguins raise their chicks?',zh:'皇帝企鵝在哪裡養育小企鵝？',o:['On ice near the coast','In trees','In the desert','In big cities'],a:0,why:'Emperor penguins raise their chicks on ice near the coast.',wzh:'皇帝企鵝在海岸邊的冰上養育小企鵝。'},
+{q:'Who said, “Antarctic sea ice is in trouble”?',zh:'誰說「南極海冰有麻煩了」？',o:['A ship captain','Rob Massom, a scientist','A student in Taiwan','A penguin keeper at a zoo'],a:1,why:'Rob Massom of the Australian Antarctic Division said it.',wzh:'是澳洲南極局的科學家馬森說的。'}]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:"Satellite data show that the sea ice around Antarctica dropped to record lows in October 2026. Australian scientists say the ice is now shrinking even at the time of year when the ocean should be freezing.",
+secs:[
+['Background','背景',
+ "Every winter, the ocean around Antarctica freezes and forms a floating layer of sea ice. In summer, much of it melts again. This sea ice is different from the thick ice sheet that sits on the land. Scientists have measured it with satellites since 1979. According to the Australian Antarctic Division (AAD), a rapid [[decline|下降；減少|a drop to a smaller amount]] began in 2015, and since 2023 there have been record lows in autumn and winter. The AAD also says that in many areas, the sea ice season is now up to three or four months shorter.",
+ '南極周圍的海洋每年冬天結成漂浮的海冰，夏天大多融化；它和陸地上厚厚的冰蓋不同。科學家從 1979 年起用衛星測量。澳洲南極局說，海冰從 2015 年開始快速減少，2023 年起秋冬屢創新低，許多地區的結冰季節縮短了多達三、四個月。'],
+['The new record','新紀錄',
+ "This year, the sea ice reached its winter [[peak|最高點；高峰|the highest point]] on 11 September, at 17.72 million square kilometres. That was the third lowest since 1979. Over the next four weeks, the area covered by ice shrank by about 1.3 million square kilometres, which is about 36 times the size of Taiwan. By mid-October, it was about 2.3 million square kilometres, or 12 per cent, below the long-term average for that time of year. Satellite data showed record daily lows in October, even lower than in October 2023.",
+ '今年海冰在 9 月 11 日達到冬季高峰，面積 1,772 萬平方公里，是 1979 年以來第三低。之後四週縮小約 130 萬平方公里（約 36 個台灣大）。十月中旬比長期平均少約 230 萬平方公里，也就是 12%，十月每日數值都創新低，比 2023 年還低。'],
+['Why it matters','為什麼重要',
+ "Sea ice works like a giant mirror. Its white surface reflects sunlight back into space, which helps to keep the planet cooler. It also [[protects|保護|keeps something safe from harm]] the edges of Antarctica’s ice shelves from ocean waves. Many animals depend on it. Emperor penguins need [[stable|穩定的|not moving or changing much]] ice near the coast to raise their chicks. In 2023, when the ice broke up too early, [[breeding|繁殖|having and raising babies]] failed in about 20 per cent of emperor penguin colonies, according to a British Antarctic Survey study described by the AAD. Young krill also [[shelter|躲避；棲身|stay in a safe place]] under the ice in winter.",
+ '海冰像一面巨大的鏡子，把陽光反射回太空，讓地球比較涼；它也保護冰棚邊緣不受海浪拍打。皇帝企鵝需要海岸邊穩定的冰來養育小企鵝；2023 年冰太早破裂，約兩成企鵝群落繁殖失敗。小磷蝦冬天也躲在冰下。'],
+['What scientists say','科學家怎麼說',
+ "Rob Massom, an AAD sea ice scientist, said that “Antarctic sea ice is now also declining at a time of year when the ocean should be freezing.” He also pointed out that the four lowest winter peaks since 1979 have all happened in the last four years. The AAD says the decline is broadly linked to more heat near the ocean surface, together with changing winds and air temperatures. Its scientists are planning a [[voyage|航行；航程|a long trip by ship]] to East Antarctica in 2028 to study the edge of the ice more closely.",
+ '澳洲南極局的馬森說，海冰竟在海洋本該結冰的季節減少；1979 年以來最低的四次冬季高峰都在最近四年。南極局表示，減少與海洋表層變暖、風和氣溫改變大致相關，並計畫 2028 年航向東南極研究海冰邊緣。']],
+qs:[
+['How is sea ice different from an ice sheet?','海冰和冰蓋有什麼不同？','Sea ice floats on the ocean and grows and melts with the seasons; an ice sheet is thick ice that sits on land. 海冰漂浮在海上、隨季節增減；冰蓋是陸地上厚厚的冰。'],
+['What was unusual about the winter peak this year?','今年的冬季高峰有什麼不尋常？','At 17.72 million square kilometres, it was the third lowest since 1979. 面積 1,772 萬平方公里，是 1979 年以來第三低。'],
+['Why do emperor penguins need stable sea ice?','皇帝企鵝為什麼需要穩定的海冰？','They raise their chicks on stable ice near the coast. 牠們在海岸邊穩定的冰上養育小企鵝。'],
+['Which claim must be attributed to the AAD?','哪個說法必須註明出自澳洲南極局？','That the decline is broadly linked to more heat near the ocean surface and changing winds and air temperatures. 海冰減少與海洋表層變暖、風和氣溫改變大致相關。'],
+['Why are scientists planning a voyage in 2028?','科學家為什麼計畫 2028 年的航程？','To study the edge of the sea ice in East Antarctica more closely. 為了更仔細研究東南極的海冰邊緣。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main topic of this article?',zh:'根據標題和圖片，這篇文章的主題是什麼？',o:['A new island appearing near Antarctica','A record drop in the sea ice around Antarctica','A penguin race on the ice','A new ship built in Australia'],a:1,why:'The headline says Antarctica’s sea ice “hits a record low”, and the picture shows broken ice.',wzh:'標題說南極海冰「創新低」，圖片有碎裂的海冰。'},
+{q:'Which animals do you think need sea ice to live?',zh:'你覺得哪些動物需要海冰才能生存？',o:['Camels','Parrots','Elephants','Penguins and krill'],a:3,why:'Penguins raise chicks on the ice, and young krill shelter under it.',wzh:'企鵝在冰上養育幼鳥，小磷蝦躲在冰下。'}],
+quiz:[
+{q:'When did the sea ice reach its winter peak this year?',zh:'今年海冰什麼時候達到冬季高峰？',o:['On 11 September','On 1 December','In mid-October','In 1979'],a:0,why:'The winter peak was on 11 September, at 17.72 million square kilometres.',wzh:'冬季高峰在 9 月 11 日，面積 1,772 萬平方公里。'},
+{q:'How far below the mid-October average was the ice?',zh:'十月中旬的海冰比平均少了多少？',o:['About 2 per cent','About 12 per cent','About 36 per cent','About 50 per cent'],a:1,why:'It was about 2.3 million square kilometres, or 12 per cent, below average.',wzh:'比平均少約 230 萬平方公里，也就是 12%。'},
+{q:'Who said the ice is declining “at a time of year when the ocean should be freezing”?',zh:'誰說海冰在「海洋本該結冰的季節」減少？',o:['A British Antarctic Survey study','A weather report in Taiwan','Rob Massom of the AAD','A penguin researcher in Japan'],a:2,why:'The article quotes Rob Massom, an AAD sea ice scientist.',wzh:'文章引用的是澳洲南極局海冰科學家馬森的話。'},
+{q:'According to the article, what happened to emperor penguins in 2023?',zh:'根據文章，2023 年皇帝企鵝發生了什麼事？',o:['They moved to Australia','They grew much bigger','Their number doubled','Breeding failed in about 20 per cent of colonies'],a:3,why:'When the ice broke up too early, breeding failed in about 20 per cent of colonies.',wzh:'冰太早破裂，約兩成群落繁殖失敗。'},
+{q:'In “The new record”, what does “peak” mean?',zh:'在「新紀錄」段中，peak 是什麼意思？',o:['The highest point','A kind of bird','A small piece of ice','A part of a ship'],a:0,why:'The winter peak is the time when the ice covers the biggest area.',wzh:'冬季高峰就是海冰面積最大的時候。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:"Satellite records show Antarctic sea ice falling to record lows in October 2026, only weeks after its yearly peak. For the scientists tracking it, the speed of the change is as striking as its size.",
+secs:[
+['A frozen ocean, shrinking','正在縮小的冰封海洋',
+ "Each winter, the Southern Ocean around Antarctica freezes into a vast, floating layer of sea ice, much of which melts away again in summer. Unlike the ice sheet resting on the continent itself, this ice grows and retreats with the seasons, and it has been [[monitored|監測|watched and measured carefully over a long time]] by satellites since 1979. According to the Australian Antarctic Division (AAD), a rapid decline began in 2015, and since 2023 record lows have appeared through autumn and winter. Low ice is also no longer confined to the area west of the Antarctic Peninsula; it now occurs all around the continent, in summer and winter alike. At its winter peak, the AAD says, the ice covers about 3.6 per cent of Earth’s surface, yet in many areas the ice season is now up to three or four months shorter than it used to be.",
+ '南大洋每年冬天結成廣大的漂浮海冰，夏天大多融化；它和陸地上的冰蓋不同，會隨季節消長，1979 年起由衛星監測。澳洲南極局指出，2015 年開始快速減少，2023 年起秋冬屢創新低，而且低冰況已擴及整個南極周圍。'],
+['Reading the numbers','解讀數字',
+ "This year’s winter [[maximum|最大值|the largest amount reached]], recorded on 11 September, was 17.72 million square kilometres, the third lowest in the satellite era. What followed, however, was far more unusual, and it is what has worried scientists most. Over roughly four weeks, the ice extent fell by about 1.3 million square kilometres, an area some 36 times the size of Taiwan. By mid-October it stood about 2.3 million square kilometres, or 12 per cent, below the long-term average, producing record daily lows below those of October 2023. Rob Massom, an AAD sea ice scientist, noted that “the four lowest annual winter-maximum sea ice extents observed since 1979 have all occurred in the last four years.” In effect, what once looked like an [[anomaly|異常現象|something different from what is normal or expected]] is starting to resemble a pattern.",
+ '今年 9 月 11 日的冬季最大值為 1,772 萬平方公里，衛星時代第三低。更不尋常的是之後四週減少約 130 萬平方公里（約 36 個台灣）。十月中旬比長期平均少約 12%，每日數值低於 2023 年。馬森指出，最低的四次冬季最大值都在最近四年；曾經看似異常的現象，正逐漸變成一種模式。'],
+['Life on the ice','冰上的生命',
+ "Sea ice is less a frozen surface than a living [[habitat|棲息地|the natural home of an animal or plant]]. Young krill shelter beneath it and feed on [[microscopic|極微小的|so small it can only be seen with a microscope]] algae through the winter, and those krill in turn are food for penguins, seals and whales. “If you have reduced winter sea ice or ice overall, then there’s a lack of this critical early season food source,” said Klaus Meiners, an AAD sea ice ecologist. Emperor penguins, meanwhile, need stable ice attached to the coast to raise their chicks. When the ice broke up early in 2023, breeding failed in about 20 per cent of colonies, according to a British Antarctic Survey study cited by the AAD.",
+ '海冰與其說是冰封的表面，不如說是活生生的棲息地：小磷蝦冬天躲在冰下吃微小的藻類，再成為企鵝、海豹和鯨魚的食物。南極局的邁納斯說，冬季海冰減少會讓重要的早季食物來源短缺。2023 年冰提早破裂，約兩成皇帝企鵝群落繁殖失敗。'],
+['Why it matters','為什麼重要',
+ "The ice matters far beyond Antarctica, too. Covering the dark ocean with a bright layer of snow and ice, it reflects sunlight back into space; it also [[insulates|隔絕（熱）|stops heat from passing in or out]] the ocean and shields the ice shelves along the coast from waves. Less ice therefore means more dark water exposed to the Sun. The AAD says the decline since 2015 is broadly linked to rising heat in the upper ocean, combined with shifting winds and air temperatures. Krystyna Saunders, an AAD climate scientist, called the change “startling in its abruptness, rapidity and scale.” Whether it marks a lasting shift is something researchers hope to understand better on a planned 2028 voyage to the edge of the ice in East Antarctica. For now, the data suggest that Antarctic sea ice can no longer be treated as a quiet [[backdrop|背景|the scene behind the main action]] to climate change.",
+ '海冰的影響遠超過南極：它把陽光反射回太空、為海洋保溫，也替冰棚擋浪，冰少了就有更多深色海水曝曬在陽光下。南極局說減少與上層海洋變暖及風和氣溫變化大致相關；桑德斯形容變化之突然、快速和規模令人震驚。2028 年的航程將進一步研究。資料顯示，南極海冰已不再只是氣候變遷中安靜的背景。']],
+qs:[
+['How has the pattern of low sea ice changed, according to the AAD?','根據澳洲南極局，低海冰的分布有什麼改變？','It is no longer confined to the area west of the Antarctic Peninsula; it now occurs all around the continent, in summer and winter. 不再只出現在南極半島以西，而是遍及整個南極周圍，冬夏皆然。'],
+['Why does the writer say that what followed was “far more unusual”?','作者為什麼說「接下來的情況更不尋常」？','Because after a third-lowest peak, the ice lost about 1.3 million square kilometres in four weeks and hit record daily lows. 因為在第三低的高峰之後，四週內又少了約 130 萬平方公里並創每日新低。'],
+['How do krill link sea ice to larger animals?','磷蝦如何把海冰和大型動物連結起來？','Krill feed on algae under the ice and are then eaten by penguins, seals and whales. 磷蝦吃冰下的藻類，再被企鵝、海豹和鯨魚吃掉。'],
+['Which statements in the last section are attributed, and to whom?','最後一段哪些說法有註明出處？出自誰？','The cause (“broadly linked” to ocean heat, winds and air temperatures) is from the AAD; “startling in its abruptness, rapidity and scale” is from Krystyna Saunders. 成因出自澳洲南極局；「突然、快速、規模驚人」出自桑德斯。'],
+['What does the writer mean by “a quiet backdrop to climate change”?','作者說「氣候變遷中安靜的背景」是什麼意思？','That sea ice can no longer be seen as something slow and unimportant in the background; it is changing fast. 海冰不能再被視為在背景中緩慢、不重要的東西，它正在快速變化。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new research base opening in Antarctica','The first tourist cruise to the South Pole','A record fall in the ice floating around Antarctica','A plan to move penguins to zoos'],a:2,why:'The headline reports a record low in sea ice, and the picture shows ice breaking apart.',wzh:'標題報導海冰創新低，圖片顯示海冰碎裂。'},
+{q:'Why might scientists use satellites, not only ships, to measure sea ice?',zh:'科學家為什麼要用衛星，而不只是用船，來測量海冰？',o:['Satellites can watch the whole area regularly','Ships cannot float in cold water','Satellites are cheaper than pencils','Ice can only be seen at night'],a:0,why:'The sea ice covers millions of square kilometres; satellites can measure all of it again and again.',wzh:'海冰範圍達數百萬平方公里，衛星能一次又一次測量整個區域。'}],
+quiz:[
+{q:'In “Reading the numbers”, what does “anomaly” mean?',zh:'在「解讀數字」段中，anomaly 是什麼意思？',o:['A regular pattern','Something different from what is normal','A type of satellite','A large ice sheet'],a:1,why:'The writer contrasts an “anomaly” (something unusual) with a “pattern” (something that repeats).',wzh:'作者把 anomaly（不尋常的事）和 pattern（重複出現的模式）對比。'},
+{q:'Which words come from Krystyna Saunders?',zh:'哪一句出自桑德斯？',o:['“Antarctic sea ice is in trouble.”','“There’s a lack of this critical early season food source.”','“Startling in its abruptness, rapidity and scale.”','“The ocean should be freezing.”'],a:2,why:'The article attributes “startling in its abruptness, rapidity and scale” to Saunders, an AAD climate scientist.',wzh:'文章把這句話歸於南極局氣候科學家桑德斯。'},
+{q:'Why does the writer call sea ice “less a frozen surface than a living habitat”?',zh:'作者為什麼說海冰「與其說是冰封表面，不如說是棲息地」？',o:['To show that the ice is too thin to stand on','To argue that krill matter more than penguins','To describe how the ice melts in summer','To shift attention to the life that depends on the ice'],a:3,why:'The section goes on to describe krill, algae and penguins that rely on the ice.',wzh:'該段接著描述仰賴海冰的磷蝦、藻類和企鵝。'},
+{q:'According to the AAD, what is the decline broadly linked to?',zh:'根據澳洲南極局，海冰減少大致與什麼有關？',o:['Rising upper-ocean heat plus shifting winds and air temperatures','More tourists visiting Antarctica','Penguins eating too much krill','Errors in satellite data'],a:0,why:'The AAD links the decline since 2015 to ocean heat, winds and air temperatures.',wzh:'南極局將 2015 年以來的減少歸因於海洋變暖、風和氣溫的改變。'},
+{q:'What is the writer’s main point in the final sentence?',zh:'作者在最後一句的主要觀點是什麼？',o:['Satellites are no longer useful','Antarctic sea ice is changing fast and deserves close attention','The 2028 voyage has been cancelled','Sea ice is growing again'],a:1,why:'Saying the ice is no longer a “quiet backdrop” means it is now an active, fast-changing part of the story.',wzh:'說海冰不再是「安靜的背景」，表示它已是快速變化、值得關注的主角。'}]}
+};
+const V=[
+['satellite','n.','/ˈsætəlaɪt/','a machine that goes around the Earth in space','人造衛星','A','Scientists have watched the ice from space with {satellites}.','科學家用{人造衛星}從太空觀察海冰。'],
+['record','n.','/ˈrekɔːd/','the highest or lowest amount ever measured','紀錄','A','In October, the ice was at a {record} low.','十月時，海冰面積創下最低{紀錄}。'],
+['melt','v.','/melt/','to change from ice into water','融化','A','In summer, much of this ice {melts}.','夏天時，這些冰大多會{融化}。'],
+['reflect','v.','/rɪˈflekt/','to send light back','反射','A','Sea ice {reflects} sunlight back into space.','海冰把陽光{反射}回太空。'],
+['blanket','n.','/ˈblæŋkɪt/','a thick cover that keeps something warm or safe','毯子','A','Sea ice is like a white {blanket} on the ocean.','海冰就像海上的一條白色{毯子}。'],
+['chick','n.','/tʃɪk/','a baby bird','幼鳥；小雞','A','Emperor penguins raise their {chicks} on ice near the coast.','皇帝企鵝在海岸邊的冰上養育{幼鳥}。'],
+['decline','n.','/dɪˈklaɪn/','a drop to a smaller amount','下降；減少','B','A rapid {decline} began in 2015.','海冰從 2015 年開始快速{減少}。'],
+['peak','n.','/piːk/','the highest point','高峰；最高點','B','The sea ice reached its winter {peak} on 11 September.','海冰在 9 月 11 日達到冬季{高峰}。'],
+['stable','adj.','/ˈsteɪbl/','not moving or changing much','穩定的','B','Emperor penguins need {stable} ice near the coast.','皇帝企鵝需要海岸邊{穩定的}冰。'],
+['protect','v.','/prəˈtekt/','to keep something safe from harm','保護','B','Sea ice {protects} the ice shelves from ocean waves.','海冰{保護}冰棚不受海浪侵襲。'],
+['breeding','n.','/ˈbriːdɪŋ/','having and raising babies','繁殖','B','{Breeding} failed in about 20 per cent of colonies.','約兩成的企鵝群落{繁殖}失敗。'],
+['voyage','n.','/ˈvɔɪɪdʒ/','a long trip by ship','航行；航程','B','Scientists are planning a {voyage} to East Antarctica in 2028.','科學家正計畫 2028 年前往東南極的{航程}。'],
+['monitor','v.','/ˈmɒnɪtə/','to watch and measure something carefully over time','監測','C','The ice has been {monitored} by satellites since 1979.','自 1979 年起，海冰一直由衛星{監測}。'],
+['anomaly','n.','/əˈnɒməli/','something different from what is normal or expected','異常現象','C','What once looked like an {anomaly} is starting to resemble a pattern.','曾經看似{異常現象}的事，正逐漸變成一種模式。'],
+['habitat','n.','/ˈhæbɪtæt/','the natural home of an animal or plant','棲息地','C','Sea ice is less a frozen surface than a living {habitat}.','海冰與其說是冰封的表面，不如說是活生生的{棲息地}。'],
+['microscopic','adj.','/ˌmaɪkrəˈskɒpɪk/','so small it can only be seen with a microscope','極微小的','C','Young krill feed on {microscopic} algae through the winter.','小磷蝦整個冬天都以{極微小的}藻類為食。'],
+['insulate','v.','/ˈɪnsjuleɪt/','to stop heat from passing in or out','隔熱；保溫','C','Sea ice {insulates} the ocean.','海冰為海洋{保溫}。'],
+['backdrop','n.','/ˈbækdrɒp/','the scene behind the main action','背景','C','Sea ice can no longer be treated as a quiet {backdrop} to climate change.','海冰不能再被當成氣候變遷中安靜的{背景}。']];
+const GR={
+A:[['Present simple for facts','現在簡單式：說明事實','Sea ice <b>reflects</b> sunlight back into space.','描述一般事實或常態時用現在式；主詞是第三人稱單數，動詞加 -s。'],
+['Superlatives (-est)','最高級：最……的','It was the third <b>smallest</b> winter size since 1979.','比較三者以上用最高級：small → smallest，前面常加 the。'],
+['be like + noun','像……一樣（比喻）','Sea ice <b>is like</b> a white blanket on the ocean.','be like 用來打比方，讓抽象的東西更好想像。']],
+B:[['Present perfect + since','現在完成式 + since','Scientists <b>have measured</b> it with satellites <b>since</b> 1979.','從過去某時一直持續到現在，用 have/has + 過去分詞，搭配 since + 起點。'],
+['Relative adverb: when','關係副詞 when','…at a time of year <b>when</b> the ocean should be freezing.','when 引導子句修飾表示時間的名詞（a time of year）。'],
+['According to …','根據……（註明出處）','<b>According to</b> the AAD, a rapid decline began in 2015.','新聞用 according to 標明消息來源，讀者就知道是誰說的。']],
+C:[['Participle phrase (-ing), …','現在分詞片語','<b>Covering</b> the dark ocean with a bright layer of snow and ice, it reflects sunlight back into space.','分詞片語放句首，補充主詞 it 同時在做的事。'],
+['less A than B','與其說是 A，不如說是 B','Sea ice is <b>less</b> a frozen surface <b>than</b> a living habitat.','用來重新界定重點，議論文常用。'],
+['In effect, what-clause …','實際上；what 子句當主詞','<b>In effect, what once looked like an anomaly</b> is starting to resemble a pattern.','in effect 表示「實際上」；what 引導的名詞子句當主詞，動詞用單數。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
