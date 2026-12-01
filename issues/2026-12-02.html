@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: an ink brush and hanging scroll, a round island cheese, and a family table with candles under a star
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Wednesday, 2 December 2026 · Culture · Food · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Calligraphy, Cheese and Christmas Eve Join UNESCO’s Heritage List</h2>
+    <p class="sub" id="sub">At a meeting in China, the UN’s culture agency is adding living traditions from around the world to its lists.</p>
+    <p class="subzh zh">書法、乳酪和平安夜入列：聯合國教科文組織在中國開會，把世界各地「活的傳統」列入無形文化遺產名錄</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a hanging scroll with brush strokes and an ink brush, a round cheese on a board, and a family table with candles and plates under a star">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22305e"/><stop offset="1" stop-color="#3b4f8c"/></linearGradient>
+        <linearGradient id="tbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a0623a"/><stop offset="1" stop-color="#6e3f22"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#wall)"/>
+      <g fill="#fff6d0"><circle cx="470" cy="40" r="3"/><circle cx="380" cy="28" r="2"/><circle cx="300" cy="50" r="1.6"/><circle cx="420" cy="80" r="1.6"/></g>
+      <path d="M440 46 l6 14 l15 1 l-12 9 l4 15 l-13 -8 l-13 8 l4 -15 l-12 -9 l15 -1z" fill="#ffd66b"/>
+      <rect x="36" y="20" width="118" height="10" rx="4" fill="#5b3a1e"/>
+      <rect x="44" y="30" width="102" height="196" fill="#f7f0e0"/>
+      <rect x="36" y="226" width="118" height="10" rx="4" fill="#5b3a1e"/>
+      <g stroke="#15151a" stroke-linecap="round" fill="none">
+        <path d="M70 62 q24 -8 50 2" stroke-width="7"/>
+        <path d="M95 52 q4 50 -6 92" stroke-width="8"/>
+        <path d="M72 108 q20 10 46 -4" stroke-width="6"/>
+        <path d="M78 160 q14 -6 34 4 q-4 22 -26 36" stroke-width="6"/>
+      </g>
+      <circle cx="126" cy="204" r="7" fill="#c2410c"/>
+      <g transform="translate(176 120) rotate(28)">
+        <rect x="-4" y="0" width="8" height="78" rx="3" fill="#b5844b"/>
+        <path d="M-6 78 q6 30 0 34 q-6 -4 -6 -14 z M6 78 q0 26 -6 34 q6 -6 12 -20 z" fill="#15151a"/>
+        <path d="M-6 78 h12 l-2 24 q-4 12 -8 0z" fill="#15151a"/>
+      </g>
+      <rect x="0" y="262" width="520" height="78" fill="url(#tbl)"/>
+      <rect x="0" y="258" width="520" height="8" fill="#c58a5a"/>
+      <g class="drop">
+        <ellipse cx="236" cy="268" rx="62" ry="12" fill="#7a5230"/>
+        <path d="M184 236 a52 14 0 0 1 104 0 v24 a52 14 0 0 1 -104 0z" fill="#f2dfa5"/>
+        <ellipse cx="236" cy="236" rx="52" ry="14" fill="#fbeec4"/>
+        <path d="M236 236 l40 -8 a52 14 0 0 1 12 8 z" fill="#e5c97c"/>
+        <circle cx="210" cy="250" r="3" fill="#e1c378"/><circle cx="262" cy="252" r="2.5" fill="#e1c378"/>
+      </g>
+      <g>
+        <ellipse cx="400" cy="286" rx="34" ry="9" fill="#f4f1ea"/><ellipse cx="400" cy="284" rx="20" ry="5" fill="#d8d2c4"/>
+        <ellipse cx="478" cy="296" rx="30" ry="8" fill="#f4f1ea"/><ellipse cx="478" cy="294" rx="17" ry="4" fill="#d8d2c4"/>
+        <ellipse cx="340" cy="304" rx="30" ry="8" fill="#f4f1ea" opacity=".85"/>
+        <rect x="430" y="214" width="10" height="56" rx="2" fill="#f7f4ec"/>
+        <path d="M435 196 q8 10 0 18 q-8 -8 0 -18z" fill="#ffcf5a"/>
+        <rect x="356" y="226" width="10" height="44" rx="2" fill="#f7f4ec"/>
+        <path d="M361 208 q8 10 0 18 q-8 -8 0 -18z" fill="#ffcf5a"/>
+        <path d="M300 268 l14 -44 l6 0 l-6 44z M320 268 l-4 -46 l6 0 l4 46z M310 268 l4 -48 l5 0 l-3 48z" fill="#e7c25e"/>
+      </g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>64</b><span>nominations examined at this year’s meeting</span><span class="zh fzh">今年會議審查的提名件數</span><small>UNESCO</small></div>
+  <div><b>82</b><span>countries sent nominations</span><span class="zh fzh">送出提名的國家數</span><small>UNESCO</small></div>
+  <div><b>18</b><span>shared nominations from two or more countries, double 2025</span><span class="zh fzh">兩國以上聯合提名的件數，是 2025 年的兩倍</span><small>UNESCO</small></div>
+  <div><b>849</b><span>practices from 157 countries on the lists by the end of 2025</span><span class="zh fzh">到 2025 年底名錄上的項目數（來自 157 國）</span><small>United Nations</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Skills<small>技藝（如書法）</small></div>
+          <div class="box a">Food knowledge<small>飲食知識（如乳酪、料理）</small></div>
+          <div class="box a">Family customs<small>家庭習俗（如平安夜）</small></div>
+        </div>
+        <div class="lbl">↓ passed down by<span class="zh"> 由誰傳承</span></div>
+        <div class="row">
+          <div class="box b">Parents and grandparents<small>父母和祖父母</small></div>
+          <div class="box b">Teachers and masters<small>老師和師傅</small></div>
+          <div class="box b">Whole communities<small>整個社區</small></div>
+        </div>
+        <div class="lbl">↓ UNESCO listing<span class="zh"> 列入名錄</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Countries promise to safeguard them, but they stay alive only if young people keep practising<small>各國承諾守護，但只有年輕人持續實踐，傳統才能活下去</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The 21st session of UNESCO’s intangible heritage committee is being held in Xiamen, China, from 30 November to 5 December<small>UNESCO 無形文化遺產委員會第 21 屆會議於 11 月 30 日至 12 月 5 日在中國廈門舉行</small></li>
+        <li>Chinese cuisine was added to the Representative List on 1 December<small>中華料理於 12 月 1 日列入代表作名錄</small></li>
+        <li>Japan’s shodo (calligraphy) was added to the list<small>日本書道列入名錄</small></li>
+        <li>Christmas Eve traditions shared by Poland, Lithuania and Ukraine were added<small>波蘭、立陶宛和烏克蘭共同的平安夜傳統列入名錄</small></li>
+        <li>Cycladic cheesemaking from Greece was added<small>希臘基克拉澤斯群島的製乳酪傳統列入名錄</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>UNESCO:</b> 64 nominations from 82 countries, including 18 multinational ones, show a “growing commitment” to shared heritage<small>UNESCO：82 國 64 件提名、18 件多國聯合，顯示各國越來越重視共享遺產</small></li>
+        <li><b>Xinhua (China’s state news agency):</b> China now has 46 elements, the most of any country<small>新華社：中國已有 46 項，全球最多</small></li>
+        <li><b>Jiji Press:</b> shodo is Japan’s 24th item on the list<small>時事通信社：書道是日本第 24 個入列項目</small></li>
+        <li><b>Toshimitsu Motegi (Japan’s foreign minister):</b> calligraphy is “part of a custom deeply rooted in our daily lives”<small>日本外相茂木敏充：書法是「深植於日常生活的習俗」</small></li>
+        <li><b>Lina Mendoni (Greece’s culture minister):</b> “Culture is not confined to monuments and great works of art.” Greek media call it Greece’s 12th listing<small>希臘文化部長門多妮：「文化不只存在於古蹟和偉大藝術作品。」希臘媒體稱這是希臘第 12 項</small></li>
+        <li><b>Ukraine’s foreign ministry:</b> the listing reflects the “historical and cultural ties” of the three countries<small>烏克蘭外交部：這反映了三國的歷史與文化連結</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Know the key words.</b> “Intangible” means it cannot be touched. “Inscribed” means written onto a list; it does not mean “the best in the world”.<small>弄懂關鍵字：intangible 是「摸不到的」；inscribed 是「列入名錄」，不代表「世界第一」。</small></li>
+      <li><b>Who is speaking?</b> Ministers speak for their governments, and Xinhua is China’s state news agency. Official statements are usually proud, so we say who said them.<small>看清楚是誰在說話：部長代表政府發言，新華社是中國官方通訊社；官方說法通常帶著自豪，所以要註明出處。</small></li>
+      <li><b>Counting can differ.</b> “Japan’s 24th” or “Greece’s 12th” depends on how shared and extended listings are counted, so we treat these numbers as claims.<small>計算方式可能不同：「日本第 24 項」「希臘第 12 項」取決於聯合提名和擴充項目怎麼算，所以只當作某方說法。</small></li>
+      <li><b>Go to the first source.</b> The numbers 64, 82 and 18 come from UNESCO’s own announcement. We could not find Reuters or AP reports, so we checked UNESCO and news outlets in China, Japan, Greece and Ukraine.<small>回到第一手來源：64、82、18 這些數字出自 UNESCO 公告；本報沒找到路透或美聯社報導，因此比對了 UNESCO 和中、日、希臘、烏克蘭的媒體。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Which tradition from your family or town should be passed on to the next generation, and why?</b><br><span class="zh" style="color:var(--soft)">你的家裡或家鄉有哪一項傳統應該傳給下一代？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      In Japan, many people do <i>kakizome</i>, the first calligraphy of the New Year. Early in January, they write a word or a short phrase with a brush to show their hopes for the year ahead.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">在日本，很多人會在新年初做「書初め」（kakizome），也就是一年的第一次寫書法：一月初用毛筆寫下一個詞或短句，表達對新一年的期望。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.unesco.org/en/articles/unesco-intangible-cultural-heritage-64-practices-be-examined-countries-join-forces-safeguard-living">UNESCO — Intangible Cultural Heritage: 64 practices to be examined, as countries join forces to safeguard living heritage</a></li>
+    <li><a href="https://media.un.org/unifeed/en/asset/d351/d3515444">United Nations (UNifeed) — UNESCO intangible heritage additions (13 Dec 2025)</a></li>
+    <li><a href="https://english.news.cn/20261201/0f70110d94e2462784154bb4daabefbf/c.html">Xinhua — Chinese cuisine enters UNESCO intangible cultural heritage list (1 Dec 2026)</a></li>
+    <li><a href="https://www.thestandard.com.hk/world/article/350140/UNESCO-adds-Japanese-calligraphy-to-heritage-list">The Standard (reporting The Japan Times) — UNESCO adds Japanese calligraphy to heritage list (1 Dec 2026)</a></li>
+    <li><a href="https://www.nippon.com/en/articles/-/56903">Nippon.com / Jiji Press — UNESCO body recommends Japanese calligraphy “shodo” (Nov 2026)</a></li>
+    <li><a href="https://www.yahoo.com/news/world/articles/christmas-eve-tradition-ukraine-lithuania-160300908.html">European Pravda (via Yahoo News) — Christmas Eve tradition in Ukraine, Lithuania and Poland added to UNESCO heritage list (1 Dec 2026)</a></li>
+    <li><a href="https://en.lb.ua/news/2026/12/01/52378_christmas_eve_traditions_ukraine.html">LB.ua — Christmas Eve traditions of Ukraine, Lithuania and Poland added to UNESCO list (1 Dec 2026)</a></li>
+    <li><a href="https://en.protothema.gr/2026/12/01/cyclades-cheesemaking-added-to-unescos-representative-list-of-intangible-cultural-heritage/">Proto Thema — Cyclades cheesemaking added to UNESCO’s Representative List (1 Dec 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 240 words',
+lead:"A group from the United Nations is meeting in China this week. It is adding traditions from around the world to a special list, like Japanese brush writing and a big Christmas Eve dinner.",
+secs:[
+['Background','背景',
+ "Some [[treasures|寶物|very special and important things]] are not things you can touch. A song, a dance, a way of cooking or a family [[tradition|傳統|something people have done in the same way for a long time]] can also be a treasure. UNESCO, a part of the United Nations, keeps lists of these living treasures. People call them “living heritage”. By the end of last year, the lists had 849 of them from 157 countries.",
+ '有些寶物是摸不到的：一首歌、一支舞、一種煮菜方法或一個家庭傳統，也都可以是寶物。聯合國的教科文組織（UNESCO）把這些「活的文化遺產」列成名錄，到去年底已有來自 157 個國家的 849 項。'],
+['What happened','發生了什麼事',
+ "This week, UNESCO experts are meeting in Xiamen, China, from 30 November to 5 December. They are looking at 64 ideas from 82 countries. On 1 December, they added Chinese cooking to the list. They also added shodo. Shodo is the Japanese art of writing with a [[brush|毛筆|a stick with soft hair at one end, used for painting or writing]] and ink. It first came to Japan from China a long time ago.",
+ '這週 UNESCO 的專家在中國廈門開會（11 月 30 日到 12 月 5 日），審查來自 82 個國家的 64 個提案。12 月 1 日，中華料理被列入名錄；日本的「書道」，也就是用毛筆和墨寫字的藝術，也被列入。書道很久以前從中國傳到日本。'],
+['Food and family','美食與家庭',
+ "Some new traditions are about food. On the Greek islands called the Cyclades, people make cheese in old ways. They use wind, sunlight, sea salt and cool [[caves|洞穴|big holes in the side of a hill or under the ground]]. In Poland, Lithuania and Ukraine, families eat a big [[meal|一餐|the food you eat at one time, like lunch or dinner]] together on Christmas Eve, 24 December. The table often has at least 12 [[dishes|菜餚|kinds of food made for a meal]]. Some families leave an empty place at the table.",
+ '有些新列入的傳統和食物有關：希臘基克拉澤斯群島的人用風、陽光、海鹽和涼爽的洞穴，以古老方法做乳酪。波蘭、立陶宛和烏克蘭的家庭在 12 月 24 日平安夜一起吃大餐，桌上常有至少 12 道菜，有些家庭還會留一個空位。'],
+['Why it matters','為什麼重要',
+ "These traditions do not live in museums. They live in people. Parents and grandparents [[share|分享；傳給|give or show something to other people]] them with children. If young people stop learning them, they can be [[lost|失傳的|gone and not able to be found again]]. That is why UNESCO keeps the lists. Greece’s culture minister, Lina Mendoni, said the news was “a moment of joy and emotion for all of us.”",
+ '這些傳統不住在博物館裡，而是活在人身上：爸媽和祖父母把它們傳給孩子。如果年輕人不再學，傳統就可能失傳，所以 UNESCO 要建立名錄。希臘文化部長說，這是「讓我們所有人都感到喜悅和感動的時刻」。']],
+qs:[
+['What is “living heritage”?','什麼是「活的文化遺產」？','Traditions people still do and pass on, like songs, dances and ways of cooking. 人們仍在做、並一代代傳下去的傳統，例如歌曲、舞蹈和烹飪方式。'],
+['Where is the UNESCO meeting this year?','今年 UNESCO 的會議在哪裡舉行？','In Xiamen, China. 在中國廈門。'],
+['What is shodo?','什麼是書道？','The Japanese art of writing with a brush and ink. 日本用毛筆和墨寫字的藝術。'],
+['What do cheesemakers in the Cyclades use?','基克拉澤斯群島的乳酪師傅會用到什麼？','Wind, sunlight, sea salt and cool caves. 風、陽光、海鹽和涼爽的洞穴。'],
+['Why does UNESCO keep these lists?','UNESCO 為什麼要建立這些名錄？','So that traditions are not lost if young people stop learning them. 避免年輕人不再學習時，傳統就此失傳。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new robot that writes letters','Traditions from around the world added to a special list','A cheese shop opening in Taipei','A snowstorm on Christmas Eve'],a:1,why:'The title talks about calligraphy, cheese and Christmas Eve joining a heritage list, and the picture shows a brush, cheese and a family table.',wzh:'標題提到書法、乳酪和平安夜被列入遺產名錄，圖片也畫了毛筆、乳酪和家庭餐桌。'},
+{q:'Which of these is a treasure you cannot touch?',zh:'下面哪一個是「摸不到的寶物」？',o:['A stone temple','An old castle','A family New Year dance','A museum building'],a:2,why:'A dance is something people do, not a thing you can hold. The others are buildings.',wzh:'舞蹈是人們做的事，不是拿得到的東西；其他選項都是建築物。'}],
+quiz:[
+{q:'Which group keeps the lists of living heritage?',zh:'哪個組織負責「活的文化遺產」名錄？',o:['UNESCO','A cheese company','A Japanese school','A football club'],a:0,why:'UNESCO, a part of the United Nations, keeps the lists.',wzh:'名錄由聯合國的教科文組織 UNESCO 負責。'},
+{q:'How many countries sent ideas to the meeting this year?',zh:'今年有多少個國家送出提案？',o:['12','46','64','82'],a:3,why:'The experts are looking at 64 ideas from 82 countries.',wzh:'專家審查來自 82 個國家的 64 個提案。'},
+{q:'Where did shodo first come from?',zh:'書道最早是從哪裡來的？',o:['Greece','China','Poland','Ukraine'],a:1,why:'Shodo first came to Japan from China a long time ago.',wzh:'書道很久以前從中國傳到日本。'},
+{q:'What do some families leave at the Christmas Eve table?',zh:'有些家庭會在平安夜的餐桌上留下什麼？',o:['A piece of cheese','A brush','An empty place','A map'],a:2,why:'Some families in Poland, Lithuania and Ukraine leave an empty place at the table.',wzh:'波蘭、立陶宛和烏克蘭有些家庭會在餐桌留一個空位。'},
+{q:'How did Greece’s culture minister describe the news?',zh:'希臘文化部長怎麼形容這個消息？',o:['A big mistake','A secret','A sad day','A moment of joy and emotion'],a:3,why:'Lina Mendoni said it was “a moment of joy and emotion for all of us.”',wzh:'門多妮說這是「讓我們所有人都感到喜悅和感動的時刻」。'}]},
+B:{name:'國二版 · B1–B2 · about 370 words',
+lead:"A UNESCO committee meeting in Xiamen, China, has started adding new traditions to its lists of “intangible cultural heritage”, including Japanese calligraphy, Chinese cuisine and a Christmas Eve celebration shared by three countries.",
+secs:[
+['What is living heritage?','什麼是活的文化遺產？',
+ "When people hear the word “[[heritage|遺產；傳承|traditions and things from the past that a group of people value]]”, they often think of old temples or castles. But UNESCO, the United Nations agency for education, science and culture, also protects heritage that you cannot touch: music, dance, festivals, crafts and ways of cooking. It calls this “intangible cultural heritage”, or living heritage. These [[customs|習俗|things people in a place usually do, often on special days]] survive only when one [[generation|世代|all the people born at about the same time]] teaches them to the next. By the end of 2025, UNESCO’s lists included 849 practices from 157 countries.",
+ '一說到「遺產」，大家常想到古廟或城堡；但 UNESCO 也保護摸不到的遺產，例如音樂、舞蹈、節慶、手藝和烹飪方式，稱為「無形文化遺產」。這些習俗只有一代教給下一代才能延續。到 2025 年底，名錄上已有來自 157 國的 849 項。'],
+['The meeting in Xiamen','廈門的會議',
+ "This year’s committee meeting is taking place in Xiamen, China, from 30 November to 5 December. According to UNESCO, it is examining 64 nominations sent by 82 countries. Eighteen of them were sent by two or more countries together, twice as many as last year. On 1 December, China’s nomination for Chinese cuisine was added to the list. China’s state news agency, Xinhua, reported that China now has 46 elements on UNESCO’s lists, more than any other country. Four African countries — Eswatini, Lesotho, South Sudan and Tanzania — are hoping to see their first tradition added.",
+ '今年的委員會議 11 月 30 日到 12 月 5 日在廈門舉行。UNESCO 表示，共審查 82 國送出的 64 件提案，其中 18 件由兩國以上聯合提出，是去年的兩倍。12 月 1 日中華料理入列；新華社報導，中國的項目已達 46 項，全球最多。四個非洲國家則希望首度有傳統入列。'],
+['Brushes, cheese and a holiday table','毛筆、乳酪和節日餐桌',
+ "Japan’s shodo, or calligraphy, was also [[recognised|認可|officially accepted as important]]. The art came from ancient China, and a Japanese style developed between the years 794 and 1185. People in Japan still use it to write letters and at New Year. In Greece, the cheesemaking [[techniques|技術；方法|special ways of doing something]] of the Cyclades islands were added; makers use wind, sunlight, seawater, caves and even gourds. Poland, Lithuania and Ukraine sent one shared nomination for Christmas Eve on 24 December. Relatives come home for a family meal that often has at least 12 dishes. Some families leave an empty place at the table, and some display a sheaf of grain to honour their [[ancestors|祖先|family members who lived a long time ago]].",
+ '日本書道也獲認可，它源自古代中國，並在 794 到 1185 年間發展出日本風格。希臘基克拉澤斯群島的製乳酪技術也入列，師傅會利用風、陽光、海水、洞穴甚至葫蘆。波蘭、立陶宛和烏克蘭聯合提名平安夜：家人回家共享常有至少 12 道菜的晚餐，有人留空位、擺麥束紀念祖先。'],
+['What people say','各方怎麼說',
+ "Governments are proud of these decisions. Japan’s foreign minister, Toshimitsu Motegi, called calligraphy “part of a custom deeply rooted in our daily lives.” Greece’s culture minister, Lina Mendoni, said, “Culture is not confined to monuments and great works of art.” Ukraine’s foreign ministry said the Christmas Eve tradition reflects the “historical and cultural ties” between the three countries. Being on a UNESCO list does not mean that a tradition is the best in the world. It means that a country has promised to help keep it alive.",
+ '各國政府都對結果感到自豪：日本外相說書法是「深植於日常生活的習俗」；希臘文化部長說「文化不只存在於古蹟和偉大的藝術作品」；烏克蘭外交部說這反映了三國的歷史與文化連結。列入名錄不代表是世界第一，而是國家承諾要讓它延續下去。']],
+qs:[
+['Why can living heritage not be protected like a castle?','為什麼活的文化遺產不能像城堡那樣保護？','Because it survives only when one generation teaches it to the next. 因為它只有一代教給下一代時才能延續。'],
+['How many nominations is the committee examining, and from how many countries?','委員會審查多少件提案？來自多少國家？','64 nominations from 82 countries. 來自 82 個國家的 64 件提案。'],
+['Which claim in “The meeting in Xiamen” must be attributed to Xinhua?','「廈門的會議」一段中，哪個說法必須註明出自新華社？','That China now has 46 elements on UNESCO’s lists, more than any other country. 中國已有 46 個項目、全球最多。'],
+['What natural things do cheesemakers in the Cyclades use?','基克拉澤斯群島的乳酪師傅利用哪些自然的東西？','Wind, sunlight, seawater, caves and even gourds. 風、陽光、海水、洞穴，甚至葫蘆。'],
+['What does it mean when a tradition is put on a UNESCO list?','傳統被列入 UNESCO 名錄代表什麼？','Not that it is the best, but that the country has promised to help keep it alive. 不是代表最好，而是國家承諾讓它延續。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main topic of this article?',zh:'根據標題和圖片，這篇文章的主題是什麼？',o:['A new museum for old castles','A list of the world’s best restaurants','Traditions from several countries being recognised by UNESCO','A calligraphy contest for students'],a:2,why:'The headline says calligraphy, cheese and Christmas Eve are joining UNESCO’s heritage list.',wzh:'標題說書法、乳酪和平安夜被列入 UNESCO 的遺產名錄。'},
+{q:'Which of these would UNESCO call “intangible” heritage?',zh:'下面哪一個會被 UNESCO 稱為「無形」遺產？',o:['A festival dance','A famous bridge','An ancient wall','A royal palace'],a:0,why:'A dance is a practice people perform; it cannot be touched like a bridge or a wall.',wzh:'舞蹈是人們表演的活動，不像橋或城牆那樣摸得到。'}],
+quiz:[
+{q:'When is the committee meeting taking place?',zh:'委員會議在什麼時候舉行？',o:['1 to 5 November','On 24 December only','30 November to 5 December','During the year 2025'],a:2,why:'The meeting runs in Xiamen from 30 November to 5 December.',wzh:'會議 11 月 30 日到 12 月 5 日在廈門舉行。'},
+{q:'Who called calligraphy “part of a custom deeply rooted in our daily lives”?',zh:'誰說書法是「深植於日常生活的習俗」？',o:['Lina Mendoni','Toshimitsu Motegi','Xinhua','Ukraine’s foreign ministry'],a:1,why:'Japan’s foreign minister, Toshimitsu Motegi, said this.',wzh:'這是日本外相茂木敏充說的。'},
+{q:'How many nominations were sent by two or more countries together?',zh:'有幾件提案是由兩個以上國家聯合提出的？',o:['18','46','64','82'],a:0,why:'Eighteen nominations were shared, twice as many as last year.',wzh:'有 18 件是聯合提案，是去年的兩倍。'},
+{q:'Which three countries shared the Christmas Eve nomination?',zh:'哪三個國家聯合提名平安夜？',o:['Greece, Japan and China','Spain, Italy and France','Lesotho, Tanzania and Eswatini','Poland, Lithuania and Ukraine'],a:3,why:'Poland, Lithuania and Ukraine sent one shared nomination.',wzh:'波蘭、立陶宛和烏克蘭共同提名。'},
+{q:'In “Brushes, cheese and a holiday table”, what does “techniques” mean?',zh:'在「毛筆、乳酪和節日餐桌」段中，techniques 是什麼意思？',o:['Special ways of doing something','Kinds of cheese','Old buildings','Holiday songs'],a:0,why:'Cheesemaking techniques are the special ways people make cheese.',wzh:'製乳酪技術就是人們做乳酪的特殊方法。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:"Meeting in the Chinese city of Xiamen, UNESCO’s heritage committee has begun adding a new set of traditions to its lists of intangible cultural heritage, from Japanese brush calligraphy to Greek island cheesemaking.",
+secs:[
+['Heritage you cannot touch','摸不到的遺產',
+ "Most people associate UNESCO with famous monuments, but since 2003 the UN agency has also run a convention to protect what it calls [[intangible|無形的|not physical, so it cannot be touched]] cultural heritage: songs, rituals, crafts, festivals and knowledge passed from one generation to the next. Unlike a temple, such heritage cannot be fenced off or repaired with new stone; it survives only as long as people keep practising it. What is protected, in other words, is less an object than the people who carry a skill. By the end of last year’s meeting in New Delhi, 849 practices from 157 countries had been [[inscribed|列入（名錄）|officially written into a list or record]] on the convention’s lists, according to the United Nations.",
+ '多數人想到 UNESCO 會聯想到古蹟，但它自 2003 年起也透過公約保護「無形文化遺產」：歌謠、儀式、手藝、節慶和世代相傳的知識。這類遺產無法圍起來或用新石頭修補，只有人們持續實踐才能存在。到去年新德里會議結束，已有 157 國的 849 項列入名錄。'],
+['A crowded agenda','滿檔的議程',
+ "This year’s committee session, running in Xiamen from 30 November to 5 December, is examining 64 nominations submitted by 82 countries, UNESCO says. Strikingly, 18 of them are [[multinational|多國的|involving several countries]], double last year’s figure — a sign, in UNESCO’s words, of a “growing commitment to safeguarding living heritage that is shared across borders”. Among the first decisions, on 1 December, was the inscription of Chinese cuisine, described as the knowledge and practices of the Chinese people regarding the preparation and enjoyment of food. Xinhua, China’s state news agency, reported that the country now holds 46 elements, the most of any nation. Meanwhile, four African states, including Lesotho with its woven Basotho hat, are hoping for their first-ever listing. Other nominations range from traditional felt making, submitted jointly by eight countries stretching from Türkiye to Mongolia, to road tennis from Barbados, a sport that emerged in the early 1900s so that people shut out of lawn tennis clubs could still play.",
+ '今年會議在廈門舉行，UNESCO 說共審查 82 國的 64 件提案，其中 18 件為多國聯合提案，是去年的兩倍，顯示跨國共享遺產受到重視。12 月 1 日中華料理入列；新華社報導中國已有 46 項、全球最多。四個非洲國家則期待首度入列。'],
+['Ink, cheese and an empty place','墨、乳酪與一個空位',
+ "Other early additions show how varied living heritage can be. Japan’s shodo, or brush calligraphy, traces its roots to ancient China; it spread in Japan as people copied Buddhist sutras, and it took on a distinctly Japanese style during the Heian period (794–1185), alongside the development of kana script. Greece’s entry, the cheesemaking of the Cyclades, relies on natural conditions: wind, sunlight, sea salt and seawater, caves, ceramic pots and gourds. Perhaps the most [[symbolic|象徵性的|having a meaning deeper than what it simply is]] listing is a joint nomination from Poland, Lithuania and Ukraine. It covers Christmas Eve on 24 December, a family meal that often has at least 12 dishes and that, according to UNESCO, blends pre-Christian, Orthodox, Catholic, Greek Catholic and Protestant customs. Some families leave an empty place at the table.",
+ '其他新入列項目展現遺產的多樣：日本書道源自古代中國，隨抄寫佛經傳開，平安時代（794–1185）隨假名發展出日本風格；希臘基克拉澤斯的製乳酪仰賴風、陽光、海鹽、洞穴、陶罐和葫蘆。最具象徵意義的，或許是波蘭、立陶宛和烏克蘭聯合提名的平安夜傳統，融合了基督教之前與多個基督教派的習俗。'],
+['Why it matters','為什麼重要',
+ "Inscription is less about naming the world’s best traditions than about countries promising to [[safeguard|保護；守護|protect something from harm or loss]] them. Governments, unsurprisingly, treat the listings as a source of pride. Japan’s foreign minister, Toshimitsu Motegi, called calligraphy “part of a custom deeply rooted in our daily lives”, while Greece’s culture minister, Lina Mendoni, argued that “culture is not [[confined|局限的|kept inside certain limits]] to monuments and great works of art.” Ukraine’s foreign ministry said the shared Christmas Eve listing reflects the “historical and cultural ties” among the three countries. Recognition, in effect, gives a local practice a global stage. The deeper test, however, is whether young people keep learning these skills, because a tradition that nobody practises becomes a museum piece rather than living heritage.",
+ '入列與其說是評選世界最好的傳統，不如說是各國承諾守護它們。各國政府都引以為傲，日本外相、希臘文化部長和烏克蘭外交部都發表了談話。入列實際上讓在地傳統登上世界舞台；但真正的考驗是年輕人是否繼續學習，因為沒人實踐的傳統只會變成博物館展品。']],
+qs:[
+['Why, according to the writer, is intangible heritage harder to protect than a temple?','作者認為，無形遺產為什麼比廟宇更難保護？','It cannot be fenced off or repaired with new stone; it survives only while people keep practising it. 它無法圍起來或用新石頭修補，只有人們持續實踐才能存在。'],
+['What does the rise in multinational nominations suggest, in UNESCO’s view?','UNESCO 認為多國聯合提案增加代表什麼？','A growing commitment to safeguarding living heritage that is shared across borders. 各國越來越重視守護跨越國界的共享遺產。'],
+['Why is the figure of 46 elements attributed to Xinhua?','為什麼「46 項」這個數字要註明出自新華社？','Because it is Xinhua’s report, China’s state news agency, and the article did not confirm it with a second source. 因為這是中國官方通訊社新華社的報導，本文沒有第二個來源證實。'],
+['Why might the writer call the Christmas Eve listing “symbolic”?','作者為什麼可能說平安夜入列「最具象徵意義」？','It was nominated jointly by three neighbouring countries, and it blends pre-Christian and several Christian traditions. 它由三個鄰國共同提名，而且融合了基督教之前和多個教派的傳統。'],
+['What is the “deeper test” the writer mentions?','作者提到的「更深層的考驗」是什麼？','Whether young people keep learning these skills. 年輕人是否繼續學習這些技藝。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A ranking of the world’s best food','A UN meeting that adds traditions to heritage lists','A new law banning old customs','An advertisement for Greek islands'],a:1,why:'The headline says three traditions are joining UNESCO’s list of living heritage.',wzh:'標題說三項傳統正被列入 UNESCO 的活遺產名錄。'},
+{q:'Why might several countries send one nomination together?',zh:'為什麼幾個國家會一起送出一件提名？',o:['Because UNESCO charges less money','Because only large countries may apply','Because some traditions are shared across borders','Because one country cannot write in English'],a:2,why:'Many customs, like festivals or crafts, are practised in neighbouring countries too.',wzh:'很多習俗（例如節慶或手藝）在鄰近國家也有人實踐。'}],
+quiz:[
+{q:'In “Heritage you cannot touch”, what does “intangible” mean?',zh:'在第一段中，intangible 是什麼意思？',o:['Very old','Not physical, so it cannot be touched','Famous around the world','Built from stone'],a:1,why:'The writer contrasts intangible heritage with temples that can be fenced off or repaired.',wzh:'作者把無形遺產和可以圍起來、修補的廟宇做對比。'},
+{q:'Which words come from UNESCO itself?',zh:'哪一句是 UNESCO 自己說的？',o:['“Part of a custom deeply rooted in our daily lives”','“Culture is not confined to monuments”','“Growing commitment to safeguarding living heritage that is shared across borders”','“Historical and cultural ties”'],a:2,why:'The article quotes these words “in UNESCO’s words”. The others come from Japan, Greece and Ukraine.',wzh:'文章註明這是「UNESCO 的說法」；其他三句分別出自日本、希臘和烏克蘭。'},
+{q:'Who reported that China now holds 46 elements?',zh:'誰報導中國已有 46 個項目？',o:['Xinhua','Lina Mendoni','The United Nations in New Delhi','Japan’s foreign ministry'],a:0,why:'Xinhua, China’s state news agency, reported the figure.',wzh:'這個數字由中國官方通訊社新華社報導。'},
+{q:'What is the writer’s main point in the final section?',zh:'作者在最後一段的主要觀點是什麼？',o:['UNESCO lists rank the best traditions','Only governments can keep traditions alive','Pride is the main goal of inscription','Listing matters less than whether people keep practising a tradition'],a:3,why:'The “deeper test” is whether young people keep learning the skills.',wzh:'「更深層的考驗」是年輕人是否繼續學習這些技藝。'},
+{q:'What does “less about naming the best traditions than about promising to safeguard them” suggest?',zh:'「與其說是評選最好的傳統，不如說是承諾守護」暗示什麼？',o:['UNESCO chooses winners','The main purpose is protection, not ranking','Countries must pay to be listed','Traditions on the list cannot change'],a:1,why:'The “less … than …” pattern puts the weight on safeguarding rather than ranking.',wzh:'less … than … 句型把重點放在「守護」而非「排名」。'}]}
+};
+const V=[
+['tradition','n.','/trəˈdɪʃn/','something people have done in the same way for a long time','傳統','A','A family {tradition} can also be a treasure.','一個家庭{傳統}也可以是寶物。'],
+['brush','n.','/brʌʃ/','a stick with soft hair at one end, used for painting or writing','毛筆；刷子','A','Shodo is the art of writing with a {brush} and ink.','書道是用{毛筆}和墨寫字的藝術。'],
+['cave','n.','/keɪv/','a big hole in the side of a hill or under the ground','洞穴','A','They use wind, sunlight, sea salt and cool {caves}.','他們利用風、陽光、海鹽和涼爽的{洞穴}。'],
+['meal','n.','/miːl/','the food you eat at one time, like lunch or dinner','一餐','A','Families eat a big {meal} together on Christmas Eve.','平安夜時，家人一起吃一頓豐盛的{大餐}。'],
+['dish','n.','/dɪʃ/','a kind of food made for a meal','菜餚；一道菜','A','The table often has at least 12 {dishes}.','餐桌上常常有至少 12 {道菜}。'],
+['share','v.','/ʃeə/','to give or show something to other people','分享；傳給','A','Parents and grandparents {share} them with children.','爸媽和祖父母把它們{傳給}孩子。'],
+['heritage','n.','/ˈherɪtɪdʒ/','traditions and things from the past that a group of people value','遺產；傳承','B','UNESCO also protects {heritage} that you cannot touch.','UNESCO 也保護摸不到的{遺產}。'],
+['custom','n.','/ˈkʌstəm/','something people in a place usually do, often on special days','習俗','B','These {customs} survive only when one generation teaches them to the next.','這些{習俗}只有在一代教給下一代時才能延續。'],
+['generation','n.','/ˌdʒenəˈreɪʃn/','all the people born at about the same time','世代','B','One {generation} teaches them to the next.','一個{世代}把它們教給下一代。'],
+['recognise','v.','/ˈrekəɡnaɪz/','to officially accept something as important','認可；承認','B','Japan’s shodo was also {recognised}.','日本的書道也獲得{認可}。'],
+['technique','n.','/tekˈniːk/','a special way of doing something','技術；方法','B','The cheesemaking {techniques} of the Cyclades islands were added.','基克拉澤斯群島的製乳酪{技術}被列入名錄。'],
+['ancestor','n.','/ˈænsestə/','a family member who lived a long time ago','祖先','B','Some families display a sheaf of grain to honour their {ancestors}.','有些家庭擺出一束麥穗來紀念{祖先}。'],
+['intangible','adj.','/ɪnˈtændʒəbl/','not physical, so it cannot be touched','無形的','C','The convention protects what it calls {intangible} cultural heritage.','這項公約保護所謂的{無形}文化遺產。'],
+['inscribe','v.','/ɪnˈskraɪb/','to officially write something into a list or record','列入（名錄）','C','849 practices had been {inscribed} on the convention’s lists.','已有 849 項傳統被{列入}公約的名錄。'],
+['multinational','adj.','/ˌmʌltiˈnæʃnəl/','involving several countries','多國的','C','Eighteen of the nominations are {multinational}.','其中 18 件提名是{多國}聯合提出的。'],
+['symbolic','adj.','/sɪmˈbɒlɪk/','having a meaning deeper than what it simply is','象徵性的','C','Perhaps the most {symbolic} listing is a joint nomination from three countries.','最具{象徵}意義的，或許是三國共同提出的提名。'],
+['safeguard','v.','/ˈseɪfɡɑːd/','to protect something from harm or loss','保護；守護','C','Countries promise to {safeguard} their traditions.','各國承諾{守護}自己的傳統。'],
+['confined','adj.','/kənˈfaɪnd/','kept inside certain limits','局限的；限於','C','Culture is not {confined} to monuments and great works of art.','文化並不{局限}於古蹟和偉大的藝術作品。']];
+const GR={
+A:[['can + verb','can + 原形動詞：可以；可能','A family tradition <b>can</b> also <b>be</b> a treasure.','can 後面接原形動詞，表示「可以、可能」。'],
+['Present continuous for now','現在進行式：正在發生','UNESCO experts <b>are meeting</b> in Xiamen this week.','說「這段時間正在發生」的事，用 am/is/are + V-ing。'],
+['at least + number','至少……','The table often has <b>at least</b> 12 dishes.','at least 放在數字前，表示「最少有這麼多，可能更多」。']],
+B:[['Passive voice (past)','過去式被動語態','Japan’s shodo <b>was</b> also <b>recognised</b>.','重點在「被做的事」而不是誰做的，用 was/were + 過去分詞。'],
+['only when …','只有在……的時候','These customs survive <b>only when</b> one generation teaches them to the next.','only when 強調唯一的條件，少了這個條件就不會發生。'],
+['According to …','根據……（註明出處）','<b>According to</b> UNESCO, it is examining 64 nominations.','新聞用 according to 標明消息來源，讀者就知道是誰說的。']],
+C:[['Participle phrase (-ing) after a noun','名詞後的現在分詞片語','This year’s committee session, <b>running in Xiamen from 30 November to 5 December</b>, is examining 64 nominations.','-ing 片語補充說明前面的名詞，等於省略了 which is running。'],
+['less about A than about B','與其說是 A，不如說是 B','Inscription is <b>less about</b> naming the world’s best traditions <b>than about</b> countries promising to safeguard them.','用來修正讀者可能的誤解，把重點放在 B。'],
+['in effect','實際上；實質上','Recognition, <b>in effect</b>, gives a local practice a global stage.','in effect 插在句中，表示「從實際效果來看」。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
