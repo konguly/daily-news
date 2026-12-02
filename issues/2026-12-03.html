@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a vaccine vial and a shield inside a ring of small people, on a calm teal background
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.play:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Thursday, 3 December 2026 · Health · Science · Africa</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Scientists Test a New Vaccine Against a Rare Ebola Virus</h2>
+    <p class="sub" id="sub">In DR Congo, the first shots of a vaccine made just for the Bundibugyo virus have been given in a large trial.</p>
+    <p class="subzh zh">科學家試驗對抗罕見伊波拉病毒的新疫苗：剛果民主共和國展開大型試驗，打下第一批專為本迪布焦病毒設計的疫苗</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a glass vaccine vial and a shield with a cross in the middle, surrounded by a ring of small simple figures holding hands">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f4c5c"/><stop offset="1" stop-color="#1f6f78"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <circle cx="260" cy="170" r="150" fill="url(#glow)"/>
+      <ellipse cx="260" cy="168" rx="178" ry="116" fill="none" stroke="#ffd66b" stroke-width="3" stroke-dasharray="6 9" opacity=".8"/>
+      <g fill="#f4f1ea">
+        <g transform="translate(260 42)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(392 86)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(430 178)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(386 246)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(260 268)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(134 246)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(90 178)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+        <g transform="translate(128 86)"><circle r="9"/><path d="M-11 12 h22 v20 h-22z"/></g>
+      </g>
+      <path d="M210 108 h78 v52 q0 46 -39 66 q-39 -20 -39 -66z" fill="#1f3a7a" stroke="#ffd66b" stroke-width="4"/>
+      <path d="M241 140 h16 v14 h14 v16 h-14 v14 h-16 v-14 h-14 v-16 h14z" fill="#fff"/>
+      <g class="drop">
+        <rect x="306" y="140" width="40" height="12" rx="3" fill="#8fb0ff"/>
+        <rect x="310" y="152" width="32" height="8" fill="#d6dceb"/>
+        <rect x="302" y="160" width="48" height="72" rx="8" fill="#e8f4f8" opacity=".95"/>
+        <rect x="306" y="190" width="40" height="38" rx="5" fill="#7fd1c7"/>
+        <rect x="310" y="168" width="10" height="20" rx="3" fill="#ffffff" opacity=".7"/>
+      </g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>30 Nov</b><span>first shots given in Bunia, DR Congo</span><span class="zh fzh">在剛果民主共和國布尼亞打下第一批疫苗的日期</span><small>AP · University of Oxford</small></div>
+  <div><b>12,000+</b><span>people infected in total since May 2026</span><span class="zh fzh">2026 年 5 月以來累計感染人數</span><small>WHO · CDC · AP</small></div>
+  <div><b>5</b><span>countries that have reported cases</span><span class="zh fzh">曾通報病例的國家數</span><small>WHO</small></div>
+  <div><b>620,000</b><span>doses made in two weeks, Oxford says</span><span class="zh fzh">牛津表示兩週內生產的劑數</span><small>University of Oxford</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Spreads through body fluids<small>經由體液傳播</small></div>
+          <div class="box a">No approved vaccine<small>沒有核准的疫苗</small></div>
+          <div class="box a">Insecurity slows the response<small>不安全的局勢拖慢防疫</small></div>
+        </div>
+        <div class="lbl">↓ so the trial<span class="zh"> 所以試驗</span></div>
+        <div class="row">
+          <div class="box b">Finds each new patient<small>找到每位新病人</small></div>
+          <div class="box b">Vaccinates contacts in a ring<small>替接觸者環狀接種</small></div>
+          <div class="box b">Compares three vaccines<small>比較三款疫苗</small></div>
+        </div>
+        <div class="lbl">↓ if a vaccine works<span class="zh"> 如果疫苗有效</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Health workers are protected first, but the vaccine must be affordable and reach enough people<small>醫護人員最先受到保護，但疫苗必須負擔得起、送到足夠多的人手上</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The first participants were vaccinated on 30 November in Bunia, Ituri province<small>首批受試者於 11 月 30 日在伊圖里省布尼亞接種</small></li>
+        <li>The vaccine was developed by the University of Oxford and the Serum Institute of India, and is the first designed specifically for Bundibugyo<small>疫苗由牛津大學和印度血清研究所研發，是第一款專為本迪布焦設計的疫苗</small></li>
+        <li>More than 12,000 people have been infected and about 6,000 have died since the outbreak was declared in May (cumulative totals)<small>自 5 月宣布疫情以來累計超過一萬兩千人感染、約六千人死亡</small></li>
+        <li>There is no approved vaccine or specific treatment for Bundibugyo<small>本迪布焦目前沒有核准的疫苗或特效藥</small></li>
+        <li>The vaccine was first tested in people in Oxford in July and in Uganda in October<small>疫苗 7 月在牛津、10 月在烏干達進行過人體試驗</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>University of Oxford:</b> the Serum Institute made and stockpiled about 620,000 doses in two weeks; the trial is “pivotal”<small>牛津大學：血清研究所兩週內生產並儲備約 62 萬劑；這是「關鍵」試驗</small></li>
+        <li><b>WHO:</b> the trial compares three vaccines and uses ring vaccination; insecurity is the biggest obstacle; contact follow-up was about 81%<small>世衛：試驗比較三款疫苗、採環狀接種；不安全局勢是最大障礙；接觸者追蹤率約 81%</small></li>
+        <li><b>Associated Press:</b> Ervebo may give some cross-protection; health workers have been attacked<small>美聯社：Ervebo 可能有部分交叉保護；有醫護人員遭攻擊</small></li>
+        <li><b>Tedros Adhanom Ghebreyesus (WHO chief):</b> “science and partnership in action”<small>世衛祕書長譚德塞：「科學與合作的實際行動」</small></li>
+        <li><b>Hugo Kavunga (trial leader):</b> an important milestone for the response<small>試驗主持人卡溫加：防疫的重要里程碑</small></li>
+        <li><b>Doctors Without Borders:</b> vaccines must be affordable and available in large amounts<small>無國界醫生：疫苗必須負擔得起、數量充足</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點題目看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Check what a number counts.</b> “More than 12,000 infected” is a total since May, not one day. WHO and CDC figures differ a little because they were counted on different dates.<small>看清楚數字算的是什麼：「超過一萬兩千人感染」是 5 月以來的累計，不是單日；世衛和疾管中心的數字略有不同，因為統計日期不同。</small></li>
+      <li><b>Who is speaking?</b> Oxford helped make the vaccine, so its statements are hopeful. The figure of 620,000 doses comes only from Oxford, so we say who said it.<small>看清楚是誰在說話：牛津參與研發疫苗，說法自然較樂觀；62 萬劑只出自牛津，所以要註明出處。</small></li>
+      <li><b>A trial is not a cure.</b> The vaccine is being tested; nobody knows yet if it works. Be careful with headlines that say “Ebola vaccine works”.<small>試驗不等於治癒：疫苗還在測試，沒人知道是否有效；看到「伊波拉疫苗有效」這類標題要小心。</small></li>
+      <li><b>Go to the first source.</b> We compared the Associated Press, the University of Oxford, WHO outbreak reports and Healio, which cites CDC data. Health agencies’ own reports give the most exact numbers.<small>回到第一手來源：本報比對了美聯社、牛津大學、世衛疫情報告和引用美國疾管中心數據的 Healio；衛生機構自己的報告數字最精確。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>If a new vaccine works but there are not enough doses for everyone, who should get it first, and why?</b><br><span class="zh" style="color:var(--soft)">如果新疫苗有效，但劑量不夠每個人打，應該先給誰？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Ring vaccination is not a new idea. Health workers used it to help wipe out smallpox, a disease that the World Health Organization declared gone from the world in 1980.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">環狀接種不是新點子：醫護人員曾用這個方法幫忙消滅天花，世界衛生組織在 1980 年宣布天花已從世界上絕跡。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people">Associated Press (via PBS NewsHour) — A new vaccine being tested in Congo aims to halt the spread of Ebola (1 Dec 2026)</a></li>
+    <li><a href="https://www.ox.ac.uk/news/2026-11-30-oxford-developed-vaccine-becomes-first-vaccine-specifically-designed-against">University of Oxford — Oxford-developed vaccine becomes first vaccine specifically designed against Bundibugyo ebolavirus to begin efficacy testing in the DRC (30 Nov 2026)</a></li>
+    <li><a href="https://www.healio.com/news/infectious-disease/20261202/vaccine-targeting-rare-ebola-virus-joins-trial-in-drc-as-deaths-top-6k">Healio — Vaccine targeting rare Ebola virus joins trial in DRC as deaths top 6K (2 Dec 2026, citing CDC and WHO)</a></li>
+    <li><a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630">World Health Organization — Disease Outbreak News: Ebola disease caused by Bundibugyo virus (20 Nov 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 210 words',
+lead:"Doctors in Congo, a country in Africa, have started testing a new vaccine. They hope it can protect people from a rare virus in the Ebola family.",
+secs:[
+['A rare virus','罕見的病毒',
+ "Ebola is a very serious [[illness|疾病|a sickness]]. There are a few kinds of Ebola [[virus|病毒|a very small thing that can get into your body and make you sick]]. One kind is called Bundibugyo. It is [[rare|罕見的|not common; you do not see it often]]. Since May 2026, this virus has made more than 12,000 people sick in the Democratic Republic of the Congo, or DR Congo. About 6,000 people have died. It is the biggest Ebola outbreak in the country’s history.",
+ '伊波拉是很嚴重的疾病，病毒有好幾種，其中一種叫「本迪布焦」，很罕見。從 2026 年 5 月起，它在剛果民主共和國讓超過一萬兩千人生病，約六千人死亡，是該國史上最大的伊波拉疫情。'],
+['A new vaccine','新的疫苗',
+ "On Monday, 30 November, doctors gave the first shots of a new [[vaccine|疫苗|a medicine that teaches your body to fight a disease]] in the city of Bunia. Scientists at the University of Oxford in the UK made it with the Serum Institute of India. It is the first vaccine made just for the Bundibugyo virus. Right now, there is no medicine for this virus.",
+ '11 月 30 日（星期一），醫生在布尼亞市打下這款新疫苗的第一批針。它由英國牛津大學和印度血清研究所一起研發，是第一款專為本迪布焦病毒設計的疫苗。目前這種病毒還沒有藥可治。'],
+['A ring of shots','一圈疫苗',
+ "The virus can [[spread|傳播|move from one person to another]] when people touch the blood or other body fluids of a sick person. So the doctors give shots to people who were close to a sick person. They also give shots to the people close to them. This makes a “ring” around each sick person. The test will show if the vaccine really works.",
+ '病毒會透過接觸病人的血液或其他體液傳播。所以醫生替曾接近病人的人打針，也替接近這些人的人打針，在每個病人周圍形成一個「圈」。這次試驗會看出疫苗是否真的有效。'],
+['Why it matters','為什麼重要',
+ "If the vaccine works, it can [[protect|保護|keep someone safe from harm]] doctors and nurses first. Then they can care for sick people more [[safely|安全地|without danger]]. The head of the World Health Organization, Tedros Adhanom Ghebreyesus, called the test “science and partnership in action.”",
+ '如果疫苗有效，可以先保護醫生和護理師，讓他們更安全地照顧病人。世界衛生組織祕書長譚德塞說，這次試驗是「科學與合作的實際行動」。']],
+qs:[
+['What is Bundibugyo?','本迪布焦是什麼？','A rare kind of Ebola virus. 一種罕見的伊波拉病毒。'],
+['Where did doctors give the first shots?','醫生在哪裡打下第一批疫苗？','In the city of Bunia, in DR Congo. 在剛果民主共和國的布尼亞市。'],
+['Who made the new vaccine?','誰研發了這款新疫苗？','The University of Oxford and the Serum Institute of India. 英國牛津大學和印度血清研究所。'],
+['How does the virus spread?','這種病毒怎麼傳播？','When people touch the blood or other body fluids of a sick person. 接觸病人的血液或其他體液時。'],
+['Who can the vaccine protect first if it works?','如果疫苗有效，可以先保護誰？','Doctors and nurses. 醫生和護理師。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new video game about doctors','A new hospital for pets','Scientists testing a vaccine against a virus','A sports game in Africa'],a:2,why:'The title talks about testing a new vaccine, and the picture shows a vaccine bottle and a shield.',wzh:'標題說要試驗新疫苗，圖片也畫了疫苗瓶和盾牌。'},
+{q:'What does a vaccine usually do?',zh:'疫苗通常有什麼作用？',o:['It helps your body learn to fight a disease','It makes food taste better','It helps you run faster','It cleans the water'],a:0,why:'A vaccine teaches your body how to fight a disease before you meet it.',wzh:'疫苗會在你遇到疾病之前，先教身體怎麼對抗它。'}],
+quiz:[
+{q:'How many people has the virus made sick since May 2026?',zh:'從 2026 年 5 月起，這種病毒讓多少人生病？',o:['About 600','About 1,200','More than 12,000','More than 1 million'],a:2,why:'The article says more than 12,000 people have been made sick.',wzh:'文章說超過一萬兩千人生病。'},
+{q:'When did doctors give the first shots?',zh:'醫生什麼時候打下第一批疫苗？',o:['On 30 November','In May','On 1 January','Next year'],a:0,why:'The first shots were given on Monday, 30 November.',wzh:'第一批疫苗在 11 月 30 日星期一施打。'},
+{q:'Why is this vaccine special?',zh:'這款疫苗為什麼特別？',o:['It is a pill','It is the first one made just for Bundibugyo','It is made from plants','It works for all illnesses'],a:1,why:'It is the first vaccine made just for the Bundibugyo virus.',wzh:'它是第一款專為本迪布焦病毒設計的疫苗。'},
+{q:'Who gets the shots in the “ring”?',zh:'「一圈疫苗」是替誰打針？',o:['Only children','Everyone in Africa','Only scientists in the UK','People close to a sick person, and people close to them'],a:3,why:'Doctors give shots to people who were close to a sick person and to the people close to them.',wzh:'醫生替接近病人的人，以及接近這些人的人打針。'},
+{q:'Who said the test was “science and partnership in action”?',zh:'誰說這次試驗是「科學與合作的實際行動」？',o:['A nurse in Bunia','A student in the UK','The head of the World Health Organization','A football coach'],a:2,why:'Tedros Adhanom Ghebreyesus, head of the WHO, said it.',wzh:'這是世界衛生組織祕書長譚德塞說的。'}]},
+B:{name:'國二版 · B1–B2 · about 360 words',
+lead:"Health workers in the Democratic Republic of the Congo have begun testing the first vaccine designed specifically for Bundibugyo, a rare virus in the Ebola family that is behind the largest Ebola outbreak ever recorded in the country.",
+secs:[
+['A record outbreak','創紀錄的疫情',
+ "Ebola is a serious disease caused by a group of related viruses. Bundibugyo is one of the rarer ones. An [[outbreak|（疾病）爆發|a time when a disease suddenly spreads to many people]] of this virus was declared in DR Congo in May 2026. Since then, more than 12,000 people have been [[infected|感染|given a disease by a virus or germ]], and about 6,000 have died, according to the World Health Organization (WHO) and the US Centers for Disease Control and Prevention. The WHO says it is the largest Ebola outbreak ever recorded in the country. Cases have also been reported in Uganda, Kenya, Nigeria and France. Until now, there has been no approved vaccine or medicine for Bundibugyo.",
+ '伊波拉是由一群相關病毒引起的嚴重疾病，本迪布焦是較罕見的一種。剛果民主共和國在 2026 年 5 月宣布疫情爆發，至今超過一萬兩千人感染、約六千人死亡（世衛與美國疾管中心數據）。世衛說這是該國史上最大的伊波拉疫情；烏干達、肯亞、奈及利亞和法國也有病例。目前沒有核准的疫苗或藥物。'],
+['The first shots','第一批疫苗',
+ "On Monday, 30 November, the first [[volunteers|自願者|people who choose to do something without being forced]] received the new vaccine in Bunia, the capital of Ituri province, where the outbreak is centred. The vaccine, called ChAdOx1 BDBV, was developed by the University of Oxford and the Serum Institute of India. It was first tested in people in Oxford in July and then in Uganda in October. According to Oxford, the Serum Institute made about 620,000 doses in just two weeks.",
+ '11 月 30 日，第一批自願者在疫情中心伊圖里省的首府布尼亞接種新疫苗 ChAdOx1 BDBV。它由牛津大學和印度血清研究所研發，7 月先在牛津做人體試驗，10 月在烏干達。牛津說，血清研究所兩週內就生產了約 62 萬劑。'],
+['How the trial works','試驗怎麼進行',
+ "The vaccine is part of a [[trial|試驗|a test to find out if something works and is safe]] that will show whether it can stop people from getting sick. According to the WHO, the trial is testing three vaccines, and it uses “ring vaccination”. Health workers find each new patient and offer the vaccine to their [[contacts|接觸者|people who have been near or touched someone who is sick]], and to the contacts of those contacts. This is important because the virus spreads through blood and other body fluids. The WHO says that people cannot pass the virus on until they show symptoms, which can appear between 2 and 21 days after they catch it. Finding contacts early can therefore stop the virus before it spreads further.",
+ '這場試驗要看疫苗能否防止人們生病。世衛說，試驗同時測試三款疫苗，並採用「環狀接種」：找到每個新病人，替他的接觸者以及接觸者的接觸者接種。這很重要，因為病毒透過血液和體液傳播。世衛說，人在出現症狀前不會傳染，而症狀會在感染後 2 到 21 天出現，所以及早找到接觸者能阻止病毒擴散。'],
+['Hopes and worries','希望與擔憂',
+ "If the vaccine works, health workers would be protected first, so they could care for patients more safely, the AP reports. WHO chief Tedros Adhanom Ghebreyesus called the trial “science and partnership in action.” Hugo Kavunga, the doctor leading the trial, called it an important [[milestone|里程碑|an important step in a long process]]. Still, the work is hard. Violence in eastern Congo, including attacks on health workers, has slowed the response, the Associated Press reports. The aid group Doctors Without Borders says any vaccine that works must be [[affordable|負擔得起的|cheap enough for people to pay for]] and available in large amounts.",
+ '美聯社報導，疫苗若有效會先保護醫護人員，讓他們更安全地照顧病人。世衛祕書長說這是「科學與合作的實際行動」，試驗主持人卡溫加醫師稱之為重要里程碑。但工作並不容易：美聯社報導，剛果東部的暴力（包括攻擊醫護人員）拖慢了防疫。無國界醫生說，有效的疫苗必須負擔得起，而且數量要足夠。']],
+qs:[
+['When and where was the outbreak declared?','疫情在何時、何地宣布爆發？','In DR Congo in May 2026. 2026 年 5 月，在剛果民主共和國。'],
+['Which two organisations developed ChAdOx1 BDBV?','哪兩個機構研發了 ChAdOx1 BDBV？','The University of Oxford and the Serum Institute of India. 牛津大學和印度血清研究所。'],
+['Which claim in “The first shots” must be attributed to Oxford?','「第一批疫苗」一段中，哪個說法必須註明出自牛津？','That the Serum Institute made about 620,000 doses in two weeks. 血清研究所兩週內生產約 62 萬劑。'],
+['Who receives the vaccine in ring vaccination?','環狀接種時，誰會接種疫苗？','The contacts of each new patient, and the contacts of those contacts. 每位新病人的接觸者，以及接觸者的接觸者。'],
+['What has slowed the response in eastern Congo?','什麼拖慢了剛果東部的防疫工作？','Violence, including attacks on health workers. 暴力，包括攻擊醫護人員。']],
+warm:[
+{q:'Based on the headline and the picture, what is the main topic of this article?',zh:'根據標題和圖片，這篇文章的主題是什麼？',o:['A new hospital building in Europe','A trial of a vaccine against a rare virus','A new sports drink','A school science fair'],a:1,why:'The headline says scientists are testing a new vaccine against a rare Ebola virus.',wzh:'標題說科學家正在試驗對抗罕見伊波拉病毒的新疫苗。'},
+{q:'Before a new vaccine is used everywhere, what usually happens?',zh:'新疫苗普遍使用之前，通常會先做什麼？',o:['It is sold in shops at once','It is only tested on computers','It is tested in trials to see if it is safe and works','Nothing; it is used right away'],a:2,why:'Vaccines go through trials to check that they are safe and that they work.',wzh:'疫苗要先經過試驗，確認安全而且有效。'}],
+quiz:[
+{q:'According to the WHO, what makes this outbreak special?',zh:'根據世衛，這次疫情有什麼特別之處？',o:['It is the largest Ebola outbreak ever recorded in DR Congo','It is the first disease ever found in Africa','It only affects animals','It ended in May'],a:0,why:'The WHO says it is the largest Ebola outbreak ever recorded in the country.',wzh:'世衛說這是該國有紀錄以來最大的伊波拉疫情。'},
+{q:'Where is Bunia?',zh:'布尼亞在哪裡？',o:['In Uganda','In the UK','In India','In Ituri province, DR Congo'],a:3,why:'Bunia is the capital of Ituri province, where the outbreak is centred.',wzh:'布尼亞是伊圖里省的首府，也是疫情中心。'},
+{q:'Who called the trial an important milestone?',zh:'誰說這次試驗是重要的里程碑？',o:['Doctors Without Borders','Hugo Kavunga','The Associated Press','The Serum Institute'],a:1,why:'Hugo Kavunga, the doctor leading the trial, said it.',wzh:'是試驗主持人卡溫加醫師說的。'},
+{q:'Why is ring vaccination useful for this virus?',zh:'為什麼環狀接種適合用在這種病毒？',o:['Because the virus spreads through the air very far','Because everyone in the world needs the vaccine','Because the virus spreads through contact with body fluids, so contacts are most at risk','Because rings are easy to draw'],a:2,why:'The virus spreads through blood and body fluids, so the people near patients face the most risk.',wzh:'病毒經由血液和體液傳播，所以接近病人的人風險最高。'},
+{q:'What does Doctors Without Borders say about the vaccine?',zh:'無國界醫生對疫苗有什麼看法？',o:['It must be affordable and available in large amounts','It should only be sold in Europe','It is not needed','It has already ended the outbreak'],a:0,why:'The group says any vaccine that works must be affordable and available in large amounts.',wzh:'該組織說有效的疫苗必須負擔得起，而且數量足夠。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:"Nearly seven months into the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, the first vaccine built specifically against the rare Bundibugyo virus has entered a large-scale trial at the heart of the epidemic.",
+secs:[
+['An outbreak without tools','缺乏工具的疫情',
+ "Most Ebola vaccines and treatments developed over the past decade target the Zaire strain, the virus behind the West African epidemic of 2014 to 2016. Bundibugyo, a rarer relative, has had no approved vaccine or specific treatment, which meant that when an outbreak was declared in eastern DR Congo on 15 May 2026, health workers could only ease patients’ symptoms. Since then, more than 12,000 people have been infected and about 6,000 have died, according to figures from the World Health Organization and the US Centers for Disease Control and Prevention. Cases have also been confirmed in Uganda, Kenya, Nigeria and France, and the WHO, which has declared the outbreak a public health emergency of international concern, rates the risk as very high in DR Congo. Fruit bats are suspected to be the virus’s natural [[reservoir|（病毒的）天然宿主|an animal in which a virus lives naturally without dying out]], the WHO says, while people catch it through contact with the body fluids of the sick.",
+ '過去十年研發的伊波拉疫苗和藥物多針對「薩伊型」病毒，本迪布焦則一直沒有核准的疫苗或特效藥。2026 年 5 月 15 日疫情宣布後，醫護只能緩解症狀。世衛與美國疾管中心數據顯示，至今超過一萬兩千人感染、約六千人死亡；烏干達、肯亞、奈及利亞和法國也有確診。世衛已宣布為「國際關注公共衛生緊急事件」，並評估剛果的風險為極高。世衛說果蝠可能是天然宿主，人則經由接觸病人體液感染。'],
+['From Oxford to Bunia','從牛津到布尼亞',
+ "On 30 November, the first participants received ChAdOx1 BDBV in Bunia, the capital of Ituri province and the epicentre of the outbreak. Developed by the University of Oxford with the Serum Institute of India, the vaccine uses the same viral-vector technology as the Oxford–AstraZeneca COVID-19 vaccine, Oxford says. Its path has been unusually fast: a first human study in Oxford in July, a small trial in Uganda in October, and now what Oxford calls a [[pivotal|關鍵的|extremely important, because other things depend on it]] Phase 2/3 study designed to measure [[efficacy|（疫苗的）效力|how well a medicine or vaccine works in real use]] — whether the vaccine actually prevents disease. According to Oxford, the Serum Institute manufactured and [[stockpiled|儲備|collected and stored a large amount for future use]] about 620,000 doses in two weeks.",
+ '11 月 30 日，首批受試者在疫情中心布尼亞接種 ChAdOx1 BDBV。牛津說，它採用和牛津–AZ 新冠疫苗相同的病毒載體技術。進展異常快速：7 月在牛津首度人體試驗、10 月在烏干達，如今進入牛津所稱的關鍵二/三期試驗，檢驗是否真能防病。牛津表示血清研究所兩週內生產並儲備約 62 萬劑。'],
+['Three candidates, one ring','三款候選疫苗，一個圈',
+ "The trial, according to the WHO, compares three [[candidates|候選者（此指候選疫苗）|possible choices that are being tested or considered]]: the Oxford vaccine, Merck’s Ervebo and Moderna’s mRNA-1469. Ervebo worked well against the Zaire strain, and laboratory and animal studies suggest it may offer some cross-protection against Bundibugyo, the Associated Press reports. Rather than vaccinating whole towns, the trial uses ring vaccination, offering doses to the contacts of each confirmed patient and to their contacts in turn. The method, in effect, builds a protective wall around every new case, and it was ring vaccination that proved Ervebo’s value in West Africa. If the trial succeeds, health workers, who face some of the greatest risks, would be among the first to benefit, the AP reports.",
+ '世衛說，試驗比較三款候選疫苗：牛津疫苗、默克的 Ervebo 和莫德納的 mRNA-1469。美聯社報導，Ervebo 對薩伊型有效，實驗室與動物研究顯示它可能對本迪布焦有部分交叉保護。試驗採環狀接種，替確診者的接觸者及其接觸者接種，等於在每個新病例周圍築起防護牆；這種方法當年在西非證明了 Ervebo 的效果。美聯社報導，若試驗成功，風險最高的醫護人員會最先受惠。'],
+['Science meets reality','科學面對現實',
+ "Officials have welcomed the start. WHO Director-General Tedros Adhanom Ghebreyesus called it “science and partnership in action”, while Oxford’s Teresa Lambe said it “marks a significant milestone.” Yet the outcome may depend less on the laboratory than on conditions on the ground. The WHO has described [[insecurity|不安全（的局勢）|a situation where people are not safe because of fighting or crime]] as the biggest obstacle to the response, and the AP reports attacks on health workers. Ring vaccination works only if contacts are found, and the WHO said in November that contact follow-up stood at about 81 percent, below its 95 percent target. Doctors Without Borders, meanwhile, insists that any successful vaccine be affordable and available in large quantities, a concern that some health and aid workers in Congo share, the AP notes — a reminder that a breakthrough matters only if it reaches the people who need it.",
+ '各方歡迎試驗開始：世衛祕書長稱之為「科學與合作的實際行動」，牛津的蘭姆說這是「重要里程碑」。但成敗也許更取決於現場情況：世衛說不安全的局勢是最大障礙，美聯社報導有醫護人員遭攻擊。環狀接種要找到接觸者才有效，世衛 11 月說追蹤率約 81%，低於 95% 目標。無國界醫生則堅持有效疫苗必須負擔得起、數量充足。']],
+qs:[
+['Why could health workers only ease symptoms when the outbreak began?','疫情開始時，醫護人員為什麼只能緩解症狀？','Because there was no approved vaccine or specific treatment for Bundibugyo; most tools target the Zaire strain. 因為本迪布焦沒有核准的疫苗或特效藥，現有工具多針對薩伊型。'],
+['What does a Phase 2/3 efficacy trial try to find out?','二/三期效力試驗想找出什麼？','Whether the vaccine actually prevents disease. 疫苗是否真的能預防疾病。'],
+['Why is the claim about 620,000 doses attributed to Oxford?','為什麼「62 萬劑」的說法要註明出自牛津？','Because it comes from Oxford’s own statement, and we did not find a second independent source for it. 因為它出自牛津自己的聲明，本報沒找到第二個獨立來源。'],
+['What does the writer mean by “a protective wall around every new case”?','作者說「在每個新病例周圍築起防護牆」是什麼意思？','Vaccinating the contacts of each patient, and their contacts, so the virus cannot easily spread further. 替每位病人的接觸者及其接觸者接種，讓病毒難以繼續擴散。'],
+['According to the final section, what might decide the trial’s success besides the science?','根據最後一段，除了科學之外，什麼可能決定試驗成敗？','Conditions on the ground, such as insecurity and whether contacts can be found. 現場情況，例如安全局勢以及能否找到接觸者。']],
+warm:[
+{q:'Look at the title and the picture. What do you think this article is about?',zh:'看看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new cure for the common cold','The trial of a new vaccine during a disease outbreak','A ban on travel to Africa','A competition between drug companies to sell pills'],a:1,why:'The headline says scientists are testing a vaccine against a rare Ebola virus.',wzh:'標題說科學家正在試驗對抗罕見伊波拉病毒的疫苗。'},
+{q:'Why might a vaccine that works against one kind of virus not work as well against a related kind?',zh:'為什麼對某種病毒有效的疫苗，對相近的病毒可能效果較差？',o:['Because related viruses can have different parts that the body must learn to recognise','Because vaccines expire after one week','Because viruses cannot change','Because only one vaccine can exist for each disease'],a:0,why:'Each virus has its own surface parts; the body learns to recognise specific ones.',wzh:'每種病毒的表面結構不同，身體學會辨認的是特定的部分。'}],
+quiz:[
+{q:'In “From Oxford to Bunia”, what does “efficacy” mean?',zh:'在「從牛津到布尼亞」段中，efficacy 是什麼意思？',o:['The price of a vaccine','How quickly a vaccine is made','How well a vaccine works in real use','The place where a vaccine is stored'],a:2,why:'The writer explains it as “whether the vaccine actually prevents disease”.',wzh:'作者解釋為「疫苗是否真的能預防疾病」。'},
+{q:'Which statement is attributed to the Associated Press?',zh:'哪個說法出自美聯社？',o:['The outbreak was declared on 15 May','Fruit bats may be the natural reservoir','The vaccine “marks a significant milestone”','Ervebo may offer some cross-protection against Bundibugyo'],a:3,why:'The article says “the Associated Press reports” this about Ervebo.',wzh:'文章註明這是「美聯社報導」關於 Ervebo 的內容。'},
+{q:'Who described the trial as “science and partnership in action”?',zh:'誰說這次試驗是「科學與合作的實際行動」？',o:['Tedros Adhanom Ghebreyesus','Teresa Lambe','Doctors Without Borders','Moderna'],a:0,why:'The WHO Director-General used these words.',wzh:'這是世衛祕書長說的話。'},
+{q:'Why does the writer mention the 81 percent figure?',zh:'作者為什麼提到 81% 這個數字？',o:['To show the vaccine is 81 percent effective','To show that ring vaccination is harder when not all contacts are followed','To show how many people have recovered','To compare prices of vaccines'],a:1,why:'Ring vaccination works only if contacts are found, and follow-up is below the 95 percent target.',wzh:'環狀接種要找到接觸者才有效，而追蹤率低於 95% 目標。'},
+{q:'What is the writer’s main point in the final section?',zh:'作者在最後一段的主要觀點是什麼？',o:['The vaccine has already ended the outbreak','Laboratories are not important','A scientific breakthrough must also reach the people who need it','Only rich countries should get the vaccine'],a:2,why:'The section ends by saying a breakthrough matters only if it reaches the people who need it.',wzh:'最後一段以「突破只有送到需要的人手上才有意義」作結。'}]}
+};
+const V=[
+['virus','n.','/ˈvaɪrəs/','a very small thing that can get into your body and make you sick','病毒','A','There are a few kinds of Ebola {virus}.','伊波拉{病毒}有好幾種。'],
+['rare','adj.','/reə/','not common; you do not see it often','罕見的','A','Bundibugyo is a {rare} kind of Ebola.','本迪布焦是一種{罕見}的伊波拉病毒。'],
+['vaccine','n.','/ˈvæksiːn/','a medicine that teaches your body to fight a disease','疫苗','A','Doctors gave the first shots of a new {vaccine}.','醫生打下了新{疫苗}的第一批針。'],
+['spread','v.','/spred/','to move from one person to another','傳播','A','The virus can {spread} when people touch the blood of a sick person.','人們接觸病人的血液時，病毒就可能{傳播}。'],
+['protect','v.','/prəˈtekt/','to keep someone safe from harm','保護','A','The vaccine can {protect} doctors and nurses first.','這款疫苗可以先{保護}醫生和護理師。'],
+['safely','adv.','/ˈseɪfli/','without danger','安全地','A','They can care for sick people more {safely}.','他們能更{安全地}照顧病人。'],
+['outbreak','n.','/ˈaʊtbreɪk/','a time when a disease suddenly spreads to many people','（疾病）爆發','B','An {outbreak} of this virus was declared in May 2026.','這種病毒的{疫情爆發}在 2026 年 5 月宣布。'],
+['infect','v.','/ɪnˈfekt/','to give someone a disease by a virus or germ','感染','B','More than 12,000 people have been {infected}.','超過一萬兩千人已經被{感染}。'],
+['volunteer','n.','/ˌvɒlənˈtɪə/','a person who chooses to do something without being forced','自願者','B','The first {volunteers} received the new vaccine in Bunia.','第一批{自願者}在布尼亞接種了新疫苗。'],
+['trial','n.','/ˈtraɪəl/','a test to find out if something works and is safe','試驗','B','The {trial} will show whether the vaccine can stop people from getting sick.','這場{試驗}會看出疫苗能否防止人們生病。'],
+['contact','n.','/ˈkɒntækt/','a person who has been near or touched someone who is sick','接觸者','B','Health workers offer the vaccine to each patient’s {contacts}.','醫護人員替每位病人的{接觸者}接種疫苗。'],
+['affordable','adj.','/əˈfɔːdəbl/','cheap enough for people to pay for','負擔得起的','B','Any vaccine that works must be {affordable}.','任何有效的疫苗都必須是大家{負擔得起}的。'],
+['reservoir','n.','/ˈrezəvwɑː/','an animal in which a virus lives naturally without dying out','（病毒的）天然宿主','C','Fruit bats are suspected to be the virus’s natural {reservoir}.','果蝠被懷疑是這種病毒的天然{宿主}。'],
+['pivotal','adj.','/ˈpɪvətl/','extremely important, because other things depend on it','關鍵的','C','Oxford calls it a {pivotal} Phase 2/3 study.','牛津稱這是一場{關鍵的}二/三期試驗。'],
+['efficacy','n.','/ˈefɪkəsi/','how well a medicine or vaccine works in real use','效力','C','The study is designed to measure {efficacy}.','這項研究是為了衡量{效力}而設計的。'],
+['stockpile','v.','/ˈstɒkpaɪl/','to collect and store a large amount for future use','儲備','C','The institute manufactured and {stockpiled} about 620,000 doses.','該研究所生產並{儲備}了約 62 萬劑。'],
+['candidate','n.','/ˈkændɪdət/','a possible choice that is being tested or considered','候選者','C','The trial compares three {candidates}.','這場試驗比較三款{候選}疫苗。'],
+['insecurity','n.','/ˌɪnsɪˈkjʊərəti/','a situation where people are not safe because of fighting or crime','不安全（的局勢）','C','The WHO has described {insecurity} as the biggest obstacle.','世衛形容{不安全的局勢}是最大的障礙。']];
+const GR={
+A:[['Present perfect + since','現在完成式 + since：從……到現在','Since May 2026, this virus <b>has made</b> more than 12,000 people sick.','since 後面接「開始的時間」，主要動詞用 has/have + 過去分詞。'],
+['There is no …','沒有……','Right now, <b>there is no</b> medicine for this virus.','There is no + 名詞，表示「目前不存在」。'],
+['If + present, … can + verb','如果……就可以……','<b>If</b> the vaccine <b>works</b>, it <b>can protect</b> doctors and nurses first.','if 子句用現在式，主要子句用 can/will + 原形動詞，說明可能的結果。']],
+B:[['Passive voice (past)','過去式被動語態','The vaccine <b>was developed</b> by the University of Oxford and the Serum Institute of India.','重點放在「疫苗」而不是研發者時，用 was/were + 過去分詞，by 後面接做事的人。'],
+['whether …','是否……','The trial will show <b>whether</b> it can stop people from getting sick.','whether 引導名詞子句，表示「是不是」，常接在 show、know、decide 後面。'],
+['according to …','根據……（註明出處）','<b>According to</b> Oxford, the Serum Institute made about 620,000 doses.','新聞用 according to 標明消息來源，讓讀者知道是誰說的。']],
+C:[['Past participle phrase at the start','句首的過去分詞片語','<b>Developed by the University of Oxford with the Serum Institute of India</b>, the vaccine uses the same viral-vector technology.','句首的過去分詞片語補充說明主詞，等於 The vaccine, which was developed by …'],
+['less on A than on B','與其說取決於 A，不如說取決於 B','The outcome may depend <b>less on</b> the laboratory <b>than on</b> conditions on the ground.','用來修正讀者的預期，把重點放在 B。'],
+['in effect','實際上；實質上','The method, <b>in effect</b>, builds a protective wall around every new case.','in effect 插在句中，表示「從實際效果來看」。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w"><button class="pron" data-v="${k}" aria-label="Play: ${v[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary>${i+1}. ${q[0]} <small class="zh">${q[1]}</small></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
