@@ -144,8 +144,8 @@ html{scroll-padding-top:140px}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
 .opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
 .opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
-.opt:hover:not(:disabled){border-color:var(--blue)}
-.opt:disabled{cursor:default}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
 .opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
 .opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
 .fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
@@ -549,9 +549,9 @@ function mcq(id,items,scored){
   if(scored)qState={n:items.length,right:0,done:0};
   box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
   box.onclick=e=>{
-    const b=e.target.closest('.opt');if(!b||b.disabled)return;
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
     const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
-    card.querySelectorAll('.opt').forEach((x,k)=>{x.disabled=true;if(k===it.a)x.classList.add('ok')});
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
     if(!ok)b.classList.add('no');
     const fb=card.querySelector('.fb');fb.hidden=false;
     fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
@@ -578,7 +578,7 @@ function mClick(e){
   }
   mTry++;
   if(mSel.dataset.k===b.dataset.k){
-    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.disabled=true}
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
     const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
     mDone++;mSel=null;
   }else{
@@ -875,8 +875,10 @@ function sayText(t){
   if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
   else synth.speak(u);
 }
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
 function sayTap(e){
-  if(!synth||e.button)return;
+  if(!synth||e.button||e.tapLocked)return;
   const t=e.target;
   if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
   const sel=window.getSelection&&getSelection();
