@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-04</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a spiral galaxy, a small star-mapping spacecraft and a star wobbling around an unseen point, on a deep night-blue background
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Friday, 4 December 2026 · Space · Science · Europe</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">A Giant New Map of Our Galaxy Reveals Hidden Black Holes</h2>
+    <p class="sub" id="sub">Europe’s Gaia space telescope has shared its biggest set of data yet: 2.8 billion stars and other objects, 23 “sleeping” black holes and thousands of possible planets.</p>
+    <p class="subzh zh">銀河系巨幅新地圖揭露隱藏的黑洞：歐洲 Gaia 太空望遠鏡公開史上最大批資料，涵蓋 28 億個天體、23 個「沉睡」黑洞和數千顆可能的行星</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a glowing spiral galaxy on a night-blue sky, a small disc-shaped spacecraft scanning it, and one star moving in a small dashed circle around an empty dark point">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1440"/><stop offset="1" stop-color="#1c2c6b"/></linearGradient>
+        <radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d6" stop-opacity=".95"/><stop offset=".35" stop-color="#ffd66b" stop-opacity=".55"/><stop offset="1" stop-color="#8fb0ff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <g fill="#ffffff">
+        <circle cx="40" cy="40" r="1.6"/><circle cx="96" cy="88" r="1.2"/><circle cx="150" cy="30" r="1.8"/><circle cx="470" cy="50" r="1.5"/><circle cx="420" cy="120" r="1.1"/>
+        <circle cx="495" cy="210" r="1.6"/><circle cx="60" cy="220" r="1.3"/><circle cx="30" cy="140" r="1"/><circle cx="210" cy="300" r="1.4"/><circle cx="330" cy="310" r="1.2"/>
+        <circle cx="390" cy="22" r="1.2"/><circle cx="250" cy="20" r="1"/><circle cx="460" cy="300" r="1.5"/><circle cx="120" cy="290" r="1.1"/>
+      </g>
+      <g transform="translate(225 165) rotate(-18)">
+        <ellipse rx="150" ry="62" fill="url(#core)" opacity=".6"/>
+        <path d="M0 0 C60 -10 120 10 140 40 M0 0 C-60 10 -120 -10 -140 -40" stroke="#c9d6ff" stroke-width="10" fill="none" opacity=".35" stroke-linecap="round"/>
+        <path d="M0 0 C40 25 70 55 50 70 M0 0 C-40 -25 -70 -55 -50 -70" stroke="#c9d6ff" stroke-width="7" fill="none" opacity=".3" stroke-linecap="round"/>
+        <ellipse rx="34" ry="20" fill="#fff6d6" opacity=".9"/>
+      </g>
+      <g opacity=".85"><path d="M408 92 L300 140" stroke="#ffd66b" stroke-width="2" stroke-dasharray="4 6"/><path d="M408 92 L330 190" stroke="#ffd66b" stroke-width="2" stroke-dasharray="4 6"/></g>
+      <g transform="translate(420 84)">
+        <ellipse rx="40" ry="11" fill="#d6dceb" stroke="#ffd66b" stroke-width="2"/>
+        <rect x="-11" y="-30" width="22" height="22" rx="3" fill="#8fb0ff"/>
+        <rect x="-6" y="-38" width="12" height="9" rx="2" fill="#e8eefb"/>
+      </g>
+      <g transform="translate(405 250)">
+        <circle r="5" fill="#000814" stroke="#5a6378" stroke-width="1.5"/>
+        <circle r="30" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="5 6"/>
+        <g class="drop"><circle cx="30" cy="0" r="9" fill="#ffd66b"/><circle cx="30" cy="0" r="14" fill="#ffd66b" opacity=".25"/></g>
+      </g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>2.8 billion</b><span>stars and other objects in the new data</span><span class="zh fzh">新資料涵蓋的星星和其他天體數量</span><small>MPIA · Discover · Engadget</small></div>
+  <div><b>23</b><span>newly found dormant black holes</span><span class="zh fzh">新找到的休眠黑洞數</span><small>Discover · Engadget</small></div>
+  <div><b>66 months</b><span>of observations in this release</span><span class="zh fzh">這次釋出涵蓋的觀測時間</span><small>MPIA · Discover · ESA</small></div>
+  <div><b>400 TB</b><span>about how big the dataset is</span><span class="zh fzh">資料量大約有多大</span><small>MPIA · Engadget</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Gaia scans the sky again and again<small>Gaia 一再掃描天空</small></div>
+          <div class="box a">It measures position, brightness and motion<small>測量位置、亮度和運動</small></div>
+          <div class="box a">66 months of data go into DR4<small>66 個月的資料放進 DR4</small></div>
+        </div>
+        <div class="lbl">↓ so scientists can<span class="zh"> 所以科學家能</span></div>
+        <div class="row">
+          <div class="box b">Work out distances and motions<small>算出距離和運動</small></div>
+          <div class="box b">Spot stars that wobble<small>找出會晃動的恆星</small></div>
+          <div class="box b">Find possible planets<small>找出可能的行星</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">23 new dormant black holes and thousands of planet candidates — but candidates still need checking, and the full data comes in 2030 or later<small>23 個新的休眠黑洞和數千個行星候選者；但候選者仍需確認，完整資料要 2030 年或更晚</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>ESA released Gaia Data Release 4 (DR4) on 2 December 2026<small>歐洲太空總署於 2026 年 12 月 2 日公布 Gaia 第四次資料釋出</small></li>
+        <li>DR4 covers the first 66 months (5.5 years) of Gaia’s observations, about half of the mission’s data<small>DR4 涵蓋 Gaia 前 66 個月（5.5 年）的觀測，約占整個任務資料的一半</small></li>
+        <li>It includes about 1.5 trillion observations of about 2.8 billion stars and other objects<small>包含約 1.5 兆筆觀測、約 28 億顆星星和其他天體</small></li>
+        <li>23 new dormant black holes, making 26 in all; the closest is about 650 light-years away and the heaviest about 37 times the Sun’s mass<small>新增 23 個休眠黑洞，共 26 個；最近約 650 光年，最重約 37 倍太陽質量</small></li>
+        <li>Thousands of possible exoplanets; the final release (DR5) is expected no earlier than the end of 2030<small>數千顆可能的系外行星；最後一次釋出 DR5 最快 2030 年底</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Max Planck Institute for Astronomy (MPIA):</b> the dataset is about 400 TB, against about 15 TB last time; star motions are about 2.6 times more accurate<small>馬克斯普朗克天文研究所：資料量約 400 TB，上次約 15 TB；恆星運動精確度約提升 2.6 倍</small></li>
+        <li><b>Hans-Walter Rix (MPIA):</b> Gaia turned a “static star map” into a “dynamic time-lapse film” of our galaxy<small>里克斯（MPIA）：Gaia 把「靜態星圖」變成銀河系的「動態縮時影片」</small></li>
+        <li><b>Anthony Brown (Leiden University):</b> the dataset is “unprecedented in size, scope and precision”<small>布朗（萊頓大學）：這份資料「在規模、範圍和精確度上都前所未有」</small></li>
+        <li><b>Engadget:</b> several hundred planet candidates are “as good as confirmed”, and one may orbit two suns<small>Engadget：數百顆行星候選者「幾乎可算確認」，其中一顆可能繞著兩顆太陽運行</small></li>
+        <li><b>Discover / Antonella Vallenari (Italian National Institute for Astrophysics):</b> more than 400 million variable stars were measured; they are “central to measuring cosmic distances”<small>Discover／瓦拉納里（義大利國家天文物理研究所）：測量了超過 4 億顆變星，它們是「測量宇宙距離的關鍵」</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Possible” is not “proven”.</b> Thousands of exoplanets are only candidates. A headline like “Gaia finds thousands of new planets” goes further than the scientists do.<small>「可能」不等於「證實」：數千顆系外行星只是候選者；「Gaia 發現數千顆新行星」這種標題說得比科學家還多。</small></li>
+      <li><b>Read what a number counts.</b> 2.8 billion is “stars and other objects”, not only stars, and not all of them are in the Milky Way. 66 months is this release, not the whole mission.<small>看清楚數字算的是什麼：28 億是「星星和其他天體」，不全是恆星，也不全在銀河系；66 個月是這次釋出，不是整個任務。</small></li>
+      <li><b>Who is speaking?</b> MPIA and Leiden University help process Gaia’s data, so they are proud of it. Figures that only they give, such as “2.6 times more accurate”, are marked with their name.<small>看清楚是誰在說話：MPIA 和萊頓大學參與處理資料，自然很自豪；只有他們提供的數字（如精確度提升 2.6 倍）要註明出處。</small></li>
+      <li><b>Go to the first source.</b> Magazines and tech sites retell the space agency’s news. We compared ESA, MPIA, Discover and Engadget; where they disagreed, we left the detail out.<small>回到第一手來源：雜誌和科技網站是轉述太空總署的消息；本報比對了 ESA、MPIA、Discover 和 Engadget，說法不一致的細節就不採用。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Gaia’s data is open to scientists everywhere. Should all science paid for by governments be free for anyone to use? Why or why not?</b><br><span class="zh" style="color:var(--soft)">Gaia 的資料開放給全世界的科學家。政府出錢做的科學研究，資料都應該讓所有人免費使用嗎？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Gaia did its work about 1.5 million kilometres from Earth, roughly four times farther away than the Moon, at a quiet spot in space called L2. The James Webb Space Telescope works in the same area.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">Gaia 在距離地球約 150 萬公里、大約是月球四倍遠的太空位置「L2」工作；韋伯太空望遠鏡也在同一區域。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data">European Space Agency — Watch live: Gaia releases its largest-ever goldmine of cosmic data (2 Dec 2026)</a></li>
+    <li><a href="https://www.mpia.de/6498503/2026_12_GaiaDR4_EN?c=5313826">Max Planck Institute for Astronomy — A Bonanza for Astronomy: Gaia’s Fourth Data Release (DR4) Goes Public (Dec 2026)</a></li>
+    <li><a href="https://www.discovermagazine.com/gaia-s-new-milky-way-map-charts-nearly-2-billion-stars-and-reveals-23-dormant-black-holes-50048">Discover Magazine — Gaia’s New Milky Way Map Charts Nearly 2 Billion Stars and Reveals 23 Dormant Black Holes (Dec 2026)</a></li>
+    <li><a href="https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/">Engadget — Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way (Dec 2026)</a></li>
+    <li><a href="https://www.cosmos.esa.int/en/web/gaia/data-release-4">ESA Cosmos — Gaia Data Release 4</a></li>
+    <li><a href="https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes">European Space Agency — Gaia discovers a new family of black holes (background, 2023)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"A space telescope called Gaia watched the stars for many years. Now scientists have shared its biggest map of our galaxy, and it has some big surprises.",
+secs:[
+['A map of the sky','天空的地圖',
+ "Gaia is a space [[telescope|望遠鏡|a tool that makes things far away look closer and clearer]] from Europe. It went to space in December 2013. For more than ten years, it looked at the stars again and again. It [[measured|測量|found out the size, amount or position of something]] where each star is and how it moves. On 2 December 2026, the European Space Agency, or ESA, shared a [[huge|巨大的|very, very big]] new set of Gaia data.",
+ 'Gaia 是歐洲的太空望遠鏡，2013 年 12 月升空，十多年來一再觀察星星，測量每顆星的位置和移動方式。2026 年 12 月 2 日，歐洲太空總署公開了一大批 Gaia 新資料。'],
+['Billions of stars','數十億顆星星',
+ "The new data has information about 2.8 billion stars and other objects. Most of them are in our [[galaxy|星系|a very big group of stars, gas and dust in space]], the Milky Way. The data is very big, too. It is about 400 terabytes. That is much more than all the photos and games on your phone!",
+ '新資料包含約 28 億顆星星和其他天體的資訊，大多在我們的星系——銀河系裡。資料量也很驚人，約 400 TB，遠遠超過你手機裡所有的照片和遊戲。'],
+['Sleeping black holes','沉睡的黑洞',
+ "A black hole is a place in space where [[gravity|重力|the force that pulls things toward each other]] is so strong that even light cannot get out. Some black holes are “sleeping”. They do not eat gas, so they do not shine. We cannot see them. But Gaia saw some stars [[wobble|搖晃|move a little from side to side]] as they went around something [[invisible|看不見的|not possible to see]]. Scientists found 23 new sleeping black holes this way.",
+ '黑洞是重力強到連光都逃不出來的地方。有些黑洞在「睡覺」：它們不吞氣體，所以不會發光，我們看不見。但 Gaia 看到有些星星繞著看不見的東西轉時會搖晃，科學家用這個方法找到 23 個新的沉睡黑洞。'],
+['New planets?','新的行星？',
+ "Gaia also found thousands of possible new [[planets|行星|large round objects that go around a star]] around other stars. Scientists still need to check them. And there is more to come. The last and biggest set of Gaia data should come out at the end of 2030 or later. Scientists all over the world can use the data.",
+ 'Gaia 也找到數千顆可能的新行星，繞著其他恆星運行，但科學家還要再確認。之後還有更多：最後、也最大的一批資料預計 2030 年底或更晚公開。全世界的科學家都能使用這些資料。']],
+qs:[
+['What is Gaia?','Gaia 是什麼？','A space telescope from Europe. 一架來自歐洲的太空望遠鏡。'],
+['When did Gaia go to space?','Gaia 什麼時候升空？','In December 2013. 2013 年 12 月。'],
+['What is the name of our galaxy?','我們的星系叫什麼名字？','The Milky Way. 銀河系。'],
+['Why can’t we see sleeping black holes?','為什麼我們看不見沉睡的黑洞？','They do not eat gas, so they do not shine. 它們不吞氣體，所以不會發光。'],
+['What must scientists do with the possible new planets?','科學家還要對可能的新行星做什麼？','They still need to check them. 他們還需要再確認。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new phone camera','A new map of the stars in our galaxy','A trip to the Moon','A football game at night'],a:1,why:'The headline talks about a map of our galaxy, and the picture shows stars and a space telescope.',wzh:'標題提到星系的地圖，圖片畫的是星星和太空望遠鏡。'},
+{q:'What is the Milky Way?',zh:'銀河系（Milky Way）是什麼？',o:['A river in Europe','A planet near the Sun','Our home galaxy, a huge group of stars','A kind of cloud'],a:2,why:'The Milky Way is the galaxy we live in. Our Sun is one of its many stars.',wzh:'銀河系是我們住的星系，太陽是其中眾多恆星之一。'}],
+quiz:[
+{q:'When did ESA share the new Gaia data?',zh:'歐洲太空總署什麼時候公開 Gaia 新資料？',o:['On 2 December 2026','In December 2013','In January 2020','At the end of 2030'],a:0,why:'ESA shared the new data on 2 December 2026.',wzh:'歐洲太空總署在 2026 年 12 月 2 日公開新資料。'},
+{q:'About how many stars and other objects are in the new data?',zh:'新資料裡大約有多少星星和其他天體？',o:['28 million','2.8 billion','400','23'],a:1,why:'The data has information about 2.8 billion stars and other objects.',wzh:'資料包含約 28 億顆星星和其他天體。'},
+{q:'Why don’t sleeping black holes shine?',zh:'沉睡的黑洞為什麼不會發光？',o:['They are too small','They are behind the Moon','They do not eat gas','They only come out at night'],a:2,why:'Sleeping black holes do not eat gas, so they do not shine.',wzh:'沉睡的黑洞不吞氣體，所以不會發光。'},
+{q:'How did Gaia help find the sleeping black holes?',zh:'Gaia 怎麼幫忙找到沉睡的黑洞？',o:['It took photos of them','Astronauts flew there','It heard a sound','It saw stars wobble around something invisible'],a:3,why:'Gaia saw some stars wobble as they went around something invisible.',wzh:'Gaia 看到有些星星繞著看不見的東西轉時會搖晃。'},
+{q:'What is true about the possible new planets?',zh:'關於可能的新行星，哪一項正確？',o:['Scientists still need to check them','People already live on them','There are only two','They go around our Sun'],a:0,why:'They are only possible planets, so scientists still need to check them.',wzh:'它們只是「可能」的行星，科學家還要確認。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:"Europe’s Gaia space telescope has released its biggest set of data so far: measurements of about 2.8 billion stars and other objects, including 23 newly found “dormant” black holes and thousands of possible planets.",
+secs:[
+['A record release','創紀錄的資料公開',
+ "On 2 December 2026, the European Space Agency (ESA) published Gaia’s fourth data [[release|釋出；公開|a time when information is made available to the public]], known as DR4. Gaia was launched in December 2013 and [[observed|觀測|watched something carefully to learn about it]] the sky from 2014 until January 2025. DR4 covers the first 66 months, or five and a half years, of its work. That is about half of all the observations the telescope made. It includes about 1.5 trillion observations of roughly 2.8 billion stars and other objects. According to the Max Planck Institute for Astronomy (MPIA) in Germany, the data adds up to about 400 terabytes.",
+ '2026 年 12 月 2 日，歐洲太空總署公布 Gaia 第四次資料釋出（DR4）。Gaia 於 2013 年 12 月發射，從 2014 年觀測到 2025 年 1 月。DR4 涵蓋前 66 個月（五年半）、約占全部觀測一半的資料，約 1.5 兆筆觀測、約 28 億顆星星和其他天體。德國馬克斯普朗克天文研究所說，資料量約 400 TB。'],
+['How Gaia works','Gaia 怎麼運作',
+ "Gaia did not take pretty pictures. Instead, it measured the exact position, [[brightness|亮度|how much light something gives off]] and movement of stars, again and again. By comparing these measurements over many years, scientists can work out how far away each star is and where it is going. For the first time, researchers can also look at each single measurement, not just the final results. Hans-Walter Rix, a director at MPIA, said Gaia has changed our view of the Milky Way “from a static star map to a dynamic time-lapse film” of our home galaxy.",
+ 'Gaia 不是拍漂亮照片，而是一再測量星星的精確位置、亮度和移動。比較多年的測量結果，科學家就能算出每顆星有多遠、往哪裡去；這次研究者也首次能查看每一筆單獨的測量。MPIA 的主任里克斯說，Gaia 讓我們眼中的銀河系從「靜態星圖」變成「動態縮時影片」。'],
+['Hidden black holes','隱藏的黑洞',
+ "One of the biggest surprises is a group of “dormant” black holes. A dormant black hole is not pulling in gas, so it gives off no light. Gaia can still find one by spotting a star that wobbles as it [[orbits|繞……運行|travels around another object in space]] an unseen partner. Before DR4, Gaia had found three of these. The new data adds 23 more, according to Discover magazine and Engadget. Each is more than five times as [[massive|質量大的|having a lot of mass; very heavy]] as the Sun. The closest is about 650 light-years from Earth.",
+ '最大的驚喜之一是一群「休眠」黑洞：它們不吸入氣體，所以不發光。Gaia 能從一顆繞著看不見夥伴運行而晃動的恆星找出它們。DR4 之前 Gaia 已找到 3 個，新資料再增加 23 個；每個質量都超過太陽的五倍，最近的距離地球約 650 光年。'],
+['What comes next','接下來呢',
+ "The data also points to thousands of possible [[exoplanets|系外行星|planets that go around stars other than our Sun]], but these are only candidates and need to be checked. Anthony Brown of Leiden University, a leading member of the Gaia team, called the dataset “unprecedented in size, scope and precision.” Researchers around the world can now explore it. The final release, DR5, will cover all of Gaia’s observations and is expected no earlier than the end of 2030.",
+ '資料也指出數千顆可能的系外行星，但它們只是候選者，還需要確認。萊頓大學的布朗說，這份資料在規模、範圍和精確度上都「前所未有」。全球研究人員現在都能使用；涵蓋全部觀測的最後一次釋出 DR5，最快要到 2030 年底。']],
+qs:[
+['What period of observations does DR4 cover?','DR4 涵蓋哪段時間的觀測？','The first 66 months, or five and a half years, of Gaia’s work. Gaia 前 66 個月（五年半）的觀測。'],
+['What did Gaia measure instead of taking pretty pictures?','Gaia 不拍漂亮照片，而是測量什麼？','The exact position, brightness and movement of stars. 星星的精確位置、亮度和移動。'],
+['Which claim in “A record release” is attributed to MPIA?','「創紀錄的資料公開」一段中，哪個說法註明出自 MPIA？','That the data adds up to about 400 terabytes. 資料量約 400 TB。'],
+['Why does a dormant black hole give off no light?','為什麼休眠黑洞不發光？','Because it is not pulling in gas. 因為它沒有吸入氣體。'],
+['When is the final release, DR5, expected?','最後一次釋出 DR5 預計何時公開？','No earlier than the end of 2030. 最快 2030 年底。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of rocket fuel','A storm on the Sun','A new phone app for stargazing','A huge new map of space with surprising discoveries'],a:3,why:'The headline mentions a giant map of our galaxy and hidden black holes.',wzh:'標題提到銀河系的巨大地圖和隱藏的黑洞。'},
+{q:'Why is it hard to see a black hole?',zh:'為什麼黑洞很難被看見？',o:['It is always behind a planet','Its gravity is so strong that light cannot escape','It moves faster than any camera','It is colder than ice'],a:1,why:'Not even light can escape a black hole, so it looks dark.',wzh:'連光都逃不出黑洞，所以它看起來是暗的。'}],
+quiz:[
+{q:'What does DR4 cover?',zh:'DR4 涵蓋什麼？',o:['All 11 years of the mission','Only one night of observations','The first 66 months of observations','Only the planets in our Solar System'],a:2,why:'DR4 covers the first 66 months, or five and a half years, of Gaia’s work.',wzh:'DR4 涵蓋 Gaia 前 66 個月（五年半）的觀測。'},
+{q:'How can Gaia find a dormant black hole?',zh:'Gaia 怎麼找到休眠黑洞？',o:['By seeing the light it gives off','By spotting a star that wobbles as it orbits an unseen partner','By hearing radio sounds','By sending a probe to it'],a:1,why:'The black hole gives off no light, but a star orbiting it wobbles.',wzh:'黑洞不發光，但繞著它運行的恆星會晃動。'},
+{q:'Which claim is attributed to the Max Planck Institute for Astronomy?',zh:'哪個說法註明出自馬克斯普朗克天文研究所？',o:['That the data adds up to about 400 terabytes','That Gaia was launched in 2013','That DR5 came out in 2026','That all the exoplanets are confirmed'],a:0,why:'The article says “According to the Max Planck Institute for Astronomy … about 400 terabytes.”',wzh:'文章寫「根據 MPIA，資料量約 400 TB」。'},
+{q:'Who called the dataset “unprecedented in size, scope and precision”?',zh:'誰說這份資料「在規模、範圍和精確度上都前所未有」？',o:['Hans-Walter Rix','A reporter from Engadget','A NASA spokesperson','Anthony Brown of Leiden University'],a:3,why:'Anthony Brown, a leading member of the Gaia team, said it.',wzh:'是 Gaia 團隊主要成員布朗說的。'},
+{q:'Why are the exoplanets called “candidates”?',zh:'為什麼系外行星被稱為「候選者」？',o:['They are running in an election','They still need to be checked','They are too far away to have names','They are made of gas'],a:1,why:'They are possible planets that still need to be checked.',wzh:'它們只是可能的行星，還需要確認。'}]},
+C:{name:'進階版 · B2–C1 · about 520 words',
+lead:"More than a decade after it was launched, Europe’s Gaia spacecraft has delivered its richest catalogue yet — a dataset that turns a static map of the Milky Way into something closer to a moving film, and that has already exposed a hidden population of black holes.",
+secs:[
+['A catalogue of unprecedented scale','規模空前的星表',
+ "Released by the European Space Agency on 2 December, Gaia’s fourth data release (DR4) draws on the first 66 months of the mission’s observations, roughly half of everything the spacecraft recorded before it stopped observing in January 2025. It contains about 1.5 trillion individual measurements of some 2.8 billion stars and other objects, ranging from [[asteroids|小行星|small rocky objects that travel around the Sun]] and comets to distant galaxies. The Max Planck Institute for Astronomy (MPIA), one of the institutes processing the data, puts its size at about 400 terabytes, compared with roughly 15 terabytes for the previous release.",
+ '歐洲太空總署 12 月 2 日公布的 DR4，取材自任務前 66 個月、約占全部觀測一半的資料（Gaia 於 2025 年 1 月停止觀測），包含約 1.5 兆筆測量、約 28 億個天體，從小行星、彗星到遙遠星系。參與處理資料的 MPIA 說資料量約 400 TB，上一次約 15 TB。'],
+['From snapshot to time-lapse','從快照到縮時影片',
+ "Gaia’s strength lies less in photography than in [[astrometry|天體測量學|the exact measurement of where stars are and how they move]]. By scanning the sky repeatedly and recording each star’s position and brightness, it allows astronomers to calculate distances and motions with remarkable precision. What is new in DR4 is that researchers can access not only final averages but the individual measurements behind them, in effect letting them replay how each star moved across the sky. MPIA reports that stellar motions are about 2.6 times more accurate than in the previous release. Hans-Walter Rix of MPIA described the shift as one “from a static star map to a dynamic time-lapse film of our home galaxy.”",
+ 'Gaia 的強項與其說是拍照，不如說是天體測量：反覆掃描天空、記錄每顆星的位置與亮度，精確算出距離和運動。DR4 的新意在於研究者不只拿到平均值，還能取得背後的每一筆測量，等於能「重播」每顆星的移動。MPIA 說恆星運動的精確度約提升 2.6 倍；里克斯形容這是從「靜態星圖」到「動態縮時影片」的轉變。'],
+['Black holes that give themselves away','露出馬腳的黑洞',
+ "That ability matters for objects that cannot be seen directly. A [[dormant|休眠的|not active now, but still there]] black hole, unlike one feeding on nearby gas, emits no light; its presence can be [[inferred|推斷|worked out from evidence rather than seen directly]] only from the gentle wobble it imposes on a companion star. The method is not new: Gaia’s first two dormant black holes, announced in 2023, were found the same way, through companion stars that wobbled with no visible cause. Gaia had previously identified three such objects in total. According to Discover magazine and Engadget, DR4 adds 23 more, each over five times the mass of the Sun. The closest lies about 650 light-years away, and the heaviest, at about 37 times the mass of the Sun, is the largest of its kind found so far.",
+ '休眠黑洞不像正在吞噬氣體的黑洞，它不發光，只能從伴星被牽動的輕微晃動來推斷。這方法並不新：2023 年公布的頭兩個休眠黑洞，就是靠伴星無故晃動找到的。Gaia 先前共找到 3 個；據報導 DR4 再增加 23 個，每個都超過五倍太陽質量。最近的約 650 光年，最重的約 37 倍太陽質量，是目前同類中最大的。'],
+['Why it matters','為什麼重要',
+ "The release also lists thousands of possible exoplanets, which, as candidates, still require [[independent|獨立的|done separately by other people, so it can be trusted more]] confirmation. Among the most intriguing, Engadget reports, is a candidate that appears to orbit two stars at once. Anthony Brown of Leiden University, a leading member of the [[consortium|協作聯盟|a group of organisations working together on a shared project]] of European scientists processing the data, called it “unprecedented in size, scope and precision.” Yet the significance of DR4 is arguably less about any single discovery than about access: the archive is open to researchers everywhere, many of whom will look for things the Gaia team never set out to find. With a final release covering the whole mission expected no earlier than the end of 2030, the most surprising results may still be years away.",
+ '這次釋出也列出數千顆可能的系外行星，仍需獨立確認；據 Engadget 報導，其中一顆可能同時繞著兩顆恆星運行。萊頓大學的布朗說它「規模、範圍和精確度都前所未有」。但 DR4 的意義或許不在單一發現，而在開放：全球研究者都能使用，找出團隊沒預料到的東西。涵蓋整個任務的最後一次釋出最快 2030 年底才公開，最驚人的成果可能還在後頭。']],
+qs:[
+['Roughly what share of Gaia’s observations does DR4 draw on?','DR4 大約用了 Gaia 多少比例的觀測？','About half — the first 66 months. 大約一半，也就是前 66 個月。'],
+['What is new about the way DR4 shares its data?','DR4 分享資料的方式有什麼新意？','Researchers can access the individual measurements, not only final averages. 研究者能取得每一筆測量，而不只是平均值。'],
+['How is a dormant black hole different from one feeding on gas?','休眠黑洞和正在吞噬氣體的黑洞有何不同？','It emits no light, so it can only be inferred from a companion star’s wobble. 它不發光，只能從伴星的晃動推斷。'],
+['Which figures in the article come from MPIA alone?','文章中哪些數字單獨出自 MPIA？','The 15-terabyte size of the previous release and the 2.6-times gain in accuracy. 上一次釋出約 15 TB，以及運動精確度提升 2.6 倍。'],
+['According to the writer, why might DR4 matter most?','作者認為 DR4 最重要的意義可能是什麼？','Because the open archive lets researchers everywhere make discoveries the team never planned. 因為開放的資料庫讓全球研究者都能做出團隊沒預料到的發現。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A rocket launch delayed by bad weather','A plan to build a telescope on the Moon','A new catalogue of the Milky Way and what it reveals','The discovery of life on another planet'],a:2,why:'The headline describes a giant new map of our galaxy and hidden black holes.',wzh:'標題描述一份巨大的銀河系新地圖和隱藏的黑洞。'},
+{q:'Astronomers sometimes detect objects they cannot see. What evidence could they use?',zh:'天文學家有時能偵測到看不見的天體，他們可能用什麼證據？',o:['Its effect on the movement of a nearby star','Its colour in photographs','The sound it makes','Its smell'],a:0,why:'An unseen object’s gravity can pull on a nearby star and change how it moves.',wzh:'看不見的天體的重力會拉動附近的恆星，改變它的運動。'}],
+quiz:[
+{q:'Roughly what share of Gaia’s observations does DR4 draw on?',zh:'DR4 大約用了 Gaia 多少比例的觀測？',o:['All of them','About a tenth','About half','Only the final year'],a:2,why:'DR4 uses the first 66 months, roughly half of what Gaia recorded.',wzh:'DR4 用了前 66 個月，大約是 Gaia 全部紀錄的一半。'},
+{q:'What does the writer mean by saying the data, “in effect”, lets researchers “replay” each star’s movement?',zh:'作者說資料「實際上」讓研究者能「重播」每顆星的移動，是什麼意思？',o:['The data includes video files with sound','Access to the individual measurements works almost like watching a recording of the motion','Researchers can now control the stars','The stars have started moving backwards'],a:1,why:'“In effect” means “in practice”: the individual measurements act like a recording.',wzh:'in effect 指「實際效果上」：逐筆測量就像一段紀錄影片。'},
+{q:'Which statement is attributed to MPIA rather than presented as widely confirmed?',zh:'哪個說法註明出自 MPIA，而不是多方確認的事實？',o:['Gaia stopped observing in January 2025','DR4 contains measurements of about 2.8 billion objects','Stellar motions are about 2.6 times more accurate than before','Gaia had previously found three dormant black holes'],a:2,why:'The article says “MPIA reports that stellar motions are about 2.6 times more accurate.”',wzh:'文章寫「MPIA 說恆星運動精確度約提升 2.6 倍」。'},
+{q:'Why can a dormant black hole only be inferred?',zh:'為什麼休眠黑洞只能用推斷的？',o:['It is hidden behind the Sun','It is too young to be seen','It is outside the Milky Way','It emits no light, so only its pull on a companion star reveals it'],a:3,why:'It gives off no light; only the wobble of a companion star shows it is there.',wzh:'它不發光，只有伴星的晃動透露它的存在。'},
+{q:'What is the writer’s main point in the final section?',zh:'作者在最後一段的主要觀點是什麼？',o:['All the exoplanets have been confirmed','DR4 may matter most because open access lets many researchers make new discoveries','Gaia will soon be launched again','The final release has been cancelled'],a:1,why:'The writer says DR4’s significance is “less about any single discovery than about access”.',wzh:'作者說 DR4 的意義「與其說在單一發現，不如說在開放取用」。'}]}
+};
+const V=[
+['telescope','n.','/ˈtelɪskəʊp/','a tool that makes things far away look closer and clearer','望遠鏡','A','Gaia is a space {telescope} from Europe.','Gaia 是一架來自歐洲的太空{望遠鏡}。'],
+['measure','v.','/ˈmeʒə/','to find out the size, amount or position of something','測量','A','It {measured} where each star is and how it moves.','它{測量}每顆星星的位置和移動方式。'],
+['huge','adj.','/hjuːdʒ/','very, very big','巨大的','A','ESA shared a {huge} new set of Gaia data.','歐洲太空總署公開了一批{龐大的} Gaia 新資料。'],
+['galaxy','n.','/ˈɡæləksi/','a very big group of stars, gas and dust in space','星系','A','Most of them are in our {galaxy}, the Milky Way.','它們大多在我們的{星系}——銀河系裡。'],
+['gravity','n.','/ˈɡrævəti/','the force that pulls things toward each other','重力','A','In a black hole, {gravity} is so strong that even light cannot get out.','黑洞的{重力}強到連光都逃不出來。'],
+['invisible','adj.','/ɪnˈvɪzəbl/','not possible to see','看不見的','A','Some stars wobble as they go around something {invisible}.','有些星星繞著某個{看不見的}東西轉時會搖晃。'],
+['release','n.','/rɪˈliːs/','a time when information is made available to the public','釋出；公開','B','ESA published Gaia’s fourth data {release}.','歐洲太空總署公布了 Gaia 第四次資料{釋出}。'],
+['observe','v.','/əbˈzɜːv/','to watch something carefully to learn about it','觀測','B','Gaia {observed} the sky from 2014 until January 2025.','Gaia 從 2014 年到 2025 年 1 月一直在{觀測}天空。'],
+['orbit','v.','/ˈɔːbɪt/','to travel around another object in space','繞……運行','B','A star wobbles as it {orbits} an unseen partner.','一顆恆星在{繞行}看不見的夥伴時會晃動。'],
+['massive','adj.','/ˈmæsɪv/','having a lot of mass; very heavy and big','質量大的','B','Each is more than five times as {massive} as the Sun.','每一個的{質量}都超過太陽的五倍。'],
+['candidate','n.','/ˈkændɪdət/','a possible choice that still needs to be checked','候選者','B','These exoplanets are only {candidates} and need to be checked.','這些系外行星只是{候選者}，還需要確認。'],
+['precision','n.','/prɪˈsɪʒn/','the quality of being very exact','精確度','B','Brown called the dataset unprecedented in size, scope and {precision}.','布朗說這份資料在規模、範圍和{精確度}上都前所未有。'],
+['catalogue','n.','/ˈkætəlɒɡ/','a complete list of things, often with details about each one','目錄；星表','C','Gaia has delivered its richest {catalogue} yet.','Gaia 交出了至今最豐富的{星表}。'],
+['unprecedented','adj.','/ʌnˈpresɪdentɪd/','never having happened or existed before','前所未有的','C','Brown called it {unprecedented} in size, scope and precision.','布朗說它在規模、範圍和精確度上都{前所未有}。'],
+['astrometry','n.','/əˈstrɒmətri/','the exact measurement of where stars are and how they move','天體測量學','C','Gaia’s strength lies less in photography than in {astrometry}.','Gaia 的強項與其說是拍照，不如說是{天體測量}。'],
+['dormant','adj.','/ˈdɔːmənt/','not active now, but still there','休眠的','C','A {dormant} black hole emits no light.','{休眠的}黑洞不會發出光。'],
+['infer','v.','/ɪnˈfɜː/','to work something out from evidence rather than see it directly','推斷','C','Its presence can only be {inferred} from the wobble of a companion star.','它的存在只能從伴星的晃動來{推斷}。'],
+['consortium','n.','/kənˈsɔːtiəm/','a group of organisations working together on a shared project','協作聯盟','C','Brown is a leading member of the {consortium} processing the data.','布朗是處理這些資料的{協作聯盟}主要成員。']];
+const GR={
+A:[['Past simple','過去式：說已經發生的事','It <b>went</b> to space in December 2013.','過去發生的事用過去式；go 的過去式是不規則的 went。'],
+['so + adjective + that','如此……以致於……','Gravity is <b>so</b> strong <b>that</b> even light cannot get out.','so + 形容詞 + that + 句子，說明「強到什麼程度、造成什麼結果」。'],
+['…, so …','……，所以……','They do not eat gas, <b>so</b> they do not shine.','so 連接原因和結果，前面是原因，後面是結果。']],
+B:[['Present perfect for news','新聞常用的現在完成式','Europe’s Gaia space telescope <b>has released</b> its biggest set of data so far.','剛發生、對現在有影響的消息，用 has/have + 過去分詞。'],
+['By + -ing','藉由……（方法）','<b>By comparing</b> these measurements over many years, scientists can work out how far away each star is.','by + 動名詞說明「用什麼方法」達成後面的結果。'],
+['… times as + adj. + as','是……的幾倍','Each is more than five <b>times as massive as</b> the Sun.','倍數 + as + 形容詞 + as，用來比較大小或數量。']],
+C:[['Past participle phrase at the start','句首的過去分詞片語','<b>Released by the European Space Agency on 2 December</b>, Gaia’s fourth data release draws on the first 66 months of observations.','句首的過去分詞片語補充說明主詞，等於 DR4, which was released by …'],
+['less in A than in B','與其說在 A，不如說在 B','Gaia’s strength lies <b>less in</b> photography <b>than in</b> astrometry.','用來修正讀者的預期，把重點放在 B；最後一段的 less about … than about … 也是同樣句型。'],
+['in effect','實際上；實質上','Researchers can access the individual measurements, <b>in effect</b> letting them replay how each star moved.','in effect 表示「從實際效果來看」，常接分詞片語說明結果。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
