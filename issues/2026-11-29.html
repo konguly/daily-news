@@ -119,6 +119,8 @@ html{scroll-padding-top:140px}
 .nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
 .rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
 .rw.w-on{background:#9d8de6;color:#fff}
+.rw.ha{cursor:pointer}
+.rw.t-on{background:#9d8de6;color:#fff;border-radius:3px}
 .reading .rw{cursor:pointer}
 @media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
 .pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
@@ -262,7 +264,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </section>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint">Tap any word to read from there<span class="zh">（朗讀或暫停時點任一個英文字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="hd"><b>Listen</b><span class="hint">Tap a word to hear it · while reading, tap to read from there<span class="zh">（點英文字可以聽它的發音；朗讀或暫停時點字，就從那個字開始唸）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <span class="tm" id="tc">0:00</span>
@@ -685,6 +687,7 @@ let floorK=-1,unmuteAt=null,umT=0;
 function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
 function speakFrom(i){
   if(!T.length)return;
+  wOff();
   if(vbtn){sayOff();if(VA)VA.el.pause()}
   if(AUD){
     gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
@@ -781,6 +784,7 @@ function align(words){
     prev=k;
   }
   for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+  for(const t of T)t.el.classList.toggle('ha',t.e!=null);
 }
 function audioUI(){
   const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
@@ -814,6 +818,29 @@ function loop(){
   if(k!==lastW)mark(k);else time();
   raf=requestAnimationFrame(loop);
 }
+/* ---- tap a word to hear it: recorded words only, otherwise silent ---- */
+let wraf=0,wOn=false,wEls=[];
+function wOff(){
+  cancelAnimationFrame(wraf);
+  if(wOn&&AUD&&!playing)AUD.el.pause();
+  wOn=false;wEls.forEach(e=>e.classList.remove('t-on'));wEls=[];
+}
+function sayTap(w){
+  wOff();
+  if(!AUD)return;
+  const g=w.closest('.g'),els=g?[...g.querySelectorAll('.rw')]:[w];
+  const i0=+els[0].dataset.i,i1=+els[els.length-1].dataset.i,A0=T[i0],A1=T[i1];
+  if(!A0||!A1||A0.e==null||A1.e==null)return;
+  const pv=T[i0-1],nx=T[i1+1];
+  const st=Math.max(0,A0.a-0.1,pv&&pv.e!=null?Math.min(pv.e,A0.a):0);
+  const en=Math.max(A1.e,Math.min(A1.e+0.08,nx&&nx.e!=null?nx.a:A1.e+0.08));
+  if(vbtn)sayOff();if(synth)synth.cancel();
+  const el=AUD.el;
+  clearTimeout(umT);unmuteAt=null;el.muted=false;el.playbackRate=1;el.currentTime=st;
+  wOn=true;wEls=els;els.forEach(e=>e.classList.add('t-on'));
+  const watch=()=>{if(!wOn)return;if(el.currentTime>=en||el.paused||el.ended){wOff();return}wraf=requestAnimationFrame(watch)};
+  el.play().then(()=>{if(wOn)wraf=requestAnimationFrame(watch)}).catch(()=>wOff());
+}
 /* ---- vocabulary word and example sentence pronunciation ---- */
 let VA=null,XA=null,vraf=0,vbtn=null;
 async function loadClip(kind){
@@ -828,6 +855,7 @@ async function loadClip(kind){
 async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
 function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
 function sayClip(kind,k,btn){
+  wOff();
   if(playing)stop();
   sayOff();if(synth)synth.cancel();
   vbtn=btn;btn.classList.add('on');
@@ -903,6 +931,7 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
 {
   $('pp').addEventListener('click',()=>{
     if(playing){stop();return}
+    wOff();
     if(vbtn){sayOff();if(VA)VA.el.pause()}
     if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
     speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
@@ -923,8 +952,9 @@ else{const v=$('vs');if(v)v.parentElement.remove()}
     else if(playing)speakFrom(cur);else time();
   });
   document.addEventListener('click',e=>{
-    const w=e.target.closest&&e.target.closest('.rw');
-    if(w&&!w.closest('.g')&&(playing||lastW>=0)){e.preventDefault();speakFrom(+w.dataset.i)}
+    const w=e.target.closest&&e.target.closest('.rw');if(!w)return;
+    if(playing||lastW>=0){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}}
+    else sayTap(w);
   });
 }
 
