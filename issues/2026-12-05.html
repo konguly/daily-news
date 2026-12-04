@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-05</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a blue Earth from space with a glowing warm patch in the Pacific and a tall thermometer reading high, on a deep night-blue background
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Saturday, 5 December 2026 · Environment · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Earth Has Its First Month Above 2 Degrees of Warming</h2>
+    <p class="sub" id="sub">Europe’s Copernicus climate service says November 2026 was about 2.05 degrees Celsius warmer than before the industrial age, pushed up by climate change and a very strong El Niño.</p>
+    <p class="subzh zh">地球首度出現暖化超過 2 度的月份：歐洲 Copernicus 氣候服務說，2026 年 11 月比工業化前高了約 2.05°C，氣候變遷加上超強聖嬰現象把氣溫推上新高</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a blue Earth seen from space with a glowing orange patch of warm water in the Pacific Ocean, and a tall thermometer beside it with its red line near the top">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1440"/><stop offset="1" stop-color="#23306b"/></linearGradient>
+        <radialGradient id="sea" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#5b8de0"/><stop offset="1" stop-color="#1f3a7a"/></radialGradient>
+        <radialGradient id="warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fb923c" stop-opacity=".95"/><stop offset=".6" stop-color="#f97316" stop-opacity=".55"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset=".7" stop-color="#fb923c" stop-opacity="0"/><stop offset=".86" stop-color="#fb923c" stop-opacity=".35"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient>
+        <clipPath id="globe"><circle cx="210" cy="170" r="118"/></clipPath>
+      </defs>
+      <rect width="520" height="340" fill="url(#sky)"/>
+      <g fill="#ffffff">
+        <circle cx="40" cy="40" r="1.6"/><circle cx="96" cy="300" r="1.2"/><circle cx="380" cy="30" r="1.8"/><circle cx="470" cy="60" r="1.2"/><circle cx="30" cy="160" r="1.1"/>
+        <circle cx="495" cy="300" r="1.5"/><circle cx="60" cy="250" r="1.3"/><circle cx="350" cy="310" r="1.2"/><circle cx="140" cy="22" r="1"/><circle cx="300" cy="20" r="1.3"/>
+      </g>
+      <circle cx="210" cy="170" r="150" fill="url(#glow)"/>
+      <circle cx="210" cy="170" r="118" fill="url(#sea)"/>
+      <g clip-path="url(#globe)">
+        <path d="M100 90 C130 70 170 80 175 110 C178 135 150 140 140 165 C132 185 110 190 98 170 C88 150 85 110 100 90Z" fill="#4f9d69"/>
+        <path d="M255 70 C290 60 325 85 318 115 C312 140 285 135 280 160 C276 185 300 205 292 235 C286 258 262 262 252 240 C242 218 250 190 240 170 C230 150 228 95 255 70Z" fill="#4f9d69"/>
+        <path d="M150 230 C170 222 190 232 186 250 C182 268 160 272 150 262 C140 252 138 236 150 230Z" fill="#4f9d69"/>
+        <ellipse cx="190" cy="185" rx="72" ry="34" fill="url(#warm)"/><ellipse cx="190" cy="185" rx="34" ry="14" fill="#fb923c" opacity=".85"/>
+        <path d="M95 60 C150 40 260 40 330 70 L330 40 L95 40Z" fill="#f4f7ff" opacity=".9"/>
+      </g>
+      <circle cx="210" cy="170" r="118" fill="none" stroke="#c9d6ff" stroke-width="2" opacity=".6"/>
+      <g transform="translate(410 50)">
+        <rect x="-18" y="0" width="36" height="210" rx="18" fill="#f6f8fc" stroke="#c9d6ff" stroke-width="2"/>
+        <circle cx="0" cy="232" r="30" fill="#dc2626" stroke="#f6f8fc" stroke-width="4"/>
+        <rect x="-8" y="26" width="16" height="200" rx="8" fill="#dc2626"/>
+        <g stroke="#5a6378" stroke-width="2">
+          <path d="M18 40 H30"/><path d="M18 80 H26"/><path d="M18 120 H30"/><path d="M18 160 H26"/><path d="M18 200 H30"/>
+        </g>
+        <g class="drop"><circle cx="-44" cy="34" r="7" fill="#ffd66b"/><circle cx="-44" cy="34" r="13" fill="#ffd66b" opacity=".25"/></g>
+      </g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>2.05°C</b><span>November 2026’s global average above the 1850–1900 level</span><span class="zh fzh">2026 年 11 月全球平均氣溫比 1850～1900 年高出的幅度</span><small>Copernicus · AP · Bloomberg</small></div>
+  <div><b>0.27°C</b><span>how much it beat the old record month, December 2023</span><span class="zh fzh">超越舊紀錄月份（2023 年 12 月）的幅度</span><small>Bloomberg · AFP · IFLScience</small></div>
+  <div><b>2.3°C</b><span>the single-day global high, on 28 November</span><span class="zh fzh">11 月 28 日的單日全球最高值</span><small>Bloomberg · AFP</small></div>
+  <div><b>1940</b><span>the year Copernicus records begin</span><span class="zh fzh">Copernicus 紀錄的起始年份</span><small>AFP · IFLScience</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">People burn coal, oil and gas<small>人類燃燒煤、石油和天然氣</small></div>
+          <div class="box a">Heat-trapping gases slowly warm the planet<small>留住熱的氣體讓地球慢慢變暖</small></div>
+          <div class="box a">A very strong El Niño warms the Pacific<small>超強聖嬰現象讓太平洋變暖</small></div>
+        </div>
+        <div class="lbl">↓ together they<span class="zh"> 兩者加在一起</span></div>
+        <div class="row">
+          <div class="box b">Push the global average to a record<small>把全球平均氣溫推上紀錄</small></div>
+          <div class="box b">Set new daily highs in late November<small>11 月下旬創下單日新高</small></div>
+          <div class="box b">Make parts of the Arctic far warmer than normal<small>讓北極部分地區比正常溫暖許多</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">November 2026 becomes the first month above 2°C — but the Paris limit is a long-term average, so it has not been broken yet<small>2026 年 11 月成為第一個超過 2°C 的月份；但巴黎協定的上限看的是長期平均，所以還沒被突破</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Copernicus, the EU’s climate service, reported that November 2026 averaged about 2.05°C above the 1850–1900 level<small>歐盟氣候服務 Copernicus 報告，2026 年 11 月平均比 1850～1900 年高約 2.05°C</small></li>
+        <li>It is the first calendar month on record above 2°C; it beat the old record, December 2023, by about 0.27°C<small>這是紀錄中第一個超過 2°C 的月份，比舊紀錄（2023 年 12 月）高約 0.27°C</small></li>
+        <li>On 28 November, the daily global average reached about 2.3°C above pre-industrial levels, the highest in records back to 1940<small>11 月 28 日單日全球平均高出約 2.3°C，是 1940 年有紀錄以來最高</small></li>
+        <li>Scientists link the heat to long-term warming from fossil fuels plus a very strong El Niño<small>科學家認為高溫來自燃燒化石燃料造成的長期暖化，加上超強聖嬰現象</small></li>
+        <li>The Paris Agreement’s 2°C limit refers to a long-term average, so one month above it does not mean the limit has been broken<small>巴黎協定的 2°C 上限指長期平均，單一月份超過並不代表上限已被突破</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Samantha Burgess (Copernicus), to AP:</b> an El Niño usually adds about 0.2°C, and this one may add about twice that; parts of the Arctic were 12 to 16°C above normal<small>伯吉斯（Copernicus）對美聯社說：聖嬰現象通常讓全球升溫約 0.2°C，這次可能約兩倍；北極部分地區比正常高 12 到 16°C</small></li>
+        <li><b>Zeke Hausfather (Berkeley Earth), to Bloomberg:</b> “legitimately surprised and worried” to see a month above 2°C this early; only five days had ever passed 2°C before this November<small>豪斯法瑟（柏克萊地球）對彭博說：這麼早就出現超過 2°C 的月份，讓他「真的很驚訝也很擔心」；在今年 11 月之前，只有 5 天超過 2°C</small></li>
+        <li><b>Andrew Dessler (Texas A&amp;M University), to AP:</b> 45 mainstream climate models had put the midpoint for reaching this level at 2034. <b>Bloomberg:</b> as recently as July, models gave only about a 35% chance of a 2°C month in early 2027<small>德斯勒（德州農工大學）對美聯社說：45 個主流氣候模型預估達到這個程度的中位年份是 2034 年。彭博：直到 7 月，模型還只估計 2027 年初出現 2°C 月份的機率約 35%</small></li>
+        <li><b>Johan Rockström (Potsdam Institute for Climate Impact Research):</b> a planet showing “its first signs of instability”<small>洛克斯特倫（波茨坦氣候影響研究所）：地球正出現「最初的不穩定徵兆」</small></li>
+        <li><b>World Meteorological Organization (via AFP):</b> El Niño should last until at least February 2027; some scientists say 2027 could be the hottest year on record; Kim Cobb (Brown University) told AP it is “not too soon to worry”<small>世界氣象組織（據法新社）：聖嬰現象至少會持續到 2027 年 2 月；有些科學家說 2027 年可能成為史上最熱的一年；柯布（布朗大學）對美聯社說，現在擔心「並不嫌早」</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>One month is not the long-term average.</b> A headline like “The world has broken the 2°C limit” goes further than the scientists do. The Paris limit is about many years, not one month.<small>一個月不等於長期平均：「世界已突破 2°C 上限」這種標題說得比科學家還多；巴黎協定的上限看的是多年平均，不是單一月份。</small></li>
+      <li><b>Check the starting point.</b> 2.05°C is compared with 1850–1900. Copernicus’s Climate Pulse website also shows numbers compared with 1991–2020, which look smaller. Same weather, different baseline.<small>看清楚比較的基準：2.05°C 是和 1850～1900 年比；Copernicus 的 Climate Pulse 網站也有和 1991～2020 年比的數字，看起來比較小。同樣的天氣，基準不同，數字就不同。</small></li>
+      <li><b>“Preliminary” means early.</b> These are first figures and may be adjusted a little later. That is normal in science, not a sign that the data is wrong.<small>「初步」代表還不是最終數字：之後可能小幅調整，這在科學上很正常，不代表資料有錯。</small></li>
+      <li><b>Feelings are quotes, not measurements.</b> Words like “crazy” and “horrifying” are scientists’ reactions. Good reporting keeps them in quotation marks and says who said them.<small>情緒用語是引述，不是測量結果：「瘋狂」「可怕」是科學家的反應，好的報導會加上引號並註明是誰說的。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Is it better for news about climate to focus on dramatic records like “the hottest month ever”, or on slower long-term averages? Which helps people understand more?</b><br><span class="zh" style="color:var(--soft)">氣候新聞應該強調「史上最熱月份」這種驚人紀錄，還是變化較慢的長期平均？哪一種比較能幫助大家理解？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      “El Niño” is Spanish for “the boy”, a name linked to the Christ child. Fishermen off the coast of South America used it because the unusually warm water often arrived around Christmas.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">「El Niño（聖嬰）」在西班牙文是「男孩」的意思，指的是聖嬰耶穌。南美洲沿岸的漁民這樣稱呼它，因為異常溫暖的海水常在聖誕節前後出現。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s">Associated Press (via PBS NewsHour) — ‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s (2 Dec 2026)</a></li>
+    <li><a href="https://www.usnews.com/news/world/articles/2026-12-02/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s">Associated Press (via U.S. News) — same report (2 Dec 2026)</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-02/global-warming-reached-2c-in-november-with-el-nino-spiking-heat">Bloomberg — Global Warming Reached 2C in November With El Niño Spiking Heat (2 Dec 2026)</a></li>
+    <li><a href="https://www.insurancejournal.com/news/international/2026/12/02/894223.htm">Insurance Journal — republished Bloomberg report (2 Dec 2026)</a></li>
+    <li><a href="https://oceanographicmagazine.com/news/november-becomes-first-month-on-record-above-2c-as-el-nino-heats-the-pacific/">Oceanographic Magazine (with AFP) — November first month on record above 2°C as El Niño heats Pacific (Dec 2026)</a></li>
+    <li><a href="https://www.iflscience.com/november-was-the-hottest-month-on-record-surpassing-the-2c-of-warming-threshold-85367">IFLScience — November Was The Hottest Month On Record, Surpassing The 2°C Of Warming Threshold (Dec 2026)</a></li>
+    <li><a href="https://pulse.climate.copernicus.eu/">Copernicus Climate Change Service — Climate Pulse (daily global temperature data)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"Last month was the hottest month that scientists have ever measured. For the first time, the whole world was more than 2 degrees Celsius warmer than long ago for a full month.",
+secs:[
+['A very hot November','非常熱的 11 月',
+ "Copernicus is a [[climate|氣候|the usual weather in a place over a long time]] service in Europe. It checks the [[temperature|溫度|how hot or cold something is]] of the whole world every day. This week, it said that November 2026 was the hottest month in its [[records|紀錄|facts that are written down and kept for later]]. These records go back to 1940. On average, the world was about 2.05 degrees Celsius warmer than in the years 1850 to 1900. That was before people used a lot of coal and oil.",
+ 'Copernicus 是歐洲的氣候服務機構，每天檢查全世界的溫度。本週它說，2026 年 11 月是它紀錄中最熱的月份，紀錄從 1940 年開始。全球平均比 1850～1900 年高了約 2.05°C，那時人類還沒大量使用煤和石油。'],
+['Why so hot?','為什麼這麼熱？',
+ "Scientists say there are two reasons. First, people burn coal, oil and gas. This puts gases into the air, and these gases keep heat near the Earth. Second, there is a very strong El Niño. In an El Niño, part of the Pacific [[Ocean|海洋|a very large area of salt water]] gets warmer than usual. This makes the whole world hotter for a while.",
+ '科學家說有兩個原因：第一，人類燃燒煤、石油和天然氣，把會留住熱的氣體排到空氣中；第二，現在有很強的聖嬰現象：太平洋的一部分海水比平常溫暖，讓全世界暫時變得更熱。'],
+['The hottest day','最熱的一天',
+ "On 28 November, the world was about 2.3 degrees warmer than long ago. That was the hottest single day in the records. Many scientists were [[surprised|驚訝的|feeling that something is not what you expected]]. They did not think a month this hot would come so soon. Some scientists think 2027 could be the hottest year ever.",
+ '11 月 28 日，全世界比過去高了約 2.3°C，是紀錄中最熱的一天。許多科學家很驚訝，沒想到這麼熱的月份會這麼快出現。有些科學家認為，2027 年可能成為史上最熱的一年。'],
+['Is the goal broken?','目標失敗了嗎？',
+ "In 2015, almost every country signed the Paris Agreement. They agreed to keep the warming well below 2 degrees. This [[goal|目標|something you want and plan to reach]] is about the average over many years, not just one month. So the goal is not broken yet. But many scientists are worried. They say the new record shows how fast the Earth is getting warmer.",
+ '2015 年，幾乎所有國家都簽了《巴黎協定》，同意讓暖化維持在遠低於 2°C。這個目標看的是多年平均，不是單一月份，所以還沒失敗。但許多科學家很擔心，說這個新紀錄顯示地球變暖得有多快。']],
+qs:[
+['What does Copernicus check every day?','Copernicus 每天檢查什麼？','The temperature of the whole world. 全世界的溫度。'],
+['How much warmer than 1850 to 1900 was November 2026?','2026 年 11 月比 1850～1900 年高了多少？','About 2.05 degrees Celsius. 約 2.05°C。'],
+['What are the two reasons for the heat?','造成高溫的兩個原因是什麼？','People burning coal, oil and gas, and a very strong El Niño. 人類燃燒煤、石油和天然氣，以及很強的聖嬰現象。'],
+['What happened on 28 November?','11 月 28 日發生了什麼事？','It was the hottest single day in the records. 那天是紀錄中最熱的一天。'],
+['Why is the Paris goal not broken yet?','為什麼巴黎協定的目標還沒失敗？','It is about the average over many years, not one month. 它看的是多年平均，不是單一月份。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of ice cream','A record-hot month on Earth','A football match in the snow','A new planet far away'],a:1,why:'The headline talks about warming, and the picture shows the Earth and a very high thermometer.',wzh:'標題提到暖化，圖片畫的是地球和一支溫度很高的溫度計。'},
+{q:'What happens when people burn coal, oil and gas?',zh:'人類燃燒煤、石油和天然氣時，會發生什麼事？',o:['Gases go into the air and keep heat near the Earth','The Moon comes closer','It snows more everywhere','Nothing happens'],a:0,why:'Burning these fuels puts gases into the air that trap heat.',wzh:'燃燒這些燃料會把留住熱的氣體排到空氣中。'}],
+quiz:[
+{q:'Where is Copernicus from?',zh:'Copernicus 來自哪裡？',o:['Asia','Africa','South America','Europe'],a:3,why:'The article says Copernicus is a climate service in Europe.',wzh:'文章說 Copernicus 是歐洲的氣候服務機構。'},
+{q:'How far back do the Copernicus records go?',zh:'Copernicus 的紀錄從哪一年開始？',o:['1850','1940','2015','2026'],a:1,why:'The records go back to 1940.',wzh:'紀錄從 1940 年開始。'},
+{q:'What happens in an El Niño?',zh:'聖嬰現象發生時會怎樣？',o:['Part of the Pacific Ocean gets warmer than usual','A big storm hits Europe','All the ice in the world melts','The wind stops'],a:0,why:'In an El Niño, part of the Pacific Ocean gets warmer than usual.',wzh:'聖嬰現象發生時，太平洋的一部分海水比平常溫暖。'},
+{q:'What was special about 28 November?',zh:'11 月 28 日有什麼特別？',o:['It snowed everywhere','It was the coldest day','It was the hottest single day in the records','The ocean froze'],a:2,why:'It was the hottest single day in the records, about 2.3 degrees warmer than long ago.',wzh:'那天是紀錄中最熱的一天，比過去高了約 2.3°C。'},
+{q:'Why is the Paris goal not broken yet?',zh:'為什麼巴黎協定的目標還沒失敗？',o:['Because November was cold','Because the goal is about the average over many years','Because nobody measured','Because the goal is only for Europe'],a:1,why:'The goal is about the average over many years, not just one month.',wzh:'這個目標看的是多年平均，不是單一月份。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:"November 2026 has become the first month on record in which the world was more than 2 degrees Celsius warmer than before the industrial age, according to Europe’s Copernicus climate service.",
+secs:[
+['A new record','新紀錄',
+ "This week, the Copernicus Climate Change Service, which is run by the European Union, released its [[preliminary|初步的|early and not yet final]] data for November. It found that the world’s average surface temperature was about 2.05 degrees Celsius above the average for 1850 to 1900. Scientists use that period to show what the climate was like before people burned large amounts of coal, oil and gas. November beat the previous record month, December 2023, by about 0.27 degrees. Copernicus records go back to 1940.",
+ '本週，歐盟營運的 Copernicus 氣候變遷服務公布 11 月初步資料：全球地表平均氣溫比 1850～1900 年的平均高約 2.05°C。科學家用那段時期代表人類大量燃燒煤、石油和天然氣之前的氣候。11 月比舊紀錄月份（2023 年 12 月）高約 0.27°C；Copernicus 紀錄從 1940 年開始。'],
+['Two causes working together','兩個原因加在一起',
+ "Scientists say the heat comes from two things working together. The first is long-term [[global warming|全球暖化|the slow rise in Earth’s average temperature]], caused mainly by burning fossil fuels. The second is a very strong El Niño, a natural [[pattern|模式|something that happens again and again in a similar way]] in which the surface of the tropical Pacific Ocean becomes [[unusually|異常地|more than is normal]] warm and gives off extra heat into the air. Samantha Burgess, a lead scientist at Copernicus, told the Associated Press that an El Niño usually adds about 0.2 degrees to global temperatures, and that this one may be adding about twice that.",
+ '科學家說高溫來自兩個因素：一是主要由燃燒化石燃料造成的長期全球暖化；二是超強聖嬰現象，也就是熱帶太平洋表面變得異常溫暖、把額外的熱釋放到空氣中的自然模式。Copernicus 首席科學家伯吉斯對美聯社說，聖嬰現象通常讓全球升溫約 0.2°C，這次可能約兩倍。'],
+['Hot days and a warm Arctic','炎熱的日子和溫暖的北極',
+ "The heat was not limited to one or two days. On 28 November, the daily global average reached about 2.3 degrees above pre-industrial levels, the highest daily figure in the records. According to Burgess, temperatures in parts of the [[Arctic|北極地區|the very cold area around the North Pole]] were 12 to 16 degrees above normal. Zeke Hausfather, a scientist at the research group Berkeley Earth, told Bloomberg he was “legitimately surprised and [[worried|擔心的|feeling that something bad may happen]]” to see a month above 2 degrees this early. He added that before this November, only five days had ever been more than 2 degrees above pre-industrial levels. As recently as July, computer models had given only about a 35% chance of a month above 2 degrees in early 2027, Bloomberg reported.",
+ '高溫不只一兩天。11 月 28 日單日全球平均比工業化前高約 2.3°C，是紀錄中最高的一天。伯吉斯說，北極部分地區比正常高了 12 到 16°C。研究團體「柏克萊地球」的豪斯法瑟對彭博說，這麼早就看到超過 2°C 的月份，他「真的很驚訝也很擔心」；他補充，今年 11 月之前只有 5 天超過 2°C。據彭博報導，直到 7 月，電腦模型還只估計 2027 年初出現超過 2°C 月份的機率約 35%。'],
+['What it means for the Paris goal','對巴黎協定目標的意義',
+ "Under the 2015 Paris Agreement, countries agreed to keep warming “well below” 2 degrees. That limit refers to the average over about 20 years, so one hot month does not mean the limit has been [[exceeded|超過|gone above a limit or amount]]. Still, Johan Rockström, director of Germany’s Potsdam Institute for Climate Impact Research, said November’s heat points to a planet showing “its first signs of instability.” The World Meteorological Organization expects El Niño to last until at least February 2027, and some scientists, including Hausfather, say 2027 could become the hottest year on record. Hausfather told the AP he would not be surprised to see two or three more months at 2 degrees or more.",
+ '依照 2015 年的《巴黎協定》，各國同意把暖化控制在「遠低於」2°C。這個上限指的是約 20 年的平均，所以一個很熱的月份不代表已經超過上限。不過德國波茨坦氣候影響研究所所長洛克斯特倫說，11 月的高溫顯示地球出現「最初的不穩定徵兆」。世界氣象組織預期聖嬰現象至少持續到 2027 年 2 月，包括豪斯法瑟在內的一些科學家說，2027 年可能成為史上最熱的一年；豪斯法瑟對美聯社說，再出現兩三個達到 2°C 以上的月份，他也不會意外。']],
+qs:[
+['Why do scientists use the period 1850 to 1900?','科學家為什麼使用 1850～1900 年這段時期？','To show what the climate was like before people burned large amounts of fossil fuels. 用來代表人類大量燃燒化石燃料之前的氣候。'],
+['Which month held the record before, and by how much was it beaten?','之前的紀錄是哪個月？被超越了多少？','December 2023, by about 0.27 degrees. 2023 年 12 月，被超越約 0.27°C。'],
+['What is El Niño?','聖嬰現象是什麼？','A natural pattern in which the surface of the tropical Pacific becomes unusually warm. 熱帶太平洋表面變得異常溫暖的自然模式。'],
+['Which claims in the article come from Samantha Burgess?','文章中哪些說法出自伯吉斯？','That El Niño may be adding about twice its usual 0.2 degrees, and that parts of the Arctic were 12 to 16 degrees above normal. 聖嬰現象可能帶來平常約 0.2°C 的兩倍升溫，以及北極部分地區比正常高 12 到 16°C。'],
+['Why does one hot month not mean the Paris limit has been exceeded?','為什麼一個很熱的月份不代表已超過巴黎協定上限？','Because the limit refers to the average over about 20 years. 因為上限指的是約 20 年的平均。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new world record in running','A cold winter in Europe','A record-warm month for the whole planet','A new rocket to Mars'],a:2,why:'The headline mentions a month above 2 degrees of warming, and the picture shows the Earth with a hot thermometer.',wzh:'標題提到暖化超過 2 度的月份，圖片是地球和一支很熱的溫度計。'},
+{q:'What is the Paris Agreement mainly about?',zh:'《巴黎協定》主要是關於什麼？',o:['Limiting global warming','Building a new airport in France','Sharing football players','Protecting old buildings'],a:0,why:'In the Paris Agreement, countries agreed to limit global warming.',wzh:'在《巴黎協定》中，各國同意限制全球暖化。'}],
+quiz:[
+{q:'Who runs the Copernicus Climate Change Service?',zh:'Copernicus 氣候變遷服務由誰營運？',o:['The United Nations','The European Union','NASA','Berkeley Earth'],a:1,why:'The article says it “is run by the European Union”.',wzh:'文章說它「由歐盟營運」。'},
+{q:'Which statement does the article attribute to Samantha Burgess?',zh:'文章把哪個說法註明出自伯吉斯？',o:['This El Niño may be adding about twice the usual 0.2 degrees','2027 will definitely be the hottest year','The Paris Agreement has failed','Copernicus records began in 1850'],a:0,why:'Burgess told the Associated Press that this El Niño may be adding about twice the usual amount.',wzh:'伯吉斯對美聯社說，這次聖嬰現象帶來的升溫可能是平常的兩倍左右。'},
+{q:'What happened on 28 November?',zh:'11 月 28 日發生了什麼事？',o:['The Arctic froze completely','El Niño ended','The daily global average reached about 2.3 degrees above pre-industrial levels','Copernicus stopped measuring'],a:2,why:'On 28 November the daily global average reached about 2.3 degrees above pre-industrial levels.',wzh:'11 月 28 日單日全球平均比工業化前高約 2.3°C。'},
+{q:'Who told Bloomberg he was “legitimately surprised and worried”?',zh:'誰對彭博說他「真的很驚訝也很擔心」？',o:['Johan Rockström','Samantha Burgess','A spokesperson for the WMO','Zeke Hausfather'],a:3,why:'Zeke Hausfather of Berkeley Earth said it.',wzh:'是柏克萊地球的豪斯法瑟說的。'},
+{q:'Why has the Paris limit not been exceeded yet?',zh:'為什麼巴黎協定的上限還沒被超過？',o:['November was colder than October','The limit refers to the average over about 20 years','The Copernicus data is wrong','The agreement ended in 2020'],a:1,why:'The limit refers to a long-term average, so one month cannot break it.',wzh:'上限指的是長期平均，單一月份無法突破它。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:"For the first time since reliable records began, a whole month has averaged more than 2 degrees Celsius above pre-industrial temperatures — a level that, as a long-term average, the world has promised to stay well below.",
+secs:[
+['A threshold crossed — for now','跨過門檻——暫時的',
+ "Publishing its [[preliminary|初步的|released early and possibly adjusted later]] figures this week, the European Union’s Copernicus Climate Change Service reported that November 2026 averaged about 2.05 degrees Celsius above the 1850–1900 baseline, making it the first calendar month on record to pass the 2-degree [[threshold|門檻|a level at which something starts or changes]]. The margin was striking: the month beat the previous record, set in December 2023, by roughly 0.27 degrees, prompting scientists quoted by the Associated Press to call the readings “crazy” and “horrifying”. The daily figures were even more extreme, with the global average on 28 November reaching about 2.3 degrees above pre-industrial levels, the highest in records going back to 1940.",
+ 'Copernicus 本週公布初步數字：2026 年 11 月平均比 1850～1900 年基準高約 2.05°C，成為紀錄中第一個跨過 2 度門檻的月份。差距驚人：比 2023 年 12 月的舊紀錄高約 0.27°C，美聯社引述的科學家形容「瘋狂」「可怕」。單日數字更極端：11 月 28 日全球平均高出約 2.3°C，是 1940 年有紀錄以來最高。'],
+['A natural cycle on a rising baseline','疊在上升基線上的自然循環',
+ "Scientists [[attribute|把……歸因於|say that something is caused by something else]] the spike to two forces acting together. The underlying driver is long-term warming from burning fossil fuels. Layered on top of it is an exceptionally strong El Niño, a recurring warming of the eastern tropical Pacific that releases heat from the ocean into the [[atmosphere|大氣層|the layer of gases around the Earth]]. Samantha Burgess, a lead scientist at Copernicus, told the Associated Press that an El Niño typically adds about 0.2 degrees to global temperatures, whereas this record-setting event may be adding roughly twice that. In other words, the record is less about El Niño alone than about a natural cycle arriving on top of an already [[elevated|升高的|raised to a higher level than usual]] baseline. Nor has the event necessarily peaked: Bloomberg noted that global air temperatures tend to reach their high point about three months after the eastern Pacific’s waters do.",
+ '科學家把這次飆升歸因於兩股力量：根本原因是燃燒化石燃料造成的長期暖化，疊在上面的是一次異常強烈的聖嬰現象，把海洋的熱釋放到大氣中。伯吉斯對美聯社說，聖嬰通常讓全球升溫約 0.2°C，這次可能約兩倍。換句話說，紀錄與其說是聖嬰單獨造成，不如說是自然循環疊加在早已升高的基線上。而且高峰可能還沒到：彭博指出，全球氣溫通常在東太平洋海水達到高峰約三個月後才達到最高。'],
+['Ahead of schedule','比預期提早',
+ "What unsettled many researchers was the timing. Andrew Dessler, a climate scientist at Texas A&M University, told the AP that 45 mainstream climate models had placed the midpoint for reaching this level at 2034. As recently as July, according to Bloomberg, models had given only about a 35% chance of a 2-degree month in early 2027; instead, one arrived months sooner. Zeke Hausfather of Berkeley Earth told Bloomberg he was “legitimately surprised and worried” to see such a month this early, noting that only five days had ever exceeded 2 degrees before this November. Meanwhile, Burgess reported that parts of the Arctic had been 12 to 16 degrees warmer than normal, an [[anomaly|偏差值；異常|a difference from what is normal or expected]] far larger than the global figure.",
+ '讓許多研究者不安的是時間點。德州農工大學的德斯勒對美聯社說，45 個主流氣候模型預估達到這個程度的中位年份是 2034 年；據彭博報導，直到 7 月，模型還只估計 2027 年初出現 2°C 月份的機率約 35%，結果提早好幾個月就出現了。柏克萊地球的豪斯法瑟對彭博說，這麼早出現這樣的月份讓他「真的很驚訝也很擔心」，並指出今年 11 月之前只有 5 天超過 2°C。伯吉斯也說，北極部分地區比正常高 12 到 16°C，偏差遠大於全球數字。'],
+['Why it matters','為什麼重要',
+ "It would be [[misleading|誤導的|giving people a wrong idea, even if not exactly false]] to claim that the Paris Agreement’s limit has already been broken. Its goal of keeping warming “well below” 2 degrees refers to a long-term average, generally measured over about 20 years, so a single month cannot breach it. Yet the record matters precisely because it offers a preview: according to Bloomberg, Hausfather has written that a month like this one could look “pretty ordinary” once the long-term average reaches 2 degrees. Johan Rockström, director of Germany’s Potsdam Institute for Climate Impact Research, described November’s heat as a sign of a planet showing “its first signs of instability.” With the World Meteorological Organization expecting El Niño to last until at least February 2027, some scientists warn that 2027 could set a new annual record; Kim Cobb of Brown University told the AP it was “not too soon to worry” about that.",
+ '說巴黎協定的上限已被突破是誤導的：「遠低於 2°C」指的是約 20 年的長期平均，單一月份無法突破它。但這個紀錄的意義正在於它是一次「預告」：據彭博報導，豪斯法瑟寫道，等長期平均達到 2°C 時，像這樣的月份可能會「相當普通」。洛克斯特倫形容這是地球出現「最初的不穩定徵兆」。世界氣象組織預期聖嬰至少持續到 2027 年 2 月，一些科學家警告 2027 年可能創下新的年度紀錄；布朗大學的柯布對美聯社說，現在就擔心「並不嫌早」。']],
+qs:[
+['What made November 2026’s margin over the old record so striking?','為什麼 2026 年 11 月超越舊紀錄的幅度如此驚人？','It beat December 2023 by roughly 0.27 degrees, which led scientists to call the readings “crazy” and “horrifying”. 它比 2023 年 12 月高約 0.27°C，讓科學家形容數據「瘋狂」「可怕」。'],
+['According to Burgess, how much is this El Niño adding compared with a typical one?','根據伯吉斯，這次聖嬰比一般聖嬰多帶來多少升溫？','Roughly twice the usual 0.2 degrees. 大約是平常 0.2°C 的兩倍。'],
+['Why did the timing unsettle researchers?','為什麼這個時間點讓研究者不安？','Climate models had placed the midpoint for reaching this level at 2034, according to Dessler. 據德斯勒說，氣候模型預估達到這個程度的中位年份是 2034 年。'],
+['Why can a single month not breach the Paris limit?','為什麼單一月份無法突破巴黎協定上限？','The limit refers to a long-term average, generally over about 20 years. 上限指的是長期平均，通常約 20 年。'],
+['In what sense, according to the writer, is the record a “preview”?','作者認為這個紀錄在什麼意義上是一次「預告」？','A month like this could become “pretty ordinary” once the long-term average reaches 2 degrees, as Hausfather has written. 正如豪斯法瑟所寫，等長期平均達到 2°C，這樣的月份可能變得「相當普通」。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to cool the Earth with giant mirrors','A record-warm month and what it means for climate goals','A heatwave in one city','The discovery of a new ocean current'],a:1,why:'The headline describes the first month above 2 degrees of warming, and the picture shows a warming Earth.',wzh:'標題描述第一個暖化超過 2 度的月份，圖片是一個正在變暖的地球。'},
+{q:'Climate goals are often measured over many years rather than single months. Why might that be?',zh:'氣候目標通常以多年而不是單一月份來衡量，可能的原因是什麼？',o:['Thermometers only work once a year','Single months go up and down naturally, so a long average shows the real trend','Scientists prefer large numbers','Months are not the same length'],a:1,why:'Weather and natural cycles make single months vary a lot; averaging over years shows the underlying trend.',wzh:'天氣和自然循環讓單一月份起伏很大；多年平均才能看出真正的趨勢。'}],
+quiz:[
+{q:'By roughly how much did November 2026 beat the previous record month?',zh:'2026 年 11 月比舊紀錄月份高了大約多少？',o:['0.02 degrees','2.3 degrees','1.5 degrees','0.27 degrees'],a:3,why:'It beat December 2023 by roughly 0.27 degrees.',wzh:'它比 2023 年 12 月高約 0.27°C。'},
+{q:'In the phrase “an already elevated baseline”, what does “elevated” mean?',zh:'「an already elevated baseline」中的 elevated 是什麼意思？',o:['Raised higher than usual','Measured by satellite','Recently discovered','Slowly falling'],a:0,why:'“Elevated” means raised to a higher level than usual — here, by long-term warming.',wzh:'elevated 指「升高的」，這裡是被長期暖化推高的基線。'},
+{q:'Which claim does the article attribute to Andrew Dessler?',zh:'文章把哪個說法註明出自德斯勒？',o:['Only five days had ever exceeded 2 degrees before','El Niño will last until February 2027','Climate models had put the midpoint for reaching this level at 2034','Parts of the Arctic were 12 to 16 degrees above normal'],a:2,why:'Dessler told the AP about the 45 climate models and their 2034 midpoint.',wzh:'德斯勒對美聯社提到 45 個氣候模型和 2034 年的中位年份。'},
+{q:'Why does the writer say it would be “misleading” to claim the Paris limit has been broken?',zh:'作者為什麼說「巴黎協定上限已被突破」的說法是誤導的？',o:['Because the data has been proven wrong','Because the limit refers to a long-term average, not a single month','Because the Paris Agreement has no limit','Because November was cooler in the Arctic'],a:1,why:'The limit is a roughly 20-year average, so one month cannot breach it.',wzh:'上限是約 20 年的平均，單一月份無法突破。'},
+{q:'What is the writer’s main point in the final section?',zh:'作者在最後一段的主要觀點是什麼？',o:['The record does not matter at all','The Paris Agreement has already failed','El Niño will end next month','The record matters as a preview of what may become normal'],a:3,why:'The writer says the record “matters precisely because it offers a preview”.',wzh:'作者說這個紀錄的意義「正在於它是一次預告」。'}]}
+};
+const V=[
+['climate','n.','/ˈklaɪmət/','the usual weather in a place over a long time','氣候','A','Copernicus is a {climate} service in Europe.','Copernicus 是歐洲的{氣候}服務機構。'],
+['temperature','n.','/ˈtemprətʃə/','how hot or cold something is','溫度','A','It checks the {temperature} of the whole world every day.','它每天檢查全世界的{溫度}。'],
+['record','n.','/ˈrekɔːd/','facts that are written down and kept for later','紀錄','A','November 2026 was the hottest month in its {records}.','2026 年 11 月是它{紀錄}中最熱的月份。'],
+['ocean','n.','/ˈəʊʃn/','a very large area of salt water','海洋','A','Part of the Pacific {Ocean} gets warmer than usual.','太平洋的一部分{海水}變得比平常溫暖。'],
+['surprised','adj.','/səˈpraɪzd/','feeling that something is not what you expected','驚訝的','A','Many scientists were {surprised}.','許多科學家都很{驚訝}。'],
+['goal','n.','/ɡəʊl/','something you want and plan to reach','目標','A','This {goal} is about the average over many years.','這個{目標}看的是多年的平均。'],
+['preliminary','adj.','/prɪˈlɪmɪnəri/','early and not yet final','初步的','B','Copernicus released its {preliminary} data for November.','Copernicus 公布了 11 月的{初步}資料。'],
+['pattern','n.','/ˈpætn/','something that happens again and again in a similar way','模式','B','El Niño is a natural {pattern} in the Pacific Ocean.','聖嬰現象是太平洋的一種自然{模式}。'],
+['unusually','adv.','/ʌnˈjuːʒuəli/','more than is normal','異常地','B','The surface of the tropical Pacific becomes {unusually} warm.','熱帶太平洋的表面變得{異常}溫暖。'],
+['Arctic','n.','/ˈɑːktɪk/','the very cold area around the North Pole','北極地區','B','Parts of the {Arctic} were 12 to 16 degrees above normal.','{北極}部分地區比正常高了 12 到 16 度。'],
+['worried','adj.','/ˈwʌrid/','feeling that something bad may happen','擔心的','B','Hausfather was surprised and {worried}.','豪斯法瑟感到驚訝又{擔心}。'],
+['exceed','v.','/ɪkˈsiːd/','to go above a limit or amount','超過','B','One hot month does not mean the limit has been {exceeded}.','一個很熱的月份不代表已經{超過}上限。'],
+['threshold','n.','/ˈθreʃhəʊld/','a level at which something starts or changes','門檻','C','It was the first month on record to pass the 2-degree {threshold}.','它是紀錄中第一個跨過 2 度{門檻}的月份。'],
+['attribute','v.','/əˈtrɪbjuːt/','to say that something is caused by something else','把……歸因於','C','Scientists {attribute} the spike to two forces acting together.','科學家把這次飆升{歸因於}兩股力量共同作用。'],
+['atmosphere','n.','/ˈætməsfɪə/','the layer of gases around the Earth','大氣層','C','El Niño releases heat from the ocean into the {atmosphere}.','聖嬰現象把海洋的熱釋放到{大氣}中。'],
+['elevated','adj.','/ˈelɪveɪtɪd/','raised to a higher level than usual','升高的','C','A natural cycle arrived on top of an already {elevated} baseline.','自然循環疊加在早已{升高}的基線上。'],
+['anomaly','n.','/əˈnɒməli/','a difference from what is normal or expected','偏差值；異常','C','The Arctic {anomaly} was far larger than the global figure.','北極的{偏差值}遠大於全球數字。'],
+['misleading','adj.','/ˌmɪsˈliːdɪŋ/','giving people a wrong idea, even if not exactly false','誤導的','C','It would be {misleading} to claim that the limit has already been broken.','聲稱上限已被突破，會是{誤導}人的說法。']];
+const GR={
+A:[['Superlatives','最高級：最……的','November 2026 was <b>the hottest</b> month in its records.','形容詞加 -est，前面加 the，表示「最……的」；hot 要重複字尾變 hottest。'],
+['First, … Second, …','第一……第二……（列出理由）','<b>First</b>, people burn coal, oil and gas. <b>Second</b>, there is a very strong El Niño.','用 First、Second 把原因一個一個列出來，讀者比較容易看懂。'],
+['Past simple of be','be 動詞的過去式','Many scientists <b>were</b> surprised.','主詞是複數時用 were，單數時用 was（The world was warmer）。']],
+B:[['Present perfect for news','新聞常用的現在完成式','November 2026 <b>has become</b> the first month on record …','剛發生、對現在有影響的消息，用 has/have + 過去分詞。'],
+['Non-defining relative clause','補充說明的關係子句','The Copernicus Climate Change Service, <b>which is run by the European Union</b>, released its data.','逗號中間的 which 子句補充說明前面的名詞，拿掉也不影響句子主要意思。'],
+['Reported speech with that','用 that 轉述別人的話','Burgess told the Associated Press <b>that</b> an El Niño usually <b>adds</b> about 0.2 degrees.','told + 人 + that + 句子；說的是一般事實時，轉述句可以維持現在式。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Publishing its preliminary figures this week</b>, the Copernicus Climate Change Service reported that …','句首的現在分詞片語說明主詞同時在做的事，等於 When it published …'],
+['less about A than about B','與其說是 A，不如說是 B','The record is <b>less about</b> El Niño alone <b>than about</b> a natural cycle arriving on top of an already elevated baseline.','用來修正讀者的預期，把重點放在 B。'],
+['Inversion for emphasis','倒裝句：強調補充的資訊','<b>Layered on top of it is</b> an exceptionally strong El Niño.','把分詞片語放到句首、主詞放到動詞後面，強調「疊在上面的」是什麼；正常語序是 An El Niño is layered on top of it。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
