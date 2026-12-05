@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-06</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a spacecraft with long solar panels curving past the blue Earth on a dotted path, with Jupiter and its icy moon Europa far away, on a deep night-blue background
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Sunday, 6 December 2026 · Space · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">A NASA Spacecraft Swings Past Earth on Its Way to an Icy Ocean Moon</h2>
+    <p class="sub" id="sub">On 3 December, NASA’s Europa Clipper flew about 3,200 kilometres above the Atlantic Ocean, using Earth’s gravity to speed towards Jupiter, where it will study a moon that may hide a salty ocean.</p>
+    <p class="subzh zh">NASA 太空船掠過地球，加速飛向冰下有海洋的木衛二：12 月 3 日，「歐羅巴快船」在大西洋上空約 3,200 公里處飛過，借地球重力加速前往木星，去研究一顆可能藏著鹹海洋的衛星</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a spacecraft with long solar panels curving past the blue Earth along a dotted path, with Jupiter and its small icy moon Europa far away">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d2b"/><stop offset="1" stop-color="#1b2458"/></linearGradient>
+        <radialGradient id="svg-earth" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#6aa2ec"/><stop offset="1" stop-color="#1d3d86"/></radialGradient>
+        <radialGradient id="svg-halo" cx=".5" cy=".5" r=".5"><stop offset=".72" stop-color="#8fb0ff" stop-opacity="0"/><stop offset=".86" stop-color="#8fb0ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fb0ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="svg-jup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d9b1"/><stop offset=".3" stop-color="#d9a066"/><stop offset=".5" stop-color="#f0d2a4"/><stop offset=".7" stop-color="#c98a52"/><stop offset="1" stop-color="#eccb98"/></linearGradient>
+        <clipPath id="svg-globe"><circle cx="150" cy="215" r="92"/></clipPath>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <g fill="#ffffff">
+        <circle cx="40" cy="40" r="1.6"/><circle cx="96" cy="70" r="1.2"/><circle cx="300" cy="30" r="1.8"/><circle cx="250" cy="300" r="1.2"/><circle cx="30" cy="120" r="1.1"/>
+        <circle cx="495" cy="300" r="1.5"/><circle cx="350" cy="250" r="1.3"/><circle cx="410" cy="200" r="1.2"/><circle cx="200" cy="22" r="1"/><circle cx="470" cy="150" r="1.3"/>
+      </g>
+      <path d="M20 330 C120 300 250 120 150 105 C70 95 220 40 470 70" fill="none" stroke="#ffd66b" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" opacity=".9"/>
+      <circle cx="150" cy="215" r="112" fill="url(#svg-halo)"/>
+      <circle cx="150" cy="215" r="92" fill="url(#svg-earth)"/>
+      <g clip-path="url(#svg-globe)">
+        <path d="M70 150 C100 135 130 145 132 170 C134 192 110 196 100 218 C92 236 72 238 64 220 C56 200 52 165 70 150Z" fill="#4f9d69"/>
+        <path d="M170 150 C200 142 228 160 222 190 C217 214 196 210 192 232 C188 256 206 272 198 296 L170 300 C164 270 172 246 164 226 C156 206 150 162 170 150Z" fill="#4f9d69"/>
+        <path d="M60 130 C110 112 200 112 250 136 L250 110 L60 110Z" fill="#f4f7ff" opacity=".85"/>
+      </g>
+      <g transform="translate(450 82)">
+        <circle cx="0" cy="0" r="38" fill="url(#svg-jup)"/>
+        <ellipse cx="12" cy="10" rx="8" ry="4" fill="#b5653a" opacity=".8"/>
+        <circle cx="-54" cy="28" r="7" fill="#efe6d6"/>
+        <path d="M-58 25 l6 5 M-55 31 l5 -6" stroke="#b98a68" stroke-width="1" opacity=".8"/>
+      </g>
+      <g transform="translate(268 92) rotate(-18)"><g class="drop">
+        <rect x="-70" y="-6" width="54" height="12" rx="2" fill="#2f4fa8" stroke="#c9d6ff" stroke-width="1.5"/>
+        <rect x="16" y="-6" width="54" height="12" rx="2" fill="#2f4fa8" stroke="#c9d6ff" stroke-width="1.5"/>
+        <path d="M-52 -6 V6 M-34 -6 V6 M34 -6 V6 M52 -6 V6" stroke="#c9d6ff" stroke-width="1"/>
+        <rect x="-16" y="-2" width="32" height="4" fill="#c9d6ff"/>
+        <rect x="-10" y="-14" width="20" height="28" rx="3" fill="#e9eef8" stroke="#8c96ad" stroke-width="1.5"/>
+        <path d="M-12 -14 Q0 -30 12 -14Z" fill="#f6f8fc" stroke="#8c96ad" stroke-width="1.5"/>
+      </g></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>3,200 km</b><span>closest distance to Earth during the 3 December flyby</span><span class="zh fzh">12 月 3 日飛掠時離地球最近的距離</span><small>AP · NASA · Axios</small></div>
+  <div><b>9</b><span>science instruments, all switched on for the flyby</span><span class="zh fzh">科學儀器數量，飛掠時全部開啟</span><small>AP · NASA</small></div>
+  <div><b>2030</b><span>planned arrival at Jupiter (April, says NASA)</span><span class="zh fzh">預定抵達木星的年份（NASA 說是 4 月）</span><small>AP · NASA · Axios</small></div>
+  <div><b>2.9 billion km</b><span>length of the whole one-way trip to Jupiter</span><span class="zh fzh">前往木星的單程總距離</span><small>NASA · AP (≈3 billion km)</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">The spacecraft flies close to Earth<small>太空船飛近地球</small></div>
+          <div class="box a">Earth’s gravity bends its path<small>地球重力彎曲它的路徑</small></div>
+          <div class="box a">It gains speed without burning extra fuel<small>不必多燒燃料就能加速</small></div>
+        </div>
+        <div class="lbl">↓ at the same time<span class="zh"> 同時</span></div>
+        <div class="row">
+          <div class="box b">All nine instruments are switched on<small>九台儀器全部開啟</small></div>
+          <div class="box b">Scientists test them by observing Earth<small>科學家藉由觀測地球來測試</small></div>
+          <div class="box b">The team practises for the real job<small>團隊為正式任務練習</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Europa Clipper heads for Jupiter (due 2030), ready to study whether Europa’s hidden ocean could support life<small>歐羅巴快船飛向木星（預定 2030 年抵達），準備研究歐羅巴隱藏的海洋能否支持生命</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Europa Clipper flew past Earth on Thursday, 3 December, coming within about 3,200 km (2,000 miles)<small>歐羅巴快船 12 月 3 日星期四飛過地球，最近距離約 3,200 公里（2,000 英里）</small></li>
+        <li>It was launched in October 2024 and got a similar gravity boost from Mars in 2025<small>它在 2024 年 10 月發射，2025 年曾從火星得到類似的重力加速</small></li>
+        <li>All nine science instruments were switched on during the flyby as a test<small>飛掠時九台科學儀器全部開啟測試</small></li>
+        <li>It weighs about 6,000 kg and is due at Jupiter in 2030 (April 2030, according to NASA and Axios)<small>重約 6,000 公斤，預定 2030 年抵達木星（NASA 和 Axios 說是 2030 年 4 月）</small></li>
+        <li>Scientists think Europa has a salty ocean beneath its icy shell<small>科學家認為歐羅巴的冰殼下有鹹的海洋</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Robert Pappalardo (NASA JPL), quoted by NASA and Axios:</b> “We’re coming down into the gravity well of Earth, following its curve, and shooting out again”<small>帕帕拉多（NASA 噴射推進實驗室），NASA 和 Axios 引述：「我們落進地球的重力井，沿著它的曲線，再射出去」</small></li>
+        <li><b>Erin Leonard (JPL), in a statement:</b> “The things we practice now will set us up for success at Europa”<small>倫納德（噴射推進實驗室）在聲明中說：「我們現在練習的，會讓我們在歐羅巴成功」</small></li>
+        <li><b>Sean Hsu (University of Colorado Boulder), to AP:</b> the moment felt like “sit back and relax” and “quiet before the storm”<small>許博士（科羅拉多大學波德分校）對美聯社說：感覺像「放輕鬆」和「暴風雨前的寧靜」</small></li>
+        <li><b>NASA:</b> the spacecraft is “in good shape, operating normally”; it will share the instruments’ observations in the coming days<small>NASA：太空船「狀況良好、運作正常」；將在接下來幾天公布儀器的觀測結果</small></li>
+        <li><b>AP:</b> Europa’s ice may be more than 24 km thick and its ocean could hold about twice as much water as Earth; the mission costs $5.2 billion (other estimates differ)<small>美聯社：歐羅巴的冰可能超過 24 公里厚，海洋的水量可能約是地球的兩倍；任務花費 52 億美元（其他估計數字不同）</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Slingshot” is a comparison.</b> No real band pulls the spacecraft. Reporters use images like this to explain hard physics. They help, but they are not exact.<small>「彈弓」是比喻：沒有真的橡皮筋在拉太空船。記者用這種形象解釋困難的物理，有幫助，但不是精確的描述。</small></li>
+      <li><b>Same distance, different numbers.</b> AP says about 3,200 km (2,000 miles); NASA’s update says 3,228 km. Rounding and units change how a number looks, not what happened.<small>同一個距離，不同的數字：美聯社說約 3,200 公里（2,000 英里），NASA 說 3,228 公里。四捨五入和單位不同，只改變數字的樣子，不改變事實。</small></li>
+      <li><b>Watch for numbers with no source.</b> NASA’s update did not say exactly how much speed the spacecraft gained. Some websites print a precise figure without saying where it came from, so we left it out.<small>小心沒有來源的數字：NASA 的更新沒有說太空船確切加速了多少；有些網站寫出精確數字卻沒說來源，所以本文不採用。</small></li>
+      <li><b>“Could support life” is not “has life”.</b> A headline like “NASA hunts for aliens” goes further than the facts. The spacecraft has no life detectors; it checks whether the conditions for life exist.<small>「可能支持生命」不等於「有生命」：「NASA 去找外星人」這種標題說得比事實還多。太空船沒有生命偵測器，它檢查的是生命所需的條件是否存在。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Is it worth spending billions of dollars to explore faraway moons like Europa, or should that money be spent on problems here on Earth?</b><br><span class="zh" style="color:var(--soft)">花數十億美元探索歐羅巴這樣遙遠的衛星值得嗎？還是這些錢應該用來解決地球上的問題？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Europa was discovered in 1610 by the Italian scientist Galileo Galilei, together with Io, Ganymede and Callisto. These four are still called the “Galilean moons” of Jupiter.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">歐羅巴在 1610 年由義大利科學家伽利略發現，同時被發現的還有埃歐、甘尼米德和卡利斯多。這四顆至今仍被稱為木星的「伽利略衛星」。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.wsbtv.com/news/weird-news/nasas-europa-clipper/CNPSDHBSYI7LPGIHP5RSTKHPVM/">Associated Press (Marcia Dunn, via WSB-TV) — NASA’s Europa Clipper buzzes Earth on its way to Jupiter and its icy moon (3 Dec 2026)</a></li>
+    <li><a href="https://www.ajc.com/news/2026/12/nasas-europa-clipper-buzzes-earth-on-its-way-to-jupiter-and-its-icy-moon/">Associated Press (via The Atlanta Journal-Constitution) — same report (3 Dec 2026)</a></li>
+    <li><a href="https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/">NASA — NASA’s Europa Clipper Successfully Completes Earth Gravity Assist (3 Dec 2026)</a></li>
+    <li><a href="https://www.axios.com/2026/12/03/europa-clipper-earth-flyby">Axios — NASA’s Europa probe is about to zoom past Earth for a speed boost (3 Dec 2026)</a></li>
+    <li><a href="https://www.sciencedaily.com/releases/2026/11/261129061048.htm">ScienceDaily (NASA/JPL release) — NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean (Nov 2026)</a></li>
+    <li><a href="https://science.nasa.gov/mission/europa-clipper/">NASA — Europa Clipper mission page</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"A NASA spacecraft called Europa Clipper flew close to Earth this week. It used Earth to go faster on its long trip to Jupiter.",
+secs:[
+['A visit to Earth','回到地球附近',
+ "On Thursday, 3 December, a big [[spacecraft|太空船|a machine that travels in space]] called Europa Clipper flew past Earth. It came about 3,200 kilometres from us, over the Atlantic Ocean near Africa. Europa Clipper left Earth in 2024. It is NASA’s biggest spacecraft for deep space. It weighs about 6,000 kilograms.",
+ '12 月 3 日星期四，一艘名叫「歐羅巴快船」的大型太空船飛過地球，在非洲附近的大西洋上空，離我們約 3,200 公里。它在 2024 年出發，是 NASA 最大的深太空太空船，重約 6,000 公斤。'],
+['A free push','免費的推力',
+ "Why did it come back? Earth’s [[gravity|重力|the force that pulls things toward a planet]] pulled the spacecraft and gave it extra speed, like a slingshot. A slingshot throws a small stone very fast. In the same way, Earth sent the spacecraft on toward Jupiter. This way, it does not need to burn so much [[fuel|燃料|something that is burned to make power, like gas or oil]]. Europa Clipper did the same thing near Mars in 2025.",
+ '它為什麼回來？地球的重力拉了太空船一把，讓它像被彈弓射出一樣加速：彈弓能把小石頭射得很快，地球也同樣把太空船送往木星。這樣就不用燒那麼多燃料。2025 年，它也在火星附近做過同樣的事。'],
+['Testing the tools','測試儀器',
+ "The spacecraft has nine science [[instruments|儀器|tools that measure or study things]]. During the flyby, scientists switched on all of them. They tested them by looking at Earth, because scientists already know Earth very well. This helps them check that the tools give correct numbers. It was a practice for the real job. After the flyby, NASA said the spacecraft was working well.",
+ '太空船上有九台科學儀器。飛過地球時，科學家把它們全部打開，用觀測地球來測試；因為科學家很了解地球，這能幫助確認儀器的數字正確。這是正式任務前的練習。飛掠之後，NASA 說太空船運作良好。'],
+['An ocean under the ice','冰下的海洋',
+ "Europa Clipper will reach Jupiter in 2030, after a trip of about 2.9 billion kilometres. Jupiter has more than 100 [[moons|衛星；月亮|natural objects that move around a planet]]. One of them is Europa, which is a little smaller than our Moon. Scientists think Europa has a salty ocean under its thick ice. The spacecraft will fly past Europa dozens of times. It cannot find living things, but it will look for [[clues|線索|things that help you find an answer]] about whether the ocean could support life.",
+ '歐羅巴快船將在 2030 年抵達木星，全程約 29 億公里。木星有 100 多顆衛星，其中一顆是比月球小一點的歐羅巴（木衛二）。科學家認為它厚厚的冰層下有鹹鹹的海洋。太空船會飛過歐羅巴幾十次；它無法找到生物，但會尋找線索，看看那片海洋能不能讓生命生存。']],
+qs:[
+['When did Europa Clipper fly past Earth?','歐羅巴快船什麼時候飛過地球？','On Thursday, 3 December. 12 月 3 日星期四。'],
+['How close did it come to Earth?','它離地球多近？','About 3,200 kilometres. 大約 3,200 公里。'],
+['How did Earth help the spacecraft?','地球怎麼幫助這艘太空船？','Earth’s gravity gave it extra speed, like a slingshot. 地球的重力讓它像被彈弓射出一樣加速。'],
+['What did scientists do with the nine instruments?','科學家怎麼處理那九台儀器？','They switched them all on and tested them by looking at Earth. 把它們全部打開，用觀測地球來測試。'],
+['What do scientists think is under Europa’s ice?','科學家認為歐羅巴的冰層下有什麼？','A salty ocean. 鹹鹹的海洋。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new airport in Africa','A spacecraft flying past Earth on a long trip','A storm over the ocean','A new kind of satellite phone'],a:1,why:'The headline says a spacecraft swings past Earth, and the picture shows it curving around our planet.',wzh:'標題說太空船掠過地球，圖片畫的是它繞過地球的路線。'},
+{q:'What is the biggest planet in our solar system?',zh:'太陽系中最大的行星是哪一顆？',o:['Mars','Earth','Venus','Jupiter'],a:3,why:'Jupiter is the biggest planet, and it is where Europa Clipper is going.',wzh:'木星是最大的行星，也是歐羅巴快船要去的地方。'}],
+quiz:[
+{q:'Where was Europa Clipper when it came closest to Earth?',zh:'歐羅巴快船最接近地球時在哪裡上空？',o:['Over the Atlantic Ocean near Africa','Over the North Pole','Over Taiwan','Over the Moon'],a:0,why:'It came about 3,200 kilometres from us, over the Atlantic Ocean near Africa.',wzh:'它在非洲附近的大西洋上空，離我們約 3,200 公里。'},
+{q:'Why did the spacecraft come back to Earth?',zh:'太空船為什麼回到地球附近？',o:['To land and get repaired','To pick up astronauts','To get extra speed from Earth’s gravity','Because it got lost'],a:2,why:'Earth’s gravity pulled it and gave it extra speed.',wzh:'地球的重力拉了它一把，讓它加速。'},
+{q:'Which other planet helped Europa Clipper in 2025?',zh:'2025 年，哪一顆行星也幫了歐羅巴快船？',o:['Venus','Mars','Saturn','Jupiter'],a:1,why:'It did the same thing near Mars in 2025.',wzh:'它在 2025 年於火星附近做過同樣的事。'},
+{q:'How many science instruments does the spacecraft have?',zh:'太空船有幾台科學儀器？',o:['Two','Five','Twelve','Nine'],a:3,why:'The spacecraft has nine science instruments.',wzh:'太空船有九台科學儀器。'},
+{q:'What will the spacecraft look for at Europa?',zh:'太空船會在歐羅巴尋找什麼？',o:['Clues about whether the ocean could support life','Gold and diamonds','A place for people to live','Fish swimming in the ocean'],a:0,why:'It cannot find living things, but it will look for clues about whether the ocean could support life.',wzh:'它無法找到生物，但會尋找海洋能否讓生命生存的線索。'}]},
+B:{name:'國二版 · B1–B2 · about 370 words',
+lead:"NASA’s Europa Clipper, the agency’s biggest spacecraft built for deep space, swung past Earth on 3 December, using our planet’s gravity to pick up speed for the rest of its journey to Jupiter.",
+secs:[
+['A close pass over the Atlantic','掠過大西洋上空',
+ "Europa Clipper made its closest approach at 3:14 p.m. US Eastern time on Thursday, 3 December, about 3,200 kilometres above the Atlantic Ocean, just west of Equatorial Guinea in Africa, the Associated Press reported. The spacecraft, which weighs about 6,000 kilograms, was [[launched|發射|sent up into the sky or into space]] from Cape Canaveral, Florida, in October 2024. After the flyby, NASA said it was “in good shape, operating normally.”",
+ '據美聯社報導，歐羅巴快船在美東時間 12 月 3 日星期四下午 3:14 最接近地球，位於非洲赤道幾內亞西邊的大西洋上空約 3,200 公里。這艘重約 6,000 公斤的太空船於 2024 年 10 月從佛州卡納維爾角發射。飛掠後，NASA 說它「狀況良好、運作正常」。'],
+['Borrowing speed from a planet','向行星借速度',
+ "Flying back past Earth may seem like a strange way to reach Jupiter, but it is a common trick called a gravity assist. When a spacecraft passes close to a planet, the planet’s gravity bends its path and changes its speed, a bit like a [[slingshot|彈弓|a Y-shaped tool with a stretchy band for throwing small stones]]. “We’re coming down into the gravity well of Earth, following its curve, and shooting out again,” said Robert Pappalardo, the mission’s project scientist at NASA’s Jet Propulsion Laboratory. NASA chose this route because it saves fuel. The spacecraft had already received a similar boost from Mars in 2025, when it passed about 900 kilometres above the planet.",
+ '飛回地球附近看起來是去木星的奇怪方法，但這是常見的技巧，叫做「重力助推」：太空船靠近行星時，行星的重力會彎曲它的路線、改變它的速度，有點像彈弓。NASA 噴射推進實驗室的任務科學家帕帕拉多說：「我們落進地球的重力井，沿著它的曲線，再射出去。」NASA 選擇這條路線是因為能節省燃料。2025 年，太空船已在火星上空約 900 公里處得到類似的加速。'],
+['A practice run','一次演練',
+ "All nine science instruments were switched on for the flyby, giving scientists a chance to test them by observing Earth. Because scientists already know our planet well, they can check whether the readings are correct. Erin Leonard, a scientist at the Jet Propulsion Laboratory, said in a statement: “The things we practice now will set us up for success at Europa.” Sean Hsu of the University of Colorado Boulder, who works on the spacecraft’s dust analyser, told the AP that the moment felt like a mix of “sit back and relax” and “quiet before the storm.” NASA said it would share what the instruments saw in the coming days.",
+ '飛掠時九台科學儀器全部開啟，讓科學家藉由觀測地球來測試；因為科學家很了解地球，可以檢查讀數是否正確。噴射推進實驗室的科學家倫納德在聲明中說：「我們現在練習的，會讓我們在歐羅巴成功。」科羅拉多大學波德分校、負責塵埃分析儀的許博士對美聯社說，這一刻感覺像「放輕鬆」和「暴風雨前的寧靜」的混合。NASA 說會在接下來幾天公布儀器看到的內容。'],
+['Looking for a hidden ocean','尋找隱藏的海洋',
+ "Europa Clipper is due to reach Jupiter in 2030, after a trip of about 2.9 billion kilometres. There, its path will take it past Europa, Jupiter’s fourth-largest moon, dozens of times. Jupiter has more than 100 moons, and Europa is one of several that scientists think may hide oceans. Scientists believe Europa has a salty ocean [[beneath|在……下方|under something]] its frozen [[surface|表面|the top or outside layer of something]]. The spacecraft has no instruments that can [[detect|偵測；發現|to notice or find something that is hard to see]] life directly. Instead, it will search for [[organic|有機的|containing carbon, like the chemicals in living things]] compounds and other clues about whether the ocean could support simple life.",
+ '歐羅巴快船預定 2030 年抵達木星，全程約 29 億公里。到了那裡，它會飛過木星第四大的衛星歐羅巴幾十次。木星有 100 多顆衛星，歐羅巴是科學家認為可能藏有海洋的其中幾顆之一。科學家相信歐羅巴結冰的表面下有鹹的海洋。太空船沒有能直接偵測生命的儀器，而是會尋找有機化合物和其他線索，判斷那片海洋能否支持簡單的生命。']],
+qs:[
+['Where exactly was the spacecraft at its closest approach?','太空船最接近地球時確切在哪裡？','About 3,200 kilometres above the Atlantic Ocean, just west of Equatorial Guinea in Africa. 在非洲赤道幾內亞西邊的大西洋上空約 3,200 公里。'],
+['What is a gravity assist?','什麼是重力助推？','A trick in which a planet’s gravity bends a spacecraft’s path and changes its speed as it passes close by. 太空船飛近行星時，行星的重力彎曲它的路線並改變速度的技巧。'],
+['Why did NASA choose a route past Mars and Earth?','NASA 為什麼選擇經過火星和地球的路線？','Because it saves fuel. 因為能節省燃料。'],
+['Who compared the moment to “quiet before the storm”, and who did he say it to?','誰把這一刻比作「暴風雨前的寧靜」？他是對誰說的？','Sean Hsu of the University of Colorado Boulder, speaking to the AP. 科羅拉多大學波德分校的許博士，對美聯社說的。'],
+['Can Europa Clipper find life directly? What will it do instead?','歐羅巴快船能直接找到生命嗎？它會改做什麼？','No. It will search for organic compounds and other clues about whether the ocean could support life. 不能；它會尋找有機化合物等線索，判斷海洋能否支持生命。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A satellite falling back to Earth','A spacecraft using Earth to speed towards Jupiter','A new space station being built','Astronauts landing on the Moon'],a:1,why:'The headline says the spacecraft swings past Earth on its way to an icy moon, and the picture shows Jupiter in the distance.',wzh:'標題說太空船掠過地球、前往冰冷的衛星，圖片遠方畫著木星。'},
+{q:'Why do scientists get excited when they find liquid water somewhere in space?',zh:'科學家在太空中發現液態水時，為什麼會很興奮？',o:['Water is needed by all known living things','Water can be sold to tourists','Water makes planets brighter','Water stops planets from moving'],a:0,why:'All life we know needs liquid water, so water is one sign that a place could support life.',wzh:'我們所知的所有生命都需要液態水，所以有水代表那裡可能適合生命。'}],
+quiz:[
+{q:'When was Europa Clipper launched?',zh:'歐羅巴快船何時發射？',o:['In 2030','In March 2025','In October 2024','On 3 December 2026'],a:2,why:'It was launched from Cape Canaveral, Florida, in October 2024.',wzh:'它在 2024 年 10 月從佛州卡納維爾角發射。'},
+{q:'Which statement does the article attribute to Robert Pappalardo?',zh:'文章把哪句話註明出自帕帕拉多？',o:['“The things we practice now will set us up for success at Europa.”','“We’re coming down into the gravity well of Earth, following its curve, and shooting out again.”','It felt like “quiet before the storm.”','The spacecraft is “in good shape, operating normally.”'],a:1,why:'Pappalardo, the project scientist, described the flyby as coming down into Earth’s gravity well and shooting out again.',wzh:'任務科學家帕帕拉多用「落進地球重力井再射出去」形容這次飛掠。'},
+{q:'How close did the spacecraft come to Mars in 2025?',zh:'2025 年太空船離火星多近？',o:['About 3,200 kilometres','About 2.9 billion kilometres','About 6,000 kilometres','About 900 kilometres'],a:3,why:'It passed about 900 kilometres above Mars.',wzh:'它在火星上空約 900 公里處通過。'},
+{q:'What does the word “beneath” mean in “a salty ocean beneath its frozen surface”?',zh:'「a salty ocean beneath its frozen surface」中的 beneath 是什麼意思？',o:['Under','Next to','Instead of','Far from'],a:0,why:'“Beneath” means under: the ocean is under the ice.',wzh:'beneath 是「在……下方」：海洋在冰層下面。'},
+{q:'Which of these is NOT something the article says Europa Clipper will do?',zh:'下列哪一項不是文章說歐羅巴快船會做的事？',o:['Fly past Europa dozens of times','Search for organic compounds','Look directly for living things','Reach Jupiter in 2030'],a:2,why:'The article says the spacecraft has no instruments that can detect life directly.',wzh:'文章說太空船沒有能直接偵測生命的儀器。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:"Swinging around Earth at a distance of roughly 3,200 kilometres, NASA’s Europa Clipper has made its last swing past a planet before Jupiter — and used the occasion for a full rehearsal of the instruments that will judge whether an icy moon of Jupiter could be habitable.",
+secs:[
+['The last detour','最後一次繞道',
+ "At 3:14 p.m. US Eastern time on 3 December, Europa Clipper passed about 3,200 kilometres above the Atlantic Ocean, just west of Equatorial Guinea, according to the Associated Press. Launched from Florida in October 2024, the 6,000-kilogram spacecraft — NASA’s largest built for deep space — has taken an indirect route: rather than heading straight for Jupiter, it swung past Mars in 2025 and has now returned to Earth. With no further detours planned, it is due to enter orbit around Jupiter in April 2030, at the end of a journey of about 2.9 billion kilometres. NASA reported afterwards that the spacecraft was “in good shape, operating normally.”",
+ '據美聯社報導，美東時間 12 月 3 日下午 3:14，歐羅巴快船在赤道幾內亞西邊的大西洋上空約 3,200 公里處通過。這艘 2024 年 10 月從佛州發射、重 6,000 公斤的太空船，是 NASA 最大的深太空太空船；它沒有直奔木星，而是 2025 年先繞過火星、現在又回到地球。之後不再繞道，預定 2030 年 4 月進入木星軌道，全程約 29 億公里。NASA 事後表示它「狀況良好、運作正常」。'],
+['Borrowing momentum','借用動量',
+ "Why loop back to the planet you started from? The answer lies in a technique known as a gravity assist. As a spacecraft falls towards a planet and swings around it, the planet’s gravity bends its [[trajectory|飛行路徑；軌跡|the curved path that a moving object follows]] and, in effect, hands over a tiny share of the planet’s orbital [[momentum|動量|the amount of motion that a moving object carries]]. Earth, by contrast, loses so little that the change is far too small to measure. “We’re coming down into the gravity well of Earth, following its curve, and shooting out again,” explained Robert Pappalardo, the mission’s project scientist at NASA’s Jet Propulsion Laboratory. The payoff is fuel: NASA chose a path past Mars and Earth because it saves propellant, while also giving the team chances to test its instruments in flight.",
+ '為什麼要繞回出發的星球？答案是「重力助推」：太空船落向行星並繞過它時，行星的重力會彎曲它的飛行路徑，實際上等於把行星公轉動量的一小部分交給太空船；相比之下，地球損失的動量小到無法測量。任務科學家帕帕拉多解釋：「我們落進地球的重力井，沿著它的曲線，再射出去。」好處是省燃料：NASA 選擇經過火星和地球的路線，因為能節省推進劑，也讓團隊有機會在飛行中測試儀器。'],
+['A dress rehearsal','正式演出前的彩排',
+ "All nine science instruments were switched on for the encounter, turning the flyby into what was, in effect, a dress [[rehearsal|排練；彩排|a practice before the real performance or event]]. Pointing them at a well-understood world allows scientists to [[calibrate|校準|to adjust a measuring tool so that its readings are correct]] their readings; before the flyby, Pappalardo said it would enable the team to calibrate the spacecraft’s magnetometer “absolutely”. Erin Leonard of JPL said in a statement that “the things we practice now will set us up for success at Europa.” Not everyone on the team described the moment as dramatic, though: Sean Hsu of the University of Colorado Boulder told the AP it felt like a mixture of “sit back and relax” and “quiet before the storm.” What the instruments actually recorded, NASA said, would be shared in the coming days.",
+ '九台科學儀器在這次相遇中全部開啟，讓飛掠實際上成為一場彩排。把儀器對準一個大家很了解的星球，科學家就能校準讀數；飛掠前帕帕拉多說，這能讓團隊「絕對地」校準磁力計。噴射推進實驗室的倫納德在聲明中說：「我們現在練習的，會讓我們在歐羅巴成功。」不過也不是每個人都覺得這一刻很戲劇化：科羅拉多大學波德分校的許博士對美聯社說，感覺像「放輕鬆」和「暴風雨前的寧靜」的混合。NASA 說，儀器實際記錄到的內容會在接下來幾天公布。'],
+['Why it matters','為什麼重要',
+ "The real prize lies more than three years away. Europa, Jupiter’s fourth-largest moon, is believed to hide a salty ocean beneath an icy crust that, according to the AP, may be more than 24 kilometres thick. Europa Clipper carries no life detectors; its mission is less about finding living things than about judging whether this [[subsurface|地表下的|lying under the surface of the ground or of ice]] ocean is [[habitable|適合生存的|having the conditions that living things need]]. Over dozens of close flybys, a radar will try to see into the ice, while a dust analyser will collect tiny particles knocked off Europa’s surface by small space rocks or, possibly, by geysers, and search them for organic compounds. Europa is not alone: the AP notes that Ganymede, Jupiter’s largest moon, is also believed to have a buried ocean. Learning whether such hidden oceans could support life would bring scientists closer to answering one of humanity’s oldest questions: are we alone in the universe?",
+ '真正的目標還在三年多以後。木星第四大衛星歐羅巴，被認為在冰殼下藏著鹹的海洋；據美聯社，冰殼可能超過 24 公里厚。歐羅巴快船沒有生命偵測器；它的任務與其說是找生物，不如說是判斷這片地表下的海洋是否適合生存。在幾十次近距離飛掠中，雷達會試著看進冰層，塵埃分析儀會收集被小隕石、也可能被間歇泉從表面撞出的微粒，從中尋找有機化合物。美聯社也指出，木星最大的衛星木衛三同樣被認為有地下海洋。了解這些隱藏的海洋能否支持生命，能讓科學家更接近回答人類最古老的問題之一：宇宙中只有我們嗎？']],
+qs:[
+['Why does the writer call Europa Clipper’s route “indirect”?','作者為什麼說歐羅巴快船的路線是「間接的」？','Rather than heading straight for Jupiter, it swung past Mars in 2025 and then returned to Earth. 它沒有直奔木星，而是 2025 年先繞過火星，再回到地球。'],
+['In a gravity assist, what does the planet “hand over” to the spacecraft?','重力助推中，行星把什麼「交給」太空船？','A tiny share of its orbital momentum, which changes the spacecraft’s speed and path. 一小部分公轉動量，改變太空船的速度和路徑。'],
+['Why is observing Earth useful for calibrating instruments?','為什麼觀測地球對校準儀器有幫助？','Earth is a well-understood world, so scientists can compare the readings with what they already know. 地球是大家很了解的星球，科學家可以拿讀數和已知的資料比較。'],
+['What contrast does the writer draw with Sean Hsu’s comment?','作者用許博士的話做出什麼對比？','Not everyone described the moment as dramatic; he said it felt like “sit back and relax” and “quiet before the storm”. 不是每個人都覺得這一刻很戲劇化；他說感覺像「放輕鬆」和「暴風雨前的寧靜」。'],
+['What is the main goal of the mission, according to the final section?','根據最後一段，任務的主要目標是什麼？','To judge whether Europa’s subsurface ocean is habitable, not to find living things directly. 判斷歐羅巴的地下海洋是否適合生存，而不是直接找生物。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A rocket launch that went wrong','A plan to send people to Jupiter','A spacecraft gaining speed from Earth on its way to study an icy moon','A new telescope on a mountain'],a:2,why:'The headline describes a spacecraft swinging past Earth on its way to an icy ocean moon, and the picture shows its curved path.',wzh:'標題描述太空船掠過地球、前往有海洋的冰冷衛星，圖片畫出它彎曲的路徑。'},
+{q:'Space agencies often send probes on long, curved routes instead of straight lines. What is the most likely reason?',zh:'太空機構常讓探測器走又長又彎的路線，而不是直線，最可能的原因是什麼？',o:['Straight routes are against international law','Using planets’ gravity can save a lot of fuel','Curved routes are shorter','Probes cannot fly in straight lines'],a:1,why:'Gravity assists let a probe gain speed without burning extra fuel, which a straight route would need.',wzh:'重力助推讓探測器不必多燒燃料就能加速；走直線反而需要更多燃料。'}],
+quiz:[
+{q:'In “Launched from Florida in October 2024, the 6,000-kilogram spacecraft … has taken an indirect route”, what does the opening phrase do?',zh:'「Launched from Florida in October 2024, the 6,000-kilogram spacecraft … has taken an indirect route」開頭的片語有什麼作用？',o:['It gives background information about the spacecraft','It describes what will happen in 2030','It quotes a NASA scientist','It contrasts Mars with Earth'],a:0,why:'The participle phrase adds background about the subject, the spacecraft.',wzh:'這個分詞片語補充主詞（太空船）的背景資訊。'},
+{q:'According to the article, why did NASA choose a route past Mars and Earth?',zh:'根據文章，NASA 為什麼選擇經過火星和地球的路線？',o:['To take photos for the public','Because Jupiter was hidden behind the Sun','To pick up a second spacecraft','Because it saves propellant'],a:3,why:'The payoff is fuel: the route saves propellant.',wzh:'好處是省燃料：這條路線能節省推進劑。'},
+{q:'Which claim does the article attribute specifically to the AP?',zh:'文章把哪個說法明確註明出自美聯社？',o:['The spacecraft is “in good shape, operating normally”','Europa’s icy crust may be more than 24 kilometres thick','The flyby would allow the magnetometer to be calibrated “absolutely”','The route saves fuel'],a:1,why:'The article says “according to the AP” the crust may be more than 24 kilometres thick.',wzh:'文章說「據美聯社」冰殼可能超過 24 公里厚。'},
+{q:'In this article, what does “habitable” mean?',zh:'在這篇文章中，habitable 是什麼意思？',o:['Already full of living things','Covered in thick ice','Having the conditions that living things need','Easy for spacecraft to land on'],a:2,why:'“Habitable” means having the conditions needed for life — not that life is definitely there.',wzh:'habitable 指「具備生命所需的條件」，不代表一定有生命。'},
+{q:'Why does the writer end with the question “are we alone in the universe?”',zh:'作者為什麼用「宇宙中只有我們嗎？」作結？',o:['To prove that Europa has life','To suggest the mission has already failed','To criticise NASA for spending money','To show the big reason why the mission matters'],a:3,why:'The question links a technical flyby to a much larger scientific question, explaining why it matters.',wzh:'這個問題把一次技術性的飛掠連結到更大的科學問題，說明任務為什麼重要。'}]}
+};
+const V=[
+['spacecraft','n.','/ˈspeɪskrɑːft/','a machine that travels in space','太空船','A','A big {spacecraft} called Europa Clipper flew past Earth.','一艘名叫歐羅巴快船的大型{太空船}飛過地球。'],
+['gravity','n.','/ˈɡrævəti/','the force that pulls things toward a planet','重力','A','Earth’s {gravity} pulled the spacecraft and gave it extra speed.','地球的{重力}拉了太空船一把，讓它加速。'],
+['fuel','n.','/ˈfjuːəl/','something that is burned to make power, like gas or oil','燃料','A','It does not need to burn so much {fuel}.','它不需要燒那麼多{燃料}。'],
+['instrument','n.','/ˈɪnstrəmənt/','a tool that measures or studies things','儀器','A','The spacecraft has nine science {instruments}.','太空船上有九台科學{儀器}。'],
+['moon','n.','/muːn/','a natural object that moves around a planet','衛星；月亮','A','Jupiter has more than 100 {moons}.','木星有 100 多顆{衛星}。'],
+['clue','n.','/kluː/','something that helps you find an answer','線索','A','It will look for {clues} about whether the ocean could support life.','它會尋找海洋能否讓生命生存的{線索}。'],
+['launch','v.','/lɔːntʃ/','to send something up into the sky or into space','發射','B','The spacecraft was {launched} from Cape Canaveral in October 2024.','太空船在 2024 年 10 月從卡納維爾角{發射}。'],
+['slingshot','n.','/ˈslɪŋʃɒt/','a Y-shaped tool with a stretchy band for throwing small stones','彈弓','B','A gravity assist works a bit like a {slingshot}.','重力助推的原理有點像{彈弓}。'],
+['beneath','prep.','/bɪˈniːθ/','under something','在……下方','B','Europa has a salty ocean {beneath} its frozen surface.','歐羅巴結冰的表面{下方}有鹹的海洋。'],
+['surface','n.','/ˈsɜːfɪs/','the top or outside layer of something','表面','B','Europa’s frozen {surface} hides an ocean.','歐羅巴結冰的{表面}藏著一片海洋。'],
+['detect','v.','/dɪˈtekt/','to notice or find something that is hard to see','偵測；發現','B','The spacecraft has no instruments that can {detect} life directly.','太空船沒有能直接{偵測}生命的儀器。'],
+['organic','adj.','/ɔːˈɡænɪk/','containing carbon, like the chemicals in living things','有機的','B','It will search for {organic} compounds.','它會尋找{有機}化合物。'],
+['trajectory','n.','/trəˈdʒektəri/','the curved path that a moving object follows','飛行路徑；軌跡','C','The planet’s gravity bends the spacecraft’s {trajectory}.','行星的重力會彎曲太空船的{飛行路徑}。'],
+['momentum','n.','/məˈmentəm/','the amount of motion that a moving object carries','動量','C','The planet hands over a tiny share of its orbital {momentum}.','行星把一小部分公轉{動量}交給太空船。'],
+['rehearsal','n.','/rɪˈhɜːsl/','a practice before the real performance or event','排練；彩排','C','The flyby was, in effect, a dress {rehearsal}.','這次飛掠實際上是一場{彩排}。'],
+['calibrate','v.','/ˈkælɪbreɪt/','to adjust a measuring tool so that its readings are correct','校準','C','Observing Earth allows scientists to {calibrate} their readings.','觀測地球讓科學家能{校準}讀數。'],
+['subsurface','adj.','/ˌsʌbˈsɜːfɪs/','lying under the surface of the ground or of ice','地表下的','C','The mission will judge whether this {subsurface} ocean is habitable.','任務會判斷這片{地表下的}海洋是否適合生存。'],
+['habitable','adj.','/ˈhæbɪtəbl/','having the conditions that living things need','適合生存的','C','Scientists want to know whether Europa’s ocean is {habitable}.','科學家想知道歐羅巴的海洋是否{適合生存}。']];
+const GR={
+A:[['Past simple: irregular verbs','過去式：不規則動詞','Europa Clipper <b>flew</b> past Earth. It <b>came</b> about 3,200 kilometres from us.','fly 的過去式是 flew，come 的過去式是 came，不是加 -ed。'],
+['like + noun','like + 名詞：用比喻說明','Earth’s gravity gave it extra speed, <b>like a slingshot</b>.','like 後面接名詞，表示「像……一樣」，用熟悉的東西說明新概念。'],
+['will for future plans','用 will 表示未來','Europa Clipper <b>will reach</b> Jupiter in 2030.','will + 原形動詞，表示未來會發生的事。']],
+B:[['Passive voice (past)','過去式被動語態','The spacecraft <b>was launched</b> from Cape Canaveral, Florida, in October 2024.','was/were + 過去分詞；重點是「太空船被發射」，不是誰發射它。'],
+['Non-defining relative clause','補充說明的關係子句','The spacecraft, <b>which weighs about 6,000 kilograms</b>, was launched in October 2024.','逗號中間的 which 子句補充說明前面的名詞，拿掉也不影響句子主要意思。'],
+['be due to + verb','be due to：預定要……','Europa Clipper <b>is due to reach</b> Jupiter in 2030.','be due to + 原形動詞，表示依照計畫「預定」在某時做某事。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Launched from Florida in October 2024</b>, the 6,000-kilogram spacecraft has taken an indirect route.','句首的過去分詞片語補充主詞的背景，等於 The spacecraft, which was launched …'],
+['less about A than about B','與其說是 A，不如說是 B','Its mission is <b>less about</b> finding living things <b>than about</b> judging whether this subsurface ocean is habitable.','用來修正讀者的預期，把重點放在 B。'],
+['in effect','實際上；等於是','The flyby was, <b>in effect</b>, a dress rehearsal.','in effect 表示「雖然名稱不同，但實際作用相當於……」。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
