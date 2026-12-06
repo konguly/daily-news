@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-07</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a small wooden boat with a person and a wallaby crossing a wide sea at dawn, on a dotted route from a large coast to a small island with a palm tree
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Monday, 7 December 2026 · History · Science · Asia-Pacific</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Ancient Sailors Carried Wallabies Across the Sea 42,000 Years Ago</h2>
+    <p class="sub" id="sub">Wallaby bones found on a small Indonesian island suggest that Ice Age people took live animals by boat across more than 100 kilometres of open sea, the oldest known example of its kind.</p>
+    <p class="subzh zh">四萬兩千年前的航海者，把小袋鼠帶過大海：在印尼一座小島上找到的小袋鼠骨頭顯示，冰河時期的人類曾用船載著活的動物，橫越 100 多公里的開闊海面，是目前已知最早的例子</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a small wooden boat with a person and a wallaby crossing a wide sea at dawn, on a dotted route from a large coast to a small island">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f3a7a"/><stop offset=".55" stop-color="#c76b6b"/><stop offset="1" stop-color="#f6b27a"/></linearGradient>
+        <linearGradient id="svg-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6fa6"/><stop offset="1" stop-color="#123a66"/></linearGradient>
+        <radialGradient id="svg-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".6" stop-color="#ffd07a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd07a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-dawn)"/>
+      <circle cx="330" cy="182" r="58" fill="url(#svg-sun)"/>
+      <g fill="#ffffff" opacity=".8">
+        <circle cx="40" cy="30" r="1.4"/><circle cx="120" cy="52" r="1.1"/><circle cx="230" cy="22" r="1.5"/><circle cx="470" cy="40" r="1.2"/><circle cx="390" cy="70" r="1"/>
+      </g>
+      <rect y="182" width="520" height="158" fill="url(#svg-sea)"/>
+      <path d="M0 160 C30 150 70 152 100 166 C118 174 135 178 150 184 L0 184Z" fill="#3b6e45"/>
+      <path d="M0 172 C40 168 90 172 140 184 L0 184Z" fill="#2c5636"/>
+      <path d="M408 184 C420 166 446 158 470 164 C488 168 500 176 510 184Z" fill="#4f9d69"/>
+      <path d="M446 184 C448 174 458 172 462 184Z" fill="#2a3b2c"/>
+      <g stroke="#3b6e45" stroke-width="3" fill="none" stroke-linecap="round"><path d="M480 166 C478 152 482 142 486 134"/></g>
+      <g fill="#4f9d69"><path d="M486 134 c-10 -2 -18 4 -22 10 c8 -6 16 -6 22 -10Z"/><path d="M486 134 c8 -6 18 -4 22 2 c-8 -3 -15 -2 -22 -2Z"/><path d="M486 134 c0 -8 6 -14 12 -16 c-4 6 -7 11 -12 16Z"/></g>
+      <path d="M120 200 C200 270 330 262 440 196" fill="none" stroke="#ffd66b" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" opacity=".95"/>
+      <g stroke="#cfe3f5" stroke-width="1.6" fill="none" opacity=".55" stroke-linecap="round">
+        <path d="M40 220 q10 -5 20 0 t20 0"/><path d="M380 250 q10 -5 20 0 t20 0"/><path d="M90 300 q10 -5 20 0 t20 0"/><path d="M420 310 q10 -5 20 0 t20 0"/><path d="M200 315 q10 -5 20 0 t20 0"/>
+      </g>
+      <g transform="translate(262 252)"><g class="drop">
+        <path d="M-64 -2 L-58 -6 L58 -6 L64 -2" stroke="#4a2d1a" stroke-width="2" fill="none"/>
+        <path d="M-50 22 L50 22" stroke="#4a2d1a" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-34 -4 L-34 20 M34 -4 L34 20" stroke="#4a2d1a" stroke-width="2"/>
+        <path d="M-58 -6 Q0 22 58 -6 Z" fill="#8a5a34" stroke="#4a2d1a" stroke-width="1.5"/>
+        <circle cx="-24" cy="-38" r="7" fill="#5a3a28"/>
+        <path d="M-33 -6 L-30 -30 L-18 -30 L-15 -6Z" fill="#c2410c"/>
+        <path d="M-10 -44 L-38 10" stroke="#e9d3b0" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#b98458">
+          <ellipse cx="18" cy="-16" rx="10" ry="12"/>
+          <circle cx="23" cy="-31" r="6"/>
+          <path d="M20 -35 l-3 -10 l6 7Z"/><path d="M25 -35 l3 -10 l1 9Z"/>
+        </g>
+        <path d="M10 -8 Q0 -2 -6 -6" stroke="#b98458" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="25" cy="-32" r="1.2" fill="#2a1a10"/>
+      </g></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>42,000</b><span>years ago: the age of the wallaby bones</span><span class="zh fzh">小袋鼠骨頭的年代（距今約四萬兩千年）</span><small>Science study · ANU · ABC News</small></div>
+  <div><b>100+ km</b><span>of open sea between Tanimbar and the Ice Age landmass Sahul</span><span class="zh fzh">塔寧巴爾群島和冰河時期「莎湖大陸」之間的開闊海面</span><small>ANU · ABC News (about 133 km)</small></div>
+  <div><b>2</b><span>wallaby species found: the agile wallaby and a pademelon</span><span class="zh fzh">找到的小袋鼠種類：敏捷袋鼠和一種叢林袋鼠</span><small>ANU · ABC News · Live Science</small></div>
+  <div><b>~20,000</b><span>years older than the previous record for moving animals by sea</span><span class="zh fzh">比過去「用船運送動物」的最早紀錄早了約兩萬年</span><small>ANU · ABC News</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">People live on Sahul (Australia + New Guinea)<small>人們住在莎湖大陸（澳洲＋新幾內亞）</small></div>
+          <div class="box a">They have boats that can carry live animals<small>他們有能載活動物的船</small></div>
+          <div class="box a">They sail more than 100 km to Tanimbar<small>他們航行 100 多公里到塔寧巴爾</small></div>
+        </div>
+        <div class="lbl">↓ on board<span class="zh"> 船上載著</span></div>
+        <div class="row">
+          <div class="box b">Live wallabies travel with them<small>活的小袋鼠跟著一起出海</small></div>
+          <div class="box b">Enough arrive alive to breed<small>有足夠的數量活著抵達並繁殖</small></div>
+          <div class="box b">Wallabies live on the island for thousands of years<small>小袋鼠在島上生活了幾千年</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Bones in the Elivavan rock shelter: the oldest known evidence (about 42,000 years ago) of people moving animals by sea; the wallabies later died out<small>埃利瓦萬岩棚裡的骨頭，成為人類用船運送動物的已知最早證據（約四萬兩千年前）；這些小袋鼠後來滅絕了</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Bones of two wallaby species were found in the Elivavan rock shelter on Fordata Island, in the Tanimbar Islands of eastern Indonesia<small>在印尼東部塔寧巴爾群島的佛達塔島埃利瓦萬岩棚，發現兩種小袋鼠的骨頭</small></li>
+        <li>The bones are about 42,000 years old; the study was published in the journal Science on 3 December<small>骨頭約有四萬兩千年歷史；研究在 12 月 3 日刊登於《科學》期刊</small></li>
+        <li>Tanimbar was never joined to Sahul; more than 100 km of open sea lay between them<small>塔寧巴爾從未和莎湖大陸相連，兩地之間隔著 100 多公里的開闊海面</small></li>
+        <li>It is the earliest known evidence of people moving animals by sea, about 20,000 years older than the previous record (the common cuscus, taken to New Ireland)<small>這是人類用船運送動物的已知最早證據，比過去紀錄（被帶到新愛爾蘭島的斑袋貂）早約兩萬年</small></li>
+        <li>No wallabies live on the Tanimbar Islands today<small>今天塔寧巴爾群島上沒有小袋鼠</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Kris Helgen (Australian Museum):</b> wallabies are poor swimmers and could not have crossed the sea alone, so people most likely moved them<small>赫爾根（澳洲博物館）：小袋鼠不擅游泳，不可能自己渡海，所以最可能是人類帶過去的</small></li>
+        <li><b>Ceri Shipton (ANU):</b> “Nobody carries live animals across 100 kilometres of sea by accident”<small>希普頓（澳洲國立大學）：「沒有人會意外地帶著活動物橫越 100 公里的大海」</small></li>
+        <li><b>Shimona Kealy (ANU), to ABC News:</b> “If you don’t have refrigeration, the best way to keep your meat fresh is to keep the animal alive until you need it”; she also said other explanations cannot be fully ruled out<small>基利（澳洲國立大學）對澳洲廣播公司說：「沒有冰箱時，保持肉新鮮最好的方法，就是讓動物活到需要的時候」；她也說不能完全排除其他解釋</small></li>
+        <li><b>Adam Brumm (Griffith University, not part of the study), to ABC News:</b> “as close as we can get to definitive evidence” that people moved live animals by boat<small>布魯姆（格里菲斯大學，未參與研究）對澳洲廣播公司說：這是「我們所能得到最接近確定的證據」</small></li>
+        <li><b>ABC News:</b> more than 900 bone fragments were found; the sea crossing was about 133 km<small>澳洲廣播公司：找到 900 多塊骨頭碎片；渡海距離約 133 公里</small></li>
+        <li><b>The researchers (ANU):</b> the wallabies probably died out on Tanimbar between the 17th and 19th centuries<small>研究人員（澳洲國立大學）：小袋鼠可能在 17 到 19 世紀之間於塔寧巴爾滅絕</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Earliest known” is not “first ever”.</b> Scientists can only talk about the evidence they have found so far. A new dig could find an even older example tomorrow.<small>「已知最早」不等於「史上第一」：科學家只能根據目前找到的證據說話，明天的新挖掘可能找到更早的例子。</small></li>
+      <li><b>Same sea, different numbers.</b> The university says “more than 100 kilometres”; ABC News says about 133 km. One is a safe lower limit, the other a more exact measurement. Both can be true.<small>同一片海，不同的數字：大學說「超過 100 公里」，澳洲廣播公司說約 133 公里。一個是保守的下限，一個是較精確的測量，兩者都可能正確。</small></li>
+      <li><b>“Most likely” is not “proven”.</b> The researchers think people carried the wallabies, but one of them says other explanations cannot be fully ruled out. Good reports keep that doubt in the story.<small>「最可能」不等於「已證明」：研究人員認為是人類帶過去的，但其中一位也說不能完全排除其他解釋。好的報導會把這份保留寫進去。</small></li>
+      <li><b>Look for an outside voice.</b> Much of this story comes from the university’s own press release. A comment from an expert who was not part of the study, like Adam Brumm, helps you judge how strong the claim is.<small>找找外部的聲音：這則新聞很多內容來自大學自己的新聞稿；未參與研究的專家（例如布魯姆）的評論，能幫你判斷說法有多可靠。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>People have moved animals to new places for thousands of years. Is it a good idea for people today to move animals to new islands, for example to protect them from dying out?</b><br><span class="zh" style="color:var(--soft)">人類搬動動物到新地方已有數萬年歷史。今天把動物搬到新的島上（例如為了保護牠們免於滅絕），是好主意嗎？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Wallabies and kangaroos are marsupials. A baby wallaby, called a joey, is tiny when it is born and keeps growing inside a pouch on its mother’s belly for months.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">小袋鼠和袋鼠都是有袋動物。小袋鼠的寶寶叫做 joey，剛出生時非常小，會在媽媽肚子上的育兒袋裡繼續長大好幾個月。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://doi.org/10.1126/science.aeh5214">Science — Deliberate translocation of two wallaby species to Wallacea 42,000 years ago (3 Dec 2026)</a></li>
+    <li><a href="https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago">Australian National University — Wallabies the first animals humans carried across the sea 42,000 years ago (Dec 2026)</a></li>
+    <li><a href="https://www.eurekalert.org/news-releases/1154512">EurekAlert! (ANU release) — same announcement (Dec 2026)</a></li>
+    <li><a href="https://www.abc.net.au/news/science/2026-12-04/humans-move-wallabies-islands-hunting-42000-years-ago/107446552">ABC News (Australia) — Humans took wallabies to Indonesian islands by boat 42,000 years ago, study suggests (4 Dec 2026)</a></li>
+    <li><a href="https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal">Live Science — 42,000 years ago, humans brought wallabies to a remote Indonesian island (Dec 2026)</a></li>
+    <li><a href="https://archaeologymag.com/2026/12/42000-year-old-wallaby-remains-earliest-transport/">Archaeology Magazine — 42,000-year-old wallaby remains reveal the earliest known animal transport by humans at sea (Dec 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"Scientists found very old wallaby bones on a small island in Indonesia. They think people carried the animals there by boat about 42,000 years ago.",
+secs:[
+['Bones in a cave','洞穴裡的骨頭',
+ "Wallabies are small cousins of kangaroos. Today they live in Australia and New Guinea. But scientists found wallaby [[bones|骨頭|the hard white parts inside an animal’s body]] on Fordata, a small [[island|島|a piece of land with water all around it]] in eastern Indonesia. It is one of the Tanimbar Islands. The bones were in a rock shelter, a kind of shallow cave. They are about 42,000 years old.",
+ '小袋鼠是袋鼠的小表親，今天住在澳洲和新幾內亞。但科學家在印尼東部的小島佛達塔上找到小袋鼠的骨頭；這座島屬於塔寧巴爾群島。骨頭在一個岩棚（一種淺淺的洞穴）裡，大約有四萬兩千年歷史。'],
+['Across the sea','橫越大海',
+ "Long ago, Australia and New Guinea were one big piece of land. Scientists call it Sahul. The Tanimbar Islands were never part of it. More than 100 kilometres of open sea lay between them. Wallabies are poor swimmers, so they could not [[cross|越過|to go from one side to the other side]] the sea alone. The scientists think people carried them in boats.",
+ '很久以前，澳洲和新幾內亞是一大塊相連的陸地，科學家叫它「莎湖大陸」。塔寧巴爾群島從來不屬於它，兩地之間隔著 100 多公里的開闊海面。小袋鼠不擅長游泳，所以不可能自己渡海。科學家認為是人類用船把牠們載過去的。'],
+['Why bring wallabies?','為什麼帶小袋鼠？',
+ "Nobody knows for sure. One scientist said that long ago there were no fridges. The best way to keep meat [[fresh|新鮮的|new and good to eat]] was to keep the animal alive until people needed it. People may also have kept some wallabies as pets. The team found two kinds of wallaby on the island.",
+ '沒有人能確定。一位科學家說，很久以前沒有冰箱，要讓肉保持新鮮，最好的方法就是讓動物活著，等需要時再吃。人們也可能把一些小袋鼠當寵物養。研究團隊在島上找到兩種小袋鼠。'],
+['A new record','新的紀錄',
+ "This is the oldest [[evidence|證據|facts or things that show something is true]] of people moving animals by sea. The old record was from about 20,000 years ago, so the new one is about 20,000 years older. It also shows that these early [[sailors|水手；航海者|people who travel on the sea in boats]] had good boats. Today, there are no wallabies on the Tanimbar Islands. They died out a few hundred years ago.",
+ '這是人類用船運送動物的最古老證據。過去的紀錄大約在兩萬年前，所以新紀錄早了約兩萬年。這也顯示這些早期的航海者有很好的船。今天塔寧巴爾群島上已經沒有小袋鼠，牠們在幾百年前就滅絕了。']],
+qs:[
+['Where did scientists find the wallaby bones?','科學家在哪裡找到小袋鼠的骨頭？','In a rock shelter on Fordata, a small island in eastern Indonesia. 在印尼東部小島佛達塔的岩棚裡。'],
+['How old are the bones?','骨頭有多老？','About 42,000 years old. 大約四萬兩千年。'],
+['Why could the wallabies not reach the island alone?','小袋鼠為什麼不能自己到那座島？','They are poor swimmers, and more than 100 kilometres of open sea lay in the way. 牠們不擅長游泳，而且中間隔著 100 多公里的開闊海面。'],
+['Why might people have carried live wallabies?','人們為什麼可能載著活的小袋鼠？','To keep the meat fresh until they needed it, or maybe as pets. 為了讓肉保持新鮮到需要的時候，也可能是當寵物。'],
+['Are there wallabies on the Tanimbar Islands today?','今天塔寧巴爾群島上有小袋鼠嗎？','No. They died out a few hundred years ago. 沒有，牠們在幾百年前就滅絕了。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new zoo opening in Indonesia','People long ago carrying animals across the sea by boat','A new kind of fast ship','Kangaroos learning to swim'],a:1,why:'The headline says ancient sailors carried wallabies across the sea, and the picture shows a wallaby in a small boat.',wzh:'標題說古代航海者把小袋鼠帶過大海，圖片畫的是坐在小船上的小袋鼠。'},
+{q:'Where do wallabies and kangaroos live in the wild today?',zh:'今天野生的小袋鼠和袋鼠住在哪裡？',o:['Africa','South America','Australia and New Guinea','Europe'],a:2,why:'Wild wallabies and kangaroos live in Australia and New Guinea.',wzh:'野生的小袋鼠和袋鼠住在澳洲和新幾內亞。'}],
+quiz:[
+{q:'How old are the wallaby bones?',zh:'小袋鼠的骨頭有多老？',o:['About 42,000 years old','About 420 years old','About 4,200 years old','About 2 million years old'],a:0,why:'The bones are about 42,000 years old.',wzh:'骨頭大約有四萬兩千年歷史。'},
+{q:'Why could the wallabies not get to the island by themselves?',zh:'小袋鼠為什麼不能自己到那座島？',o:['The island was too cold','There was no food on the island','Big birds ate them','They are poor swimmers and the sea was too wide'],a:3,why:'Wallabies are poor swimmers, and more than 100 kilometres of open sea lay between the lands.',wzh:'小袋鼠不擅長游泳，兩地之間又隔著 100 多公里的海。'},
+{q:'Why might people have carried live wallabies?',zh:'人們為什麼可能載著活的小袋鼠？',o:['To sell them at a market','To win a race','To keep the meat fresh until they needed it','To build a zoo'],a:2,why:'With no fridges, keeping the animal alive was the best way to keep meat fresh.',wzh:'沒有冰箱時，讓動物活著是保持肉新鮮最好的方法。'},
+{q:'How old was the old record for moving animals by sea?',zh:'過去用船運送動物的紀錄是多久以前？',o:['About 5,000 years ago','About 20,000 years ago','About 42,000 years ago','About 100 years ago'],a:1,why:'The old record was from about 20,000 years ago.',wzh:'過去的紀錄大約在兩萬年前。'},
+{q:'What does the find tell us about these early sailors?',zh:'這項發現告訴我們這些早期航海者的什麼事？',o:['They had good boats','They never left Australia','They could not swim','They kept fridges on their boats'],a:0,why:'The article says the find shows these early sailors had good boats.',wzh:'文章說這項發現顯示早期航海者有很好的船。'}]},
+B:{name:'國二版 · B1–B2 · about 370 words',
+lead:"Bones found in a rock shelter in eastern Indonesia suggest that people carried live wallabies across more than 100 kilometres of open sea about 42,000 years ago — the oldest known example of humans moving animals by boat.",
+secs:[
+['A surprise in the rock shelter','岩棚裡的驚喜',
+ "The bones were [[discovered|發現|found for the first time]] in the Elivavan rock shelter on Fordata Island, part of the Tanimbar Islands in eastern Indonesia. The site was first excavated in 2022. Among the [[remains|遺骸|parts of a dead body, like bones, left after a long time]] were bones from two kinds of wallaby: the agile wallaby and a pademelon. According to ABC News, the team found more than 900 bone fragments. Hendri Kaharudin of the Australian National University (ANU), the lead author, said the team had not expected to find wallabies there at all. The study was published on 3 December in the journal Science.",
+ '骨頭是在印尼東部塔寧巴爾群島佛達塔島上的埃利瓦萬岩棚發現的，這處遺址在 2022 年首次開挖。遺骸中有兩種小袋鼠的骨頭：敏捷袋鼠和一種叢林袋鼠。據澳洲廣播公司報導，團隊找到 900 多塊骨頭碎片。第一作者、澳洲國立大學的卡哈魯丁說，團隊完全沒料到會在那裡找到小袋鼠。研究在 12 月 3 日刊登於《科學》期刊。'],
+['An impossible swim','不可能的游泳',
+ "During the last Ice Age, Australia and New Guinea were joined in a single [[landmass|大陸塊|a very large area of land]] that scientists call Sahul. The Tanimbar Islands, however, were never connected to it: more than 100 kilometres of open water separated them. Kris Helgen of the Australian Museum said wallabies are poor swimmers and could not have made the crossing on their own. Another member of the team, Ceri Shipton of ANU, put it simply: “Nobody carries live animals across 100 kilometres of sea by accident.”",
+ '在上一次冰河時期，澳洲和新幾內亞連成一整塊大陸，科學家稱為「莎湖大陸」。然而塔寧巴爾群島從來沒有和它相連，中間隔著 100 多公里的開闊海面。澳洲博物館的赫爾根說，小袋鼠不擅游泳，不可能自己渡海。團隊的另一位成員、澳洲國立大學的希普頓說得很簡單：「沒有人會意外地帶著活動物橫越 100 公里的大海。」'],
+['Meat that stays fresh','保持新鮮的肉',
+ "Why would people take wallabies on a dangerous [[voyage|航行；航程|a long journey by boat]]? Shimona Kealy of ANU told ABC News: “If you don’t have refrigeration, the best way to keep your meat fresh is to keep the animal alive until you need it.” The researchers also suggest the animals may have been kept as pets or companions. They believe enough wallabies arrived alive to [[breed|繁殖|to produce young animals]], and the animals survived on Tanimbar for thousands of years before dying out sometime between the 17th and 19th centuries.",
+ '人們為什麼要帶小袋鼠踏上危險的航程？澳洲國立大學的基利對澳洲廣播公司說：「沒有冰箱時，保持肉新鮮最好的方法，就是讓動物活到需要的時候。」研究人員也認為，這些動物可能被當成寵物或同伴。他們相信有足夠的小袋鼠活著抵達並繁殖，在塔寧巴爾生存了幾千年，直到 17 至 19 世紀之間才滅絕。'],
+['Rewriting the record','改寫紀錄',
+ "Until now, the oldest known example of people moving animals by sea was the common cuscus, a tree-living [[marsupial|有袋動物|an animal that carries its babies in a pouch on its body]], taken to the island of New Ireland in Papua New Guinea around 20,000 years ago. The wallabies are about 20,000 years older. Adam Brumm of Griffith University, who was not involved in the study, told ABC News the find is “as close as we can get to definitive evidence” that people moved live animals by boat. Still, some questions remain unanswered. Sue O’Connor of ANU said the team cannot yet say who made the journeys or whether the wallabies arrived with the island’s first settlers.",
+ '在此之前，人類用船運送動物的已知最早例子，是大約兩萬年前被帶到巴布亞紐幾內亞新愛爾蘭島的斑袋貂（一種住在樹上的有袋動物）。這些小袋鼠早了約兩萬年。未參與研究的格里菲斯大學布魯姆對澳洲廣播公司說，這是人類用船運送活動物「我們所能得到最接近確定的證據」。不過，還有一些問題沒有答案：澳洲國立大學的歐康納說，團隊還不能確定是誰航行過去，也不知道小袋鼠是否和島上第一批居民一起抵達。']],
+qs:[
+['Where exactly were the bones found?','骨頭確切是在哪裡發現的？','In the Elivavan rock shelter on Fordata Island, in the Tanimbar Islands of eastern Indonesia. 在印尼東部塔寧巴爾群島佛達塔島上的埃利瓦萬岩棚。'],
+['What was Sahul?','莎湖大陸是什麼？','A single Ice Age landmass that joined Australia and New Guinea. 冰河時期把澳洲和新幾內亞連在一起的一整塊大陸。'],
+['What reason for carrying live animals did Shimona Kealy give?','基利提出載活動物的什麼理由？','Without refrigeration, keeping the animal alive is the best way to keep meat fresh. 沒有冰箱時，讓動物活著是保持肉新鮮最好的方法。'],
+['What was the previous record, and how much older are the wallabies?','過去的紀錄是什麼？小袋鼠早了多少？','The common cuscus taken to New Ireland around 20,000 years ago; the wallabies are about 20,000 years older. 大約兩萬年前被帶到新愛爾蘭島的斑袋貂；小袋鼠早了約兩萬年。'],
+['What questions has the team not answered yet?','團隊還有哪些問題沒有答案？','Who made the journeys, and whether the wallabies arrived with the island’s first settlers. 是誰航行過去，以及小袋鼠是否和第一批居民一起抵達。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A ship that sank with zoo animals on board','Scientists studying how wallabies swim','Evidence that ancient people moved animals by boat','A new island appearing in the ocean'],a:2,why:'The headline says ancient sailors carried wallabies across the sea 42,000 years ago.',wzh:'標題說四萬兩千年前的航海者把小袋鼠帶過大海。'},
+{q:'Long before farming began, how did people mostly get their food?',zh:'在農業出現以前很久，人類主要怎麼取得食物？',o:['By hunting animals and gathering plants','By buying it at markets','By growing rice in big fields','By fishing from large steel ships'],a:0,why:'Before farming, people lived by hunting, fishing and gathering wild plants.',wzh:'農業出現以前，人類靠打獵、捕魚和採集野生植物維生。'}],
+quiz:[
+{q:'When was the Elivavan rock shelter first excavated?',zh:'埃利瓦萬岩棚是什麼時候首次開挖的？',o:['In 1922','In 2026','In 2022','42,000 years ago'],a:2,why:'The article says the site was first excavated in 2022.',wzh:'文章說這處遺址在 2022 年首次開挖。'},
+{q:'Who said, “Nobody carries live animals across 100 kilometres of sea by accident”?',zh:'誰說了「沒有人會意外地帶著活動物橫越 100 公里的大海」？',o:['Hendri Kaharudin','Adam Brumm','Kris Helgen','Ceri Shipton'],a:3,why:'Ceri Shipton of ANU said this.',wzh:'這句話是澳洲國立大學的希普頓說的。'},
+{q:'Which fact does the article say comes from ABC News?',zh:'文章說哪一個事實來自澳洲廣播公司？',o:['More than 900 bone fragments were found','The study was published in Science','Wallabies are poor swimmers','The site is on Fordata Island'],a:0,why:'The article says “According to ABC News, the team found more than 900 bone fragments.”',wzh:'文章寫「據澳洲廣播公司報導，團隊找到 900 多塊骨頭碎片」。'},
+{q:'According to the researchers, when did the wallabies die out on Tanimbar?',zh:'根據研究人員，小袋鼠什麼時候在塔寧巴爾滅絕？',o:['About 42,000 years ago','Between the 17th and 19th centuries','In 2022','About 20,000 years ago'],a:1,why:'They survived for thousands of years before dying out between the 17th and 19th centuries.',wzh:'牠們生存了幾千年，在 17 至 19 世紀之間滅絕。'},
+{q:'Which question does the team say it still cannot answer?',zh:'團隊說哪個問題還無法回答？',o:['How old the bones are','Which species the bones came from','Whether wallabies can swim well','Who made the journeys'],a:3,why:'Sue O’Connor said the team cannot yet say who made the journeys.',wzh:'歐康納說團隊還不能確定是誰航行過去。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:"Unearthed in a limestone rock shelter in eastern Indonesia, the bones of two wallaby species suggest that Ice Age seafarers deliberately ferried live animals across more than 100 kilometres of open ocean some 42,000 years ago — pushing back the earliest known evidence of animal transport by sea by roughly 20,000 years.",
+secs:[
+['An unexpected find','意料之外的發現',
+ "The remains come from the Elivavan rock shelter on Fordata, one of the Tanimbar Islands, where excavations began in 2022. Led by the Australian National University (ANU) together with the Australian Museum, Indonesia’s national research agency BRIN and the Bishop Museum in Hawaiʻi, the team identified two species — the agile wallaby and a pademelon — in layers matching the island’s earliest known human [[occupation|居住（時期）|a period when people lived in a place]]. ABC News reported that more than 900 bone fragments were recovered, with the layers dated by radiocarbon tests on charcoal and sea shells. Lead author Hendri Kaharudin said the team had not expected wallabies at all: no modern or historical record places them on Tanimbar.",
+ '遺骸來自塔寧巴爾群島之一佛達塔島上的埃利瓦萬岩棚，2022 年開始挖掘。由澳洲國立大學主導，與澳洲博物館、印尼國家研究創新署和夏威夷的畢夏普博物館合作，團隊在與島上已知最早人類居住時期相符的地層中，辨認出敏捷袋鼠和一種叢林袋鼠兩個物種。據澳洲廣播公司報導，共找到 900 多塊骨頭碎片，地層年代以木炭和貝殼的放射性碳定年測得。第一作者卡哈魯丁說，團隊完全沒料到會有小袋鼠：現代和歷史紀錄中都沒有塔寧巴爾有小袋鼠的記載。'],
+['Ruling out a swim','排除自己游過去的可能',
+ "During the last Ice Age, Australia and New Guinea formed a single landmass known as Sahul, but Tanimbar was never part of it. People themselves had reached Sahul much earlier — an estimated 50,000 to 65,000 years ago, according to archaeological and genetic studies cited by ABC News. Separated from Sahul by more than 100 kilometres of open water, the island could hardly have been reached by animals that, as Kris Helgen of the Australian Museum noted, are poor swimmers. Accidental [[dispersal|擴散；散布|the spreading of animals or plants to new places]] — animals swept out to sea by chance — was considered and judged unlikely, since several individuals would have had to arrive within a short time to form a breeding population. “Nobody carries live animals across 100 kilometres of sea by accident,” said ANU’s Ceri Shipton. Even so, co-author Shimona Kealy [[acknowledged|承認|admitted that something is true]] that other explanations cannot be entirely ruled out.",
+ '在上一次冰河時期，澳洲和新幾內亞組成一整塊「莎湖大陸」，但塔寧巴爾從不屬於它。據澳洲廣播公司引述的考古與基因研究，人類本身早在約五萬到六萬五千年前就已抵達莎湖大陸。隔著 100 多公里的開闊海面，正如澳洲博物館的赫爾根指出，不擅游泳的小袋鼠幾乎不可能到達這座島。研究人員也考慮過意外擴散（動物偶然被沖進海裡），但判斷可能性很低，因為必須有好幾隻在短時間內抵達，才能形成能繁殖的族群。澳洲國立大學的希普頓說：「沒有人會意外地帶著活動物橫越 100 公里的大海。」即使如此，共同作者基利也承認，不能完全排除其他解釋。'],
+['A living larder','活的食物儲藏室',
+ "Why go to such trouble? The researchers’ leading explanation is food. “If you don’t have refrigeration, the best way to keep your meat fresh is to keep the animal alive until you need it,” Kealy told ABC News. The team also raises the possibility that wallabies served as companions, pointing to the northern common cuscus, whose young are kept as pets in parts of eastern Indonesia today. Either way, the find is less about wallabies than about the people who moved them: it implies [[sophisticated|精良的；複雜的|advanced and cleverly made]] watercraft able to carry live cargo, and what Shipton described as a [[deliberate|刻意的|done on purpose, after careful thought]] strategy for settling a new island.",
+ '為什麼要這麼大費周章？研究人員最主要的解釋是食物。基利對澳洲廣播公司說：「沒有冰箱時，保持肉新鮮最好的方法，就是讓動物活到需要的時候。」團隊也提出小袋鼠可能是同伴的可能性，並舉北方斑袋貂為例：在今天印尼東部部分地區，牠們的幼獸會被當成寵物飼養。無論如何，這項發現與其說是關於小袋鼠，不如說是關於搬運牠們的人：它意味著當時已有能載運活物的精良船隻，以及希普頓所說、為了在新島上定居而刻意採取的策略。'],
+['Why it matters','為什麼重要',
+ "The [[implications|影響；含意|the possible results or meanings of something]] reach well beyond one island. The previous record — the common cuscus, carried to New Ireland in Papua New Guinea around 20,000 years ago — has, in effect, been doubled in age. According to ABC News, the Tanimbar find may be the oldest known case of people [[reshaping|重塑；改造|changing the shape or nature of something]] an island’s ecosystem to increase their food supply, thousands of years before the earliest known farming. The researchers add that it shows people moving west from Sahul into what is now eastern Indonesia, not only east towards Australia and New Guinea. Adam Brumm of Griffith University, who was not involved, called it “as close as we can get to definitive evidence” of deliberate transport. Yet key questions remain open: as Sue O’Connor of ANU noted, the team cannot yet say who made these journeys or whether the wallabies arrived with Tanimbar’s first settlers.",
+ '這項發現的影響遠不只一座島。過去的紀錄（大約兩萬年前被帶到巴布亞紐幾內亞新愛爾蘭島的斑袋貂）實際上被推早了一倍。據澳洲廣播公司報導，這可能是人類為增加食物來源而改造島嶼生態系的已知最早例子，比已知最早的農業還早了數千年。研究人員補充，這顯示人類從莎湖大陸向西移入今天的印尼東部，而不只是向東前往澳洲和新幾內亞。未參與研究的格里菲斯大學布魯姆稱之為刻意運送「我們所能得到最接近確定的證據」。但關鍵問題仍未解：如澳洲國立大學的歐康納指出，團隊還不能確定是誰完成這些航程，也不知道小袋鼠是否和塔寧巴爾的第一批居民一起抵達。']],
+qs:[
+['How did the researchers date the layers that held the bones, according to ABC News?','根據澳洲廣播公司，研究人員怎麼測定骨頭所在地層的年代？','By radiocarbon tests on charcoal and sea shells from the layers. 用地層中木炭和貝殼的放射性碳定年。'],
+['Why did the team judge accidental dispersal unlikely?','團隊為什麼判斷意外擴散的可能性很低？','Several animals would have had to arrive within a short time to form a breeding population. 必須有好幾隻在短時間內抵達，才能形成能繁殖的族群。'],
+['What does the find suggest about the people who moved the wallabies?','這項發現顯示搬運小袋鼠的人有什麼能力？','They had sophisticated boats that could carry live cargo and a deliberate strategy for settling new islands. 他們有能載運活物的精良船隻，以及在新島定居的刻意策略。'],
+['In what sense has the previous record been “doubled in age”?','過去的紀錄在什麼意義上被「推早了一倍」？','The old record was about 20,000 years ago; the new evidence is about 42,000 years old. 舊紀錄約在兩萬年前，新證據約有四萬兩千年。'],
+['Why does the writer include Adam Brumm’s comment?','作者為什麼引用布魯姆的評論？','He was not involved in the study, so he gives an independent view of how strong the evidence is. 他沒有參與研究，所以能提供獨立的觀點，判斷證據有多強。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['Wallabies that swam between islands','A modern company shipping zoo animals','A new species discovered in Indonesia','Prehistoric people carrying live animals by sea'],a:3,why:'The headline says ancient sailors carried wallabies across the sea, and the picture shows a wallaby in a small boat.',wzh:'標題說古代航海者把小袋鼠帶過大海，圖片畫的是小船上的小袋鼠。'},
+{q:'Why do archaeologists often study animal bones found at ancient campsites?',zh:'考古學家為什麼常研究古代營地裡的動物骨頭？',o:['They reveal what people ate and how they lived','They are worth a lot of money','They show the weather on each day','They are easier to find than stone tools'],a:0,why:'Animal bones show what people hunted and ate, and sometimes how they moved around.',wzh:'動物骨頭能顯示人們獵捕和吃什麼，有時也能看出他們如何遷移。'}],
+quiz:[
+{q:'In “Separated from Sahul by more than 100 kilometres of open water, the island could hardly have been reached…”, what does the opening phrase do?',zh:'「Separated from Sahul by more than 100 kilometres of open water, the island could hardly have been reached…」開頭的片語有什麼作用？',o:['It describes the size of Sahul','It explains why the island was hard to reach','It quotes a scientist','It describes the boats'],a:1,why:'The participle phrase gives the reason: the island was separated by a wide stretch of sea.',wzh:'這個分詞片語說明原因：島嶼被一大片海隔開。'},
+{q:'Which claim does the article attribute specifically to ABC News?',zh:'文章把哪個說法明確註明出自澳洲廣播公司？',o:['More than 900 bone fragments were recovered','Wallabies are poor swimmers','Nobody carries live animals across the sea by accident','The team did not expect wallabies'],a:0,why:'The article says “ABC News reported that more than 900 bone fragments were recovered.”',wzh:'文章寫「澳洲廣播公司報導，共找到 900 多塊骨頭碎片」。'},
+{q:'What does “deliberate” mean in “a deliberate strategy”?',zh:'「a deliberate strategy」中的 deliberate 是什麼意思？',o:['Accidental','Very old','Done on purpose','Dangerous'],a:2,why:'“Deliberate” means done on purpose, after careful thought.',wzh:'deliberate 指「經過考慮、刻意做的」。'},
+{q:'Why does the writer say the find is “less about wallabies than about the people who moved them”?',zh:'作者為什麼說這項發現「與其說是關於小袋鼠，不如說是關於搬運牠們的人」？',o:['To show that wallabies are unimportant animals','To criticise the researchers','To suggest the bones may be fake','To shift attention to what the find reveals about human skill and planning'],a:3,why:'The writer wants readers to focus on what the find shows about people’s boats and planning.',wzh:'作者想讓讀者注意這項發現透露的人類造船與規劃能力。'},
+{q:'Why does the writer mention that Adam Brumm “was not involved”?',zh:'作者為什麼提到布魯姆「未參與研究」？',o:['To show he is an independent expert, not one of the authors','To suggest he disagrees with the study','To explain why he was not quoted','To say that he found the bones'],a:0,why:'An outside expert gives an independent check on the authors’ claim.',wzh:'外部專家能獨立檢驗作者的說法。'}]}
+};
+const V=[
+['island','n.','/ˈaɪlənd/','a piece of land with water all around it','島','A','Fordata is a small {island} in eastern Indonesia.','佛達塔是印尼東部的一座小{島}。'],
+['bone','n.','/bəʊn/','one of the hard white parts inside an animal’s body','骨頭','A','Scientists found wallaby {bones} in a rock shelter.','科學家在岩棚裡找到小袋鼠的{骨頭}。'],
+['cross','v.','/krɒs/','to go from one side to the other side','越過','A','Wallabies could not {cross} the sea alone.','小袋鼠不可能自己{越過}大海。'],
+['fresh','adj.','/freʃ/','new and good to eat','新鮮的','A','The best way to keep meat {fresh} was to keep the animal alive.','讓肉保持{新鮮}最好的方法，就是讓動物活著。'],
+['evidence','n.','/ˈevɪdəns/','facts or things that show something is true','證據','A','This is the oldest {evidence} of people moving animals by sea.','這是人類用船運送動物最古老的{證據}。'],
+['sailor','n.','/ˈseɪlə/','a person who travels on the sea in a boat','水手；航海者','A','These early {sailors} had good boats.','這些早期的{航海者}有很好的船。'],
+['discover','v.','/dɪˈskʌvə/','to find something for the first time','發現','B','The bones were {discovered} in the Elivavan rock shelter.','骨頭是在埃利瓦萬岩棚{發現}的。'],
+['remains','n.','/rɪˈmeɪnz/','parts of a dead body, like bones, left after a long time','遺骸','B','Among the {remains} were bones from two kinds of wallaby.','{遺骸}中有兩種小袋鼠的骨頭。'],
+['landmass','n.','/ˈlændmæs/','a very large area of land','大陸塊','B','Australia and New Guinea were joined in a single {landmass}.','澳洲和新幾內亞曾連成一整塊{大陸}。'],
+['voyage','n.','/ˈvɔɪɪdʒ/','a long journey by boat','航行；航程','B','Why would people take wallabies on a dangerous {voyage}?','人們為什麼要帶小袋鼠踏上危險的{航程}？'],
+['breed','v.','/briːd/','to produce young animals','繁殖','B','Enough wallabies arrived alive to {breed}.','有足夠的小袋鼠活著抵達並{繁殖}。'],
+['marsupial','n.','/mɑːˈsuːpiəl/','an animal that carries its babies in a pouch on its body','有袋動物','B','The common cuscus is a tree-living {marsupial}.','斑袋貂是一種住在樹上的{有袋動物}。'],
+['occupation','n.','/ˌɒkjuˈpeɪʃn/','a period when people lived in a place','居住（時期）','C','The bones lay in layers matching the island’s earliest human {occupation}.','骨頭位於與島上最早人類{居住}時期相符的地層。'],
+['dispersal','n.','/dɪˈspɜːsl/','the spreading of animals or plants to new places','擴散；散布','C','Accidental {dispersal} was considered and judged unlikely.','意外{擴散}的可能性被考慮過，但被判斷為不太可能。'],
+['acknowledge','v.','/əkˈnɒlɪdʒ/','to admit that something is true','承認','C','Kealy {acknowledged} that other explanations cannot be entirely ruled out.','基利{承認}不能完全排除其他解釋。'],
+['sophisticated','adj.','/səˈfɪstɪkeɪtɪd/','advanced and cleverly made','精良的；複雜的','C','The find implies {sophisticated} watercraft able to carry live cargo.','這項發現意味著當時已有能載運活物的{精良}船隻。'],
+['deliberate','adj.','/dɪˈlɪbərət/','done on purpose, after careful thought','刻意的','C','Shipton described it as a {deliberate} strategy for settling a new island.','希普頓形容這是為了在新島定居而{刻意}採取的策略。'],
+['reshape','v.','/ˌriːˈʃeɪp/','to change the shape or nature of something','重塑；改造','C','People were {reshaping} an island’s ecosystem to increase their food supply.','人們為了增加食物來源而{改造}島嶼的生態系。']];
+const GR={
+A:[['Past simple: irregular verbs','過去式：不規則動詞','Scientists <b>found</b> wallaby bones on Fordata. More than 100 kilometres of open sea <b>lay</b> between them.','find 的過去式是 found，lie（位於）的過去式是 lay，不是加 -ed。'],
+['so for a result','用 so 表示結果','Wallabies are poor swimmers, <b>so</b> they could not cross the sea alone.','so 連接原因和結果：前面是原因，後面是結果。'],
+['Superlative: the oldest','最高級：the oldest','This is <b>the oldest</b> evidence of people moving animals by sea.','形容詞 old 的最高級是 the oldest，表示「所有當中最老的」。']],
+B:[['Passive voice (past)','過去式被動語態','The bones <b>were discovered</b> in the Elivavan rock shelter on Fordata Island.','were + 過去分詞；重點是「骨頭被發現」，而不是誰發現的。'],
+['could not have + past participle','could not have + 過去分詞：過去不可能','Wallabies <b>could not have made</b> the crossing on their own.','用來表示「過去不可能發生某事」，是根據證據做出的推論。'],
+['Non-defining relative clause','補充說明的關係子句','Adam Brumm of Griffith University, <b>who was not involved in the study</b>, told ABC News …','逗號中間的 who 子句補充說明這個人，拿掉也不影響句子主要意思。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Separated from Sahul by more than 100 kilometres of open water</b>, the island could hardly have been reached …','句首的過去分詞片語說明主詞的狀態或原因，等於 Because the island was separated …'],
+['less about A than about B','與其說是 A，不如說是 B','The find is <b>less about</b> wallabies <b>than about</b> the people who moved them.','用來修正讀者的預期，把重點放在 B。'],
+['in effect','實際上；等於是','The previous record has, <b>in effect</b>, been doubled in age.','in effect 表示「雖然沒有明說，但實際結果相當於……」。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
