@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-09</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a cut-away view of a dark lake at night: a research ship with a crane on the surface, five tall frames of round sensors on the lake bed, a dashed neutrino beam passing underneath and one faint blue flash
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Wednesday, 9 December 2026 · Science · Physics · North America</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Scientists Lower “Ghost Particle” Hunters into Lake Superior</h2>
+    <p class="sub" id="sub">Ninety light sensors now sit about 200 metres down in North America’s biggest lake, waiting for neutrinos — tiny particles that pass through almost everything — to make a faint flash of blue light.</p>
+    <p class="subzh zh">科學家把「幽靈粒子」偵測器沉入蘇必略湖：90 個感光感測器放在北美最大湖約 200 公尺深的湖底，等待幾乎能穿過一切的微小粒子「微中子」發出微弱的藍色閃光</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a cut-away view of a dark lake at night, with a research ship and crane on the surface, five tall frames holding round sensors on the lake bed, a dashed line for a neutrino beam passing under the lake, and a small blue flash in the water">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1030"/><stop offset="1" stop-color="#1c2a5c"/></linearGradient>
+        <linearGradient id="svg-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5f86"/><stop offset=".55" stop-color="#0d3554"/><stop offset="1" stop-color="#061a2c"/></linearGradient>
+        <radialGradient id="svg-flash" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e6fbff"/><stop offset=".35" stop-color="#6fd8ff" stop-opacity=".8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-night)"/>
+      <g fill="#ffffff"><circle cx="40" cy="20" r="1.3"/><circle cx="110" cy="40" r="1"/><circle cx="200" cy="16" r="1.5"/><circle cx="300" cy="34" r="1"/><circle cx="380" cy="14" r="1.3"/><circle cx="470" cy="38" r="1.1"/><circle cx="500" cy="12" r="1"/><circle cx="250" cy="50" r="1"/></g>
+      <circle cx="440" cy="44" r="14" fill="#f3efd8" opacity=".9"/>
+      <rect y="78" width="520" height="262" fill="url(#svg-water)"/>
+      <path d="M0 78 Q 20 74 40 78 T 80 78 T 120 78 T 160 78 T 200 78 T 240 78 T 280 78 T 320 78 T 360 78 T 400 78 T 440 78 T 480 78 T 520 78" fill="none" stroke="#9fd3ea" stroke-width="2" opacity=".7"/>
+      <g transform="translate(250 78)">
+        <path d="M-60 -4 L60 -4 L48 10 L-48 10 Z" fill="#e8ecf6" stroke="#8a94ad" stroke-width="1.2"/>
+        <rect x="-30" y="-20" width="36" height="16" rx="2" fill="#f7f9fc" stroke="#8a94ad" stroke-width="1"/>
+        <path d="M20 -4 L44 -46 L54 -46" fill="none" stroke="#f0a050" stroke-width="3" stroke-linecap="round"/>
+        <line x1="54" y1="-46" x2="54" y2="116" stroke="#cfd8e8" stroke-width="1" stroke-dasharray="3 4" opacity=".7"/>
+      </g>
+      <g transform="translate(0 -34)">
+      <path d="M0 300 Q 130 288 260 296 T 520 292 L520 400 L0 400 Z" fill="#2a2418"/>
+      <g class="drop">
+        <g fill="none" stroke="#c9d3e6" stroke-width="1.6">
+          <rect x="138" y="232" width="14" height="66"/><rect x="198" y="226" width="14" height="70"/><rect x="258" y="230" width="14" height="66"/><rect x="318" y="226" width="14" height="70"/><rect x="378" y="232" width="14" height="64"/>
+        </g>
+        <g fill="#ffd66b" stroke="#8a6a24" stroke-width="1">
+          <circle cx="145" cy="242" r="5"/><circle cx="145" cy="262" r="5"/><circle cx="145" cy="282" r="5"/>
+          <circle cx="205" cy="236" r="5"/><circle cx="205" cy="256" r="5"/><circle cx="205" cy="276" r="5"/>
+          <circle cx="265" cy="240" r="5"/><circle cx="265" cy="260" r="5"/><circle cx="265" cy="280" r="5"/>
+          <circle cx="325" cy="236" r="5"/><circle cx="325" cy="256" r="5"/><circle cx="325" cy="276" r="5"/>
+          <circle cx="385" cy="242" r="5"/><circle cx="385" cy="262" r="5"/><circle cx="385" cy="282" r="5"/>
+        </g>
+      </g>
+      <path d="M0 318 Q 260 306 520 322" fill="none" stroke="#ff9a6b" stroke-width="2.4" stroke-dasharray="10 7" opacity=".9"/>
+      <path d="M150 300 C 220 296 300 300 420 304" fill="none" stroke="#9fd3ea" stroke-width="1.2" opacity=".5"/>
+      <circle cx="292" cy="206" r="30" fill="url(#svg-flash)"/>
+      <path d="M292 192 L292 220 M278 206 L306 206" stroke="#e6fbff" stroke-width="1.4" opacity=".8"/>
+      </g>
+      <rect x="14" y="284" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="302" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>~200 m</b><span>depth of the sensors below the surface of Lake Superior</span><span class="zh fzh">感測器在蘇必略湖水面下的深度</span><small>MPR News · NPR</small></div>
+  <div><b>90</b><span>sensors in total: 5 frames with 18 sensors each</span><span class="zh fzh">感測器總數：5 座框架，每座 18 個</span><small>MPR News · WPR · NPR</small></div>
+  <div><b>1 billion</b><span>neutrinos for every ordinary electron or proton, says Alec Habig</span><span class="zh fzh">每一個普通電子或質子，就對應約十億個微中子（哈比格說）</span><small>Alec Habig, UMD · MPR News · NPR</small></div>
+  <div><b>Since 2005</b><span>Fermilab has sent its neutrino beam towards northern Minnesota</span><span class="zh fzh">費米實驗室從這一年起把微中子射束送往明尼蘇達州北部</span><small>MPR News · WPR · NPR</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Fermilab’s neutrino beam, running since 2005<small>費米實驗室的微中子射束，2005 年起運作</small></div>
+          <div class="box a">It travels underground and passes under Lake Superior<small>射束在地底行進，經過蘇必略湖底下</small></div>
+          <div class="box a">90 sensors sit about 200 m down on the lake bed<small>90 個感測器放在約 200 公尺深的湖床上</small></div>
+        </div>
+        <div class="lbl">↓ very rarely<span class="zh"> 極少數時候</span></div>
+        <div class="row">
+          <div class="box b">A neutrino hits an atom in the water<small>一個微中子撞上水中的原子</small></div>
+          <div class="box b">Charged particles give off a faint blue light<small>帶電粒子發出微弱的藍光</small></div>
+          <div class="box b">The sensors record the flash; cables send the data ashore<small>感測器記錄閃光，電纜把資料送上岸</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">A test of a new way to catch neutrinos in a lake, which project leader Alec Habig says will lay the groundwork for future detectors; the beam is scheduled to switch off in February<small>測試在湖中捕捉微中子的新方法；計畫主持人哈比格說，這會替未來的偵測器打下基礎；射束預定二月關閉</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The Experimental Neutrino Detector is led by the University of Minnesota Duluth and sponsored by DARPA, with the US Department of Energy and national labs taking part<small>「實驗性微中子偵測器」由明尼蘇達大學德盧斯分校主導、DARPA 贊助，美國能源部和國家實驗室參與</small></li>
+        <li>The sensors sit about 200 metres below the surface, a few miles off Two Harbors, Minnesota<small>感測器位在水面下約 200 公尺、明尼蘇達州兩港鎮外海幾英里處</small></li>
+        <li>Five frames, each about three storeys tall and about 8,000 pounds, hold 18 sensors each<small>五座框架各約三層樓高、約 8,000 磅重，每座裝 18 個感測器</small></li>
+        <li>Woods Hole Oceanographic Institution’s 238-foot ship, the Neil Armstrong, lowered the frames with a crane<small>伍茲霍爾海洋研究所 238 英尺長的研究船「尼爾・阿姆斯壯號」用起重機把框架放下</small></li>
+        <li>Fermilab’s beam has run since 2005, passes under the lake and is scheduled to switch off in February<small>費米實驗室的射束 2005 年起運作，會經過湖底，預定二月關閉</small></li>
+        <li>The project costs tens of millions of dollars; afterwards the sensors go to Europe for research in the Mediterranean Sea<small>計畫花費數千萬美元；結束後感測器會送到歐洲，用於地中海的研究</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Alec Habig (UMD, project leader):</b> there are about a billion neutrinos for every ordinary electron or proton, making them the most numerous particles in the universe (MPR News, NPR)<small>哈比格（明尼蘇達大學德盧斯分校，計畫主持人）：每一個普通電子或質子，就有約十億個微中子，是宇宙中數量最多的粒子</small></li>
+        <li><b>Alec Habig:</b> the project may not make a major discovery, but it will lay the groundwork for future detectors (MPR News)<small>哈比格：這個計畫也許不會有重大發現，但會替未來的偵測器打下基礎</small></li>
+        <li><b>John Bruzzese (DARPA):</b> the agency has no specific application in mind; he compared neutrinos to the early discovery of X-rays (MPR News, NPR)<small>布魯澤斯（DARPA）：該機構沒有特定的應用目標；他把微中子比作 X 光剛被發現的時候</small></li>
+        <li><b>Rob Munier (Woods Hole):</b> the work is about exploring “the cosmos”, including why the universe is made mostly of matter (MPR News, WPR, NPR)<small>穆尼爾（伍茲霍爾海洋研究所）：這項工作是在探索「宇宙」，包括為什麼宇宙主要由物質構成</small></li>
+        <li><b>NPR:</b> each glass sensor contains 31 photo tubes<small>NPR：每個玻璃感測器裡有 31 根光電管</small></li>
+        <li><b>Some reports (noted by MPR News):</b> neutrino detection might one day help track submarines or find secret reactors — this is not described as a goal of this project<small>部分報導（MPR 提到）：偵測微中子未來可能有助於追蹤潛艇或找出祕密反應爐；但這並未被說成本計畫的目標</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>A few a day, or a few a week?</b> One WPR article said the detector should catch “several neutrinos each week”, but in a radio interview Alec Habig said “a few neutrinos a day”. When two versions disagree, it is safer to leave the number out — so we did.<small>一天幾個，還是一週幾個？WPR 一篇文章說偵測器每週能抓到「幾個」微中子，但哈比格在廣播訪問中說「一天幾個」。兩種說法不一致時，比較保險的做法是不用這個數字，所以我們沒有寫。</small></li>
+      <li><b>Be careful with “first ever”.</b> One report called this the first time neutrino detectors have been put in a freshwater lake. But scientists have run a neutrino telescope in Russia’s Lake Baikal, which is also freshwater, for years. Always check “first” claims.<small>小心「史上第一」：有報導說這是第一次把微中子偵測器放進淡水湖，但科學家在同樣是淡水湖的俄羅斯貝加爾湖，已經運作微中子望遠鏡多年。「第一」的說法一定要查證。</small></li>
+      <li><b>Feet, metres and rounding.</b> Reports gave the depth as about 200 metres, about 650 feet or about 689 feet. These are close but not the same, because of rounding and unit changes. That is why we write “about 200 metres”.<small>英尺、公尺與四捨五入：各家報導寫的深度有約 200 公尺、約 650 英尺、約 689 英尺。數字接近但不同，是因為四捨五入和單位換算，所以我們寫「約 200 公尺」。</small></li>
+      <li><b>Facts, quotes and guesses.</b> DARPA, a military research agency, pays for the project and says it has no specific use in mind. Ideas about tracking submarines are guesses from other reports, not the project’s stated goal. Keep these three kinds of information apart.<small>事實、引述與推測要分開：出錢的是軍方研究機構 DARPA，它說沒有特定用途；追蹤潛艇的想法是其他報導的推測，不是計畫公開的目標。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>This project costs tens of millions of dollars, and nobody knows yet exactly how neutrinos will be useful. Should we spend money on science like this?</b><br><span class="zh" style="color:var(--soft)">這個計畫花費數千萬美元，而且還沒有人確定微中子能派上什麼用場。我們應該把錢花在這樣的科學研究上嗎？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      The blue glow is called Cherenkov light. Light travels more slowly in water than in empty space, so a very fast charged particle can move through water faster than light does there. It then leaves a cone of blue light behind it — a bit like the sonic boom of a fast jet, but made of light.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">這種藍光叫作「契忍可夫輻射」。光在水中走得比在真空中慢，所以速度極快的帶電粒子在水裡可以跑得比水中的光還快，並在身後留下圓錐形的藍光，有點像高速噴射機造成的音爆，只是換成了光。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles">NPR (Dan Kraker, MPR News) — Scientists install sensors in Lake Superior to spot and study ‘ghost particles’ (8 Dec 2026)</a></li>
+    <li><a href="https://www.mprnews.org/story/2026/11/11/neutrino-detectors-being-installed-near-duluth-to-hunt-ghost-particles-in-lake-superior">MPR News — A new scientific mission launches in Duluth: Hunting ‘ghost particles’ in Lake Superior (11 Nov 2026)</a></li>
+    <li><a href="https://www.wpr.org/news/lake-superior-project-seeks-find-better-understand-mysterious-cosmic-particles">WPR — Project in Lake Superior seeks to find and better understand mysterious cosmic particles (11 Nov 2026, updated 16 Nov)</a></li>
+    <li><a href="https://www.wyso.org/2026-12-08/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles">WYSO (NPR member station) — the same NPR report (8 Dec 2026)</a></li>
+    <li><a href="https://arxiv.org/abs/1908.05427v1">arXiv — Neutrino Telescope in Lake Baikal: Present and Future (background for the “first ever” note)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"Scientists have put special sensors at the bottom of Lake Superior. They want to catch “ghost particles” called neutrinos.",
+secs:[
+['Ghost particles','幽靈粒子',
+ "Scientists are putting special [[sensors|感測器|machines that notice light, heat or movement]] at the bottom of Lake Superior, a huge lake in North America. They want to catch tiny [[particles|粒子|very, very small pieces of something]] called neutrinos. People call them “ghost particles” because they can go through almost anything, even you! Trillions of them pass through your body every second.",
+ '科學家正在北美洲的大湖──蘇必略湖的湖底放置特殊的感測器，想抓到叫作「微中子」的微小粒子。人們叫它們「幽靈粒子」，因為它們幾乎能穿過任何東西，連你也不例外！每秒有數兆個微中子穿過你的身體。'],
+['A beam under the lake','湖底下的射束',
+ "A science lab near Chicago, called Fermilab, has sent a [[beam|射束|a line of light or tiny particles that moves in one direction]] of neutrinos to northern Minnesota since 2005. The neutrinos travel under the ground, and they pass under Lake Superior on the way. The new sensors sit about 200 metres under the water, a few miles from a town called Two Harbors.",
+ '芝加哥附近有一間叫作費米實驗室的科學實驗室，從 2005 年起就把微中子射束送往明尼蘇達州北部。微中子在地底下行進，途中會經過蘇必略湖底下。新的感測器放在水面下大約 200 公尺，離一個叫兩港鎮的小鎮幾英里遠。'],
+['Waiting for blue light','等待藍光',
+ "Neutrinos almost never hit anything. But sometimes one hits an [[atom|原子|one of the very small parts that everything is made of]] in the water. Then a very weak [[flash|閃光|a bright light that shines for a very short time]] of blue light appears. The sensors look for these flashes. There are five tall metal frames, and each one holds 18 round sensors as big as beach balls. A ship lowered them into the lake with a [[crane|起重機|a tall machine that lifts and moves heavy things]].",
+ '微中子幾乎從不撞到任何東西，但有時候會有一個撞上水裡的原子，這時就會出現非常微弱的藍色閃光。感測器就是在找這些閃光。湖底有五座高高的金屬框架，每座裝著 18 個像海灘球一樣大的圓形感測器。一艘船用起重機把它們放進湖裡。'],
+['Why do it?','為什麼要這樣做？',
+ "Neutrinos are the most common particles in the universe, but scientists still do not understand them well. Professor Alec Habig helps lead the project. He says there are about a billion neutrinos for every normal electron or proton. The project costs tens of millions of dollars. Later, the sensors will go to Europe, where scientists will use them to [[study|研究|to learn about something carefully]] neutrinos in the Mediterranean Sea.",
+ '微中子是宇宙中最常見的粒子，但科學家對它們還不太了解。哈比格教授是計畫的主持人之一，他說每一個普通的電子或質子，就有大約十億個微中子。這個計畫花費數千萬美元。之後，這些感測器會送到歐洲，讓科學家在地中海研究微中子。']],
+qs:[
+['Where are the new sensors?','新的感測器放在哪裡？','At the bottom of Lake Superior, about 200 metres under the water. 在蘇必略湖底，水面下大約 200 公尺。'],
+['Why are neutrinos called “ghost particles”?','微中子為什麼被叫作「幽靈粒子」？','Because they can go through almost anything. 因為它們幾乎能穿過任何東西。'],
+['Where do the neutrinos in this project come from?','這個計畫裡的微中子是從哪裡來的？','From Fermilab, a science lab near Chicago. 來自芝加哥附近的費米實驗室。'],
+['What happens when a neutrino hits an atom in the water?','微中子撞上水裡的原子時會發生什麼事？','A very weak flash of blue light appears. 會出現非常微弱的藍色閃光。'],
+['Where will the sensors go later?','之後感測器會被送到哪裡？','To Europe, to study neutrinos in the Mediterranean Sea. 送到歐洲，在地中海研究微中子。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['People who saw ghosts near a lake','A new ship race on a big lake','Scientists putting machines in a lake to catch tiny particles','Fish that glow blue at night'],a:2,why:'The headline says scientists are putting “ghost particle” hunters into a lake, and the picture shows sensors on the lake bed.',wzh:'標題說科學家把「幽靈粒子」偵測器放進湖裡，圖片也畫了湖底的感測器。'},
+{q:'What is everything around us made of?',zh:'我們身邊的一切東西是由什麼組成的？',o:['Very small parts called atoms','Light from the Sun','Water only','Air only'],a:0,why:'Everything is made of very small parts called atoms.',wzh:'所有東西都是由叫作原子的微小單位組成的。'}],
+quiz:[
+{q:'What do scientists want to catch?',zh:'科學家想抓到什麼？',o:['Big fish','Tiny particles called neutrinos','Old ships','Rain clouds'],a:1,why:'They want to catch tiny particles called neutrinos.',wzh:'他們想抓到叫作微中子的微小粒子。'},
+{q:'How many neutrinos pass through your body every second?',zh:'每秒有多少微中子穿過你的身體？',o:['None','About 18','About 200','Trillions'],a:3,why:'The article says trillions of them pass through your body every second.',wzh:'文章說每秒有數兆個穿過你的身體。'},
+{q:'Since when has Fermilab sent a beam of neutrinos to northern Minnesota?',zh:'費米實驗室從什麼時候開始把微中子射束送往明尼蘇達州北部？',o:['Since 2005','Since last week','Since 1900','Since February'],a:0,why:'Fermilab has sent the beam since 2005.',wzh:'費米實驗室從 2005 年起送出射束。'},
+{q:'How many sensors does each frame hold?',zh:'每座框架裝了幾個感測器？',o:['5','200','18','1 billion'],a:2,why:'Each of the five frames holds 18 round sensors.',wzh:'五座框架每座都裝了 18 個圓形感測器。'},
+{q:'What do the sensors look for?',zh:'感測器在找什麼？',o:['Fish swimming by','Weak flashes of blue light','Ships on the lake','Sounds from the beach'],a:1,why:'When a neutrino hits an atom, a weak flash of blue light appears, and the sensors look for it.',wzh:'微中子撞上原子時會出現微弱的藍光，感測器就是在找這種閃光。'}]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:"Scientists have lowered 90 light sensors to the bottom of Lake Superior, about 200 metres below the surface, to catch neutrinos — tiny particles that pass through matter so easily that they are often called “ghost particles”.",
+secs:[
+['Hunting ghosts in a lake','在湖裡抓幽靈',
+ "This autumn, a team led by the University of Minnesota Duluth began [[installing|安裝|putting a machine or system in place so it can be used]] an underwater [[detector|偵測器|a machine that finds or measures something]] in Lake Superior, a few miles off the town of Two Harbors, Minnesota. The project is called the Experimental Neutrino Detector. Neutrinos are called “ghost particles” because they rarely [[interact|相互作用|to act on or affect each other]] with anything. According to the US Department of Energy, trillions of them pass through your body every second without you noticing.",
+ '今年秋天，明尼蘇達大學德盧斯分校帶領的團隊開始在蘇必略湖、明尼蘇達州兩港鎮外海幾英里處安裝水下偵測器，計畫名稱是「實驗性微中子偵測器」。微中子被稱為「幽靈粒子」，因為它們很少和任何東西產生作用。根據美國能源部，每秒有數兆個微中子穿過你的身體，而你完全不會察覺。'],
+['Five frames, 90 sensors','五座框架、90 個感測器',
+ "Crews from the Woods Hole Oceanographic Institution brought a 238-foot research ship, the Neil Armstrong, from Massachusetts to Lake Superior. Using a crane, they lowered five steel frames, each about three storeys tall and weighing about 8,000 pounds, onto the lake bed. Each frame holds 18 glass sensors about the size of a beach ball. Fibre-optic cables carry the [[data|資料|facts and numbers collected to be studied]] to a temporary station on shore.",
+ '伍茲霍爾海洋研究所的船員把一艘 238 英尺長的研究船「尼爾・阿姆斯壯號」從麻薩諸塞州開到蘇必略湖。他們用起重機把五座鋼製框架放到湖床上，每座約三層樓高、重約 8,000 磅。每座框架裝有 18 個像海灘球一樣大的玻璃感測器。光纖電纜把資料傳到岸上的臨時站點。'],
+['Catching a flash','捕捉閃光',
+ "The neutrinos come from Fermilab, a US government lab near Chicago, which has sent a powerful neutrino beam towards northern Minnesota since 2005. The beam travels underground and passes beneath the lake. Very occasionally, a neutrino hits an atom in the water. This knocks loose charged particles, which give off a faint flash of blue light, and the sensors record it. The team hopes to tell neutrinos from the beam apart from those made naturally, for example by the Sun. Today, a detector at Ash River, near Voyageurs National Park, already catches neutrinos from the same beam. The beam is [[scheduled|預定的|planned to happen at a certain time]] to switch off in February to make way for a bigger, newer one.",
+ '這些微中子來自芝加哥附近的美國政府實驗室──費米實驗室，它從 2005 年起就把強大的微中子射束送往明尼蘇達州北部。射束在地底行進，會經過湖的下方。極少數時候，一個微中子會撞上水中的原子，撞出帶電粒子，這些粒子發出微弱的藍色閃光，被感測器記錄下來。團隊希望能分辨哪些微中子來自射束、哪些是自然產生的（例如來自太陽）。目前，在旅行者國家公園附近的艾許河，已經有一座偵測器在接收同一道射束的微中子。這道射束預定在二月關閉，讓位給更大、更新的射束。'],
+['Who pays, and why','誰出錢、為什麼',
+ "The project costs tens of millions of dollars. It is paid for by DARPA, a research agency of the US Department of Defense, and the Department of Energy and two national labs also take part. DARPA program manager John Bruzzese said the agency has no specific use in mind, and he compared neutrinos to the early discovery of X-rays. Rob Munier of Woods Hole said the work is about exploring “the cosmos”, including why the universe is made mostly of matter. Lead scientist Alec Habig said the project may not make a major [[discovery|發現|something new that someone finds or learns]], but it will help prepare for better detectors in the future. When the work is done, the sensors will be sent to Europe for neutrino research in the Mediterranean Sea.",
+ '這個計畫花費數千萬美元，由美國國防部的研究機構 DARPA 出資，能源部和兩個國家實驗室也參與其中。DARPA 計畫經理布魯澤斯說，該機構沒有特定的用途目標，並把微中子比作 X 光剛被發現的時候。伍茲霍爾的穆尼爾說，這項工作是在探索「宇宙」，包括為什麼宇宙主要由物質構成。主持科學家哈比格說，這個計畫也許不會有重大發現，但能為未來更好的偵測器做準備。工作完成後，感測器會被送到歐洲，用於地中海的微中子研究。']],
+qs:[
+['Who leads the Experimental Neutrino Detector project?','誰主導「實驗性微中子偵測器」計畫？','The University of Minnesota Duluth. 明尼蘇達大學德盧斯分校。'],
+['How were the frames put on the lake bed?','框架是怎麼放到湖床上的？','A research ship, the Neil Armstrong, lowered them with a crane. 研究船「尼爾・阿姆斯壯號」用起重機把它們放下去。'],
+['How does the data get from the sensors to land?','資料怎麼從感測器傳到陸地上？','Fibre-optic cables carry it to a temporary station on shore. 光纖電纜把資料傳到岸上的臨時站點。'],
+['Why is there not much time for the experiment?','為什麼這個實驗的時間不多？','Because the Fermilab beam is scheduled to switch off in February. 因為費米實驗室的射束預定二月關閉。'],
+['What did Alec Habig say about the project’s results?','哈比格對計畫成果說了什麼？','It may not make a major discovery, but it will help prepare for better detectors in the future. 也許不會有重大發現，但能為未來更好的偵測器做準備。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A ghost story set by a lake','Scientists placing detectors in a lake to study tiny particles','A plan to clean the water in a lake','A ship that sank in a storm'],a:1,why:'The headline says scientists are lowering “ghost particle” hunters into Lake Superior.',wzh:'標題說科學家把「幽靈粒子」偵測器沉入蘇必略湖。'},
+{q:'Lake Superior is one of the Great Lakes. Which two countries share it?',zh:'蘇必略湖是五大湖之一。哪兩個國家共有這座湖？',o:['The US and Mexico','Russia and China','Canada and the UK','The US and Canada'],a:3,why:'Lake Superior lies on the border between the United States and Canada.',wzh:'蘇必略湖位在美國和加拿大的邊界上。'}],
+quiz:[
+{q:'Why are neutrinos called “ghost particles”?',zh:'微中子為什麼被稱為「幽靈粒子」？',o:['They glow at night','They are very old','They rarely interact with anything','They only live in lakes'],a:2,why:'They rarely interact with anything, so they pass through almost everything.',wzh:'它們很少和任何東西產生作用，所以幾乎能穿過一切。'},
+{q:'Which claim does the article say comes from the US Department of Energy?',zh:'文章說哪一個說法來自美國能源部？',o:['Trillions of neutrinos pass through your body every second','The project costs tens of millions of dollars','The frames are three storeys tall','The beam will switch off in February'],a:0,why:'The article says “According to the US Department of Energy, trillions of them pass through your body every second.”',wzh:'文章寫「根據美國能源部，每秒有數兆個微中子穿過你的身體」。'},
+{q:'What gives off the faint flash of blue light?',zh:'微弱的藍色閃光是什麼發出的？',o:['The sensors','Fish in the lake','The research ship','Charged particles knocked loose by a neutrino'],a:3,why:'A neutrino hits an atom and knocks loose charged particles, which give off the light.',wzh:'微中子撞上原子，撞出帶電粒子，由這些粒子發出藍光。'},
+{q:'Who said the agency has no specific use in mind?',zh:'誰說該機構沒有特定的用途目標？',o:['Alec Habig','John Bruzzese of DARPA','A Fermilab worker','The ship’s captain'],a:1,why:'DARPA program manager John Bruzzese said this.',wzh:'這句話是 DARPA 計畫經理布魯澤斯說的。'},
+{q:'What will happen to the sensors after the experiment?',zh:'實驗結束後，感測器會怎麼樣？',o:['They will stay in the lake forever','They will be sent to Europe for research in the Mediterranean Sea','They will be sold to fishermen','They will go to Antarctica'],a:1,why:'The sensors will be sent to Europe for neutrino research in the Mediterranean Sea.',wzh:'感測器會被送到歐洲，用於地中海的微中子研究。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:"Five steel frames now resting on the floor of Lake Superior are less about any single breakthrough than about testing a new way to catch the universe’s most numerous — and least understood — particles.",
+secs:[
+['An experiment on the lake bed','湖床上的實驗',
+ "Roughly 200 metres beneath the surface of Lake Superior, a few miles off Two Harbors, Minnesota, scientists have spent recent weeks [[deploying|部署；布放|moving equipment into position so it is ready to use]] the Experimental Neutrino Detector. Led by the University of Minnesota Duluth and sponsored by DARPA, the US Defense Department’s research agency, the project also involves the Department of Energy, Fermilab and Brookhaven National Laboratory. Its target is the neutrino, a particle so [[reluctant|不情願的|not willing to do something]] to interact with matter that trillions pass through each of us every second, according to the Department of Energy.",
+ '在蘇必略湖水面下約 200 公尺、明尼蘇達州兩港鎮外海幾英里處，科學家最近幾週都在布放「實驗性微中子偵測器」。計畫由明尼蘇達大學德盧斯分校主導、美國國防部研究機構 DARPA 贊助，能源部、費米實驗室和布魯克黑文國家實驗室也參與其中。它的目標是微中子──根據能源部的說法，這種粒子極少和物質作用，每秒有數兆個穿過我們每個人。'],
+['Borrowing an ocean ship','借來一艘海洋研究船',
+ "The hardware arrived on the R/V Neil Armstrong, a 238-foot ocean research vessel operated by the Woods Hole Oceanographic Institution in Massachusetts. Its crew used a crane to lower five frames — each about three storeys tall and weighing some 8,000 pounds — onto the lake bed, then laid fibre-optic cable to a temporary facility on shore. Each frame carries 18 spherical sensors roughly the size of a beach ball; according to NPR, every sphere houses 31 light-detecting tubes. The design comes from KM3NeT, a European neutrino project in the Mediterranean Sea, and once the experiment ends, the sensors are due to be shipped to Europe.",
+ '這些設備由伍茲霍爾海洋研究所營運、238 英尺長的海洋研究船「尼爾・阿姆斯壯號」運來。船員用起重機把五座框架放到湖床上，每座約三層樓高、重約 8,000 磅，再鋪設光纖電纜連到岸上的臨時設施。每座框架裝有 18 個大小約如海灘球的球形感測器；根據 NPR，每顆球裡有 31 根偵測光線的管子。這個設計來自歐洲在地中海的微中子計畫 KM3NeT，實驗結束後，感測器預定運往歐洲。'],
+['Turning water into a detector','把湖水變成偵測器',
+ "The idea is to use the lake itself as the detecting [[medium|介質|the substance through which something travels or works]]. Since 2005, Fermilab, outside Chicago, has sent what MPR News calls the world’s strongest neutrino beam underground towards northern Minnesota, on a path that runs beneath the lake. On the rare occasions when a neutrino strikes an atom in the water, it knocks loose charged particles that [[emit|發出；放射|to send out light, heat, sound or gas]] a faint bluish glow. The sensors record these flashes, and the team hopes to tell neutrinos from the beam apart from those produced naturally, for example by the Sun. The lake is not the beam’s first target: a detector at Ash River, near Voyageurs National Park, catches its neutrinos today, and an earlier one sat deep in the Soudan Underground Mine near Ely. With the beam scheduled to shut down in February, the window for the experiment is narrow.",
+ '這個構想是把湖水本身當作偵測用的介質。從 2005 年起，芝加哥郊外的費米實驗室就把 MPR 所說「全球最強」的微中子射束，經由地底送往明尼蘇達州北部，路徑剛好經過湖的下方。在少數情況下，微中子撞上水中的原子，撞出帶電粒子，發出微弱的藍光。感測器記錄這些閃光，團隊希望能分辨哪些微中子來自射束、哪些是自然產生的（例如來自太陽）。湖並不是這道射束的第一個目標：目前在旅行者國家公園附近的艾許河有一座偵測器接收它的微中子，更早之前則有一座設在伊利附近蘇丹地下礦坑深處。由於射束預定二月關閉，實驗的時間很有限。'],
+['Why it matters','為什麼重要',
+ "Neutrinos are, in effect, everywhere: Alec Habig, the UMD physicist leading the project, says there are about a billion of them for every ordinary electron or proton, which makes them the most numerous particles in the universe — and among the least understood. Rob Munier of Woods Hole framed the mission as exploring “the cosmos”, including the puzzle of why the universe is made mostly of matter. DARPA’s John Bruzzese said the agency has no specific application in mind, comparing neutrinos to the early discovery of X-rays. Some reports have raised [[speculation|推測|ideas or guesses made without firm evidence]] that neutrino detection might one day help track submarines or find secret nuclear reactors, but that has not been described as a goal of this project. Habig himself is modest: the detector may not produce a major discovery, he said, but it will lay the [[groundwork|基礎；準備工作|early work that makes later work possible]] for future detectors. Its value, then, may lie less in what it finds this winter than in what it teaches scientists about building the next generation.",
+ '實際上，微中子無所不在：主持計畫的明尼蘇達大學德盧斯分校物理學家哈比格說，每一個普通電子或質子就對應約十億個微中子，使它們成為宇宙中數量最多、也最不被了解的粒子之一。伍茲霍爾的穆尼爾把這項任務定位為探索「宇宙」，包括為什麼宇宙主要由物質構成的謎題。DARPA 的布魯澤斯說該機構沒有特定應用目標，並把微中子比作 X 光剛被發現的時候。有些報導推測，偵測微中子未來或許能幫忙追蹤潛艇或找出祕密核反應爐，但這並未被說成本計畫的目標。哈比格本人很低調：他說偵測器也許不會有重大發現，但會替未來的偵測器打下基礎。因此，它的價值可能不在於今年冬天找到什麼，而在於讓科學家學到如何打造下一代偵測器。']],
+qs:[
+['Which organisations are involved in the project, and who pays for it?','有哪些機構參與這個計畫？誰出錢？','It is led by the University of Minnesota Duluth and sponsored by DARPA, with the Department of Energy, Fermilab and Brookhaven National Laboratory. 由明尼蘇達大學德盧斯分校主導、DARPA 贊助，能源部、費米實驗室和布魯克黑文國家實驗室參與。'],
+['What does it mean to use the lake as the “detecting medium”?','把湖當作「偵測用的介質」是什麼意思？','The water itself is where neutrinos hit atoms and make light, so the lake becomes part of the detector. 水本身就是微中子撞上原子、產生光的地方，所以湖成了偵測器的一部分。'],
+['Why does the writer say “the window for the experiment is narrow”?','作者為什麼說「實驗的時間很有限」？','Because the Fermilab beam is scheduled to shut down in February. 因為費米實驗室的射束預定二月關閉。'],
+['How does the article treat the idea of tracking submarines?','文章怎麼處理「追蹤潛艇」這個想法？','As speculation from some reports, not as a stated goal of the project. 當作部分報導的推測，而不是計畫公開的目標。'],
+['According to the final sentence, where may the project’s real value lie?','根據最後一句，這個計畫真正的價值可能在哪裡？','In what it teaches scientists about building the next generation of detectors, rather than in what it finds this winter. 在於讓科學家學到如何打造下一代偵測器，而不是今年冬天找到什麼。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A legend about a haunted lake','An oil company drilling under a lake','A physics experiment that uses a lake to detect tiny particles','A search for a lost submarine'],a:2,why:'The headline and picture show detectors being lowered into a lake to hunt “ghost particles”.',wzh:'標題和圖片顯示偵測器被放進湖中，用來尋找「幽靈粒子」。'},
+{q:'Why do many particle detectors work deep underground or deep underwater?',zh:'為什麼許多粒子偵測器設在很深的地底或水底？',o:['Rock or water above them blocks other particles and light that would cause confusing signals','It is warmer there','It is cheaper to build there','Particles only exist deep underground'],a:0,why:'Thick rock or water acts as a shield, so the rare signals scientists want are easier to pick out.',wzh:'厚厚的岩石或水像一層護盾，讓科學家要找的稀少訊號比較容易被辨認出來。'}],
+quiz:[
+{q:'In the article, what does “deploying” mean?',zh:'文中 deploying 是什麼意思？',o:['Taking apart','Moving equipment into position so it is ready to use','Paying for','Inventing'],a:1,why:'Scientists are putting the detector in place on the lake bed so it can work.',wzh:'科學家正把偵測器放到湖床上的定位，讓它可以運作。'},
+{q:'Which detail does the article attribute specifically to NPR?',zh:'文章把哪個細節特別註明來自 NPR？',o:['Each sphere houses 31 light-detecting tubes','The ship is 238 feet long','The beam has run since 2005','The project is led by UMD'],a:0,why:'The article says “according to NPR, every sphere houses 31 light-detecting tubes.”',wzh:'文章寫「根據 NPR，每顆球裡有 31 根偵測光線的管子」。'},
+{q:'Why does the writer say the neutrino is “reluctant” to interact with matter?',zh:'作者為什麼說微中子「不情願」和物質作用？',o:['Because neutrinos are alive','Because scientists dislike them','To describe, in a lively way, how rarely neutrinos hit anything','Because the beam is weak'],a:2,why:'It is a figure of speech: neutrinos almost never hit atoms, so trillions pass through us.',wzh:'這是一種修辭：微中子幾乎不撞原子，所以每秒有數兆個穿過我們。'},
+{q:'What is the main purpose of the opening sentence (the lead)?',zh:'開頭導言的主要目的是什麼？',o:['To announce a major discovery','To criticise DARPA','To describe the research ship','To set expectations: the project is a test, not a promise of a breakthrough'],a:3,why:'The lead says the frames are “less about any single breakthrough than about testing a new way” to catch neutrinos.',wzh:'導言說這些框架「與其說是為了某個突破，不如說是在測試新方法」。'},
+{q:'Who described the mission as exploring “the cosmos”?',zh:'誰把這項任務形容為探索「宇宙」？',o:['Alec Habig','John Bruzzese','Rob Munier','The Department of Energy'],a:2,why:'Rob Munier of Woods Hole framed the mission this way.',wzh:'是伍茲霍爾的穆尼爾這樣形容的。'}]}
+};
+const V=[
+['particle','n.','/ˈpɑːtɪkl/','a very, very small piece of something','粒子','A','They want to catch tiny {particles} called neutrinos.','他們想抓到叫作微中子的微小{粒子}。'],
+['sensor','n.','/ˈsensə/','a machine that notices light, heat or movement','感測器','A','Scientists are putting special {sensors} at the bottom of Lake Superior.','科學家正在蘇必略湖底放置特殊的{感測器}。'],
+['beam','n.','/biːm/','a line of light or tiny particles that moves in one direction','射束','A','Fermilab has sent a {beam} of neutrinos to northern Minnesota since 2005.','費米實驗室從 2005 年起就把微中子{射束}送往明尼蘇達州北部。'],
+['atom','n.','/ˈætəm/','one of the very small parts that everything is made of','原子','A','Sometimes a neutrino hits an {atom} in the water.','有時候微中子會撞上水裡的一個{原子}。'],
+['flash','n.','/flæʃ/','a bright light that shines for a very short time','閃光','A','Then a very weak {flash} of blue light appears.','這時會出現非常微弱的藍色{閃光}。'],
+['crane','n.','/kreɪn/','a tall machine that lifts and moves heavy things','起重機','A','A ship lowered them into the lake with a {crane}.','一艘船用{起重機}把它們放進湖裡。'],
+['install','v.','/ɪnˈstɔːl/','to put a machine or system in place so it can be used','安裝','B','A team began {installing} an underwater detector in Lake Superior.','一個團隊開始在蘇必略湖{安裝}水下偵測器。'],
+['detector','n.','/dɪˈtektə/','a machine that finds or measures something','偵測器','B','The project is called the Experimental Neutrino {Detector}.','這個計畫叫作「實驗性微中子{偵測器}」。'],
+['interact','v.','/ˌɪntərˈækt/','to act on or affect each other','相互作用','B','Neutrinos rarely {interact} with anything.','微中子很少和任何東西{產生作用}。'],
+['data','n.','/ˈdeɪtə/','facts and numbers collected to be studied','資料','B','Fibre-optic cables carry the {data} to a station on shore.','光纖電纜把{資料}傳到岸上的站點。'],
+['scheduled','adj.','/ˈʃedjuːld/','planned to happen at a certain time','預定的','B','The beam is {scheduled} to switch off in February.','這道射束{預定}在二月關閉。'],
+['discovery','n.','/dɪˈskʌvəri/','something new that someone finds or learns','發現','B','The project may not make a major {discovery}.','這個計畫也許不會有重大的{發現}。'],
+['deploy','v.','/dɪˈplɔɪ/','to move equipment into position so it is ready to use','部署；布放','C','Scientists have spent recent weeks {deploying} the detector.','科學家最近幾週都在{布放}這座偵測器。'],
+['reluctant','adj.','/rɪˈlʌktənt/','not willing to do something','不情願的','C','The neutrino is so {reluctant} to interact with matter that trillions pass through us.','微中子非常{不願意}和物質作用，所以每秒有數兆個穿過我們。'],
+['medium','n.','/ˈmiːdiəm/','the substance through which something travels or works','介質','C','The idea is to use the lake itself as the detecting {medium}.','這個構想是把湖水本身當作偵測用的{介質}。'],
+['emit','v.','/iˈmɪt/','to send out light, heat, sound or gas','發出；放射','C','Charged particles {emit} a faint bluish glow.','帶電粒子{發出}微弱的藍光。'],
+['speculation','n.','/ˌspekjuˈleɪʃn/','ideas or guesses made without firm evidence','推測','C','Some reports have raised {speculation} about tracking submarines.','有些報導提出了關於追蹤潛艇的{推測}。'],
+['groundwork','n.','/ˈɡraʊndwɜːk/','early work that makes later work possible','基礎；準備工作','C','It will lay the {groundwork} for future detectors.','它將為未來的偵測器打下{基礎}。']];
+const GR={
+A:[['Present simple for facts','用現在簡單式說明事實','Neutrinos almost never <b>hit</b> anything. The sensors <b>look</b> for these flashes.','說明一般事實或常態時用現在簡單式；主詞是複數，動詞不加 -s。'],
+['because for a reason','用 because 說明原因','People call them “ghost particles” <b>because</b> they can go through almost anything.','because 後面接原因：為什麼叫幽靈粒子？因為它們幾乎能穿過任何東西。'],
+['as … as for comparing','用 as … as 比較','Each one holds 18 round sensors <b>as big as</b> beach balls.','as + 形容詞 + as 表示「和……一樣……」。']],
+B:[['Present perfect with since','現在完成式 + since','Fermilab <b>has sent</b> a powerful neutrino beam towards northern Minnesota <b>since 2005</b>.','has/have + 過去分詞 + since + 時間點，表示從過去某時開始一直持續到現在。'],
+['Passive voice','被動語態','Neutrinos <b>are called</b> “ghost particles”. The project <b>is paid for</b> by DARPA.','be + 過去分詞；重點放在「被叫作、被付錢」的事物上，做動作的人用 by 帶出。'],
+['Non-defining relative clause with which','用 which 補充說明','It knocks loose charged particles, <b>which give off a faint flash of blue light</b>.','逗號後的 which 子句補充說明前面的名詞，拿掉也不影響主要意思。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Led by the University of Minnesota Duluth and sponsored by DARPA</b>, the project also involves the Department of Energy.','過去分詞片語表被動（被主導、被贊助），補充說明句子的主詞 the project。'],
+['so … that','如此……以致於','A particle <b>so</b> reluctant to interact with matter <b>that</b> trillions pass through each of us every second.','so + 形容詞 + that 子句，說明程度和它造成的結果。'],
+['less … than …','與其說是 A，不如說是 B','Its value may lie <b>less</b> in what it finds this winter <b>than</b> in what it teaches scientists.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
