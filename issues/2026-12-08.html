@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a space telescope among stars looking at a glowing nebula and a spiral galaxy, with a wide dashed frame and a tiny frame comparing how much sky it sees
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Tuesday, 8 December 2026 · Space · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">NASA’s New Roman Telescope Shares Its First Pictures of the Universe</h2>
+    <p class="sub" id="sub">The Nancy Grace Roman Space Telescope, which sees a patch of sky at least 100 times larger than Hubble does, has released its first seven science images, including about 300 million stars at the heart of our Milky Way.</p>
+    <p class="subzh zh">NASA 新望遠鏡「羅曼」公開第一批宇宙照片：這架一次能看到比哈伯大至少 100 倍天空的南希・葛蕾絲・羅曼太空望遠鏡，發布了前七張科學影像，其中一張拍下銀河系中心約三億顆星星</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a space telescope floating among stars, looking at a glowing nebula and a spiral galaxy, with a wide dashed frame and a much smaller frame showing how much more sky it sees in one shot">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-space" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b24"/><stop offset=".6" stop-color="#141a46"/><stop offset="1" stop-color="#1d1036"/></linearGradient>
+        <radialGradient id="svg-neb1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9a6b" stop-opacity=".85"/><stop offset=".5" stop-color="#c2417a" stop-opacity=".45"/><stop offset="1" stop-color="#c2417a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="svg-neb2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6fd3ff" stop-opacity=".7"/><stop offset=".6" stop-color="#3b5bdb" stop-opacity=".3"/><stop offset="1" stop-color="#3b5bdb" stop-opacity="0"/></radialGradient>
+        <radialGradient id="svg-core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d6"/><stop offset=".4" stop-color="#ffd98a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-space)"/>
+      <ellipse cx="350" cy="120" rx="150" ry="95" fill="url(#svg-neb1)"/>
+      <ellipse cx="430" cy="210" rx="110" ry="80" fill="url(#svg-neb2)"/>
+      <g fill="#ffffff">
+        <circle cx="30" cy="28" r="1.4"/><circle cx="96" cy="62" r="1"/><circle cx="160" cy="20" r="1.6"/><circle cx="214" cy="88" r="1.1"/><circle cx="268" cy="34" r="1.3"/><circle cx="470" cy="30" r="1.5"/><circle cx="500" cy="96" r="1"/><circle cx="60" cy="140" r="1.2"/><circle cx="40" cy="250" r="1.4"/><circle cx="120" cy="300" r="1"/><circle cx="250" cy="310" r="1.5"/><circle cx="330" cy="290" r="1.1"/><circle cx="480" cy="300" r="1.3"/><circle cx="300" cy="70" r="1"/><circle cx="392" cy="60" r="1.4"/><circle cx="420" cy="140" r="1"/><circle cx="360" cy="180" r="1.6"/><circle cx="312" cy="150" r="1.1"/><circle cx="455" cy="250" r="1.2"/><circle cx="395" cy="262" r="1"/>
+      </g>
+      <g transform="translate(345 125) rotate(-20)">
+        <ellipse rx="46" ry="16" fill="none" stroke="#ffe6b0" stroke-width="2" opacity=".55"/>
+        <path d="M0 0 C 30 -22 54 -6 50 10" fill="none" stroke="#ffe6b0" stroke-width="2.4" opacity=".7"/>
+        <path d="M0 0 C -30 22 -54 6 -50 -10" fill="none" stroke="#ffe6b0" stroke-width="2.4" opacity=".7"/>
+        <circle r="16" fill="url(#svg-core)"/>
+      </g>
+      <rect x="262" y="52" width="230" height="230" fill="none" stroke="#9fe3ff" stroke-width="2" stroke-dasharray="8 6" opacity=".85"/>
+      <rect x="440" y="230" width="23" height="23" fill="none" stroke="#ffd66b" stroke-width="2" opacity=".95"/>
+      <path d="M190 178 L262 52 M190 202 L262 282" stroke="#9fe3ff" stroke-width="1.2" opacity=".35" stroke-dasharray="3 6"/>
+      <g transform="translate(130 190) rotate(-12)"><g class="drop">
+        <rect x="-70" y="-58" width="40" height="116" rx="4" fill="#2f4a9a" stroke="#9fb6ff" stroke-width="1.5"/>
+        <path d="M-70 -30 H-30 M-70 -2 H-30 M-70 26 H-30" stroke="#9fb6ff" stroke-width="1" opacity=".7"/>
+        <rect x="-30" y="-24" width="80" height="48" rx="6" fill="#d8dde8"/>
+        <rect x="-30" y="-24" width="80" height="10" fill="#b8c0d2"/>
+        <path d="M50 -30 L80 -36 L80 36 L50 30 Z" fill="#c9a24a" stroke="#8a6a24" stroke-width="1.2"/>
+        <ellipse cx="62" cy="0" rx="6" ry="20" fill="#16224a"/>
+        <circle cx="10" cy="0" r="4" fill="#ff8a4c"/>
+      </g></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".8"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>7</b><span>first science images, released on 7 December (US time)</span><span class="zh fzh">首批科學影像，12 月 7 日（美國時間）公開</span><small>NASA · ABC News · Space.com · Astronomy</small></div>
+  <div><b>~300 million</b><span>stars in one mosaic of the Milky Way’s centre (28 fields of view)</span><span class="zh fzh">銀河系中心拼接圖（28 個視野）裡的星星數量</span><small>Space.com · Al Jazeera · ABC News</small></div>
+  <div><b>100×</b><span>at least this much more sky in one shot than the Hubble Space Telescope</span><span class="zh fzh">單張拍攝涵蓋的天空，是哈伯太空望遠鏡的 100 倍以上</span><small>NASA via ABC News · Space.com · Al Jazeera</small></div>
+  <div><b>22+ years</b><span>of fuel on board; NASA requires 5 years of work</span><span class="zh fzh">船上燃料夠用的年數；NASA 的要求是工作 5 年</span><small>Julie McEnery, NASA · ABC News · Space.com · Al Jazeera</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">A 2.4-metre mirror, the same size as Hubble’s<small>2.4 公尺的主鏡，和哈伯一樣大</small></div>
+          <div class="box a">A 300-megapixel infrared camera<small>3 億像素的紅外線相機</small></div>
+          <div class="box a">A quiet spot near L2, about 1.5 million km away<small>位在約 150 萬公里外、安靜的 L2 附近</small></div>
+        </div>
+        <div class="lbl">↓ together<span class="zh"> 加在一起</span></div>
+        <div class="row">
+          <div class="box b">Each shot covers at least 100 times more sky than Hubble<small>每次拍攝涵蓋的天空至少是哈伯的 100 倍</small></div>
+          <div class="box b">NASA says it surveys the sky more than 1,000 times faster<small>NASA 說它巡天速度快 1,000 倍以上</small></div>
+          <div class="box b">A coronagraph blocks starlight to look for planets<small>日冕儀擋住星光，尋找行星</small></div>
+        </div>
+        <div class="lbl">↓ which leads to<span class="zh"> 結果是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Maps of huge areas of sky to study dark matter and dark energy, and (NASA estimates) about 100,000 new exoplanets; full science work starts in January<small>拍下大片天空，用來研究暗物質和暗能量，並可能找到約十萬顆新系外行星（NASA 估計）；1 月開始全面科學觀測</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>NASA released Roman’s first seven science images on 7 December (US time) at the American Geophysical Union meeting in San Francisco<small>NASA 在 12 月 7 日（美國時間）於舊金山美國地球物理聯合會年會公開羅曼的前七張科學影像</small></li>
+        <li>Roman launched on 30 August 2026 from Kennedy Space Center on a SpaceX Falcon Heavy and works near L2, about 1.5 million km from Earth<small>羅曼在 2026 年 8 月 30 日搭乘 SpaceX 獵鷹重型火箭從甘迺迪太空中心發射，在距地球約 150 萬公里的 L2 附近運作</small></li>
+        <li>The Milky Way centre image is a mosaic of 28 fields of view with about 300 million stars and more than 10 billion pixels<small>銀河系中心影像由 28 個視野拼成，約有三億顆星星、超過 100 億像素</small></li>
+        <li>The Carina Nebula image has about 1.3 billion pixels and about 2.5 million stars<small>船底座星雲影像約有 13 億像素、250 萬顆星星</small></li>
+        <li>The 2.4 m mirror matches Hubble’s and came from the US National Reconnaissance Office; the camera sees at least 100 times more sky per shot<small>2.4 公尺主鏡和哈伯一樣大，來自美國國家偵察局；相機每次拍攝的天空至少多 100 倍</small></li>
+        <li>Full science operations are due to start in January; the telescope cost about $4.3 billion<small>預計 1 月開始全面科學觀測；造價約 43 億美元</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Jared Isaacman (NASA Administrator):</b> the images are “nothing short of magical” (Reuters/AFP via Al Jazeera); the Carina image is “relatively modest by Roman standards” (ABC News)<small>艾薩克曼（NASA 署長）：影像「簡直就像魔法一樣」；船底座影像「以羅曼的標準來說還算普通」</small></li>
+        <li><b>NASA:</b> Roman could find about 100,000 new exoplanets — reports word this as “up to”, “roughly” or “more than”, so treat it as an estimate<small>NASA：羅曼可能找到約十萬顆新系外行星；各家報導寫法不同（最多、約、超過），應視為估計</small></li>
+        <li><b>NASA officials (Nicky Fox, Isaacman):</b> Roman can survey the sky more than 1,000 times faster than Hubble<small>NASA 官員（福克斯、艾薩克曼）：羅曼巡天速度比哈伯快 1,000 倍以上</small></li>
+        <li><b>Julie McEnery (NASA Goddard):</b> enough fuel for at least 22 years, against a five-year requirement and a ten-year goal<small>麥克恩納里（NASA 戈達德中心）：燃料至少夠用 22 年，任務要求 5 年、目標 10 年</small></li>
+        <li><b>Dominic Benford (programme scientist):</b> the Abell 3128 deep view is “what we built Roman to do” (Space.com); he got “a bit teary” (Al Jazeera)<small>班福德（計畫科學家）：Abell 3128 深空影像「正是我們打造羅曼的目的」；他「有點想哭」</small></li>
+        <li><b>Eamonn Kerins (University of Manchester, ESA scientist on the survey):</b> Roman will “probe the entire architecture of planetary systems” (Al Jazeera)<small>克林斯（曼徹斯特大學、歐洲太空總署派駐的科學家）：羅曼將「探測行星系統的整體結構」</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Same nebula, different distances.</b> Reports gave the Orion Nebula’s distance as about 1,300, 1,350 or 1,500 light-years. When numbers disagree, check the original source — or leave the number out, as we did.<small>同一個星雲，不同的距離：各家報導寫獵戶座星雲距離約 1,300、1,350 或 1,500 光年。數字不一致時，要回頭查原始來源，或像我們一樣乾脆不用。</small></li>
+      <li><b>“Up to”, “about” and “more than” are not the same.</b> The 100,000-planet figure is a prediction, not a count. Small words like these change what a number really means.<small>「最多」、「大約」、「超過」不一樣：十萬顆行星是預測，不是已經數到的數量。這些小字會改變數字真正的意思。</small></li>
+      <li><b>Space pictures are processed.</b> Roman sees infrared light, which our eyes cannot see. The colours in its images are chosen by scientists to show differences, so they are not exactly what you would see by eye.<small>太空照片經過處理：羅曼看的是人眼看不到的紅外線，影像中的顏色是科學家選來呈現差異的，不完全是肉眼會看到的樣子。</small></li>
+      <li><b>Notice who is speaking.</b> Words like “magical” come from people who built or run the mission and are proud of it. That is normal, but facts such as numbers and dates are what you should check across reports.<small>注意是誰在說話：「魔法般」這類字眼來自打造或負責任務、以它為榮的人。這很正常，但真正要跨報導核對的是數字和日期等事實。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Roman cost about $4.3 billion. Is it worth spending this much money to study space, or should the money be used to solve problems on Earth?</b><br><span class="zh" style="color:var(--soft)">羅曼造價約 43 億美元。花這麼多錢研究太空值得嗎？還是應該把錢用來解決地球上的問題？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      A light-year is a distance, not a time: it is how far light travels in one year, about 9.5 trillion kilometres. So the light from the Large Magellanic Cloud that Roman caught left that galaxy about 163,000 years ago.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">光年是距離，不是時間：它是光在一年內走的距離，大約 9.5 兆公里。所以羅曼拍到的大麥哲倫星系的光，是大約 16 萬 3 千年前離開那個星系的。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361">ABC News — NASA unveils 1st images from the new Roman Space Telescope (7 Dec 2026)</a></li>
+    <li><a href="https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images">Space.com — NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope (7 Dec 2026)</a></li>
+    <li><a href="https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope">Al Jazeera (with Reuters and AFP) — NASA reveals breathtaking first images from Roman Space Telescope (8 Dec 2026)</a></li>
+    <li><a href="https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/">Astronomy — NASA releases first images from Nancy Grace Roman Space Telescope (7 Dec 2026)</a></li>
+    <li><a href="https://www.abc.net.au/news/2026-12-08/nancy-grace-roman-telescope-first-images-released-live-blog/107472100">ABC News (Australia) — Roman telescope first images, live blog (8 Dec 2026)</a></li>
+    <li><a href="https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/">NASA — NASA invites media, public to view Roman telescope’s first images</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:"NASA's new space telescope, Roman, has shared its first pictures. They show millions of stars, bright clouds of gas and faraway galaxies.",
+secs:[
+['A new eye in space','太空中的新眼睛',
+ "Roman is a big new [[telescope|望遠鏡|a tool that makes faraway things look bigger and closer]]. It went into space on 30 August. Now it is about 1.5 million kilometres from Earth. On 7 December, NASA showed its first seven science pictures at a big meeting in the United States. NASA’s boss, Jared Isaacman, said the pictures were “nothing short of magical.”",
+ '羅曼是一架大型的新望遠鏡，8 月 30 日進入太空，現在離地球大約 150 萬公里。12 月 7 日，NASA 在美國一場大型會議上公開它的前七張科學照片。NASA 署長艾薩克曼說，這些照片「簡直就像魔法一樣」。'],
+['Millions of stars','數百萬顆星星',
+ "One picture shows the [[centre|中心|the middle part of something]] of our [[galaxy|星系|a very large group of stars, gas and dust]], the Milky Way. It has about 300 million stars! Another picture shows the Orion Nebula. A nebula is a huge [[cloud|雲|a big mass of very small bits of gas or dust]] of gas and dust, and new stars are born there. Other pictures show a small galaxy near ours and thousands of faraway galaxies.",
+ '有一張照片拍的是我們的星系──銀河系的中心，裡面大約有三億顆星星！另一張拍的是獵戶座星雲。星雲是由氣體和塵埃組成的巨大雲氣，新的恆星在那裡誕生。其他照片拍到我們附近的一個小星系，還有數千個遙遠的星系。'],
+['Seeing a lot at once','一次看很多',
+ "Roman’s main mirror is the same size as the mirror on the famous Hubble telescope. But Roman’s camera can see a piece of sky 100 times bigger in one picture. Roman also has a special tool. It blocks the light of a bright star, so scientists can look for [[planets|行星|large round objects that move around a star]] near it.",
+ '羅曼的主鏡和著名的哈伯望遠鏡一樣大，但羅曼的相機一張照片能看到的天空，比哈伯大 100 倍。羅曼還有一個特別的工具，可以擋住亮星的光，讓科學家尋找它附近的行星。'],
+['Big questions','大問題',
+ "Scientists want to use Roman to [[explore|探索|to look at and learn about something new]] big mysteries, like dark matter and dark energy. NASA says Roman could find about 100,000 new planets around other stars. Roman will start its main work in January. It has enough [[fuel|燃料|something that gives power to a machine]] for at least 22 years.",
+ '科學家想用羅曼探索重大的謎團，例如暗物質和暗能量。NASA 說，羅曼可能找到大約十萬顆繞著其他恆星的新行星。羅曼將在 1 月開始主要工作，它的燃料至少夠用 22 年。']],
+qs:[
+['When did NASA show Roman’s first science pictures?','NASA 什麼時候公開羅曼的第一批科學照片？','On 7 December. 在 12 月 7 日。'],
+['How many stars are in the picture of the centre of the Milky Way?','銀河系中心的照片裡大約有多少顆星星？','About 300 million. 大約三億顆。'],
+['What is a nebula?','星雲是什麼？','A huge cloud of gas and dust where new stars are born. 由氣體和塵埃組成、會誕生新恆星的巨大雲氣。'],
+['How is Roman’s camera different from Hubble’s?','羅曼的相機和哈伯的有什麼不同？','It can see a piece of sky 100 times bigger in one picture. 一張照片能看到的天空大 100 倍。'],
+['How long can Roman work with its fuel?','羅曼的燃料夠用多久？','At least 22 years. 至少 22 年。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new rocket that carries people to the Moon','A new telescope taking its first pictures of space','A new kind of camera phone','A star that crashed into Earth'],a:1,why:'The headline says a new telescope has shared its first pictures, and the picture shows a telescope looking at stars and galaxies.',wzh:'標題說新望遠鏡公開了第一批照片，圖片畫的是一架望遠鏡在看星星和星系。'},
+{q:'What does a telescope help us do?',zh:'望遠鏡能幫我們做什麼？',o:['Hear sounds from far away','Make the weather warmer','See faraway things more clearly','Travel to other planets'],a:2,why:'A telescope makes faraway things look bigger and clearer.',wzh:'望遠鏡能讓遠方的東西看起來更大、更清楚。'}],
+quiz:[
+{q:'When did NASA show Roman’s first science pictures?',zh:'NASA 什麼時候公開羅曼的第一批科學照片？',o:['On 30 August','In January','On 7 December','In 1990'],a:2,why:'NASA showed the first seven science pictures on 7 December.',wzh:'NASA 在 12 月 7 日公開前七張科學照片。'},
+{q:'About how many stars are in the picture of the Milky Way’s centre?',zh:'銀河系中心的照片裡大約有多少顆星星？',o:['About 300 million','About 300','About 3,000','About 22'],a:0,why:'The picture of the centre of the Milky Way has about 300 million stars.',wzh:'銀河系中心的照片裡大約有三億顆星星。'},
+{q:'What is a nebula?',zh:'星雲是什麼？',o:['A kind of rocket','A planet with water','A very small star','A huge cloud of gas and dust where new stars are born'],a:3,why:'The article says a nebula is a huge cloud of gas and dust, and new stars are born there.',wzh:'文章說星雲是氣體和塵埃組成的巨大雲氣，新恆星在那裡誕生。'},
+{q:'How much sky can Roman’s camera see in one picture, compared with Hubble?',zh:'和哈伯相比，羅曼的相機一張照片能看到多少天空？',o:['The same amount','100 times more','Half as much','10 times less'],a:1,why:'Roman’s camera can see a piece of sky 100 times bigger in one picture.',wzh:'羅曼的相機一張照片能看到的天空大 100 倍。'},
+{q:'Why does Roman block the light of a bright star?',zh:'羅曼為什麼要擋住亮星的光？',o:['To keep the telescope cool','To save fuel','So scientists can look for planets near the star','So the star stops shining'],a:2,why:'Blocking the bright light lets scientists look for planets near the star.',wzh:'擋住亮光，科學家才能尋找那顆星附近的行星。'}]},
+B:{name:'國二版 · B1–B2 · about 370 words',
+lead:"NASA has released the first seven science images from the Nancy Grace Roman Space Telescope, a new observatory that can photograph a patch of sky at least 100 times larger than the Hubble Space Telescope can in a single shot.",
+secs:[
+['First pictures from a new telescope','新望遠鏡的第一批影像',
+ "NASA showed the images on 7 December at a large science meeting in San Francisco. Roman was [[launched|發射|sent into space on a rocket]] on 30 August from Florida on a SpaceX Falcon Heavy rocket. It now works about 1.5 million kilometres from Earth, at a quiet spot in space called L2. NASA chief Jared Isaacman called the pictures “nothing short of magical,” and Dominic Benford, the mission’s programme scientist, said he got “a bit teary” when he first saw some of them.",
+ 'NASA 在 12 月 7 日於舊金山一場大型科學會議上公開這些影像。羅曼在 8 月 30 日搭乘 SpaceX 獵鷹重型火箭從佛羅里達州發射，現在在距離地球約 150 萬公里、名為 L2 的太空位置工作。NASA 署長艾薩克曼說這些照片「簡直就像魔法一樣」；任務計畫科學家班福德說，他第一次看到其中幾張時「有點想哭」。'],
+['A tour of the sky','天空巡禮',
+ "The largest image is a [[mosaic|拼接圖|one big picture made by joining many smaller pictures]] of 28 views of the centre of our Milky Way. It contains about 300 million stars and more than 10 billion pixels. Another image shows the Cosmic Cliffs in the Carina [[Nebula|星雲|a huge cloud of gas and dust in space]], with about 2.5 million stars. Roman also photographed the Orion Nebula, where new stars are forming, and part of the Large Magellanic Cloud, a small galaxy about 163,000 light-years away. A deep view of a galaxy cluster called Abell 3128 shows thousands of galaxies in one frame.",
+ '最大的一張是由 28 個視野拼成的銀河系中心拼接圖，裡面約有三億顆星星、超過 100 億個像素。另一張拍的是船底座星雲裡的「宇宙懸崖」，約有 250 萬顆星星。羅曼也拍了正在形成新恆星的獵戶座星雲，以及大麥哲倫星系的一部分──一個距離約 16 萬 3 千光年的小星系。一張名為 Abell 3128 的星系團深空影像，在一個畫面裡就拍到數千個星系。'],
+['Wide and fast','又廣又快',
+ "Roman’s main mirror is 2.4 metres wide, the same size as Hubble’s. It was given to NASA by the National Reconnaissance Office, a US agency that runs spy satellites. What makes Roman special is its 300-megapixel infrared camera. NASA officials say it can [[survey|巡天觀測|to look at and study a large area carefully]] the sky more than 1,000 times faster than Hubble. Roman also carries a coronagraph, a tool that blocks a star’s light so that faint planets near it can be seen. It was tested on a bright star called Beta Carinae.",
+ '羅曼的主鏡寬 2.4 公尺，和哈伯一樣大，是由經營間諜衛星的美國國家偵察局送給 NASA 的。羅曼的特別之處在於它的 3 億像素紅外線相機。NASA 官員說，它巡天觀測的速度比哈伯快 1,000 倍以上。羅曼還帶著日冕儀，能擋住恆星的光，讓附近暗淡的行星現形；它已用一顆名為船底座β的亮星做過測試。'],
+['Named after the “Mother of Hubble”','以「哈伯之母」命名',
+ "The telescope is named after Nancy Grace Roman, NASA’s first chief [[astronomer|天文學家|a scientist who studies stars, planets and space]], who was known as the “Mother of Hubble”. Its main job is to study two great [[mysteries|謎團|things that nobody can explain yet]]: dark matter and dark energy. It will also hunt for planets around other stars; NASA says it could find about 100,000. Full science work starts in January. Senior project scientist Julie McEnery said Roman has enough fuel for at least 22 years, although NASA only requires five. The telescope cost about $4.3 billion.",
+ '這架望遠鏡以 NASA 第一位首席天文學家南希・葛蕾絲・羅曼命名，她被稱為「哈伯之母」。它的主要任務是研究兩大謎團：暗物質和暗能量。它也會尋找繞著其他恆星的行星，NASA 說可能找到約十萬顆。完整的科學工作從 1 月開始。資深計畫科學家麥克恩納里說，羅曼的燃料至少夠用 22 年，而 NASA 只要求 5 年。這架望遠鏡造價約 43 億美元。']],
+qs:[
+['Where and when did NASA show the images?','NASA 在何時何地公開這些影像？','On 7 December, at a large science meeting in San Francisco. 12 月 7 日，在舊金山的一場大型科學會議上。'],
+['What is special about the image of the Milky Way’s centre?','銀河系中心的影像有什麼特別？','It is a mosaic of 28 views with about 300 million stars and more than 10 billion pixels. 它是 28 個視野拼成的拼接圖，約有三億顆星星、超過 100 億個像素。'],
+['Where did Roman’s main mirror come from?','羅曼的主鏡是從哪裡來的？','It was given to NASA by the National Reconnaissance Office, a US spy-satellite agency. 由經營間諜衛星的美國國家偵察局送給 NASA。'],
+['What does a coronagraph do?','日冕儀有什麼功用？','It blocks a star’s light so that faint planets near it can be seen. 擋住恆星的光，讓附近暗淡的行星現形。'],
+['Who was Nancy Grace Roman?','南希・葛蕾絲・羅曼是誰？','NASA’s first chief astronomer, known as the “Mother of Hubble”. NASA 第一位首席天文學家，被稱為「哈伯之母」。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['Astronauts building a space station','A new space telescope sharing its first images','A comet that will hit a planet','A new map of the Moon'],a:1,why:'The headline says a new NASA telescope has shared its first pictures of the universe.',wzh:'標題說 NASA 的新望遠鏡公開了第一批宇宙照片。'},
+{q:'Which famous space telescope has been taking pictures since 1990?',zh:'哪一架著名的太空望遠鏡從 1990 年起就在拍照？',o:['The Eiffel Telescope','The Apollo Telescope','The Hubble Space Telescope','The Mars Rover'],a:2,why:'The Hubble Space Telescope was launched in 1990.',wzh:'哈伯太空望遠鏡在 1990 年發射。'}],
+quiz:[
+{q:'Where does Roman work now?',zh:'羅曼現在在哪裡工作？',o:['On the International Space Station','Near a spot called L2, about 1.5 million km from Earth','On the Moon','In San Francisco'],a:1,why:'Roman works about 1.5 million kilometres from Earth, at a spot called L2.',wzh:'羅曼在距離地球約 150 萬公里、名為 L2 的位置工作。'},
+{q:'Who called the pictures “nothing short of magical”?',zh:'誰說這些照片「簡直就像魔法一樣」？',o:['Julie McEnery','Dominic Benford','Nancy Grace Roman','Jared Isaacman'],a:3,why:'NASA chief Jared Isaacman said this.',wzh:'這句話是 NASA 署長艾薩克曼說的。'},
+{q:'Who gave Roman’s main mirror to NASA?',zh:'誰把羅曼的主鏡送給 NASA？',o:['The National Reconnaissance Office','SpaceX','The Hubble team','A university in Florida'],a:0,why:'The National Reconnaissance Office, a US agency that runs spy satellites, gave the mirror to NASA.',wzh:'經營間諜衛星的美國國家偵察局把鏡子送給 NASA。'},
+{q:'Which claim does the article say comes from NASA officials?',zh:'文章說哪一個說法來自 NASA 官員？',o:['The mirror is 2.4 metres wide','Roman was launched on 30 August','Roman can survey the sky more than 1,000 times faster than Hubble','The Orion Nebula is a place where stars form'],a:2,why:'The article says “NASA officials say it can survey the sky more than 1,000 times faster than Hubble.”',wzh:'文章寫「NASA 官員說，它巡天觀測的速度比哈伯快 1,000 倍以上」。'},
+{q:'According to Julie McEnery, how long could Roman’s fuel last?',zh:'根據麥克恩納里，羅曼的燃料能用多久？',o:['Exactly five years','At least 22 years','Until January','About 163,000 years'],a:1,why:'McEnery said Roman has enough fuel for at least 22 years, although NASA only requires five.',wzh:'麥克恩納里說燃料至少夠用 22 年，而 NASA 只要求 5 年。'}]},
+C:{name:'進階版 · B2–C1 · about 520 words',
+lead:"Unveiled at a scientific meeting in San Francisco, the first seven science images from NASA’s Nancy Grace Roman Space Telescope offer a preview of an observatory designed less to zoom in on single objects than to map vast stretches of the sky — and to do it fast.",
+secs:[
+['A first look','初次亮相',
+ "NASA [[unveiled|公開；揭曉|showed something to the public for the first time]] the images on 7 December at the American Geophysical Union’s annual meeting, just over three months after Roman lifted off from Kennedy Space Center on a SpaceX Falcon Heavy on 30 August. Now operating near a point in space known as L2, roughly 1.5 million kilometres from Earth, the telescope is finishing its testing phase and is due to begin full science operations in January. NASA Administrator Jared Isaacman called the results “nothing short of magical”, while stressing that the opening Carina image was “relatively modest by Roman standards”.",
+ 'NASA 在 12 月 7 日美國地球物理聯合會年會上公開這些影像，距離羅曼 8 月 30 日搭乘 SpaceX 獵鷹重型火箭從甘迺迪太空中心升空才三個多月。望遠鏡目前在距地球約 150 萬公里、名為 L2 的位置附近運作，正在完成測試階段，預計 1 月開始全面科學觀測。NASA 署長艾薩克曼說成果「簡直就像魔法一樣」，同時強調第一張船底座影像「以羅曼的標準來說還算普通」。'],
+['Seven windows on the universe','七扇宇宙之窗',
+ "The largest image, a mosaic of 28 fields of view, captures roughly 300 million stars around the centre of the Milky Way in more than 10 billion pixels. A 1.3-billion-pixel view of the Carina Nebula’s Cosmic Cliffs — a region the James Webb Space Telescope photographed almost five years ago — contains about 2.5 million stars. Other images show the Orion Nebula, the central bar of the Large Magellanic Cloud some 163,000 light-years away, and the galaxy pair Fornax A and NGC 1317, which NASA scientist Joshua Schlieder said gives each galaxy a kind of “city map” with street-level detail. A deep exposure of the galaxy cluster Abell 3128, revealing thousands of [[faint|暗淡的；微弱的|very hard to see because there is little light]] galaxies, was described by programme scientist Dominic Benford as “what we built Roman to do”.",
+ '最大的影像由 28 個視野拼成，以超過 100 億像素拍下銀河系中心附近約三億顆星星。一張 13 億像素的船底座星雲「宇宙懸崖」影像（韋伯太空望遠鏡約五年前拍過這個區域）約含 250 萬顆星星。其他影像包括獵戶座星雲、距離約 16 萬 3 千光年的大麥哲倫星系中央棒狀結構，以及天爐座 A 和 NGC 1317 這對星系；NASA 科學家施利德說，這張影像就像替每個星系畫出有街道細節的「城市地圖」。Abell 3128 星系團的深空曝光拍出數千個暗淡星系，計畫科學家班福德形容這正是「我們打造羅曼的目的」。'],
+['Breadth over zoom','重廣度而非放大',
+ "Roman’s 2.4-metre primary mirror is the same size as Hubble’s; it was [[repurposed|改作他用|changed so that it can be used for a new purpose]] from hardware offered to NASA by the National Reconnaissance Office, the US agency that operates spy satellites. Its [[resolution|解析度|how much fine detail an image can show]] is therefore roughly on a par with Hubble’s. The difference lies in breadth: its 300-megapixel infrared camera covers at least 100 times more sky per shot, and NASA officials say it can survey the sky more than 1,000 times faster. In effect, Roman trades the close-up portrait for the panorama — exactly what is needed to [[catalogue|編列目錄|to make an organised list of many things]] billions of galaxies. A coronagraph, which blocks a star’s glare so that much dimmer planets nearby might be seen, was demonstrated on the bright star Beta Carinae.",
+ '羅曼 2.4 公尺的主鏡和哈伯一樣大，由經營間諜衛星的美國國家偵察局提供的硬體改作他用而來，因此解析度與哈伯大致相當。差別在於廣度：它的 3 億像素紅外線相機每次拍攝涵蓋的天空至少多 100 倍，NASA 官員說它巡天的速度快 1,000 倍以上。實際上，羅曼是以全景取代特寫──這正是為數十億個星系編列目錄所需要的。能擋住恆星強光、讓附近暗得多的行星可能現形的日冕儀，已在亮星船底座β上做過展示。'],
+['Why it matters','為什麼重要',
+ "Roman’s main targets are dark matter, which scientists believe makes up about four-fifths of the matter in the universe, and dark energy, the [[elusive|難以捉摸的|difficult to find, describe or understand]] force thought to be speeding up the universe’s expansion. According to NASA, its surveys could also reveal around 100,000 new exoplanets. Eamonn Kerins of the University of Manchester, a European Space Agency scientist on the exoplanet survey, said Roman would “probe the entire architecture of planetary systems” for the first time. Nearby galaxies like those in the first images will serve as [[benchmarks|基準|things used as a standard to compare other things with]], Schlieder explained, helping astronomers trace how galaxies have changed over billions of years. And with fuel for at least 22 years against a five-year requirement, according to senior project scientist Julie McEnery, the roughly $4.3 billion observatory may be observing for a long time to come.",
+ '羅曼的主要目標是暗物質（科學家認為它約占宇宙物質的五分之四）和暗能量（一般認為使宇宙加速膨脹、難以捉摸的力量）。NASA 表示，它的巡天觀測也可能發現約十萬顆新的系外行星。曼徹斯特大學的克林斯（歐洲太空總署派駐系外行星巡天的科學家）說，羅曼將首度「探測行星系統的整體結構」。施利德解釋，像首批影像中的鄰近星系將成為基準，幫助天文學家追溯星系在數十億年間的變化。資深計畫科學家麥克恩納里說，燃料至少夠用 22 年，遠超過 5 年的要求，這座造價約 43 億美元的天文台可能會觀測很長一段時間。']],
+qs:[
+['How long after its launch did NASA unveil Roman’s first science images?','羅曼發射後多久，NASA 公開了它的第一批科學影像？','Just over three months: it launched on 30 August and the images were shown on 7 December. 三個多月：8 月 30 日發射，12 月 7 日公開影像。'],
+['Why does the writer mention that Webb photographed the Cosmic Cliffs almost five years ago?','作者為什麼提到韋伯約五年前拍過「宇宙懸崖」？','To show that Roman is imaging a famous region readers can compare with an earlier telescope’s view. 說明羅曼拍的是有名的區域，讀者可以和早先望遠鏡的影像比較。'],
+['If Roman’s resolution is similar to Hubble’s, what is its main advantage?','如果羅曼的解析度和哈伯差不多，它的主要優勢是什麼？','Breadth and speed: it covers at least 100 times more sky per shot and can survey far faster. 廣度和速度：每次拍攝涵蓋至少多 100 倍的天空，巡天速度也快得多。'],
+['What are dark matter and dark energy, as described in the article?','文章怎麼描述暗物質和暗能量？','Dark matter is thought to make up about four-fifths of the universe’s matter; dark energy is thought to be speeding up the universe’s expansion. 暗物質被認為約占宇宙物質的五分之四；暗能量被認為使宇宙加速膨脹。'],
+['Why might nearby galaxies serve as “benchmarks”?','為什麼鄰近星系可以作為「基準」？','Because their detailed images help astronomers compare and trace how galaxies change over billions of years. 因為它們的細緻影像能幫天文學家比較並追溯星系在數十億年間的變化。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A telescope that stopped working','A plan to send people to Mars','A new observatory’s first images of the universe','A new phone camera for astronomy fans'],a:2,why:'The headline says NASA’s new Roman telescope has shared its first pictures of the universe.',wzh:'標題說 NASA 的新羅曼望遠鏡公開了第一批宇宙照片。'},
+{q:'Why are many telescopes sent into space instead of being built on the ground?',zh:'為什麼許多望遠鏡被送上太空，而不是蓋在地面上？',o:['Earth’s air blurs starlight and blocks some kinds of light, such as much infrared light','Space is closer to the stars, so they look bigger','Building on the ground is against the law','Telescopes need zero gravity to turn on'],a:0,why:'Above the atmosphere, telescopes get sharper views and can see light that air blocks.',wzh:'在大氣層之外，望遠鏡的影像更清晰，也能看到被空氣擋住的光。'}],
+quiz:[
+{q:'In the article, what does “elusive” mean?',zh:'文中 elusive 是什麼意思？',o:['Very bright','Very old','Easy to measure','Difficult to find, describe or understand'],a:3,why:'Dark energy is called “elusive” because it is hard to detect and explain.',wzh:'暗能量被稱為 elusive，因為它難以偵測和解釋。'},
+{q:'Who said Roman would “probe the entire architecture of planetary systems”?',zh:'誰說羅曼將「探測行星系統的整體結構」？',o:['Eamonn Kerins','Jared Isaacman','Dominic Benford','Julie McEnery'],a:0,why:'Eamonn Kerins of the University of Manchester said this.',wzh:'這句話是曼徹斯特大學的克林斯說的。'},
+{q:'Why does the writer include Isaacman’s remark that the Carina image was “relatively modest by Roman standards”?',zh:'作者為什麼引用艾薩克曼說船底座影像「以羅曼的標準來說還算普通」？',o:['To criticise the quality of the image','To show that NASA was disappointed','To suggest that even larger images are still to come','To compare Roman with Webb'],a:2,why:'The remark hints that this huge image is small compared with what Roman will produce later.',wzh:'這句話暗示：這張巨大的影像和羅曼日後的成果相比還算小。'},
+{q:'What does “Roman trades the close-up portrait for the panorama” mean?',zh:'「Roman trades the close-up portrait for the panorama」是什麼意思？',o:['Roman takes photos of people instead of stars','Roman focuses on very wide views rather than sharper close-ups than Hubble','Roman sells its images to other agencies','Roman can only photograph nearby objects'],a:1,why:'With a Hubble-like resolution but a far wider view, Roman’s strength is the wide “panorama”.',wzh:'羅曼的解析度和哈伯相近，但視野寬得多，所以它的強項是「全景」。'},
+{q:'What is the main point of the article’s final sentence?',zh:'文章最後一句的重點是什麼？',o:['Roman could keep working far longer than NASA requires','Roman cost less than planned','Roman will stop working after five years','Roman is running out of fuel'],a:0,why:'Fuel for at least 22 years, against a five-year requirement, means a potentially long mission.',wzh:'燃料至少夠用 22 年，遠超 5 年的要求，代表任務可能很長。'}]}
+};
+const V=[
+['telescope','n.','/ˈtelɪskəʊp/','a tool that makes faraway things look bigger and closer','望遠鏡','A','Roman is a big new {telescope}.','羅曼是一架大型的新{望遠鏡}。'],
+['galaxy','n.','/ˈɡæləksi/','a very large group of stars, gas and dust','星系','A','One picture shows the centre of our {galaxy}, the Milky Way.','有一張照片拍的是我們的{星系}──銀河系的中心。'],
+['cloud','n.','/klaʊd/','a big mass of very small bits of gas or dust','雲','A','A nebula is a huge {cloud} of gas and dust.','星雲是由氣體和塵埃組成的巨大{雲氣}。'],
+['planet','n.','/ˈplænɪt/','a large round object that moves around a star','行星','A','Scientists can look for {planets} near a bright star.','科學家可以在亮星附近尋找{行星}。'],
+['explore','v.','/ɪkˈsplɔː/','to look at and learn about something new','探索','A','Scientists want to use Roman to {explore} big mysteries.','科學家想用羅曼{探索}重大的謎團。'],
+['fuel','n.','/ˈfjuːəl/','something that gives power to a machine','燃料','A','Roman has enough {fuel} for at least 22 years.','羅曼的{燃料}至少夠用 22 年。'],
+['launch','v.','/lɔːntʃ/','to send something into space on a rocket','發射','B','Roman was {launched} on 30 August from Florida.','羅曼在 8 月 30 日從佛羅里達州{發射}。'],
+['mosaic','n.','/məʊˈzeɪɪk/','one big picture made by joining many smaller pictures','拼接圖','B','The largest image is a {mosaic} of 28 views.','最大的一張影像是由 28 個視野拼成的{拼接圖}。'],
+['nebula','n.','/ˈnebjələ/','a huge cloud of gas and dust in space','星雲','B','Another image shows the Cosmic Cliffs in the Carina {Nebula}.','另一張影像拍的是船底座{星雲}裡的「宇宙懸崖」。'],
+['survey','v.','/səˈveɪ/','to look at and study a large area carefully','巡天觀測；全面調查','B','It can {survey} the sky more than 1,000 times faster than Hubble.','它{巡天觀測}的速度比哈伯快 1,000 倍以上。'],
+['astronomer','n.','/əˈstrɒnəmə/','a scientist who studies stars, planets and space','天文學家','B','Nancy Grace Roman was NASA’s first chief {astronomer}.','南希・葛蕾絲・羅曼是 NASA 第一位首席{天文學家}。'],
+['mystery','n.','/ˈmɪstəri/','something that nobody can explain yet','謎團','B','Its main job is to study two great {mysteries}.','它的主要任務是研究兩大{謎團}。'],
+['unveil','v.','/ʌnˈveɪl/','to show something to the public for the first time','公開；揭曉','C','NASA {unveiled} the images on 7 December.','NASA 在 12 月 7 日{公開}了這些影像。'],
+['faint','adj.','/feɪnt/','very hard to see because there is little light','暗淡的；微弱的','C','The deep exposure reveals thousands of {faint} galaxies.','這張深空曝光影像拍出數千個{暗淡的}星系。'],
+['repurpose','v.','/ˌriːˈpɜːpəs/','to change something so that it can be used for a new purpose','改作他用','C','The mirror was {repurposed} from hardware offered by a US agency.','這面鏡子由美國某機構提供的硬體{改作他用}而來。'],
+['catalogue','v.','/ˈkætəlɒɡ/','to make an organised list of many things','編列目錄','C','A wide view is exactly what is needed to {catalogue} billions of galaxies.','寬廣的視野正是為數十億個星系{編列目錄}所需要的。'],
+['elusive','adj.','/ɪˈluːsɪv/','difficult to find, describe or understand','難以捉摸的','C','Dark energy is an {elusive} force.','暗能量是一種{難以捉摸的}力量。'],
+['benchmark','n.','/ˈbentʃmɑːk/','something used as a standard to compare other things with','基準','C','Nearby galaxies will serve as {benchmarks}.','鄰近的星系將作為{基準}。']];
+const GR={
+A:[['Past simple','過去式','It <b>went</b> into space on 30 August. NASA <b>showed</b> its first seven science pictures.','go 的過去式是不規則的 went；show 是規則動詞，加 -ed 變成 showed。'],
+['so for a result','用 so 表示結果','It blocks the light of a bright star, <b>so</b> scientists can look for planets near it.','so 連接原因和結果：前面是原因，後面是結果。'],
+['… times bigger','……倍大','Roman’s camera can see a piece of sky <b>100 times bigger</b> in one picture.','數字 + times + 比較級，表示「大幾倍」。']],
+B:[['Passive voice (past)','過去式被動語態','Roman <b>was launched</b> on 30 August. It <b>was given</b> to NASA by the National Reconnaissance Office.','was + 過去分詞；重點在望遠鏡和鏡子「被」怎麼了，做動作的人用 by 帶出。'],
+['Non-defining relative clause with where / who','用 where / who 補充說明','Roman also photographed the Orion Nebula, <b>where new stars are forming</b>.','逗號後的 where / who 子句補充說明前面的地方或人，拿掉也不影響主要意思。'],
+['so that for purpose','用 so that 表示目的','A coronagraph blocks a star’s light <b>so that</b> faint planets near it <b>can be seen</b>.','so that + 主詞 + can 表示「為了讓……能夠……」。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Unveiled at a scientific meeting in San Francisco</b>, the first seven science images … <b>Now operating near a point in space known as L2</b>, the telescope is finishing its testing phase.','過去分詞（unveiled）表被動，現在分詞（operating）表主動，都用來補充主詞的狀態。'],
+['less to A than to B','與其說是 A，不如說是 B','An observatory designed <b>less to</b> zoom in on single objects <b>than to</b> map vast stretches of the sky.','修正讀者的預期，把重點放在 B。'],
+['in effect','實際上；等於是','<b>In effect</b>, Roman trades the close-up portrait for the panorama.','in effect 表示「雖然沒有明說，但實際結果相當於……」。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
