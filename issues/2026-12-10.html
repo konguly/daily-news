@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-10</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a sunny farm field with a flowering fruit branch, a bee carrying yellow pollen along a dashed flight path, a hummingbird at a red flower and a butterfly
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Thursday, 10 December 2026 · Environment · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Bees and Other Pollinators Help Nearly 90% of the World’s Crops</h2>
+    <p class="sub" id="sub">A huge new study finds that animals such as bees, flies, birds and bats are responsible for about 13.4% of all the crops grown on Earth each year — more than scientists had thought.</p>
+    <p class="subzh zh">蜜蜂等授粉動物幫助了全球近九成作物：一項大型新研究發現，蜜蜂、蒼蠅、鳥和蝙蝠等動物，貢獻了全世界每年作物產量的約 13.4%，比科學家原本以為的還多</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a sunny farm field with rows of crops, a branch of pink fruit blossoms, a bee with yellow pollen on its legs flying along a dashed path between flowers, a small hummingbird at a red flower and an orange butterfly">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3f4"/><stop offset="1" stop-color="#e6f6fb"/></linearGradient>
+        <linearGradient id="svg-field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc63f"/><stop offset="1" stop-color="#4c8a2a"/></linearGradient>
+        <radialGradient id="svg-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6b0"/><stop offset=".6" stop-color="#ffd84d"/><stop offset="1" stop-color="#ffd84d" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <circle cx="440" cy="62" r="46" fill="url(#svg-sun)"/>
+      <path d="M0 180 Q 120 140 250 168 T 520 158 L520 340 L0 340 Z" fill="#a8d672"/>
+      <path d="M0 214 Q 160 190 300 206 T 520 200 L520 340 L0 340 Z" fill="url(#svg-field)"/>
+      <g stroke="#3f7a22" stroke-width="3" opacity=".55" fill="none">
+        <path d="M-20 340 L200 214"/><path d="M60 340 L250 212"/><path d="M150 340 L300 210"/><path d="M250 340 L350 208"/><path d="M350 340 L400 206"/><path d="M450 340 L450 204"/>
+      </g>
+      <path d="M0 70 C 70 80 120 100 170 140" fill="none" stroke="#6b4a2b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M90 92 C 100 70 120 60 140 58" fill="none" stroke="#6b4a2b" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#6fbf4a"><ellipse cx="60" cy="96" rx="14" ry="6" transform="rotate(30 60 96)"/><ellipse cx="128" cy="124" rx="14" ry="6" transform="rotate(-20 128 124)"/><ellipse cx="112" cy="70" rx="12" ry="5" transform="rotate(-30 112 70)"/></g>
+      <g fill="#ffd1dc" stroke="#e58aa5" stroke-width="1">
+        <g transform="translate(40 76)"><circle cx="0" cy="-7" r="6"/><circle cx="7" cy="-2" r="6"/><circle cx="4" cy="6" r="6"/><circle cx="-4" cy="6" r="6"/><circle cx="-7" cy="-2" r="6"/><circle r="3" fill="#ffcf33" stroke="none"/></g>
+        <g transform="translate(140 56)"><circle cx="0" cy="-7" r="6"/><circle cx="7" cy="-2" r="6"/><circle cx="4" cy="6" r="6"/><circle cx="-4" cy="6" r="6"/><circle cx="-7" cy="-2" r="6"/><circle r="3" fill="#ffcf33" stroke="none"/></g>
+        <g transform="translate(166 138)"><circle cx="0" cy="-7" r="6"/><circle cx="7" cy="-2" r="6"/><circle cx="4" cy="6" r="6"/><circle cx="-4" cy="6" r="6"/><circle cx="-7" cy="-2" r="6"/><circle r="3" fill="#ffcf33" stroke="none"/></g>
+      </g>
+      <path d="M150 64 C 220 40 260 120 330 100 S 400 150 380 200" fill="none" stroke="#7a5a1e" stroke-width="2" stroke-dasharray="6 6" opacity=".7"/>
+      <g transform="translate(300 104)"><g class="drop">
+        <ellipse cx="-4" cy="-14" rx="12" ry="8" fill="#ffffff" opacity=".85" stroke="#8aa0b0" stroke-width="1"/>
+        <ellipse cx="8" cy="-14" rx="10" ry="7" fill="#ffffff" opacity=".85" stroke="#8aa0b0" stroke-width="1"/>
+        <ellipse cx="0" cy="0" rx="20" ry="12" fill="#f5b700"/>
+        <path d="M-8 -11 L-8 11 M2 -12 L2 12 M12 -9 L12 9" stroke="#2b2116" stroke-width="5"/>
+        <circle cx="21" cy="-2" r="8" fill="#2b2116"/>
+        <circle cx="24" cy="-4" r="2" fill="#fff"/>
+        <path d="M-20 0 L-27 0" stroke="#2b2116" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="-2" cy="14" r="4" fill="#ffe066" stroke="#c99a00" stroke-width="1"/>
+      </g></g>
+      <g transform="translate(400 210)">
+        <path d="M0 40 L0 6" stroke="#3f7a22" stroke-width="3"/>
+        <path d="M0 6 C -10 -4 -8 -16 0 -18 C 8 -16 10 -4 0 6 Z" fill="#e23b3b"/>
+        <path d="M0 6 C -14 2 -18 -8 -12 -12 M0 6 C 14 2 18 -8 12 -12" fill="none" stroke="#c22a2a" stroke-width="3"/>
+      </g>
+      <g transform="translate(372 176)">
+        <ellipse cx="0" cy="0" rx="12" ry="6" fill="#2f9e7a" transform="rotate(-20)"/>
+        <circle cx="12" cy="-6" r="5" fill="#2f9e7a"/>
+        <path d="M16 -6 L30 2" stroke="#2b2116" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M-2 -4 C -8 -22 4 -26 8 -10" fill="#7fd1b0" opacity=".9"/>
+        <path d="M-12 2 L-22 8 L-18 0 Z" fill="#2f9e7a"/>
+        <circle cx="13" cy="-7" r="1.2" fill="#fff"/>
+      </g>
+      <g transform="translate(230 250)">
+        <path d="M0 0 C -14 -16 -26 -4 -16 6 C -24 14 -10 22 0 6 Z" fill="#ff8c2b" stroke="#8a3d00" stroke-width="1"/>
+        <path d="M0 0 C 14 -16 26 -4 16 6 C 24 14 10 22 0 6 Z" fill="#ff8c2b" stroke="#8a3d00" stroke-width="1"/>
+        <path d="M0 -6 L0 12" stroke="#2b2116" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <g fill="#fff4a8"><circle cx="80" cy="280" r="5"/><circle cx="130" cy="300" r="4"/><circle cx="330" cy="290" r="5"/><circle cx="470" cy="270" r="4"/></g>
+      <rect x="14" y="280" width="110" height="26" rx="13" fill="#1b3a1a" opacity=".8"/>
+      <text x="69" y="298" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>~90%</b><span>of the 436 crops studied benefit from animal pollinators, in yield or quality</span><span class="zh fzh">研究的 436 種作物中，近九成在產量或品質上受益於授粉動物</span><small>Nature · Penn State</small></div>
+  <div><b>13.4%</b><span>of the world’s total yearly crop production comes from pollinators, the researchers estimate</span><span class="zh fzh">研究人員估計，全球每年作物總產量中有這麼多來自授粉動物</span><small>Nature · Penn State</small></div>
+  <div><b>893</b><span>earlier studies from 80 countries were combined in the analysis</span><span class="zh fzh">這項分析整合了來自 80 個國家的既有研究數量</span><small>Nature · Penn State</small></div>
+  <div><b>−55%</b><span>average drop in crop yield when pollinators were kept away (quality fell 30%)</span><span class="zh fzh">隔開授粉動物時，作物產量的平均降幅（品質平均下降 30%）</span><small>Nature · Penn State</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Bees, flies, birds and bats visit flowers for food<small>蜜蜂、蒼蠅、鳥和蝙蝠到花朵上覓食</small></div>
+          <div class="box a">Pollen moves from flower to flower<small>花粉從一朵花移到另一朵花</small></div>
+          <div class="box a">Plants make more and better fruit and seeds<small>植物結出更多、更好的果實和種子</small></div>
+        </div>
+        <div class="lbl">↓ across 436 crops<span class="zh"> 在 436 種作物中</span></div>
+        <div class="row">
+          <div class="box b">Nearly 90% of crops benefit in yield or quality<small>近九成作物在產量或品質上受益</small></div>
+          <div class="box b">Without pollinators: yield −55%, quality −30% on average<small>沒有授粉動物：產量平均 −55%，品質 −30%</small></div>
+          <div class="box b">Pollinators behind 13.4% of world crop production<small>全球作物產量的 13.4% 來自授粉動物</small></div>
+        </div>
+        <div class="lbl">↓ but<span class="zh"> 但是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Pollinator-dependent crops are expanding while pollinators decline, under pressure from habitat loss, pesticides and climate change; regional crops gain the most but have been studied the least<small>仰賴授粉的作物越種越多，授粉動物卻因棲地喪失、農藥和氣候變遷而減少；最受益的地區性作物，反而研究得最少</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The study, “The contribution of animal pollinators to world crops”, was published in Nature on 9 December 2026<small>研究〈動物授粉者對全球作物的貢獻〉於 2026 年 12 月 9 日刊登在《自然》期刊</small></li>
+        <li>It was led by Diana Obregon (ABC Colombia), with Heather Grab (Penn State) as senior author<small>由迪安娜・奧布雷貢（ABC Colombia）主導，海瑟・葛拉布（賓州州立大學）為資深作者</small></li>
+        <li>It combined 893 studies from 80 countries, covering 436 crops (182 global and 254 regional)<small>整合 80 國的 893 項研究，涵蓋 436 種作物（182 種全球性、254 種地區性）</small></li>
+        <li>Nearly 90% of crops benefit from animal pollination in yield or quality<small>近九成作物在產量或品質上受益於動物授粉</small></li>
+        <li>Pollinators are responsible for 13.4% of total annual crop production worldwide; without them, yield falls 55% and quality 30% on average<small>授粉動物貢獻全球每年作物總產量的 13.4%；沒有牠們，產量平均下降 55%、品質下降 30%</small></li>
+        <li>Regional crops benefit more from pollination than global crops<small>地區性作物比全球性作物更受益於授粉</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Heather Grab (Penn State):</b> “our reliance on pollinators is even greater than we realized” and “Protecting pollinators is not simply about conserving wildlife” (Penn State News)<small>葛拉布（賓州州立大學）：「我們對授粉動物的依賴比我們以為的更大」、「保護授粉動物不只是保育野生動物而已」</small></li>
+        <li><b>Diana Obregon (ABC Colombia):</b> decisions about crops are being made “with remarkably limited scientific information” (Penn State News)<small>奧布雷貢（ABC Colombia）：關於作物的決策，是在「科學資訊極為有限」的情況下做出的</small></li>
+        <li><b>Penn State News:</b> for 2012–2022, pollinators’ share equals about 1.46 billion metric tons of crops per year — this figure was not in the parts of the paper we could read<small>賓州州立大學新聞稿：2012–2022 年間，授粉動物的貢獻約等於每年 14.6 億公噸作物；我們能讀到的論文內容中沒有這個數字</small></li>
+        <li><b>Penn State News:</b> nearly half of the regional crops that could be evaluated were examined in only one study, and estimates were missing for 386 crops<small>賓州州立大學新聞稿：能評估的地區性作物中，近一半只有一項研究；另有 386 種作物缺乏數據估計</small></li>
+        <li><b>The authors (citing earlier research):</b> habitat loss, pesticide use and climate change are key stressors behind pollinator declines — this study did not test these causes itself<small>作者（引用過去研究）：棲地喪失、使用農藥和氣候變遷是授粉動物減少的主要壓力；本研究本身並未檢驗這些原因</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Paper or press release?</b> Penn State News is written by the senior author’s own university. We checked its main numbers against the summary of the paper in Nature, and we marked the numbers we found only in the press release.<small>論文還是新聞稿？賓州州立大學新聞稿是資深作者所屬大學寫的。我們把主要數字拿去和《自然》期刊的論文摘要比對，只在新聞稿中出現的數字則另外標註。</small></li>
+      <li><b>Same number, different meaning.</b> The paper says the amount of crop production that comes from pollinators rose 21% from 2012 to 2022. The press release describes it as production of pollinator-dependent crops growing 21%. These are not the same thing, so we left the 21% out.<small>同一個數字、不同意思：論文說「來自授粉動物的作物產量」在 2012 到 2022 年間增加 21%；新聞稿卻寫成「仰賴授粉的作物產量」增加 21%。兩者不一樣，所以我們沒有使用這個數字。</small></li>
+      <li><b>Compare like with like.</b> The old estimate of 5–8% was about “food production”; the new 13.4% is about “crop production”. The studies also looked at different sets of crops. A new number can be bigger partly because it measures something a little different.<small>比較要公平：過去 5–8% 的估計講的是「糧食產量」，新的 13.4% 講的是「作物產量」，兩者研究的作物也不同。新數字變大，一部分可能是因為量的東西不太一樣。</small></li>
+      <li><b>Averages hide variety.</b> “Yield falls by 55%” is an average across all crops. Some crops, like wheat and rice, need almost no help from animals, while others depend on them heavily.<small>平均數會掩蓋差異：「產量下降 55%」是所有作物的平均。有些作物（例如小麥和稻米）幾乎不靠動物授粉，有些則非常依賴。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should schools and towns turn some lawns and empty land into wildflower gardens to help bees and other pollinators?</b><br><span class="zh" style="color:var(--soft)">學校和城鎮應該把一部分草坪和空地改成野花花園，來幫助蜜蜂和其他授粉動物嗎？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Chocolate needs tiny flies! The flowers of the cacao tree, which grow into the pods that chocolate is made from, are pollinated mainly by very small flies called midges, not by bees.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">巧克力要靠小蒼蠅！可可樹的花會長成用來做巧克力的可可莢，而替它們授粉的主要是一種叫「蠓」的微小蚊蠅，不是蜜蜂。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.nature.com/articles/s41586-026-11389-4">Nature — Obregon et al., The contribution of animal pollinators to world crops (9 Dec 2026)</a></li>
+    <li><a href="https://www.psu.edu/news/agricultural-sciences/story/pollinators-increase-yield-nearly-90-crops-study-finds">Penn State News — Pollinators increase the yield of nearly 90% of crops, study finds (9 Dec 2026)</a></li>
+    <li><a href="https://phys.org/news/2026-12-pollinators-yield-crops.html">Phys.org — the same Penn State report, republished (Dec 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 220 words',
+lead:'A big new study shows that bees and other animals help almost 90% of the world’s crops to grow.',
+secs:[
+['Tiny helpers','小小幫手',
+ 'Many plants need help to make fruit and seeds. Bees, flies, butterflies, birds and even bats visit flowers to drink [[nectar|花蜜|a sweet liquid inside flowers]]. When they do this, they carry [[pollen|花粉|a fine yellow powder that flowers make]] from one flower to another. This is called [[pollination|授粉|moving pollen between flowers so plants can make seeds]], and these animals are called pollinators.',
+ '許多植物需要幫忙才能結出果實和種子。蜜蜂、蒼蠅、蝴蝶、鳥，甚至蝙蝠，都會到花朵上喝花蜜。牠們這樣做的時候，會把花粉從一朵花帶到另一朵花。這叫作「授粉」，這些動物就叫「授粉動物」。'],
+['A very big study','一項超大型研究',
+ 'Scientists from several countries worked together on a new study. They looked at 893 earlier studies from 80 countries. These studies covered 436 different [[crops|農作物|plants that farmers grow for food or other uses]]. The new study came out on 9 December in a famous science journal called Nature.',
+ '來自好幾個國家的科學家一起完成了一項新研究。他們看了來自 80 個國家、893 項以前的研究，這些研究涵蓋了 436 種不同的農作物。新研究在 12 月 9 日刊登於知名的科學期刊《自然》。'],
+['What they found','他們發現了什麼',
+ 'The scientists found that almost 90% of the crops get a [[benefit|好處|something good or helpful]] from pollinators. With their help, the plants grow more food, or better food. Without pollinators, the crops made 55% less food on [[average|平均|the usual amount, found by adding numbers and dividing]]. The scientists think pollinators are behind 13.4% of all the crops the world grows each year. That is more than earlier studies said.',
+ '科學家發現，將近九成的作物都從授粉動物那裡得到好處：有了牠們幫忙，植物會長出更多或更好的食物。沒有授粉動物，這些作物平均少生產 55% 的食物。科學家認為，全世界每年種出的作物中，有 13.4% 要歸功於授粉動物，比以前的研究說的還多。'],
+['Local food matters','在地食物很重要',
+ 'Some crops, like coffee and apples, are sold all over the world. Others are mostly grown and eaten in one area. The study found that these local crops need pollinators even more. Scientists say pollinators face problems, like losing their homes and [[pesticides|殺蟲劑|chemicals that farmers use to kill insects]]. Heather Grab, one of the scientists, says we need pollinators even more than we thought.',
+ '有些作物，例如咖啡和蘋果，賣到全世界；有些則主要在某個地區種植和食用。研究發現，這些在地作物更需要授粉動物。科學家說，授粉動物面臨失去棲地和殺蟲劑等問題。研究者之一海瑟・葛拉布說，我們需要授粉動物的程度，比我們以為的還要高。']],
+qs:[
+['What do bees and other pollinators carry from flower to flower?','蜜蜂和其他授粉動物把什麼從一朵花帶到另一朵花？','Pollen. 花粉。'],
+['How many earlier studies did the scientists look at?','科學家看了多少項以前的研究？','893 studies from 80 countries. 來自 80 個國家的 893 項研究。'],
+['How many of the crops get a benefit from pollinators?','有多少作物從授粉動物那裡得到好處？','Almost 90% of them. 將近九成。'],
+['What happened to the crops without pollinators?','沒有授粉動物時，作物會怎麼樣？','They made 55% less food on average. 平均少生產 55% 的食物。'],
+['Which crops need pollinators even more?','哪一種作物更需要授粉動物？','Local crops that are mostly grown and eaten in one area. 主要在某個地區種植和食用的在地作物。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A bee that can talk','Animals that help farmers’ crops grow','A new kind of robot farm','How to make honey at home'],a:1,why:'The headline says bees and other pollinators help nearly 90% of the world’s crops, and the picture shows a bee, a bird and a butterfly near flowers on a farm.',wzh:'標題說蜜蜂和其他授粉動物幫助了全球近九成作物，圖片也畫了農田裡花朵旁的蜜蜂、鳥和蝴蝶。'},
+{q:'Why do bees visit flowers?',zh:'蜜蜂為什麼會去拜訪花朵？',o:['To sleep','To hide from the rain','To find food such as nectar','To build nests'],a:2,why:'Bees visit flowers to collect food, such as sweet nectar and pollen.',wzh:'蜜蜂到花朵上是為了收集食物，例如甜甜的花蜜和花粉。'}],
+quiz:[
+{q:'What is pollination?',zh:'什麼是授粉？',o:['Cutting flowers','Moving pollen between flowers so plants can make seeds','Giving water to plants','Selling fruit at a market'],a:1,why:'Pollination is moving pollen between flowers so plants can make seeds.',wzh:'授粉就是把花粉在花朵之間移動，讓植物能結出種子。'},
+{q:'How many countries were the 893 studies from?',zh:'這 893 項研究來自幾個國家？',o:['8','436','80','90'],a:2,why:'The studies came from 80 countries.',wzh:'這些研究來自 80 個國家。'},
+{q:'Without pollinators, how much less food did the crops make on average?',zh:'沒有授粉動物時，作物平均少生產多少食物？',o:['55% less','13.4% less','90% less','No less at all'],a:0,why:'The article says the crops made 55% less food on average.',wzh:'文章說作物平均少生產 55% 的食物。'},
+{q:'Which animals can be pollinators?',zh:'哪些動物可以是授粉動物？',o:['Only bees','Only birds','Only fish','Bees, flies, butterflies, birds and bats'],a:3,why:'The article lists bees, flies, butterflies, birds and even bats.',wzh:'文章列出蜜蜂、蒼蠅、蝴蝶、鳥，甚至蝙蝠。'},
+{q:'What does Heather Grab say?',zh:'海瑟・葛拉布說了什麼？',o:['We need pollinators less than we thought','We need pollinators even more than we thought','Bees are dangerous','Farmers should stop growing apples'],a:1,why:'She says we need pollinators even more than we thought.',wzh:'她說我們需要授粉動物的程度比我們以為的還要高。'}]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:'A huge new study of 436 crops has found that bees, flies, birds, bats and other animals help nearly 90% of them — and are responsible for about 13.4% of all the crops grown worldwide each year.',
+secs:[
+['Animals at work on farms','在農場工作的動物',
+ 'When a bee lands on a flower to drink nectar, grains of pollen stick to its body. As it flies to the next flower, it carries the pollen with it. This process, called pollination, allows many plants to produce fruit and seeds. Pollinators are not only bees: the new study recorded more than 1,000 different kinds of animals visiting crop flowers, including flies, beetles, birds such as hummingbirds, and bats. Some, like the western honey bee, are [[managed|管理；飼養|looked after and controlled by people]] by farmers, while many others live in the wild.',
+ '蜜蜂停在花上喝花蜜時，花粉粒會黏在牠身上；飛到下一朵花時，就把花粉一起帶過去。這個過程叫「授粉」，讓許多植物能結出果實和種子。授粉動物不只有蜜蜂：新研究記錄到超過 1,000 種會拜訪作物花朵的動物，包括蒼蠅、甲蟲、蜂鳥等鳥類，還有蝙蝠。有些（例如西方蜜蜂）由農民飼養管理，還有許多是野生的。'],
+['Putting the studies together','把研究集合起來',
+ 'The research, published on 9 December in the journal Nature, was led by Diana Obregon of the group ABC Colombia, with Heather Grab of Penn State University in the US as the senior author. Instead of doing one new experiment, the team collected the results of 893 earlier studies from 80 countries. A study like this, which combines many earlier studies, is called a meta-analysis. Together, these covered 436 crops, from well-known global crops such as coffee and apples to [[regional|地區性的|belonging to one area of the world]] crops that are mostly grown and eaten in one part of the world.',
+ '這項研究 12 月 9 日刊登在《自然》期刊，由 ABC Colombia 的迪安娜・奧布雷貢主導，美國賓州州立大學的海瑟・葛拉布擔任資深作者。團隊沒有做新的實驗，而是收集了 80 個國家、893 項既有研究的結果；這種整合許多既有研究的研究，叫作「統合分析」。這些研究一共涵蓋 436 種作物，從咖啡、蘋果等全球知名作物，到主要在某個地區種植和食用的地區性作物都有。'],
+['The results','研究結果',
+ 'The team found that nearly 90% of the crops benefit from animal pollination, either through a bigger [[harvest|收成|the amount of a crop that is collected]] or through better quality. On average, when pollinators were kept away, crop [[yield|產量|the amount of food a farm or plant produces]] fell by 55% and quality fell by 30%. Quality can mean things like how nutritious a fruit is or how easy it is to sell. Overall, the researchers [[estimate|估計|to make a careful guess about a number]] that pollinators are responsible for 13.4% of the world’s yearly crop production. An earlier study had put the figure at 5–8% of global food production.',
+ '團隊發現，將近九成的作物受益於動物授粉，不是收成更多，就是品質更好。平均來說，把授粉動物隔開時，作物產量下降 55%，品質下降 30%。品質指的是像水果的營養多寡、好不好賣等等。整體而言，研究人員估計全球每年作物產量中有 13.4% 要歸功於授粉動物；過去一項研究的估計是全球糧食產量的 5–8%。'],
+['Why local crops matter','為什麼在地作物很重要',
+ 'The study found that regional crops gain even more from pollinators than global ones. One example is the African locust bean, a key ingredient in West African cooking. Others include oilseeds such as camellia. However, many regional crops have hardly been studied, and Obregon said decisions about crops are being made “with remarkably limited scientific information.” Pollinator numbers are falling, and the researchers point to habitat loss, pesticide use and climate change as key [[threats|威脅|things that can cause harm or danger]]. “Protecting pollinators is not simply about conserving wildlife,” Grab said. In other words, it is also about protecting the food we eat.',
+ '研究發現，地區性作物比全球性作物更受益於授粉動物，例如西非料理的重要食材「非洲刺槐豆」，其他還有油茶等油料作物。不過，許多地區性作物幾乎沒有被研究過；奧布雷貢說，關於作物的決策是在「科學資訊極為有限」的情況下做出的。授粉動物的數量正在減少，研究人員指出棲地喪失、使用農藥和氣候變遷是主要威脅。葛拉布說：「保護授粉動物不只是保育野生動物而已。」換句話說，這也關係到保護我們吃的食物。']],
+qs:[
+['What happens to pollen when a bee lands on a flower?','蜜蜂停在花上時，花粉會怎麼樣？','Grains of pollen stick to its body, and the bee carries them to the next flower. 花粉粒會黏在牠身上，蜜蜂再把花粉帶到下一朵花。'],
+['How did the team do the study without a new experiment?','團隊沒有做新實驗，是怎麼完成研究的？','They collected the results of 893 earlier studies from 80 countries. 他們收集了 80 個國家、893 項既有研究的結果。'],
+['What happened to yield and quality when pollinators were kept away?','把授粉動物隔開時，產量和品質有什麼變化？','On average, yield fell by 55% and quality fell by 30%. 平均來說，產量下降 55%，品質下降 30%。'],
+['What is the African locust bean, and why does the article mention it?','什麼是非洲刺槐豆？文章為什麼提到它？','It is a key ingredient in West African cooking, and it is an example of a regional crop. 它是西非料理的重要食材，是地區性作物的一個例子。'],
+['What threats to pollinators do the researchers point to?','研究人員指出授粉動物面臨哪些威脅？','Habitat loss, pesticide use and climate change. 棲地喪失、使用農藥和氣候變遷。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new type of honey','A war between bees and birds','Animals that help most of the world’s crops','A farm run by robots'],a:2,why:'The headline says bees and other pollinators help nearly 90% of the world’s crops.',wzh:'標題說蜜蜂和其他授粉動物幫助了全球近九成作物。'},
+{q:'Which of these foods needs animals to carry pollen to its flowers?',zh:'下面哪一種食物需要動物把花粉帶到它的花上？',o:['Apples','Salt','Rice','Fish'],a:0,why:'Apple flowers need insects such as bees to carry pollen. Rice is mostly self-pollinated, and salt and fish do not come from flowers.',wzh:'蘋果花需要蜜蜂等昆蟲傳遞花粉；稻米大多自花授粉，鹽和魚則不是來自花。'}],
+quiz:[
+{q:'According to the article, which animals can be pollinators?',zh:'根據文章，哪些動物可以是授粉動物？',o:['Only honey bees','Bees, flies, beetles, birds and bats','Only wild birds','Only insects kept by farmers'],a:1,why:'The study recorded flies, beetles, birds such as hummingbirds, and bats, as well as bees.',wzh:'研究記錄到的除了蜜蜂，還有蒼蠅、甲蟲、蜂鳥等鳥類和蝙蝠。'},
+{q:'Who said decisions about crops are being made “with remarkably limited scientific information”?',zh:'誰說關於作物的決策是在「科學資訊極為有限」的情況下做出的？',o:['Heather Grab','A farmer in Colombia','Diana Obregon','The journal Nature'],a:2,why:'The article says Obregon said this.',wzh:'文章說這句話是奧布雷貢說的。'},
+{q:'What share of the world’s yearly crop production do the researchers say comes from pollinators?',zh:'研究人員說，全球每年作物產量中有多少來自授粉動物？',o:['5%','55%','90%','13.4%'],a:3,why:'The researchers estimate that pollinators are responsible for 13.4% of yearly crop production.',wzh:'研究人員估計授粉動物貢獻了每年作物產量的 13.4%。'},
+{q:'Which crops gain more from pollinators?',zh:'哪一類作物更受益於授粉動物？',o:['Regional crops','Global crops such as coffee','Crops grown indoors','None of them'],a:0,why:'The study found that regional crops gain even more from pollinators than global ones.',wzh:'研究發現地區性作物比全球性作物更受益。'},
+{q:'What does Grab most likely mean by “Protecting pollinators is not simply about conserving wildlife”?',zh:'葛拉布說「保護授粉動物不只是保育野生動物而已」，最可能是什麼意思？',o:['Wildlife is not important','Only farmers should protect bees','Protecting pollinators also helps protect our food','Bees are not wild animals'],a:2,why:'The next sentence explains it: it is also about protecting the food we eat.',wzh:'下一句就解釋了：這也關係到保護我們吃的食物。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'A sweeping new analysis suggests that the world’s farms lean on bees, flies, birds and bats far more heavily than scientists had assumed — with the most at stake for crops that rarely make international headlines.',
+secs:[
+['A bigger debt to pollinators','對授粉動物的更大虧欠',
+ 'Animal pollinators are responsible for 13.4% of total annual crop production worldwide, according to a [[meta-analysis|統合分析|a study that combines the results of many earlier studies]] published in Nature on 9 December. Drawing on 893 studies from 80 countries and covering 436 crops, the team — led by Diana Obregon of ABC Colombia, with Penn State entomologist Heather Grab as senior author — concluded that nearly 90% of crops benefit from animal pollination, in either yield or quality. Rather than running new field trials, the authors pooled existing evidence, which, according to Penn State, let them cover more than twice as many crops for yield as previous assessments. That headline figure is well above an earlier, widely cited estimate that put pollinators’ share at 5–8% of global food production, although the two studies did not measure exactly the same thing.',
+ '根據 12 月 9 日刊登在《自然》期刊的一項統合分析，動物授粉者貢獻了全球每年作物總產量的 13.4%。這個由 ABC Colombia 的奧布雷貢主導、賓州州立大學昆蟲學家葛拉布擔任資深作者的團隊，整合了 80 國的 893 項研究、涵蓋 436 種作物，結論是近九成作物在產量或品質上受益於動物授粉。作者沒有進行新的田野試驗，而是彙整既有證據；根據賓州州立大學，這讓他們在產量方面涵蓋的作物數量是過去評估的兩倍以上。這個數字遠高於過去廣被引用的 5–8%（佔全球糧食產量）估計，不過兩項研究量的東西並不完全相同。'],
+['What happens without them','沒有牠們會怎樣',
+ 'The numbers behind that conclusion are striking. Averaged across all crops, [[excluding|排除；隔開|keeping something or someone out]] pollinators cut yield by 55% and quality — measures such as nutritional content and how easily produce can be sold — by 30%. The researchers also catalogued 55 managed pollinator species and 1,041 flower-visiting taxa, a reminder that the western honey bee, the world’s most widely managed pollinator, is only part of the story. Wild bees, flies, beetles and bats all play a role, and 19 bird taxa, including hummingbirds and sunbirds, were recorded visiting regional crops. Cereals, by contrast, are mostly wind- or self-pollinated, and the authors found no clear evidence that animals [[contribute|貢獻；促成|to help cause or produce something]] meaningfully to their yields.',
+ '支撐這個結論的數字相當驚人。以所有作物平均來看，隔開授粉動物會讓產量減少 55%，品質（例如營養成分和好不好賣）減少 30%。研究人員也記錄了 55 種人工飼養的授粉物種和 1,041 類訪花動物，提醒我們全球最普遍飼養的授粉者「西方蜜蜂」只是故事的一部分。野生蜂、蒼蠅、甲蟲和蝙蝠都有貢獻，還記錄到 19 類鳥（包括蜂鳥和太陽鳥）造訪地區性作物。相對地，穀物大多靠風或自花授粉，作者沒有找到動物明顯提高其產量的證據。'],
+['The overlooked crops','被忽略的作物',
+ 'Perhaps the most significant finding concerns regional crops — those grown and eaten mainly in one part of the world. Of the 436 crops [[assessed|評估|judged or measured carefully]], 254 were regional, and these turned out to benefit more from pollination than globally traded crops such as coffee and apples. Regionally important oilseeds such as camellia and tallowtree seed, for instance, gain more from pollinators than global oil crops such as oilseed rape, and the African locust bean, a highly pollinator-dependent crop, is a key ingredient in West African cuisine. Yet the evidence is thin: according to Penn State, nearly half of the regional crops that could be evaluated had been examined in only one study. Obregon warned that decisions about such crops are being made “with remarkably limited scientific information.”',
+ '最重要的發現或許和地區性作物有關，也就是主要在世界某個地方種植和食用的作物。在評估的 436 種作物中，有 254 種是地區性作物，而它們比咖啡、蘋果等全球貿易作物更受益於授粉。例如，油茶、烏桕籽等地區性油料作物，從授粉動物得到的好處比油菜等全球性油料作物更多；高度仰賴授粉的非洲刺槐豆，則是西非料理的重要食材。然而證據並不充足：根據賓州州立大學，能評估的地區性作物中，近一半只有一項研究。奧布雷貢警告，關於這些作物的決策，是在「科學資訊極為有限」的情況下做出的。'],
+['Why it matters','為什麼重要',
+ 'The findings land at an [[awkward|棘手的|difficult or uncomfortable]] moment. The authors note that pollinator-dependent crops are expanding even as pollinator populations decline, with habitat loss, pesticide use and climate change named as key stressors. In effect, the world is growing more of the food that needs animals while the animals themselves are under strain. That is why Grab argues that “protecting pollinators is not simply about conserving wildlife.” Seen this way, the study is less about bees than about food security, particularly for communities whose diets depend on local crops that earlier research has largely overlooked. A caveat matters too: with estimates missing for hundreds of crops, the true picture may still be [[incomplete|不完整的|not finished, or missing some parts]].',
+ '這些發現出現在一個棘手的時刻。作者指出，仰賴授粉的作物正在擴張，授粉動物的族群卻在減少，而棲地喪失、使用農藥和氣候變遷被列為主要壓力。實際上，世界正種植越來越多需要動物幫忙的食物，而這些動物本身卻承受壓力。這就是葛拉布認為「保護授粉動物不只是保育野生動物而已」的原因。從這個角度看，這項研究與其說是關於蜜蜂，不如說是關於糧食安全，尤其是那些飲食仰賴在地作物、而過去研究大多忽略這些作物的社群。還有一點也要注意：由於數百種作物仍缺乏估計，真實情況可能仍不完整。']],
+qs:[
+['How does the 13.4% figure compare with the earlier estimate, and why should readers be careful?','13.4% 和過去的估計相比如何？讀者為什麼要小心？','It is well above the earlier 5–8%, but the two studies did not measure exactly the same thing (crop production versus food production). 它遠高於過去的 5–8%，但兩項研究量的東西不完全相同（作物產量與糧食產量）。'],
+['Why does the writer call the western honey bee “only part of the story”?','作者為什麼說西方蜜蜂「只是故事的一部分」？','Because many other animals, such as wild bees, flies, beetles, bats and birds, also pollinate crops; the study recorded 1,041 flower-visiting taxa. 因為許多其他動物（野生蜂、蒼蠅、甲蟲、蝙蝠和鳥）也替作物授粉；研究記錄了 1,041 類訪花動物。'],
+['Why are cereals different from most other crops in this study?','為什麼穀物和本研究中大多數作物不同？','They are mostly wind- or self-pollinated, and there is no clear evidence that animals contribute meaningfully to their yields. 它們大多靠風或自花授粉，沒有明確證據顯示動物能明顯提高其產量。'],
+['What evidence suggests that regional crops have been understudied?','有什麼證據顯示地區性作物研究不足？','According to Penn State, nearly half of the regional crops that could be evaluated had been examined in only one study. 根據賓州州立大學，能評估的地區性作物中，近一半只有一項研究。'],
+['Why does the writer say the findings “land at an awkward moment”?','作者為什麼說這些發現出現在「棘手的時刻」？','Because pollinator-dependent crops are expanding while pollinator populations are declining. 因為仰賴授粉的作物正在擴張，授粉動物的族群卻在減少。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A study showing how much the world’s crops depend on animal pollinators','A history of beekeeping in Europe','A new law banning all pesticides','The discovery of a new honey bee species'],a:0,why:'The headline says pollinators help nearly 90% of the world’s crops, and the picture shows animals visiting flowers on a farm.',wzh:'標題說授粉動物幫助了全球近九成作物，圖片也畫了動物在農田裡拜訪花朵。'},
+{q:'Why might combining many studies give a more reliable answer than a single study?',zh:'為什麼把許多研究合起來，可能比單一研究得到更可靠的答案？',o:['It is always cheaper','Old studies are always wrong','Journals only accept combined studies','One study may be small or local, while many together cover more places and crops'],a:3,why:'A single study may cover only one farm, crop or country; combining many studies gives a wider and more balanced picture.',wzh:'單一研究可能只涵蓋一個農場、一種作物或一個國家；把許多研究合起來，能得到更廣、更平衡的圖像。'}],
+quiz:[
+{q:'In the article, what does “assessed” mean?',zh:'文中 assessed 是什麼意思？',o:['Sold','Judged or measured carefully','Planted','Ignored'],a:1,why:'The 436 crops were judged or measured carefully in the analysis.',wzh:'這 436 種作物在分析中被仔細評估。'},
+{q:'Which claim does the article attribute specifically to Penn State?',zh:'文章把哪個說法特別註明來自賓州州立大學？',o:['Pollinators account for 13.4% of crop production','Yield falls by 55% without pollinators','The study covered 436 crops','Nearly half of the evaluable regional crops had been examined in only one study'],a:3,why:'The article says “according to Penn State, nearly half of the regional crops that could be evaluated had been examined in only one study.”',wzh:'文章寫「根據賓州州立大學，能評估的地區性作物中，近一半只有一項研究」。'},
+{q:'Why does the writer mention cereals?',zh:'作者為什麼提到穀物？',o:['To give an example of crops that gain little from animal pollinators','To show that they need pollinators most','To criticise farmers','To compare their prices'],a:0,why:'Cereals are mostly wind- or self-pollinated, so they show the limits of the 55% average.',wzh:'穀物大多靠風或自花授粉，說明 55% 這個平均數並不適用於所有作物。'},
+{q:'What is the purpose of the sentence “the study is less about bees than about food security”?',zh:'「這項研究與其說是關於蜜蜂，不如說是關於糧食安全」這句話的目的是什麼？',o:['To say bees are unimportant','To criticise the authors','To reframe the topic: protecting pollinators matters for people’s food','To announce a new law'],a:2,why:'The writer shifts the focus from wildlife to the food that people depend on.',wzh:'作者把焦點從野生動物轉到人們賴以為生的食物。'},
+{q:'Why does the writer add that the two studies “did not measure exactly the same thing”?',zh:'作者為什麼補充說兩項研究「量的東西並不完全相同」？',o:['To show the new study is wrong','To warn readers not to compare the two figures too simply','To praise the older study','To add a new number'],a:1,why:'One estimate was about food production and the other about crop production, so a direct comparison could mislead.',wzh:'一個估計講糧食產量，另一個講作物產量，直接比較可能造成誤解。'}]}
+};
+const V=[
+['pollen','n.','/ˈpɒlən/','a fine yellow powder that flowers make','花粉','A','When they do this, they carry {pollen} from one flower to another.','牠們這樣做的時候，會把{花粉}從一朵花帶到另一朵花。'],
+['nectar','n.','/ˈnektə/','a sweet liquid inside flowers','花蜜','A','Bees, flies and birds visit flowers to drink {nectar}.','蜜蜂、蒼蠅和鳥會到花朵上喝{花蜜}。'],
+['crop','n.','/krɒp/','a plant that farmers grow for food or other uses','農作物','A','These studies covered 436 different {crops}.','這些研究涵蓋了 436 種不同的{農作物}。'],
+['benefit','n.','/ˈbenɪfɪt/','something good or helpful','好處','A','Almost 90% of the crops get a {benefit} from pollinators.','將近九成的作物從授粉動物那裡得到{好處}。'],
+['average','n.','/ˈævərɪdʒ/','the usual amount, found by adding numbers and dividing','平均','A','Without pollinators, the crops made 55% less food on {average}.','沒有授粉動物，這些作物{平均}少生產 55% 的食物。'],
+['pesticide','n.','/ˈpestɪsaɪd/','a chemical that farmers use to kill insects','殺蟲劑','A','Pollinators face problems, like losing their homes and {pesticides}.','授粉動物面臨失去棲地和{殺蟲劑}等問題。'],
+['manage','v.','/ˈmænɪdʒ/','to look after and control something','管理；飼養','B','Some, like the western honey bee, are {managed} by farmers.','有些授粉動物，例如西方蜜蜂，是由農民{飼養管理}的。'],
+['regional','adj.','/ˈriːdʒənl/','belonging to one area of the world','地區性的','B','Some {regional} crops are mostly grown and eaten in one part of the world.','有些{地區性的}作物主要在世界上某個地方種植和食用。'],
+['harvest','n.','/ˈhɑːvɪst/','the amount of a crop that is collected','收成','B','Crops benefit through a bigger {harvest} or better quality.','作物因為{收成}更多或品質更好而受益。'],
+['yield','n.','/jiːld/','the amount of food a farm or plant produces','產量','B','When pollinators were kept away, crop {yield} fell by 55%.','把授粉動物隔開時，作物{產量}下降了 55%。'],
+['estimate','v.','/ˈestɪmeɪt/','to make a careful guess about a number','估計','B','The researchers {estimate} that pollinators are responsible for 13.4% of crop production.','研究人員{估計}，作物產量中有 13.4% 要歸功於授粉動物。'],
+['threat','n.','/θret/','something that can cause harm or danger','威脅','B','The researchers point to habitat loss, pesticide use and climate change as key {threats}.','研究人員指出，棲地喪失、使用農藥和氣候變遷是主要的{威脅}。'],
+['meta-analysis','n.','/ˌmetə əˈnæləsɪs/','a study that combines the results of many earlier studies','統合分析','C','A {meta-analysis} published in Nature drew on 893 studies.','一篇刊登在《自然》期刊的{統合分析}整合了 893 項研究。'],
+['exclude','v.','/ɪkˈskluːd/','to keep something or someone out','排除；隔開','C','{Excluding} pollinators cut yield by 55% on average.','把授粉動物{隔開}，產量平均減少了 55%。'],
+['contribute','v.','/kənˈtrɪbjuːt/','to help cause or produce something','貢獻；促成','C','There is no clear evidence that animals {contribute} meaningfully to cereal yields.','沒有明確證據顯示動物對穀物產量有明顯的{貢獻}。'],
+['assess','v.','/əˈses/','to judge or measure something carefully','評估','C','Of the 436 crops {assessed}, 254 were regional.','在{評估}的 436 種作物中，有 254 種是地區性作物。'],
+['awkward','adj.','/ˈɔːkwəd/','difficult or uncomfortable','棘手的','C','The findings land at an {awkward} moment.','這些發現出現在一個{棘手的}時刻。'],
+['incomplete','adj.','/ˌɪnkəmˈpliːt/','not finished, or missing some parts','不完整的','C','The true picture may still be {incomplete}.','真實的情況可能仍然{不完整}。']];
+const GR={
+A:[['Present simple for facts','用現在簡單式說明事實','Many plants <b>need</b> help to make fruit and seeds. Bees <b>visit</b> flowers to drink nectar.','說明一般事實或常態時用現在簡單式；主詞是複數，動詞不加 -s。'],
+['when for time','用 when 表示「當……的時候」','<b>When</b> they do this, they carry pollen from one flower to another.','when 帶出時間子句，說明主要動作在什麼時候發生。'],
+['more / less for comparing','用 more / less 比較','Without pollinators, the crops made 55% <b>less</b> food. That is <b>more than</b> earlier studies said.','less 表示「比較少」，more than 表示「比……多」。']],
+B:[['Passive voice','被動語態','The research <b>was led by</b> Diana Obregon. Some bees <b>are managed by</b> farmers.','be + 過去分詞；重點放在被做動作的事物上，做動作的人用 by 帶出。'],
+['Instead of + -ing','用 instead of + V-ing 表示「不……而是……」','<b>Instead of doing</b> one new experiment, the team collected the results of 893 earlier studies.','instead of 後面接動名詞（V-ing），表示沒做前者，改做後者。'],
+['either … or …','用 either … or … 表示「不是……就是……」','Crops benefit <b>either</b> through a bigger harvest <b>or</b> through better quality.','either A or B 表示兩者之一；A 和 B 的詞性或結構要對稱。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Drawing on 893 studies from 80 countries</b>, the team concluded that nearly 90% of crops benefit.','現在分詞片語表主動（團隊「利用」研究），補充說明主詞 the team 做了什麼。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the world is growing more of the food that needs animals while the animals themselves are under strain.','in effect 用來總結前面的事實，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The study is <b>less</b> about bees <b>than</b> about food security.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
