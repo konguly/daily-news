@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-11</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a gold medal on a blue ribbon on a stage with spotlights, a beam of light on a nerve cell, and two mirror-image hand-shaped molecules
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Friday, 11 December 2026 · Science · Culture · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">The Nobel Prizes Turn 125 as This Year’s Winners Collect Their Medals</h2>
+    <p class="sub" id="sub">On 10 December, scientists who switch brain cells on with light, chemists who study “mirror-image” molecules and a South African champion of human rights received their prizes in Sweden and Norway.</p>
+    <p class="subzh zh">諾貝爾獎 125 歲了！12 月 10 日，用光開關腦細胞的科學家、研究「鏡像」分子的化學家，以及一位南非人權捍衛者，在瑞典和挪威領取了他們的獎項</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a gold medal on a blue ribbon with a laurel wreath and a star, a beam of light shining on a branching nerve cell, and two mirror-image hand-shaped molecules on either side of a dashed mirror line, on a deep blue stage with spotlights">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-stage" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2350"/><stop offset="1" stop-color="#1f3a7a"/></linearGradient>
+        <radialGradient id="svg-gold" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#f2c230"/><stop offset="1" stop-color="#b9831a"/></radialGradient>
+        <linearGradient id="svg-beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9be7ff" stop-opacity=".85"/><stop offset="1" stop-color="#9be7ff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="svg-spot" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-stage)"/>
+      <path d="M120 0 L40 340 L230 340 Z" fill="url(#svg-spot)"/>
+      <path d="M400 0 L300 340 L500 340 Z" fill="url(#svg-spot)"/>
+      <g fill="#ffffff" opacity=".7"><circle cx="40" cy="30" r="1.6"/><circle cx="210" cy="22" r="1.2"/><circle cx="330" cy="40" r="1.5"/><circle cx="480" cy="26" r="1.2"/><circle cx="460" cy="120" r="1"/><circle cx="20" cy="140" r="1.2"/></g>
+      <path d="M0 300 L520 300 L520 340 L0 340 Z" fill="#0a1736"/>
+      <path d="M0 300 L520 300" stroke="#f2c230" stroke-width="2" opacity=".6"/>
+      <path d="M232 24 L250 120 L270 120 L288 24 Z" fill="#3b6fd8"/>
+      <path d="M250 24 L260 120 L270 24 Z" fill="#f4f6ff" opacity=".9"/>
+      <circle cx="260" cy="168" r="58" fill="url(#svg-gold)" stroke="#8a5d0e" stroke-width="3"/>
+      <circle cx="260" cy="168" r="46" fill="none" stroke="#a87414" stroke-width="2" opacity=".7"/>
+      <g fill="#a87414" opacity=".85">
+        <ellipse cx="226" cy="186" rx="7" ry="3.5" transform="rotate(-50 226 186)"/><ellipse cx="222" cy="170" rx="7" ry="3.5" transform="rotate(-75 222 170)"/><ellipse cx="224" cy="154" rx="7" ry="3.5" transform="rotate(-100 224 154)"/><ellipse cx="236" cy="198" rx="7" ry="3.5" transform="rotate(-25 236 198)"/>
+        <ellipse cx="294" cy="186" rx="7" ry="3.5" transform="rotate(50 294 186)"/><ellipse cx="298" cy="170" rx="7" ry="3.5" transform="rotate(75 298 170)"/><ellipse cx="296" cy="154" rx="7" ry="3.5" transform="rotate(100 296 154)"/><ellipse cx="284" cy="198" rx="7" ry="3.5" transform="rotate(25 284 198)"/>
+      </g>
+      <path d="M260 140 L268 160 L289 160 L272 173 L279 193 L260 181 L241 193 L248 173 L231 160 L252 160 Z" fill="#fff3b0" stroke="#a87414" stroke-width="1.5"/>
+      <path d="M20 60 L150 150 L130 176 Z" fill="url(#svg-beam)"/>
+      <circle cx="22" cy="62" r="10" fill="#9be7ff"/>
+      <g transform="translate(120 212)" stroke="#ff9e6b" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M0 0 C -20 -10 -40 -8 -60 -20"/><path d="M0 0 C -14 14 -30 20 -50 34"/><path d="M0 0 C 10 -18 6 -34 14 -50"/><path d="M-40 -14 L-52 -2"/><path d="M-30 22 L-22 40"/>
+        <path d="M6 6 C 40 20 70 30 110 60" stroke-width="4"/>
+        <circle r="13" fill="#ff9e6b" stroke="none"/>
+        <circle r="5" fill="#ffe1cf" stroke="none"/>
+      </g>
+      <g fill="#ffe680" opacity=".9"><circle cx="104" cy="196" r="3"/><circle cx="96" cy="210" r="2.5"/><circle cx="112" cy="222" r="2"/></g>
+      <path d="M420 190 L420 296" stroke="#cfe0ff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/>
+      <g transform="translate(384 244)">
+        <path d="M18 38 L18 4 C18 -2 10 -2 10 4 L10 -14 C10 -20 2 -20 2 -14 L2 -18 C2 -24 -6 -24 -6 -18 L-6 -12 C-6 -18 -14 -18 -14 -12 L-14 14 L-24 4 C-28 0 -34 6 -30 10 L-12 32 C-8 38 -2 40 4 40 Z" fill="#7fd1b0" stroke="#2f9e7a" stroke-width="2"/>
+      </g>
+      <g transform="translate(456 244) scale(-1 1)">
+        <path d="M18 38 L18 4 C18 -2 10 -2 10 4 L10 -14 C10 -20 2 -20 2 -14 L2 -18 C2 -24 -6 -24 -6 -18 L-6 -12 C-6 -18 -14 -18 -14 -12 L-14 14 L-24 4 C-28 0 -34 6 -30 10 L-12 32 C-8 38 -2 40 4 40 Z" fill="#b9a3ff" stroke="#6a4fd1" stroke-width="2"/>
+      </g>
+      <g stroke="#cfe0ff" stroke-width="1.6" fill="#cfe0ff"><circle cx="384" cy="206" r="5"/><circle cx="456" cy="206" r="5"/><path d="M384 206 L372 194 M384 206 L396 194" fill="none"/><path d="M456 206 L444 194 M456 206 L468 194" fill="none"/><circle cx="372" cy="194" r="3"/><circle cx="396" cy="194" r="3"/><circle cx="444" cy="194" r="3"/><circle cx="468" cy="194" r="3"/></g>
+      <rect x="14" y="280" width="110" height="26" rx="13" fill="#0a1736" opacity=".85"/>
+      <text x="69" y="298" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>125</b><span>years since the first Nobel Prizes were awarded, in 1901</span><span class="zh fzh">距離 1901 年首屆諾貝爾獎頒發的年數</span><small>Al Jazeera · NobelPrize.org</small></div>
+  <div><b>9</b><span>laureates honoured in Stockholm this year; 7 attended in person, AP reports</span><span class="zh fzh">今年在斯德哥爾摩獲獎的得主人數；美聯社報導其中 7 位親自出席</span><small>AP</small></div>
+  <div><b>12m kr</b><span>Swedish kronor per prize (about US$1.2 million), shared between co-winners</span><span class="zh fzh">每個獎項的瑞典克朗獎金（約 120 萬美元），共同得主平分</span><small>Reuters · Nobel Week guide</small></div>
+  <div><b>2005</b><span>the year light was first used to switch on nerve cells — the start of optogenetics</span><span class="zh fzh">首次用光啟動神經細胞的年份，也就是光遺傳學的起點</span><small>NobelPrize.org · Reuters</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">A green alga uses a light-sensitive protein to swim towards light<small>綠藻利用對光敏感的蛋白質游向光</small></div>
+          <div class="box a">Scientists put the gene for it into nerve cells<small>科學家把這個基因放進神經細胞</small></div>
+          <div class="box a">Flashes of light can now switch the cells on<small>現在閃光就能啟動這些細胞</small></div>
+        </div>
+        <div class="lbl">↓ since 2005<span class="zh"> 從 2005 年起</span></div>
+        <div class="row">
+          <div class="box b">Researchers map brain circuits for fear, thirst and reward<small>研究人員描繪與恐懼、口渴和獎賞有關的大腦迴路</small></div>
+          <div class="box b">Scientists study conditions such as Parkinson’s disease<small>科學家研究帕金森氏症等疾病</small></div>
+          <div class="box b">In one trial, a blind patient regained some vision<small>一項試驗中，一位失明患者恢復部分視力</small></div>
+        </div>
+        <div class="lbl">↓ but<span class="zh"> 但是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Treatments based on optogenetics are still experimental and are not yet in regular use; most of the work still happens in laboratories<small>以光遺傳學為基礎的療法仍在實驗階段，尚未普遍使用；大部分工作仍在實驗室裡進行</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The 2026 Nobel ceremonies were held on 10 December in Stockholm and Oslo, the anniversary of Alfred Nobel’s death<small>2026 年諾貝爾頒獎典禮於 12 月 10 日（諾貝爾逝世紀念日）在斯德哥爾摩和奧斯陸舉行</small></li>
+        <li>The Nobel Prizes have been awarded since 1901<small>諾貝爾獎自 1901 年開始頒發</small></li>
+        <li>Medicine: Karl Deisseroth, Peter Hegemann and Georg Nagel, for light-gated ion channels and optogenetics<small>醫學獎：戴塞羅斯、黑格曼和納格爾，表彰受光控制的離子通道和光遺傳學</small></li>
+        <li>Chemistry: Henri Kagan (France, 95) and Kenso Soai (Japan, 76), for work on mirror-image molecules<small>化學獎：卡岡（法國，95 歲）和硤合憲三（日本，76 歲），表彰鏡像分子的研究</small></li>
+        <li>Each prize is worth 12 million Swedish kronor, about US$1.2 million, shared between co-winners<small>每個獎項獎金 1,200 萬瑞典克朗，約 120 萬美元，共同得主平分</small></li>
+        <li>Peace: Navi Pillay, 85, of South Africa, former UN human rights chief; she criticised sanctions on the ICC in her Oslo speech<small>和平獎：85 歲的南非人皮萊，前聯合國人權事務高級專員；她在奧斯陸演說中批評對國際刑事法院的制裁</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Navi Pillay:</b> the ICC “is not perfect, but we should support” it; sanctions are “explicitly intended to crush” the court; “collective action can change the world” (AP)<small>皮萊：國際刑事法院「並不完美，但我們應該支持」；制裁「明顯是為了摧毀」法院；「集體行動能改變世界」（美聯社）</small></li>
+        <li><b>US government (as reported by AP):</b> imposed sanctions on the ICC, objecting to its investigations into the US and its allies, including Israel<small>美國政府（據美聯社報導）：對國際刑事法院實施制裁，反對它針對美國及其盟友（包括以色列）的調查</small></li>
+        <li><b>Russia (as reported by AP):</b> convicted several ICC judges and a prosecutor in absentia after the court issued arrest warrants for Vladimir Putin and other officials over alleged war crimes in Ukraine<small>俄羅斯（據美聯社報導）：在法院以涉嫌在烏克蘭犯下戰爭罪為由對普丁等官員發出逮捕令後，缺席判決數名法官和一名檢察官有罪</small></li>
+        <li><b>AP:</b> seven of the nine Stockholm laureates attended; Henri Kagan and Robert E. Hall could not<small>美聯社：斯德哥爾摩九位得主中七位出席，卡岡和霍爾未能出席</small></li>
+        <li><b>Kenso Soai:</b> “This is the most exciting day in my life” (Al Jazeera, October)<small>硤合憲三：「這是我人生中最興奮的一天」（半島電視台，十月）</small></li>
+        <li><b>Heiner Linke, chemistry committee chair:</b> the work offers “a solution to a chemical mystery that is over a century old” (Al Jazeera)<small>化學獎委員會主席林克：這項研究為「一個超過百年的化學謎團」提供了解答（半島電視台）</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Announcement or ceremony?</b> The winners were named in October; 10 December is when they receive the prizes. When you read a Nobel story, check which event it is about and when it happened.<small>宣布還是頒獎？得主在十月就公布了，12 月 10 日是領獎的日子。讀諾貝爾獎新聞時，要確認報導的是哪一個事件、發生在什麼時候。</small></li>
+      <li><b>Currencies change.</b> The prize is set in Swedish kronor. Dollar figures such as “$1.2 million” are only approximate, because exchange rates move every day.<small>匯率會變：獎金是以瑞典克朗訂定的，「120 萬美元」只是概略數字，因為匯率每天都在變動。</small></li>
+      <li><b>A speech is a point of view.</b> Pillay’s criticism of the US and Russia is her opinion. We reported what each government actually did, and why, so readers can judge for themselves.<small>演講是一種觀點：皮萊對美國和俄羅斯的批評是她的看法。我們報導了兩國政府實際的作為和理由，讓讀者自己判斷。</small></li>
+      <li><b>One patient is not a cure.</b> A single person regaining some sight in a trial is exciting, but it does not mean a treatment is ready. Look for words like “trial”, “experimental” and “not yet”.<small>一位病人不等於治癒：試驗中有一個人恢復部分視力令人振奮，但不代表療法已經可以使用。注意「試驗」「實驗性」「尚未」這些字。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Today, big discoveries are often made by large teams. Should prizes like the Nobel still go to only one, two or three people?</b><br><span class="zh" style="color:var(--soft)">現在的重大發現常常是大型團隊完成的。像諾貝爾獎這樣的獎項，還應該只頒給一到三個人嗎？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Alfred Nobel made his fortune from inventions such as dynamite. In his will, he left most of his money to create the prizes — and he asked for the Peace Prize to be decided in Norway, which is why that ceremony is held in Oslo, not Stockholm.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">阿佛烈・諾貝爾靠炸藥等發明致富。他在遺囑中把大部分財產拿來設立獎項，並指定和平獎由挪威決定，所以和平獎典禮在奧斯陸舉行，而不是斯德哥爾摩。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.click2houston.com/news/world/2026/12/10/nobel-peace-prize-winner-pillay-condemns-us-and-russian-attacks-on-the-international-criminal-court/">AP — Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court (10 Dec 2026)</a></li>
+    <li><a href="https://www.washingtonpost.com/world/2026/12/10/norway-nobel-navi-pillay-international-law-trump/98e8b05e-f4a5-11f1-86fa-1c77a3d526b5_story.html">The Washington Post — the same AP report (10 Dec 2026)</a></li>
+    <li><a href="https://www.upi.com/Top_News/World-News/2026/12/10/norway-nobel-peace-prize-winner-pillay-sanctions-icc/8531796928323/">UPI — Nobel Peace Prize winner Pillay criticizes U.S. sanctions on the ICC (10 Dec 2026)</a></li>
+    <li><a href="https://www.staradvertiser.com/2026/10/05/breaking-news/2026-nobel-prize-in-medicine-awarded-to-optogenetics-pioneers/">Reuters, via Honolulu Star-Advertiser — 2026 Nobel Prize in Medicine awarded to optogenetics pioneers (5 Oct 2026)</a></li>
+    <li><a href="https://www.aljazeera.com/news/2026/10/7/henri-kagan-kenso-soai-win-chemistry-nobel-for-mirror-image-breakthrough">Al Jazeera — Henri Kagan, Kenso Soai win Nobel chemistry prize for ‘mirror image’ work (7 Oct 2026)</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/medicine/2026/popular-information/">NobelPrize.org — Nobel Prize in Physiology or Medicine 2026, popular information</a></li>
+    <li><a href="https://www.nobelprize.org/np-section/ceremonies/">NobelPrize.org — Nobel Week 2026 ceremonies</a></li>
+    <li><a href="https://www.nacionale.com/en/articles/what-time-is-the-nobel-prize-ceremony-2026-how-to-watch">Nacionale — What time is the Nobel Prize ceremony, and how can you watch? (Dec 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'This week, the Nobel Prizes, some of the most famous prizes in the world, turned 125 years old. The winners got their prizes in Sweden and Norway.',
+secs:[
+['A very special birthday','一個很特別的生日',
+ 'On 10 December, the winners of the 2026 Nobel Prizes got their [[awards|獎項|prizes for doing something very well]] in Stockholm, Sweden, and Oslo, Norway. The first Nobel Prizes were given in 1901, so this year is their 125th birthday. Each prize is worth about 1.2 million US dollars. When two or three people win one prize, they share the money.',
+ '12 月 10 日，2026 年諾貝爾獎的得主在瑞典斯德哥爾摩和挪威奧斯陸領獎。第一屆諾貝爾獎在 1901 年頒發，所以今年是它的 125 歲生日。每個獎大約值 120 萬美元；如果一個獎有兩三個人得到，就由他們平分獎金。'],
+['Switching on brain cells with light','用光打開腦細胞',
+ 'Three scientists won the prize for medicine. Two of them found a [[protein|蛋白質|a very small part that helps build and run living things]] in tiny green [[algae|藻類|very simple plants that live in water]]. This protein reacts to light. The third scientist put it into [[nerve cells|神經細胞|cells that carry messages in the brain and body]]. Then a light could switch the cells on. Now scientists use this to learn how the brain works.',
+ '三位科學家得到醫學獎。其中兩位在微小的綠色藻類裡找到一種蛋白質，它會對光產生反應。第三位科學家把它放進神經細胞裡，這樣光就能把細胞打開。現在科學家用這個方法來了解大腦怎麼運作。'],
+['Left hand, right hand','左手和右手',
+ 'Some [[molecules|分子|very, very small pieces of a substance]] are like your hands. They look the same, but they are [[mirror images|鏡像|two shapes that are the same but face opposite ways]]. Two chemists, Henri Kagan from France and Kenso Soai from Japan, found ways to make much more of one “hand” than the other. This is important for making medicines. Kagan is 95 years old.',
+ '有些分子就像你的雙手：看起來一樣，卻是彼此的鏡像。法國的亨利・卡岡和日本的硤合憲三這兩位化學家，找到方法讓其中一隻「手」做出來的比另一隻多很多。這對製造藥物很重要。卡岡今年 95 歲。'],
+['Peace, poems and more','和平、詩和其他獎項',
+ 'Other prizes went to a scientist who studies tiny [[particles|粒子|very small pieces of matter]] from space, a poet from Canada, and two experts on money and jobs. In Oslo, Navi Pillay from South Africa got the Peace Prize at a special [[ceremony|典禮|a formal event for an important day]]. She is 85, and she once led the United Nations’ work on human rights. In her speech, she said that when people work together, they “can change the world.”',
+ '其他獎項頒給了一位研究太空中微小粒子的科學家、一位加拿大詩人，以及兩位研究金錢和工作的專家。在奧斯陸，南非的納維・皮萊在典禮上獲頒和平獎。她 85 歲，曾經領導聯合國的人權工作。她在演講中說，當人們一起努力，就「能改變世界」。']],
+qs:[
+['When were the first Nobel Prizes given?','第一屆諾貝爾獎是哪一年頒發的？','In 1901. 在 1901 年。'],
+['Where did the winners get their prizes?','得主在哪裡領獎？','In Stockholm, Sweden, and Oslo, Norway. 在瑞典斯德哥爾摩和挪威奧斯陸。'],
+['Where did the scientists find the protein that reacts to light?','科學家在哪裡找到會對光產生反應的蛋白質？','In tiny green algae. 在微小的綠色藻類裡。'],
+['Why are some molecules like your hands?','為什麼有些分子像你的雙手？','They look the same, but they are mirror images. 它們看起來一樣，卻是彼此的鏡像。'],
+['Who got the Peace Prize?','誰得到和平獎？','Navi Pillay from South Africa. 南非的納維・皮萊。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of gold coin','A famous set of prizes and this year’s winners','A sports race in Sweden','A birthday party for a king'],a:1,why:'The headline says the Nobel Prizes turn 125 and this year’s winners collect their medals, and the picture shows a gold medal.',wzh:'標題說諾貝爾獎滿 125 年、今年得主領取獎牌，圖片也畫了一面金牌。'},
+{q:'What do people usually get when they win a big prize?',zh:'人們贏得一個大獎時，通常會得到什麼？',o:['Homework','A medal, money or a certificate','A parking ticket','Nothing at all'],a:1,why:'Winners of big prizes often get a medal, money or a certificate. Nobel winners get a medal, a diploma and prize money.',wzh:'大獎得主通常會得到獎牌、獎金或證書；諾貝爾獎得主會得到獎牌、獎狀和獎金。'}],
+quiz:[
+{q:'How old are the Nobel Prizes this year?',zh:'今年諾貝爾獎幾歲了？',o:['25 years','100 years','125 years','1,901 years'],a:2,why:'The first prizes were given in 1901, so this year is their 125th birthday.',wzh:'第一屆在 1901 年頒發，所以今年是 125 歲生日。'},
+{q:'What can a light do after the protein is put into nerve cells?',zh:'把蛋白質放進神經細胞之後，光可以做什麼？',o:['Make the cells grow bigger','Switch the cells on','Turn the cells green','Kill the algae'],a:1,why:'The article says a light could switch the cells on.',wzh:'文章說光可以把細胞打開。'},
+{q:'Why is making more of one “hand” important?',zh:'為什麼讓其中一隻「手」做出來比較多很重要？',o:['It is important for making medicines','It makes gloves cheaper','It helps people write','It changes the weather'],a:0,why:'The article says this is important for making medicines.',wzh:'文章說這對製造藥物很重要。'},
+{q:'What happens to the money when three people win one prize?',zh:'如果三個人得到同一個獎，獎金會怎麼處理？',o:['The oldest person gets it all','Nobody gets it','They share the money','It goes back to the king'],a:2,why:'When two or three people win one prize, they share the money.',wzh:'兩三個人得到同一個獎時，會平分獎金。'},
+{q:'What did Navi Pillay say people can do when they work together?',zh:'納維・皮萊說人們一起努力時可以做到什麼？',o:['Win more money','Build a new city','Stop all school work','Change the world'],a:3,why:'She said that when people work together, they “can change the world.”',wzh:'她說當人們一起努力，就「能改變世界」。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:'On 10 December, the Nobel Prizes marked 125 years as this year’s winners — including scientists who control brain cells with light and chemists who study “mirror-image” molecules — received their awards in Stockholm and Oslo.',
+secs:[
+['A 125-year tradition','125 年的傳統',
+ 'The Nobel Prizes were created in the will of Alfred Nobel, a Swedish inventor, and they have been awarded since 1901. The ceremonies always take place on 10 December, the [[anniversary|週年紀念日|the date each year when something happened in the past]] of Nobel’s death. This year, nine winners in science, literature and economics were invited to Stockholm, where King Carl XVI Gustaf of Sweden handed out the medals. According to the AP news agency, seven of them [[attended|出席|went to an event]] in person. Each prize is worth 12 million Swedish kronor, or about 1.2 million US dollars, and it is shared when there is more than one winner.',
+ '諾貝爾獎是依照瑞典發明家阿佛烈・諾貝爾的遺囑設立的，從 1901 年頒發至今。頒獎典禮固定在 12 月 10 日舉行，也就是諾貝爾逝世的週年紀念日。今年，九位科學、文學和經濟學得主受邀到斯德哥爾摩，由瑞典國王卡爾十六世・古斯塔夫頒發獎牌；根據美聯社，其中七位親自出席。每個獎項獎金 1,200 萬瑞典克朗，約 120 萬美元，有多位得主時由他們平分。'],
+['Using light to control the brain','用光控制大腦',
+ 'The prize in physiology or medicine went to Karl Deisseroth of the US and Peter Hegemann and Georg Nagel of Germany. Hegemann and Nagel studied a tiny green alga that swims toward light. They found that it uses a light-sensitive protein which lets electric charge flow into a cell. In 2005, Deisseroth’s team put this protein into nerve cells, so that a flash of light could switch the cells on. The method, called [[optogenetics|光遺傳學|using light and genes to control cells]], has helped scientists study [[conditions|疾病；病症|illnesses or health problems]] such as Parkinson’s disease. In a medical trial, one person who had lost their sight got back some vision with its help, but it is not yet a regular treatment.',
+ '生理學或醫學獎頒給美國的卡爾・戴塞羅斯，以及德國的彼得・黑格曼和格奧爾格・納格爾。黑格曼和納格爾研究一種會游向光的微小綠藻，發現它利用一種對光敏感的蛋白質，讓電荷流進細胞。2005 年，戴塞羅斯的團隊把這種蛋白質放進神經細胞，讓一道閃光就能啟動細胞。這種叫「光遺傳學」的方法，已經幫助科學家研究帕金森氏症等疾病。在一項醫學試驗中，一位失明的人藉由它恢復了部分視力，但它還不是一般的治療方式。'],
+['Molecules like a pair of hands','像一雙手的分子',
+ 'The chemistry prize was shared by Henri Kagan, 95, of France and Kenso Soai, 76, of Japan. Many important molecules come in two forms that are mirror images of each other, like your left and right hands. Living things use almost only one form, and the two forms of a medicine can have different effects on the body. The two chemists showed how chemical reactions can be [[steered|引導|guided in a certain direction]] to make far more of one form than the other. When he heard the news in October, Soai said it was “the most exciting day in my life.”',
+ '化學獎由 95 歲的法國化學家亨利・卡岡和 76 歲的日本化學家硤合憲三共同獲得。許多重要的分子有兩種形式，彼此互為鏡像，就像你的左手和右手。生物幾乎只使用其中一種，而同一種藥的兩種形式，對身體可能有不同的作用。這兩位化學家證明了化學反應可以被引導，讓其中一種形式比另一種多很多。十月得知消息時，硤合說這是「我人生中最興奮的一天」。'],
+['A Peace Prize with a message','帶著訊息的和平獎',
+ 'In Oslo, the Peace Prize went to Navi Pillay, 85, from South Africa. She was once the UN’s human rights chief and a judge at the International Criminal Court (ICC), which tries people accused of the most serious crimes. In her speech, Pillay [[criticised|批評|said what you think is wrong with someone or something]] the United States and Russia for their actions against the court. The US government has placed [[sanctions|制裁|official punishments used to put pressure on a country or group]] on the ICC, objecting to its investigations involving the US and its ally Israel. Russia has found several ICC officials guilty, without them in court, after the ICC asked for the arrest of President Vladimir Putin. Pillay said the court “is not perfect, but we should support” it.',
+ '在奧斯陸，和平獎頒給 85 歲的南非人納維・皮萊。她曾任聯合國人權事務高級專員，也當過國際刑事法院的法官；這個法院負責審判被控犯下最嚴重罪行的人。皮萊在演講中批評美國和俄羅斯對這個法院採取的行動。美國政府對國際刑事法院實施制裁，反對它針對美國和其盟友以色列的調查；俄羅斯則在國際刑事法院要求逮捕普丁總統之後，在被告缺席下判決幾名法院官員有罪。皮萊說，這個法院「並不完美，但我們應該支持」它。']],
+qs:[
+['Why are the ceremonies always held on 10 December?','為什麼頒獎典禮總是在 12 月 10 日舉行？','Because it is the anniversary of Alfred Nobel’s death. 因為那天是阿佛烈・諾貝爾逝世的週年紀念日。'],
+['What did Deisseroth’s team do in 2005?','戴塞羅斯的團隊在 2005 年做了什麼？','They put the light-sensitive protein into nerve cells, so a flash of light could switch the cells on. 他們把對光敏感的蛋白質放進神經細胞，讓閃光能啟動細胞。'],
+['Why does it matter which form of a molecule a medicine has?','為什麼藥物是分子的哪一種形式很重要？','Because the two forms of a medicine can have different effects on the body. 因為同一種藥的兩種形式，對身體可能有不同的作用。'],
+['What is the International Criminal Court?','國際刑事法院是什麼？','A court that tries people accused of the most serious crimes. 審判被控犯下最嚴重罪行之人的法院。'],
+['Why has the US government placed sanctions on the ICC?','美國政府為什麼對國際刑事法院實施制裁？','It objects to the court’s investigations involving the US and its ally Israel. 它反對法院針對美國和其盟友以色列的調查。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A gold rush in Sweden','A famous prize celebrating 125 years and its new winners','A new medal for the Olympic Games','A museum that has closed'],a:1,why:'The headline says the Nobel Prizes turn 125 as this year’s winners collect their medals.',wzh:'標題說諾貝爾獎滿 125 年，今年的得主正在領取獎牌。'},
+{q:'Which of these is NOT a Nobel Prize subject?',zh:'下面哪一個「不是」諾貝爾獎的獎項？',o:['Physics','Peace','Mathematics','Literature'],a:2,why:'There are Nobel Prizes for physics, chemistry, medicine, literature, peace and economics, but not for mathematics.',wzh:'諾貝爾獎有物理、化學、醫學、文學、和平和經濟學獎，但沒有數學獎。'}],
+quiz:[
+{q:'Who handed out the medals in Stockholm?',zh:'在斯德哥爾摩是誰頒發獎牌？',o:['The UN human rights chief','King Carl XVI Gustaf of Sweden','Alfred Nobel','The president of the ICC'],a:1,why:'King Carl XVI Gustaf of Sweden handed out the medals.',wzh:'瑞典國王卡爾十六世・古斯塔夫頒發獎牌。'},
+{q:'According to the article, what is optogenetics?',zh:'根據文章，光遺傳學是什麼？',o:['Using light and genes to control cells','A new kind of camera','A way to grow algae faster','A medicine for the eyes'],a:0,why:'The article explains that optogenetics means using light and genes to control cells.',wzh:'文章說明光遺傳學就是用光和基因來控制細胞。'},
+{q:'Who said that winning was “the most exciting day in my life”?',zh:'誰說得獎是「我人生中最興奮的一天」？',o:['Navi Pillay','Henri Kagan','Karl Deisseroth','Kenso Soai'],a:3,why:'The article says Soai said this when he heard the news in October.',wzh:'文章說這是硤合在十月得知消息時說的。'},
+{q:'Which statement is Pillay’s own opinion, not a fact the article reports?',zh:'下面哪一句是皮萊自己的看法，而不是文章報導的事實？',o:['The court “is not perfect, but we should support” it','She is 85 years old','She was once a judge at the ICC','The US has placed sanctions on the ICC'],a:0,why:'Whether people should support the court is Pillay’s view, which the article puts in quotation marks. The other three are facts.',wzh:'人們是否該支持這個法院是皮萊的看法，文章用引號標示；其他三項是事實。'},
+{q:'Why does the article give both the US government’s and Russia’s actions?',zh:'文章為什麼同時寫出美國政府和俄羅斯的行動？',o:['To show that both countries won prizes','To explain what Pillay was criticising, using facts about each side','To say that the ICC is closing','To compare their prize money'],a:1,why:'The article reports what each government did, so readers can understand Pillay’s criticism without just taking her word for it.',wzh:'文章報導了兩國政府各自的作為，讓讀者了解皮萊批評的是什麼，而不只是聽她一方的說法。'}]},
+C:{name:'進階版 · B2–C1 · about 520 words',
+lead:'As the Nobel Prizes reached their 125th anniversary on 10 December, this year’s laureates offered a snapshot of where science is heading — and, in Oslo, a pointed reminder that the institutions built to uphold international law are under strain.',
+secs:[
+['An anniversary in two cities','兩座城市的週年慶',
+ 'Established under the will of the Swedish inventor Alfred Nobel and first awarded in 1901, the prizes are presented each year on 10 December, the anniversary of Nobel’s death. In Stockholm’s Concert Hall, King Carl XVI Gustaf handed medals and diplomas to the laureates in physics, chemistry, physiology or medicine, literature and economic sciences; according to AP, seven of the nine attended in person. Each prize carries 12 million Swedish kronor, roughly $1.2 million, divided when it is shared. Alongside the scientists stood the Canadian poet Anne Carson, honoured for writing that blends classical and modern forms, and the economists Robert E. Hall and Michael Woodford, recognised for models that help governments and central banks respond to economic shocks.',
+ '諾貝爾獎依瑞典發明家阿佛烈・諾貝爾的遺囑設立，1901 年首度頒發，每年在諾貝爾逝世紀念日 12 月 10 日頒獎。在斯德哥爾摩音樂廳，國王卡爾十六世・古斯塔夫把獎牌和獎狀頒給物理、化學、生理醫學、文學和經濟學得主；根據美聯社，九位得主中有七位親自出席。每個獎項獎金 1,200 萬瑞典克朗，約 120 萬美元，共同得獎時平分。與科學家同台的，還有以融合古典與現代形式的作品獲獎的加拿大詩人安・卡森，以及以協助政府和央行因應經濟衝擊的模型獲獎的經濟學家羅伯特・霍爾和麥可・伍德福德。'],
+['Switching neurons on and off','開關神經元',
+ 'The medicine prize rewarded a discovery that began with pond life. Studying how the green alga Chlamydomonas swims towards light, Peter Hegemann suspected that a single protein both captured light and opened a channel for charged particles; working with Georg Nagel, he identified the light-gated channels in the early 2000s. In 2005, Karl Deisseroth’s team inserted the gene into nerve cells, allowing [[neurons|神經元|cells that carry signals in the brain and nerves]] to be fired at will with flashes of light. Optogenetics, as the technique became known, has since let researchers [[map|找出並描繪|find out and show where things are and how they connect]] brain circuits involved in fear, thirst and reward, and study disorders such as Parkinson’s disease. In one clinical trial, a patient blinded by an inherited eye disease regained some vision, though such therapies remain experimental.',
+ '醫學獎表彰的發現始於池塘裡的生物。黑格曼研究綠藻「衣藻」如何游向光時，推測有一種蛋白質既能捕捉光、又能打開讓帶電粒子通過的通道；他和納格爾在 2000 年代初期找出了這種受光控制的通道。2005 年，戴塞羅斯的團隊把這個基因放進神經細胞，讓神經元能隨時用閃光觸發。這項後來被稱為「光遺傳學」的技術，讓研究人員得以描繪與恐懼、口渴和獎賞有關的大腦迴路，並研究帕金森氏症等疾病。在一項臨床試驗中，一位因遺傳性眼疾失明的患者恢復了部分視力，不過這類療法仍在實驗階段。'],
+['Solving a mirror-image puzzle','解開鏡像之謎',
+ 'The chemistry prize, shared by Henri Kagan, 95, of France and Kenso Soai, 76, of Japan, addressed a puzzle that has troubled chemists for more than a century. Many molecules exist in two mirror-image forms, much like a pair of hands, yet living organisms rely almost exclusively on one — a property known as [[homochirality|同手性|when living things use only one of two mirror-image forms]]. The laureates showed how a small imbalance between the two forms can be [[amplified|放大|made larger or stronger]] in a reaction, and how a product can [[catalyse|催化|make a chemical reaction happen faster]] its own formation. Because the two forms of a drug can act very differently in the body, the ability to make one [[selectively|有選擇地|by choosing one thing and not another]] matters for medicine. In effect, the work offers both a practical tool and what the Nobel committee’s chair, Heiner Linke, called a solution to the mystery of how homochirality can emerge spontaneously.',
+ '化學獎由 95 歲的法國化學家卡岡和 76 歲的日本化學家硤合共同獲得，處理的是困擾化學家一百多年的難題。許多分子有兩種互為鏡像的形式，就像一雙手，但生物幾乎只使用其中一種，這種性質叫「同手性」。兩位得主證明了兩種形式之間的小小不平衡，可以在反應中被放大，也證明了產物可以催化自身的生成。由於同一種藥的兩種形式在體內的作用可能大不相同，能夠有選擇地只做出其中一種，對醫學很重要。實際上，這項研究既提供了實用的工具，也提供了諾貝爾委員會主席林克所說的答案：同手性如何能自然出現。'],
+['Justice under pressure','承受壓力的正義',
+ 'The Peace Prize ceremony in Oslo struck a more political note. Navi Pillay, 85, a South African former UN human rights chief and former judge at the International Criminal Court, used her lecture to criticise what she described as attacks on the court by powerful states. The United States [[imposed|強制實施|officially made a rule or punishment start]] sanctions on the ICC after Pillay’s prize was announced in October, objecting to the court’s investigations involving the US and its ally Israel; Russia has convicted several ICC judges and a prosecutor in absentia after the court sought the arrest of President Vladimir Putin over alleged war crimes in Ukraine. Pillay acknowledged that the court “is not perfect, but we should support” it, and, drawing on her work against apartheid, argued that “collective action can change the world.” Seen together, the two ceremonies suggest that the Nobel Prizes are less about rewarding individuals than about signalling what the world should value — signals that, as Oslo showed, can be [[contested|有爭議的|argued about, with people strongly disagreeing]].',
+ '奧斯陸的和平獎典禮則帶有較濃的政治意味。85 歲的南非人納維・皮萊曾任聯合國人權事務高級專員和國際刑事法院法官，她在得獎演說中批評她所說的強國對法院的攻擊。美國在十月皮萊獲獎消息公布後對國際刑事法院實施制裁，反對法院針對美國和其盟友以色列的調查；俄羅斯則在法院以涉嫌在烏克蘭犯下戰爭罪為由要求逮捕普丁總統後，缺席判決了數名法院法官和一名檢察官有罪。皮萊承認法院「並不完美，但我們應該支持」它，並以她反種族隔離的經驗主張「集體行動能改變世界」。把兩場典禮放在一起看，諾貝爾獎與其說是在獎勵個人，不如說是在表明世界應該重視什麼；而奧斯陸的情況也顯示，這些訊號可能引發爭議。']],
+qs:[
+['How many of the nine Stockholm laureates attended in person, and who reported this?','斯德哥爾摩的九位得主中有幾位親自出席？這是誰報導的？','Seven of the nine, according to AP. 九位中有七位，根據美聯社的報導。'],
+['What did Hegemann suspect about the alga’s protein?','黑格曼對綠藻的蛋白質有什麼推測？','That a single protein both captured light and opened a channel for charged particles. 一種蛋白質既能捕捉光，又能打開讓帶電粒子通過的通道。'],
+['Why does the writer say optogenetic therapies “remain experimental”?','作者為什麼說光遺傳學療法「仍在實驗階段」？','Because only early results exist, such as one trial patient regaining some vision; it is not yet a regular treatment. 因為只有初步成果，例如一位試驗患者恢復部分視力，還不是一般療法。'],
+['What is homochirality?','什麼是同手性？','The fact that living organisms rely almost exclusively on one of the two mirror-image forms of a molecule. 生物幾乎只使用分子兩種鏡像形式中的一種。'],
+['What reasons does the article give for the US and Russian actions against the ICC?','文章對美國和俄羅斯對付國際刑事法院的行動給了什麼背景？','The US objects to the court’s investigations involving the US and Israel; Russia acted after the court sought Putin’s arrest over alleged war crimes in Ukraine. 美國反對法院針對美國和以色列的調查；俄羅斯則是在法院以涉嫌在烏克蘭犯下戰爭罪要求逮捕普丁之後採取行動。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['The history of gold mining','A royal wedding in Sweden','An anniversary of world-famous prizes and this year’s winners','A new law about medals'],a:2,why:'The headline mentions the Nobel Prizes turning 125 and the winners collecting their medals; the picture shows a medal, light and mirror-image shapes.',wzh:'標題提到諾貝爾獎滿 125 年和得主領獎；圖片畫了獎牌、光線和鏡像圖形。'},
+{q:'Why might a peace prize be more controversial than a science prize?',zh:'為什麼和平獎可能比科學獎更有爭議？',o:['Peace is harder to measure and often involves governments that disagree','Scientists never disagree','Peace prizes have more money','Peace prizes are given in secret'],a:0,why:'Peace work often involves politics, where governments and people strongly disagree, while science prizes reward discoveries that can be tested.',wzh:'和平工作常牽涉政治，各國政府和人民意見分歧；科學獎則表彰可以驗證的發現。'}],
+quiz:[
+{q:'In the article, what does “contested” mean?',zh:'文中 contested 是什麼意思？',o:['Won easily','Argued about, with people strongly disagreeing','Kept secret','Celebrated by everyone'],a:1,why:'“Contested” signals are ones people argue about and disagree on.',wzh:'contested 指人們爭論、意見強烈分歧的。'},
+{q:'Which claim does the article attribute to Heiner Linke?',zh:'文章把哪個說法歸給林克？',o:['That seven of nine laureates attended','That optogenetics remains experimental','That the work solves how homochirality can emerge spontaneously','That the ICC is not perfect'],a:2,why:'The article says the committee chair, Heiner Linke, called it a solution to how homochirality can emerge spontaneously.',wzh:'文章說委員會主席林克稱它解答了同手性如何能自然出現。'},
+{q:'Why does the writer begin section 2 with “a discovery that began with pond life”?',zh:'作者為什麼用「始於池塘裡的生物的發現」開始第 2 段？',o:['To criticise the scientists','To suggest the prize was a mistake','To describe a lake in Sweden','To show that a major medical tool grew out of basic research on a tiny organism'],a:3,why:'The phrase highlights the surprising link between studying algae and a tool for brain research.',wzh:'這句話凸顯了研究藻類和大腦研究工具之間令人意外的關聯。'},
+{q:'How does the writer keep the Peace Prize section balanced?',zh:'作者如何讓和平獎段落保持平衡？',o:['By giving only Pillay’s view','By leaving out the ICC','By reporting each government’s action and its stated reason, and putting Pillay’s views in quotation marks','By saying which country is right'],a:2,why:'The section reports what the US and Russia did and why, and marks Pillay’s opinions as hers.',wzh:'這段報導了美國和俄羅斯的作為和原因，並標明皮萊的看法是她自己的。'},
+{q:'What does “less about rewarding individuals than about signalling what the world should value” suggest?',zh:'「與其說是在獎勵個人，不如說是在表明世界應該重視什麼」暗示什麼？',o:['The prizes also send a message about what matters','The prize money is too small','Individuals do not deserve prizes','The ceremonies should be cancelled'],a:0,why:'The writer suggests the prizes are a way of showing which work the world should care about.',wzh:'作者暗示，獎項也是在表明世界應該關心哪些工作。'}]}
+};
+const V=[
+['award','n.','/əˈwɔːd/','a prize for doing something very well','獎項','A','The winners of the 2026 Nobel Prizes got their {awards} in Stockholm and Oslo.','2026 年諾貝爾獎的得主在斯德哥爾摩和奧斯陸領取了他們的{獎項}。'],
+['protein','n.','/ˈprəʊtiːn/','a very small part that helps build and run living things','蛋白質','A','Two of them found a {protein} in tiny green algae.','其中兩位在微小的綠色藻類裡找到一種{蛋白質}。'],
+['algae','n.','/ˈældʒiː/','very simple plants that live in water','藻類','A','This protein comes from tiny green {algae}.','這種蛋白質來自微小的綠色{藻類}。'],
+['molecule','n.','/ˈmɒlɪkjuːl/','a very, very small piece of a substance','分子','A','Some {molecules} are like your hands.','有些{分子}就像你的雙手。'],
+['particle','n.','/ˈpɑːtɪkl/','a very small piece of matter','粒子','A','One prize went to a scientist who studies tiny {particles} from space.','有一個獎頒給了研究太空中微小{粒子}的科學家。'],
+['ceremony','n.','/ˈserəməni/','a formal event for an important day','典禮','A','Navi Pillay got the Peace Prize at a special {ceremony}.','納維・皮萊在一場特別的{典禮}上獲頒和平獎。'],
+['anniversary','n.','/ˌænɪˈvɜːsəri/','the date each year when something happened in the past','週年紀念日','B','The ceremonies take place on 10 December, the {anniversary} of Nobel’s death.','頒獎典禮在 12 月 10 日舉行，那天是諾貝爾逝世的{週年紀念日}。'],
+['attend','v.','/əˈtend/','to go to an event','出席','B','Seven of the nine winners {attended} in person.','九位得主中有七位親自{出席}。'],
+['condition','n.','/kənˈdɪʃn/','an illness or health problem','疾病；病症','B','Optogenetics has helped scientists study {conditions} such as Parkinson’s disease.','光遺傳學幫助科學家研究帕金森氏症等{疾病}。'],
+['steer','v.','/stɪə/','to guide something in a certain direction','引導','B','Chemical reactions can be {steered} to make far more of one form.','化學反應可以被{引導}，做出多很多的其中一種形式。'],
+['criticise','v.','/ˈkrɪtɪsaɪz/','to say what you think is wrong with someone or something','批評','B','In her speech, Pillay {criticised} the United States and Russia.','皮萊在演講中{批評}了美國和俄羅斯。'],
+['sanction','n.','/ˈsæŋkʃn/','an official punishment used to put pressure on a country or group','制裁','B','The US government has placed {sanctions} on the ICC.','美國政府對國際刑事法院實施了{制裁}。'],
+['neuron','n.','/ˈnjʊərɒn/','a cell that carries signals in the brain and nerves','神經元','C','Flashes of light allowed {neurons} to be fired at will.','閃光讓{神經元}能隨時被觸發。'],
+['amplify','v.','/ˈæmplɪfaɪ/','to make something larger or stronger','放大','C','A small imbalance between the two forms can be {amplified} in a reaction.','兩種形式之間的小小不平衡，可以在反應中被{放大}。'],
+['catalyse','v.','/ˈkætəlaɪz/','to make a chemical reaction happen faster','催化','C','A product can {catalyse} its own formation.','產物可以{催化}自身的生成。'],
+['selectively','adv.','/sɪˈlektɪvli/','by choosing one thing and not another','有選擇地','C','The ability to make one form {selectively} matters for medicine.','能夠{有選擇地}只做出其中一種形式，對醫學很重要。'],
+['impose','v.','/ɪmˈpəʊz/','to officially make a rule or punishment start','強制實施','C','The United States {imposed} sanctions on the ICC in October.','美國在十月對國際刑事法院{實施}制裁。'],
+['contested','adj.','/kənˈtestɪd/','argued about, with people strongly disagreeing','有爭議的','C','Such signals, as Oslo showed, can be {contested}.','奧斯陸的情況顯示，這樣的訊號可能是{有爭議的}。']];
+const GR={
+A:[['Past simple','過去簡單式','Three scientists <b>won</b> the prize for medicine. Two of them <b>found</b> a protein in tiny green algae.','說已經發生、已經結束的事用過去式；不規則動詞要特別記：win → won，find → found。'],
+['can + verb','can + 原形動詞','Then a light <b>could switch</b> the cells on. When people work together, they <b>can change</b> the world.','can 表示「能夠」，後面接原形動詞；過去式是 could。'],
+['be like … for comparing','用 be like 做比較','Some molecules <b>are like</b> your hands.','be like + 名詞，意思是「像……一樣」，用來把難懂的東西比成熟悉的東西。']],
+B:[['Passive voice','被動語態','The Nobel Prizes <b>were created</b> in the will of Alfred Nobel. Reactions <b>can be steered</b> to make more of one form.','be + 過去分詞，重點放在接受動作的事物；搭配助動詞時用 can be + 過去分詞。'],
+['Present perfect with since','現在完成式 + since','They <b>have been awarded since</b> 1901. Optogenetics <b>has helped</b> scientists study conditions such as Parkinson’s disease.','從過去持續到現在的事用 have/has + 過去分詞；since 後面接開始的時間點。'],
+['Relative clauses','關係子句','A tiny green alga <b>that swims toward light</b> … a court <b>which tries people accused of the most serious crimes</b>','that / which 帶出關係子句，放在名詞後面補充說明它是什麼。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Studying how the green alga swims towards light</b>, Peter Hegemann suspected that a single protein captured light.','現在分詞片語表示主詞同時在做的事（黑格曼「研究」綠藻時有了推測），讓句子更精簡。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the work offers both a practical tool and a solution to a mystery.','in effect 用來總結前面的內容，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The Nobel Prizes are <b>less</b> about rewarding individuals <b>than</b> about signalling what the world should value.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(!synth||e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  sayText(text);
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
