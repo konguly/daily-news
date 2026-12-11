@@ -8,7 +8,7 @@ for (const f of process.argv.slice(2)) {
   const h = fs.readFileSync(f, 'utf8');
   const body = h.slice(h.indexOf('<body'), h.indexOf('<script>'));
   add(body.replace(/<a\b[\s\S]*?<\/a>/g, ' '));
-  for (const [re, name] of [[/const L=(\{[\s\S]*?\n\});\s*\nconst V=/, 'L'], [/const V=(\[[\s\S]*?\]);\s*\nconst GR=/, 'V'], [/const GR=(\{[\s\S]*?\}\]?\]?\});/, 'GR']]) {
+  for (const [re, name] of [[/const L=(\{[\s\S]*?\n\});\s*\nconst V=/, 'L'], [/const V=(\[[\s\S]*?\]);\s*\nconst GR=/, 'V'], [/const GR=(\{[\s\S]*?\]\]\});/, 'GR']]) {
     const m = h.match(re); if (m) { try { walk(vm.runInNewContext('(' + m[1] + ')')); } catch (e) {} }
   }
 }

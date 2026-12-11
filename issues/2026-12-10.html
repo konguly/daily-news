@@ -293,7 +293,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </section>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，打開中文註解時還會跳出中文意思；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
@@ -911,7 +911,7 @@ function sayTap(e){
   if(vbtn)sayOff();
   tapOff();if(HL)HL.add(range);
   if(synth)sayText(text);
-  if(notes&&!g&&!t.closest('.ipa'))tOpen(range,text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
 }
 /* ---- vocabulary word and example sentence pronunciation ---- */
 let VA=null,XA=null,vraf=0,vbtn=null;
@@ -987,7 +987,7 @@ document.addEventListener('keydown',e=>{
 addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
 addEventListener('resize',()=>{if(gp)gClose()});
 
-/* ---- tap translation: with Chinese notes on, a tapped word also shows its meaning ---- */
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
 const DREQ={};let XREQ=null,tTok=0;
 const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
 async function dLook(k){
@@ -1027,15 +1027,34 @@ async function tOpen(range,word){
   const r=range.getBoundingClientRect();
   const o=await tFind(word);
   if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
   gClose();
   gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
-  const add=(tag,cls,txt)=>{const s=document.createElement(tag);if(cls)s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';gp.appendChild(s);return s};
-  add('b','',word);
-  if(o.lemma)add('span','pe','→ '+o.lemma+(o.label?'（'+o.label+'）':''));
-  if(o.page)add('span','pz','本文：'+o.page);
-  if(o.zh)add('span','pz',o.zh);
-  if(o.also)add('span','pz','也作：'+o.also);
-  if(!o.page&&!o.zh)add('span','pz','字典裡沒有這個字（可能是人名、地名或縮寫）');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
   document.body.appendChild(gp);
   const w=gp.offsetWidth,h=gp.offsetHeight;
   const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
