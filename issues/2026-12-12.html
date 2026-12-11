@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-12</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a gold medal on a blue ribbon on a stage with spotlights, a beam of light on a nerve cell, and two mirror-image hand-shaped molecules
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Saturday, 12 December 2026 · Space · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Venus May Have Been Friendly to Life for Only a Short Time</h2>
+    <p class="sub" id="sub">A new computer study suggests that Earth’s “twin” had good conditions for oceans for about 300 million years at most, before its own air sped up its spin and thinned its cooling clouds.</p>
+    <p class="subzh zh">金星適合生命的時間，可能只有短短一段！新的電腦研究指出，地球的「雙胞胎」最多只有約三億年適合海洋存在，之後它自己的大氣讓自轉加快、讓降溫的雲變薄</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a golden, cloud-covered Venus with swirling bands and a curved arrow showing its spin, a bright Sun shining from the left, and a small blue Earth in the distance, on a dark starry sky">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1035"/><stop offset="1" stop-color="#0b1a3a"/></linearGradient>
+        <radialGradient id="svg-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff7d1"/><stop offset=".35" stop-color="#ffd25e"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+        <radialGradient id="svg-venus" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#fff0c2"/><stop offset=".55" stop-color="#e8b45a"/><stop offset="1" stop-color="#9a5a22"/></radialGradient>
+        <radialGradient id="svg-earth" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#9fe0ff"/><stop offset="1" stop-color="#1f5fb8"/></radialGradient>
+        <clipPath id="svg-vclip"><circle cx="300" cy="175" r="105"/></clipPath>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <g fill="#ffffff" opacity=".75"><circle cx="460" cy="30" r="1.5"/><circle cx="420" cy="300" r="1.2"/><circle cx="200" cy="30" r="1.1"/><circle cx="500" cy="200" r="1.3"/><circle cx="160" cy="300" r="1"/><circle cx="380" cy="24" r="1"/><circle cx="250" cy="318" r="1.2"/></g>
+      <circle cx="10" cy="170" r="150" fill="url(#svg-sun)"/>
+      <circle cx="0" cy="170" r="48" fill="#fff3b8"/>
+      <path d="M60 120 L180 140 M60 170 L185 172 M60 220 L180 205" stroke="#ffe8a0" stroke-width="2" stroke-dasharray="4 8" opacity=".6"/>
+      <circle cx="300" cy="175" r="105" fill="url(#svg-venus)"/>
+      <g clip-path="url(#svg-vclip)" fill="none" stroke="#fff6dc" stroke-linecap="round" opacity=".55">
+        <path d="M190 130 C240 110 300 140 410 115" stroke-width="10"/>
+        <path d="M190 170 C250 150 320 190 410 165" stroke-width="8"/>
+        <path d="M190 210 C240 195 330 230 410 205" stroke-width="12"/>
+        <path d="M200 250 C260 240 320 265 400 245" stroke-width="7"/>
+      </g>
+      <circle cx="300" cy="175" r="105" fill="none" stroke="#ffe7a8" stroke-width="3" opacity=".5"/>
+      <path d="M180 75 C230 40 370 40 420 75" fill="none" stroke="#9be7ff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M420 75 L404 74 L414 62 Z" fill="#9be7ff"/>
+      <circle cx="470" cy="270" r="16" fill="url(#svg-earth)"/>
+      <path d="M462 266 C466 260 474 262 476 268 C472 272 466 272 462 266 Z" fill="#5fbf6a" opacity=".85"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1a3a" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>~300m</b><span>years: the longest time Venus may have been habitable in the model, less than 7% of its history</span><span class="zh fzh">年：模型中金星最長可能的宜居時間，不到它歷史的 7%</span><small>Reuters · Sci.News · Gizmodo</small></div>
+  <div><b>50,000</b><span>computer simulations run by the researchers</span><span class="zh fzh">研究人員跑的電腦模擬次數</span><small>Reuters · Gizmodo</small></div>
+  <div><b>243</b><span>Earth days for Venus to spin once today</span><span class="zh fzh">現在金星自轉一圈所需的地球日數</span><small>Reuters · Gizmodo</small></div>
+  <div><b>467°C</b><span>about how hot the surface of Venus is today</span><span class="zh fzh">現在金星表面的大約溫度</span><small>Reuters</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Early Venus may have had water and thick clouds<small>早期金星可能有水和厚雲</small></div>
+          <div class="box a">Sunlight heats the air unevenly, making a “thermal tide”<small>陽光不均勻加熱空氣，形成「熱潮汐」</small></div>
+          <div class="box a">The tide pushes the planet to spin faster<small>熱潮汐推動行星轉得更快</small></div>
+        </div>
+        <div class="lbl">↓ then<span class="zh"> 接著</span></div>
+        <div class="row">
+          <div class="box b">The cooling clouds grow weaker<small>降溫的雲變弱</small></div>
+          <div class="box b">More sunlight reaches the surface<small>更多陽光照到地表</small></div>
+          <div class="box b">A runaway greenhouse effect boils the oceans away<small>失控溫室效應把海洋煮乾</small></div>
+        </div>
+        <div class="lbl">↓ but<span class="zh"> 但是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">This is a computer model of the most favourable cases; Venus’s real history is still uncertain<small>這是針對最有利情況的電腦模型；金星真實的歷史仍不確定</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The study, by Andrea Salazar and Robin Wordsworth, appeared in Nature Astronomy in early December 2026<small>這項由薩拉札和沃茲沃斯進行的研究，於 2026 年 12 月初刊登在《自然天文學》</small></li>
+        <li>In the best case, Venus was habitable for only about 300 million years (Gizmodo: about 290 million)<small>最好的情況下，金星只宜居約三億年（Gizmodo：約 2.9 億年）</small></li>
+        <li>The team ran 50,000 simulations linking climate and the planet’s spin<small>團隊跑了五萬次結合氣候與行星自轉的模擬</small></li>
+        <li>A thermal tide sped up the spin, weakened the clouds and led to a runaway greenhouse effect<small>熱潮汐讓自轉加快、雲變弱，導致失控溫室效應</small></li>
+        <li>Venus now spins once every 243 Earth days<small>金星現在每 243 個地球日自轉一圈</small></li>
+        <li>Earlier studies had suggested Venus could have stayed habitable for billions of years if it always spun slowly<small>先前的研究認為，如果金星一直慢慢自轉，可能宜居數十億年</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Andrea Salazar (to Reuters):</b> early Venus and Earth “may have been similar with surface liquid water”; the mild period “ended relatively quickly”; “We don’t know how long life takes to develop once habitable conditions are established.”<small>薩拉札（對路透社）：早期金星和地球「可能很相似，表面都有液態水」；溫和時期「相對很快就結束了」；「我們不知道宜居條件形成後，生命需要多久才會發展出來。」</small></li>
+        <li><b>Reuters:</b> in the model, Venus’s spin sped up until a day lasted about 16 Earth days, then slowed again to today’s 243 days<small>路透社：模型中金星自轉加快到一天約 16 個地球日，之後又慢下來，變成現在的 243 天</small></li>
+        <li><b>The authors (Sci.News):</b> Venus-like planets orbiting Sun-like stars “may rarely be observed in a habitable state”<small>作者（Sci.News）：類太陽恆星周圍的類金星行星「可能很少被觀測到處於宜居狀態」</small></li>
+        <li><b>Gizmodo:</b> the average habitable phase in the simulations was about 130 million years<small>Gizmodo：模擬中宜居期的平均長度約 1.3 億年</small></li>
+        <li><b>A 2020 study by Way and Del Genio (Eos):</b> Venus might have had habitable conditions for up to about 3 billion years<small>韋伊與德爾吉尼奧 2020 年的研究（Eos）：金星可能宜居長達約 30 億年</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>A model is not a photo of the past.</b> Nobody watched Venus 4 billion years ago. The result comes from computer simulations, so look for words like “may”, “suggests” and “in the model”.<small>模型不是過去的照片：沒有人看過 40 億年前的金星，結果來自電腦模擬，所以要注意「可能」「顯示」「在模型中」這些字。</small></li>
+      <li><b>Best case or average?</b> “About 300 million years” is the longest case. Gizmodo reports the average was about 130 million years. Check which number a headline uses.<small>最好情況還是平均？「約三億年」是最長的情況，Gizmodo 報導平均約 1.3 億年。看標題用的是哪一個數字。</small></li>
+      <li><b>Rounded numbers.</b> One report says “about 290 million”, others say “about 300 million”. Small differences often come from rounding, not from disagreement.<small>四捨五入的數字：有報導寫約 2.9 億，有的寫約三億；小差異常來自四捨五入，而不是意見不同。</small></li>
+      <li><b>Science changes.</b> A 2020 study suggested a much longer habitable period. New studies add to the debate; one study rarely settles a question for good.<small>科學會改變：2020 年的研究提出長得多的宜居期。新研究讓討論更豐富，單一研究很少能一次定案。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Scientists learned about Venus’s past from computer models, not by visiting it. How much should we trust results from computer models?</b><br><span class="zh" style="color:var(--soft)">科學家是靠電腦模型、而不是實地造訪來了解金星的過去。我們應該多相信電腦模型的結果？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      On Venus, a day is longer than a year! The planet takes 243 Earth days to spin once, but only about 225 Earth days to go around the Sun. It also spins in the opposite direction to most planets.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">在金星上，一天比一年還長！金星自轉一圈要 243 個地球日，繞太陽一圈卻只要約 225 個地球日。而且它的自轉方向和大多數行星相反。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.thestandard.com.hk/world/article/350893/Unlike-on-Earth-habitable-conditions-on-Venus-may-have-been-brief">Reuters, via The Standard — Unlike on Earth, habitable conditions on Venus may have been brief (9 Dec 2026)</a></li>
+    <li><a href="https://www.ctvnews.ca/sci-tech/article/unlike-on-earth-habitable-conditions-on-venus-may-have-been-brief/">Reuters, via CTV News — the same Reuters report (9 Dec 2026)</a></li>
+    <li><a href="https://gizmodo.com/venus-may-once-have-been-habitable-scientists-have-a-surprising-new-theory-for-what-cut-it-short-2000849697">Gizmodo — Venus may once have been habitable. Scientists have a surprising new theory for what cut it short (7 Dec 2026)</a></li>
+    <li><a href="https://www.sci.news/space/venus-habitability-15245.html">Sci.News — Venus was probably never habitable for long, new study suggests (7 Dec 2026)</a></li>
+    <li><a href="https://eos.org/research-spotlights/how-long-was-venus-habitable">Eos — How long was Venus habitable? (on the 2020 study by Way and Del Genio)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 220 words',
+lead:'Venus is next to Earth in space, and it is almost the same size. Today it is very hot. A new study asks: did Venus ever have oceans for a long time?',
+secs:[
+['Earth’s hot twin','地球炎熱的雙胞胎',
+ 'Venus and Earth are both rocky [[planets|行星|large round objects that move around the Sun]], and they are almost the same size. But today Venus is very hot. Its [[surface|表面|the outside or top part of something]] is about 467°C. That is much hotter than an oven. Long ago, Venus may have had water. Did it have oceans for a long time? A new study says probably not.',
+ '金星和地球都是岩石行星，大小也差不多。但現在的金星非常熱，表面大約有攝氏 467 度，比烤箱還熱很多。很久以前，金星可能有水。它的海洋存在很久嗎？一項新研究說大概沒有。'],
+['A short, cool time','短暫的涼爽時期',
+ 'Two scientists, Andrea Salazar and Robin Wordsworth, used computers to learn about Venus’s past. They ran 50,000 [[simulations|模擬|computer tests that copy what happens in real life]]. The results say Venus may have been good for life for only about 300 million years. That sounds long, but it is less than 7% of the planet’s life.',
+ '安德莉亞・薩拉札和羅賓・沃茲沃斯兩位科學家用電腦研究金星的過去。他們跑了五萬次模擬。結果顯示，金星適合生命的時間可能只有大約三億年。聽起來很長，但還不到這顆行星一生的 7%。'],
+['Spin and clouds','自轉與雲',
+ 'Today, Venus [[spins|自轉；旋轉|turns around and around]] very slowly. One turn takes 243 Earth days. When a planet spins slowly, thick clouds can grow on the side that faces the Sun. The clouds keep the planet cool. But the study says Venus’s air pushed on the planet and made it spin faster. Then the clouds got thin, more sunlight came in, and the oceans [[boiled|沸騰|got so hot that the water turned into gas]] away.',
+ '現在的金星自轉得很慢，轉一圈要 243 個地球日。行星轉得慢時，面向太陽的那一面會長出厚厚的雲，讓行星保持涼爽。但研究說，金星的空氣推動了行星，讓它轉得更快。後來雲變薄，更多陽光照進來，海洋就被煮乾了。'],
+['Why it matters','為什麼重要',
+ 'Scientists look for planets like Earth around other stars. This study says planets like Venus may be good for life for only a short time. But it is a computer [[model|模型|a computer plan that shows how something may work]], and nobody knows Venus’s real past for sure. Salazar also says we don’t know how long life needs to start.',
+ '科學家在其他恆星周圍尋找像地球的行星。這項研究說，像金星的行星可能只有短時間適合生命。但這是電腦模型，沒有人確定金星真正的過去。薩拉札也說，我們不知道生命需要多久才能出現。']],
+qs:[
+['How hot is the surface of Venus today?','現在金星表面有多熱？','About 467°C. 大約攝氏 467 度。'],
+['How many simulations did the scientists run?','科學家跑了幾次模擬？','50,000. 五萬次。'],
+['How long may Venus have been good for life?','金星適合生命的時間可能有多久？','About 300 million years. 大約三億年。'],
+['How long does one turn of Venus take?','金星轉一圈要多久？','243 Earth days. 243 個地球日。'],
+['What happened when the clouds got thin?','雲變薄之後發生了什麼事？','More sunlight came in, and the oceans boiled away. 更多陽光照進來，海洋被煮乾了。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of cloud on Earth','A trip to the Moon','How long the planet Venus may have been good for life','A sports team called Venus'],a:2,why:'The headline talks about Venus and life, and the picture shows Venus with thick clouds near the Sun.',wzh:'標題提到金星和生命，圖片也畫了靠近太陽、有厚厚雲層的金星。'},
+{q:'Which planet is closest to Earth in size?',zh:'哪一顆行星的大小最接近地球？',o:['Venus','Jupiter','Saturn','Neptune'],a:0,why:'Venus is almost the same size as Earth. Jupiter, Saturn and Neptune are much bigger.',wzh:'金星和地球大小差不多；木星、土星和海王星都大很多。'}],
+quiz:[
+{q:'How are Venus and Earth the same?',zh:'金星和地球哪裡一樣？',o:['They are both rocky and almost the same size','They are both very hot','They both have big oceans today','They both spin once a day'],a:0,why:'The article says both are rocky planets and they are almost the same size.',wzh:'文章說兩者都是岩石行星，大小也差不多。'},
+{q:'What did the scientists use to learn about Venus’s past?',zh:'科學家用什麼來研究金星的過去？',o:['A rocket','Computers','A boat','Old photos'],a:1,why:'They used computers and ran 50,000 simulations.',wzh:'他們用電腦跑了五萬次模擬。'},
+{q:'What do thick clouds do for a planet?',zh:'厚厚的雲對行星有什麼作用？',o:['They make it spin faster','They make it hotter','They keep it cool','They make it bigger'],a:2,why:'The article says the clouds keep the planet cool.',wzh:'文章說雲能讓行星保持涼爽。'},
+{q:'What made Venus spin faster, according to the study?',zh:'根據研究，是什麼讓金星轉得更快？',o:['The Moon','Its oceans freezing','A big rock from space','Its air pushing on the planet'],a:3,why:'The study says Venus’s air pushed on the planet and made it spin faster.',wzh:'研究說金星的空氣推動了行星，讓它轉得更快。'},
+{q:'Why should we be careful with this result?',zh:'為什麼我們對這個結果要小心？',o:['It was written by a child','It is a computer model, and nobody knows Venus’s real past for sure','It is about Mars, not Venus','The scientists said it is a joke'],a:1,why:'The article says it is a computer model and nobody knows Venus’s real past for sure.',wzh:'文章說這是電腦模型，沒有人確定金星真正的過去。'}]},
+B:{name:'國二版 · B1–B2 · about 380 words',
+lead:'Venus and Earth started out as similar rocky planets, but only Earth stayed friendly to life. A new computer study suggests that Venus’s mild, watery period may have been short, and that the planet’s own spin helped to end it.',
+secs:[
+['Sister planets, different fates','姊妹行星，不同命運',
+ 'Venus and Earth are often called sister planets. Both are rocky, they are almost the same size, and both [[orbit|繞行（軌道運行）|travel around a star in a curved path]] the Sun at distances that could allow liquid water. Yet the two worlds ended up very differently. Life [[thrived|蓬勃發展|grew and did very well]] on Earth, while Venus became a place where the surface reaches about 467°C. Venus is roughly 30% closer to the Sun, so it receives more sunlight than Earth does. That small difference in distance turned out to matter a great deal.',
+ '金星和地球常被稱為姊妹行星：都是岩石行星，大小相近，與太陽的距離也可能讓液態水存在。但兩個世界的結局完全不同：生命在地球蓬勃發展，金星表面卻熱到約攝氏 467 度。金星離太陽近了約 30%，所以接收到的陽光比地球多。'],
+['A new answer from 50,000 simulations','五萬次模擬給出的新答案',
+ 'In a study published on 7 December in the journal Nature Astronomy, planetary scientist Andrea Salazar of MIT and Robin Wordsworth of Harvard University ran 50,000 computer simulations of Venus’s history. They found that Venus may have been [[habitable|適合居住的|having conditions in which living things could survive]] for about 300 million years at most, and only if that period began soon after the planet formed. That is less than 7% of Venus’s roughly 4.5-billion-year history. According to Gizmodo, the model followed three stages of Venus’s air: an early steam atmosphere, a possibly habitable one and today’s thick atmosphere.',
+ '12 月 7 日刊登在《自然天文學》期刊的研究中，麻省理工學院的行星科學家薩拉札和哈佛大學的沃茲沃斯跑了五萬次金星歷史的電腦模擬。他們發現，金星適合居住的時間最多約三億年，而且前提是這段時期在行星形成後不久就開始。這還不到金星約 45 億年歷史的 7%。'],
+['How the air changed the spin','空氣如何改變自轉',
+ 'Earlier studies had suggested that Venus could have kept its oceans for billions of years if it always spun slowly. A slow spin lets thick clouds build up on the sunny side, and these clouds [[reflect|反射|send light back instead of taking it in]] sunlight into space. In other words, the clouds acted like a giant sun umbrella. The new study adds something those studies left out. Sunlight heats the [[atmosphere|大氣層|the layer of gases around a planet]] unevenly, and this creates a “thermal tide” that can push on the whole planet. In the model, a water-rich atmosphere made Venus spin faster. The clouds became weaker, more sunlight reached the surface, and a [[runaway greenhouse effect|失控溫室效應|warming that keeps making itself stronger until oceans boil away]] began. Timing mattered, too: because the Sun has grown brighter over time, a habitable period that started later would have been even shorter.',
+ '先前的研究認為，如果金星一直轉得很慢，海洋可能維持數十億年，因為慢速自轉會讓向陽面堆起厚雲，把陽光反射回太空。新研究補上了先前研究忽略的部分：陽光不均勻地加熱大氣層，產生能推動整顆行星的「熱潮汐」。在模型中，富含水氣的大氣讓金星越轉越快，雲變弱，更多陽光照到地面，引發失控溫室效應。'],
+['What scientists still don’t know','科學家還不知道的事',
+ 'Salazar told Reuters that early Venus and Earth “may have been similar with surface liquid water,” but the mild period “ended relatively quickly.” The researchers say Venus-like planets around Sun-like stars may rarely be seen in a habitable state, which could help astronomers who study planets around other stars. Still, the study is a model, and it looks at the most [[favourable|有利的|good and helpful for something to happen]] cases, so Venus’s real history remains uncertain. As Salazar put it, “We don’t know how long life takes to develop once habitable conditions are established.”',
+ '薩拉札告訴路透社，早期的金星和地球「可能很相似，表面都有液態水」，但溫和時期「相對很快就結束了」。研究人員說，在類太陽恆星周圍，可能很少能看到處於宜居狀態的類金星行星，這對研究系外行星的天文學家有幫助。不過這只是模型，而且探討的是最有利的情況，金星真正的歷史仍不確定。薩拉札說：「我們不知道宜居條件形成後，生命需要多久才會發展出來。」']],
+qs:[
+['Why are Venus and Earth called sister planets?','為什麼金星和地球被稱為姊妹行星？','Both are rocky, almost the same size, and orbit the Sun at distances that could allow liquid water. 兩者都是岩石行星、大小相近，與太陽的距離也可能讓液態水存在。'],
+['Where and when was the study published?','這項研究在何時、何處發表？','In the journal Nature Astronomy, on 7 December. 12 月 7 日刊登在《自然天文學》期刊。'],
+['What did earlier studies suggest?','先前的研究認為什麼？','That Venus could have kept its oceans for billions of years if it always spun slowly. 如果金星一直轉得很慢，海洋可能維持數十億年。'],
+['What is a “thermal tide”?','什麼是「熱潮汐」？','A push on the planet created when sunlight heats the atmosphere unevenly. 陽光不均勻加熱大氣時，產生的一種推動行星的力量。'],
+['Why is Venus’s real history still uncertain?','為什麼金星真正的歷史仍不確定？','The study is a model that looks at the most favourable cases. 這項研究是模型，而且只探討最有利的情況。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to build cities on Venus','A study about how long Venus may have been friendly to life','A new kind of weather on Earth','A famous painting of the Sun'],a:1,why:'The headline asks how long Venus may have been friendly to life, and the picture shows cloudy Venus near the Sun.',wzh:'標題談金星適合生命的時間有多長，圖片畫的是靠近太陽、雲層厚重的金星。'},
+{q:'What usually happens to the temperature when there are more clouds in the daytime?',zh:'白天雲比較多的時候，氣溫通常會怎樣？',o:['It gets much hotter','It stays exactly the same','It gets a little cooler, because clouds block some sunlight','It drops below zero'],a:2,why:'Clouds reflect some sunlight, so a cloudy day is often cooler. This idea is important in the article.',wzh:'雲會反射部分陽光，所以陰天通常比較涼。這個概念在文章裡很重要。'}],
+quiz:[
+{q:'Why does Venus receive more sunlight than Earth?',zh:'為什麼金星接收到的陽光比地球多？',o:['It is bigger','It is roughly 30% closer to the Sun','It has no clouds','It spins faster'],a:1,why:'The article says Venus is roughly 30% closer to the Sun.',wzh:'文章說金星離太陽近了約 30%。'},
+{q:'Under what condition could Venus have been habitable for about 300 million years?',zh:'在什麼條件下，金星才可能宜居約三億年？',o:['If it was hit by a comet','If the Sun became brighter','If it had no atmosphere','If that period began soon after the planet formed'],a:3,why:'The study says about 300 million years at most, and only if it began soon after Venus formed.',wzh:'研究說最多約三億年，而且要在金星形成後不久就開始。'},
+{q:'Which claim does the article say Salazar told Reuters?',zh:'文章說薩拉札告訴路透社的是哪一個說法？',o:['That the mild period “ended relatively quickly”','That Venus still has oceans today','That life definitely existed on Venus','That Earth will become like Venus soon'],a:0,why:'Salazar told Reuters that the mild period “ended relatively quickly.”',wzh:'薩拉札告訴路透社，溫和時期「相對很快就結束了」。'},
+{q:'What did the new study add that earlier studies left out?',zh:'新研究補上了先前研究忽略的什麼？',o:['The size of Venus','The number of moons','How the atmosphere can change the planet’s spin','The colour of the clouds'],a:2,why:'It added the “thermal tide”, which lets the atmosphere push on the planet and change its spin.',wzh:'它加入了「熱潮汐」，也就是大氣能推動行星、改變自轉。'},
+{q:'What can we infer from the last section?',zh:'從最後一段可以推論出什麼？',o:['Scientists are now sure Venus never had life','Scientists still have open questions about Venus and life','The study proves Venus was never habitable','Astronomers will stop studying other planets'],a:1,why:'The study is a model, the history is uncertain and Salazar says we don’t know how long life takes, so questions remain.',wzh:'研究只是模型、歷史仍不確定，薩拉札也說不知道生命需要多久，所以問題仍未解答。'}]},
+C:{name:'進階版 · B2–C1 · about 490 words',
+lead:'For decades, scientists have wondered whether Venus, now a sweltering world, once had a long, Earth-like past. A new modelling study argues that its habitable window was brief at best, and that the planet’s own climate may have helped to close it.',
+secs:[
+['Two worlds, one starting point','兩個世界，同一個起點',
+ 'Venus and Earth began as near-identical rocky worlds: similar in size, made of similar material and orbiting the Sun at distances that, in principle, allow liquid water. Life [[flourished|繁盛|grew and developed very successfully]] on one; the other became a [[sweltering|酷熱的|extremely and uncomfortably hot]] world whose surface now reaches about 467°C. Orbiting roughly 30% closer to the Sun, Venus receives more sunlight than Earth. Why the two diverged is one of planetary science’s longest-running questions, and a study published on 7 December in Nature Astronomy offers a [[sobering|令人清醒的|making you think seriously, often with disappointment]] answer.',
+ '金星和地球起初幾乎是一模一樣的岩石世界，大小、組成相近，與太陽的距離原則上也允許液態水存在。生命在其中一個繁盛發展，另一個卻成了表面約攝氏 467 度的酷熱世界。金星離太陽近約 30%，接收的陽光更多。兩者為何走上不同的路，是行星科學最久的疑問之一；12 月 7 日《自然天文學》的一項研究給了一個令人清醒的答案。'],
+['A tug of war between spin and climate','自轉與氣候的拉鋸',
+ 'Earlier work had suggested that Venus might have stayed temperate for billions of years, provided it always rotated slowly: a slow spin lets thick clouds pile up on the dayside, reflecting sunlight back to space. Andrea Salazar, of MIT and Harvard University, and Robin Wordsworth, of Harvard, examined a factor that this picture left out, namely the planet’s rotation itself. Because sunlight heats an atmosphere unevenly, it generates a [[thermal tide|熱潮汐|a large movement of air caused by the Sun heating one side of a planet]], which exerts a [[torque|扭力；力矩|a force that makes something turn]] capable of changing a planet’s spin. Running 50,000 simulations that coupled climate with rotation, the pair found that a water-rich, habitable atmosphere tends to push Venus towards faster rotation. According to Gizmodo, the simulations followed three stages of the planet’s air, from an early steam atmosphere through a potentially habitable one to today’s dense atmosphere, while varying Venus’s starting spin and tilt.',
+ '先前的研究認為，只要金星一直慢慢自轉，就可能溫和數十億年，因為慢速自轉讓向陽面堆積厚雲、把陽光反射回太空。薩拉札和沃茲沃斯檢視了這個圖像忽略的因素：行星的自轉本身。陽光不均勻地加熱大氣，產生熱潮汐，施加能改變自轉的力矩。兩人跑了五萬次結合氣候與自轉的模擬，發現富含水氣的宜居大氣會推動金星轉得更快。'],
+['How a habitable climate undermined itself','宜居氣候如何自毀',
+ 'In effect, the conditions that made Venus habitable also started a clock on its habitability, and so may have [[undermined|逐漸破壞|slowly made something weaker or less likely to last]] themselves. According to Reuters, the modelled rotation sped up until a Venusian day lasted about 16 Earth days, at which point the clouds were too thin to keep the surface cool. More sunlight reached the ground, triggering a [[runaway greenhouse effect|失控溫室效應|a process in which warming causes more warming until oceans evaporate]] that boiled away any oceans; the spin then slowed again to today’s 243 Earth days. Timing mattered, too. Because the Sun has grown brighter, a late-starting habitable phase would have needed even more cloud cover, so the later it began, the shorter it lasted. The best case, about 300 million years, requires Venus to have become habitable soon after it formed, which is less than 7% of its roughly 4.5-billion-year history.',
+ '實際上，讓金星宜居的條件也啟動了宜居期的倒數，等於自我破壞。據路透社報導，模型中的自轉加快到一天約 16 個地球日時，雲就薄到無法讓地表保持涼爽；更多陽光照到地面，引發失控溫室效應，把海洋煮乾，之後自轉又慢下來，變成現在的 243 個地球日。時間點也很重要：太陽越來越亮，越晚開始的宜居期需要越多雲，因此持續越短。最好的情況約三億年，前提是金星形成後不久就變得宜居，還不到它約 45 億年歷史的 7%。'],
+['Why it matters beyond Venus','為什麼這不只關乎金星',
+ 'The finding is less about Venus alone than about how astronomers read other worlds. The authors argue that Venus-like planets orbiting Sun-like stars “may rarely be observed in a habitable state,” which could shape how scientists [[interpret|解讀|decide what something means]] the atmospheres of distant planets. Yet the result is a model, not an observation, and it explores the most favourable scenarios; Venus’s real history remains uncertain, and a 2020 study had proposed a far longer habitable period. Shorter windows later in Venus’s history, Gizmodo reports, make it unlikely that even the planet’s oldest surviving terrain preserves traces of that phase. Nor does a short window rule out life: as Salazar told Reuters, “We don’t know how long life takes to develop once habitable conditions are established.” Settling the question will depend on [[evidence|證據|facts or signs that show whether something is true]] gathered from Venus itself.',
+ '這項發現與其說只關乎金星，不如說關乎天文學家如何解讀其他世界。作者認為，在類太陽恆星周圍「可能很少觀測到處於宜居狀態」的類金星行星，這會影響科學家如何解讀遙遠行星的大氣。但這是模型而非觀測，探討的是最有利的情境；金星的真實歷史仍不確定，2020 年的一項研究就曾提出長得多的宜居期。短暫的窗口也不代表排除生命：薩拉札告訴路透社：「我們不知道宜居條件形成後，生命需要多久才會發展出來。」要解答這個問題，得靠從金星本身取得的證據。']],
+qs:[
+['According to earlier work, what would have kept Venus temperate for billions of years?','根據先前的研究，什麼能讓金星溫和數十億年？','A slow spin, which lets thick clouds pile up on the dayside and reflect sunlight. 慢速自轉，讓向陽面堆積厚雲、反射陽光。'],
+['What does a thermal tide do to a planet?','熱潮汐對行星有什麼作用？','It exerts a torque that can change the planet’s spin. 它施加力矩，能改變行星的自轉。'],
+['According to Reuters, at what point were the clouds too thin to keep Venus cool?','據路透社報導，到什麼時候雲薄到無法讓金星保持涼爽？','When a Venusian day lasted about 16 Earth days. 當金星的一天約為 16 個地球日時。'],
+['Why would a later habitable phase have been shorter?','為什麼越晚開始的宜居期會越短？','Because the Sun has grown brighter, so more cloud cover would have been needed. 因為太陽越來越亮，需要更多雲層。'],
+['Why does the writer say a short window does not rule out life?','作者為什麼說短暫的窗口不代表排除生命？','Because, as Salazar said, we don’t know how long life takes to develop. 因為正如薩拉札所說，我們不知道生命需要多久才會發展出來。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A study suggesting Venus was friendly to life for only a short time','A plan to send people to Venus next year','Clouds causing floods on Earth','A new planet found beyond Neptune'],a:0,why:'The headline is about how long Venus may have been friendly to life, and the picture shows a cloudy Venus near the Sun.',wzh:'標題講金星適合生命的時間可能有多長，圖片畫的是靠近太陽、雲層厚重的金星。'},
+{q:'What is the greenhouse effect?',zh:'什麼是溫室效應？',o:['Plants growing faster in glass houses only','Clouds reflecting all sunlight','Gases in the air trapping heat, which warms a planet','The Sun becoming smaller'],a:2,why:'Greenhouse gases trap heat. On Venus, the article says this process ran out of control.',wzh:'溫室氣體會留住熱。文章說金星上的這個過程失控了。'}],
+quiz:[
+{q:'In section 1, what does “sobering” suggest about the study’s answer?',zh:'第 1 段中 sobering 暗示這項研究的答案是怎樣的？',o:['It is funny and light','It is serious and somewhat disappointing for hopes of a long habitable past','It is completely certain','It is about drinks'],a:1,why:'“Sobering” means making you think seriously; the answer suggests Venus’s habitable time was short.',wzh:'sobering 指令人嚴肅思考；答案顯示金星宜居的時間很短。'},
+{q:'Which detail does the article attribute specifically to Reuters?',zh:'文章特別註明是路透社報導的細節是哪一個？',o:['That Venus is rocky','That the study appeared in Nature Astronomy','That the modelled day sped up to about 16 Earth days','That Venus and Earth are similar in size'],a:2,why:'The article says “According to Reuters, the modelled rotation sped up until a Venusian day lasted about 16 Earth days.”',wzh:'文章寫「據路透社報導，模型中的自轉加快到一天約 16 個地球日」。'},
+{q:'What does “In effect” introduce at the start of section 3?',zh:'第 3 段開頭的 In effect 帶出了什麼？',o:['A summary of what the findings really mean','A new scientist’s name','A joke','A date'],a:0,why:'“In effect” sums up the meaning: the conditions that made Venus habitable also started its decline.',wzh:'in effect 總結其意義：讓金星宜居的條件也啟動了它的衰退。'},
+{q:'Why does the writer mention a 2020 study?',zh:'作者為什麼提到 2020 年的一項研究？',o:['To prove the new study is wrong','To show that scientists still disagree and Venus’s history is uncertain','To announce a mission','To list the authors’ earlier jobs'],a:1,why:'It shows that another study proposed a much longer habitable period, so the question is not settled.',wzh:'它顯示另一項研究提出了長得多的宜居期，所以問題尚未定論。'},
+{q:'What is the main point of “less about Venus alone than about how astronomers read other worlds”?',zh:'「與其說只關乎金星，不如說關乎天文學家如何解讀其他世界」的重點是什麼？',o:['Venus is not important','Astronomers should stop studying Venus','Other planets are all like Venus','The result may change how scientists judge distant planets'],a:3,why:'The writer stresses that the finding could shape how scientists interpret the atmospheres of planets around other stars.',wzh:'作者強調，這項發現可能影響科學家如何解讀其他恆星周圍行星的大氣。'}]}
+};
+const V=[
+['planet','n.','/ˈplænɪt/','a large round object that moves around the Sun or another star','行星','A','Venus and Earth are both rocky {planets}.','金星和地球都是岩石{行星}。'],
+['surface','n.','/ˈsɜːfɪs/','the outside or top part of something','表面','A','The {surface} of Venus is about 467°C.','金星的{表面}大約有攝氏 467 度。'],
+['simulation','n.','/ˌsɪmjuˈleɪʃn/','a computer test that copies what happens in real life','模擬','A','The scientists ran 50,000 {simulations}.','科學家跑了五萬次{模擬}。'],
+['spin','v.','/spɪn/','to turn around and around','自轉；旋轉','A','Today, Venus {spins} very slowly.','現在的金星{自轉}得很慢。'],
+['boil','v.','/bɔɪl/','to get so hot that water turns into gas','沸騰','A','The oceans {boiled} away.','海洋被{煮乾}了。'],
+['model','n.','/ˈmɒdl/','a computer plan that shows how something may work','模型','A','The study is a computer {model}.','這項研究是一個電腦{模型}。'],
+['orbit','v.','/ˈɔːbɪt/','to travel around a star or planet in a curved path','繞行（軌道運行）','B','Both planets {orbit} the Sun.','兩顆行星都{繞著}太陽運行。'],
+['thrive','v.','/θraɪv/','to grow and do very well','蓬勃發展','B','Life {thrived} on Earth.','生命在地球上{蓬勃發展}。'],
+['habitable','adj.','/ˈhæbɪtəbl/','having conditions in which living things could survive','適合居住的；宜居的','B','Venus may have been {habitable} for about 300 million years.','金星可能有大約三億年是{適合居住的}。'],
+['reflect','v.','/rɪˈflekt/','to send light back instead of taking it in','反射','B','These clouds {reflect} sunlight into space.','這些雲把陽光{反射}回太空。'],
+['atmosphere','n.','/ˈætməsfɪə/','the layer of gases around a planet','大氣層','B','Sunlight heats the {atmosphere} unevenly.','陽光不均勻地加熱{大氣層}。'],
+['favourable','adj.','/ˈfeɪvərəbl/','good and helpful for something to happen','有利的','B','The study looks at the most {favourable} cases.','這項研究探討的是最{有利的}情況。'],
+['flourish','v.','/ˈflʌrɪʃ/','to grow and develop very successfully','繁盛','C','Life {flourished} on one planet but not the other.','生命在一顆行星上{繁盛}，另一顆卻沒有。'],
+['sweltering','adj.','/ˈsweltərɪŋ/','extremely and uncomfortably hot','酷熱的','C','Venus became a {sweltering} world.','金星變成了一個{酷熱的}世界。'],
+['sobering','adj.','/ˈsəʊbərɪŋ/','making you think seriously, often with disappointment','令人清醒的','C','The study offers a {sobering} answer.','這項研究給出了一個{令人清醒的}答案。'],
+['torque','n.','/tɔːk/','a force that makes something turn','力矩；扭力','C','A thermal tide exerts a {torque} that can change a planet’s spin.','熱潮汐施加一種能改變行星自轉的{力矩}。'],
+['undermine','v.','/ˌʌndəˈmaɪn/','to slowly make something weaker or less likely to last','逐漸破壞','C','The habitable climate may have {undermined} itself.','宜居的氣候可能{破壞}了它自己。'],
+['interpret','v.','/ɪnˈtɜːprɪt/','to decide what something means','解讀','C','The finding could shape how scientists {interpret} distant planets.','這項發現可能影響科學家如何{解讀}遙遠的行星。']];
+const GR={
+A:[['Present simple for facts','現在簡單式說事實','Venus <b>spins</b> very slowly. One turn <b>takes</b> 243 Earth days.','說一直都是真的事實用現在簡單式；主詞是第三人稱單數時，動詞加 s。'],
+['may have + past participle','may have + 過去分詞','Long ago, Venus <b>may have had</b> water.','may have + 過去分詞表示「過去可能……」，用在不確定的過去事情。'],
+['Comparatives','比較級','That is much <b>hotter than</b> an oven.','形容詞加 -er 再接 than 做比較；much 放在前面表示「……得多」。']],
+B:[['Passive voice','被動語態','Venus and Earth <b>are often called</b> sister planets.','be + 過去分詞，重點放在接受動作的事物；often 放在 be 動詞後面。'],
+['Past perfect','過去完成式','Earlier studies <b>had suggested</b> that Venus could have kept its oceans for billions of years.','had + 過去分詞，表示比另一件過去的事更早發生（先前的研究比新研究更早）。'],
+['Reporting with told / put it','用 told、put it 轉述','Salazar <b>told</b> Reuters that early Venus and Earth “may have been similar.” <b>As Salazar put it</b>, “We don’t know …”','told + 對象 + that 子句轉述別人的話；As someone put it 引出原話。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Running 50,000 simulations that coupled climate with rotation</b>, the pair found that a water-rich atmosphere tends to push Venus towards faster rotation.','現在分詞片語說明主詞同時做的事，讓句子更精簡；Orbiting roughly 30% closer to the Sun 也是同樣用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the conditions that made Venus habitable also started a clock on its habitability.','in effect 用來總結前面的內容，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The finding is <b>less</b> about Venus alone <b>than</b> about how astronomers read other worlds.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
