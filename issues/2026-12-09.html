@@ -278,7 +278,7 @@ footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid
 </section>
 
 <section class="player" aria-label="Listen to the article">
-  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，打開中文註解時還會跳出中文意思；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
   <div class="row" id="prow">
     <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
     <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
@@ -887,7 +887,7 @@ function sayText(t){
 // Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
 document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
 function sayTap(e){
-  if(!synth||e.button||e.tapLocked)return;
+  if(e.button||e.tapLocked)return;
   const t=e.target;
   if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
   const sel=window.getSelection&&getSelection();
@@ -898,7 +898,8 @@ function sayTap(e){
   if(playing)stop();
   if(vbtn)sayOff();
   tapOff();if(HL)HL.add(range);
-  sayText(text);
+  if(synth)sayText(text);
+  if(notes&&!g&&!t.closest('.ipa'))tOpen(range,text);
 }
 /* ---- vocabulary word and example sentence pronunciation ---- */
 let VA=null,XA=null,vraf=0,vbtn=null;
@@ -974,6 +975,66 @@ document.addEventListener('keydown',e=>{
 addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
 addEventListener('resize',()=>{if(gp)gClose()});
 
+/* ---- tap translation: with Chinese notes on, a tapped word also shows its meaning ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const add=(tag,cls,txt)=>{const s=document.createElement(tag);if(cls)s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';gp.appendChild(s);return s};
+  add('b','',word);
+  if(o.lemma)add('span','pe','→ '+o.lemma+(o.label?'（'+o.label+'）':''));
+  if(o.page)add('span','pz','本文：'+o.page);
+  if(o.zh)add('span','pz',o.zh);
+  if(o.also)add('span','pz','也作：'+o.also);
+  if(!o.page&&!o.zh)add('span','pz','字典裡沒有這個字（可能是人名、地名或縮寫）');
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
 function seekFrac(f){
   if(AUD&&isFinite(AUD.el.duration)){
     const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
@@ -1024,7 +1085,7 @@ function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'
 $('bA').addEventListener('click',()=>{location.hash='grade6'});
 $('bB').addEventListener('click',()=>{location.hash='grade8'});
 $('bC').addEventListener('click',()=>{location.hash='advanced'});
-$('bN').addEventListener('click',()=>{notes=!notes;setNotes()});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
 window.addEventListener('hashchange',fromHash);
 fromHash();
 }
