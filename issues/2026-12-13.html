@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-13</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a gold medal on a blue ribbon on a stage with spotlights, a beam of light on a nerve cell, and two mirror-image hand-shaped molecules
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Sunday, 13 December 2026 · Space · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Two Spacecraft Split Up Above Mercury to Study It Together</h2>
+    <p class="sub" id="sub">After an eight-year journey, the European and Japanese mission BepiColombo has separated into two orbiters, the first time two spacecraft have been placed in orbit around the planet closest to the Sun.</p>
+    <p class="subzh zh">兩艘太空船在水星上空分開，要一起研究水星！歐洲和日本的 BepiColombo 任務飛了八年，分成兩艘軌道器，這是第一次有兩艘太空船同時繞行離太陽最近的行星</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a grey, cratered Mercury lit by a bright Sun on the left, with two small spacecraft moving apart above it, shown by two arrows, on a dark starry sky">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1630"/><stop offset="1" stop-color="#1b1033"/></linearGradient>
+        <radialGradient id="svg-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff9dc"/><stop offset=".35" stop-color="#ffd25e"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+        <radialGradient id="svg-merc" cx=".3" cy=".4" r=".8"><stop offset="0" stop-color="#e6e0d6"/><stop offset=".55" stop-color="#9c958c"/><stop offset="1" stop-color="#4a4540"/></radialGradient>
+        <clipPath id="svg-mclip"><circle cx="330" cy="235" r="120"/></clipPath>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <g fill="#ffffff" opacity=".75"><circle cx="470" cy="30" r="1.5"/><circle cx="420" cy="80" r="1.2"/><circle cx="200" cy="24" r="1.1"/><circle cx="505" cy="140" r="1.3"/><circle cx="150" cy="300" r="1"/><circle cx="300" cy="40" r="1"/><circle cx="240" cy="96" r="1.2"/></g>
+      <circle cx="0" cy="120" r="160" fill="url(#svg-sun)"/>
+      <circle cx="-10" cy="120" r="52" fill="#fff3b8"/>
+      <circle cx="330" cy="235" r="120" fill="url(#svg-merc)"/>
+      <g clip-path="url(#svg-mclip)" fill="#5d5750" opacity=".55">
+        <circle cx="290" cy="200" r="16"/><circle cx="360" cy="180" r="9"/><circle cx="380" cy="250" r="20"/><circle cx="270" cy="270" r="11"/><circle cx="330" cy="310" r="14"/><circle cx="420" cy="210" r="8"/>
+      </g>
+      <g transform="translate(190 80)">
+        <rect x="-10" y="-8" width="20" height="16" rx="2" fill="#d9e4ee"/>
+        <rect x="-44" y="-5" width="30" height="10" fill="#3b6fd1"/><rect x="14" y="-5" width="30" height="10" fill="#3b6fd1"/>
+      </g>
+      <g transform="translate(270 58)">
+        <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="#f2c14e"/>
+        <line x1="-12" y1="0" x2="-30" y2="0" stroke="#f2c14e" stroke-width="2"/><line x1="12" y1="0" x2="30" y2="0" stroke="#f2c14e" stroke-width="2"/>
+      </g>
+      <path d="M175 108 L150 124" stroke="#9be7ff" stroke-width="3" stroke-linecap="round"/><path d="M146 127 L150 114 L158 122 Z" fill="#9be7ff"/>
+      <path d="M288 40 L312 24" stroke="#9be7ff" stroke-width="3" stroke-linecap="round"/><path d="M316 21 L303 22 L310 32 Z" fill="#9be7ff"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0d1630" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>8 years</b><span>how long BepiColombo travelled after its launch on 20 October 2018</span><span class="zh fzh">BepiColombo 自 2018 年 10 月 20 日發射後飛行的時間</span><small>ESA · Reuters</small></div>
+  <div><b>8,847 km</b><span>height above Mercury where the two orbiters separated on 9 December</span><span class="zh fzh">兩艘軌道器 12 月 9 日分開時距離水星的高度</span><small>ESA · Reuters</small></div>
+  <div><b>2nd</b><span>mission ever to orbit Mercury, and the first with two spacecraft</span><span class="zh fzh">史上第二個繞行水星的任務，也是第一個有兩艘太空船的</span><small>ESA · Reuters</small></div>
+  <div><b>~430°C</b><span>daytime temperature on Mercury’s surface; nights fall to about −180°C</span><span class="zh fzh">水星白天的地表溫度；夜晚約降到攝氏零下 180 度</span><small>Reuters · Nature World News</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">The Sun’s gravity speeds up anything heading towards it<small>太陽引力會讓朝它飛去的東西加速</small></div>
+          <div class="box a">Nine flybys of Earth, Venus and Mercury slow BepiColombo down<small>飛掠地球、金星和水星九次，讓 BepiColombo 減速</small></div>
+          <div class="box a">The joined orbiters enter Mercury orbit on 21 November<small>連在一起的軌道器在 11 月 21 日進入水星軌道</small></div>
+        </div>
+        <div class="lbl">↓ then<span class="zh"> 接著</span></div>
+        <div class="row">
+          <div class="box b">On 9 December the two orbiters separate<small>12 月 9 日兩艘軌道器分開</small></div>
+          <div class="box b">MPO moves to a low orbit to study the surface<small>MPO 移到低軌道研究地表</small></div>
+          <div class="box b">Mio stays higher to study the magnetic field and solar wind<small>Mio 留在高處研究磁場和太陽風</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">From April 2027, scientists can measure Mercury from two places at once<small>從 2027 年 4 月起，科學家能同時從兩個位置測量水星</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>BepiColombo is a joint mission of ESA and JAXA, launched in October 2018<small>BepiColombo 是 ESA 和 JAXA 的合作任務，2018 年 10 月發射</small></li>
+        <li>The orbiters entered Mercury orbit in November despite a software glitch<small>儘管發生軟體故障，軌道器仍在 11 月進入水星軌道</small></li>
+        <li>They separated on 9 December (European time), about 8,847 km above Mercury<small>它們在 12 月 9 日（歐洲時間）於水星上方約 8,847 公里處分開</small></li>
+        <li>It is the second mission to orbit Mercury and the first with two orbiters<small>這是第二個繞行水星的任務，也是第一個有兩艘軌道器的</small></li>
+        <li>Mio’s signal came first, and MPO’s came about an hour later<small>Mio 的訊號先到，MPO 的訊號約一小時後才到</small></li>
+        <li>Science operations are planned to start in April 2027<small>科學觀測預計 2027 年 4 月開始</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Carole Mundell, ESA (to Reuters):</b> Mercury is “a very, very hostile environment”<small>ESA 的蒙德爾（對路透社）：水星是「非常、非常惡劣的環境」</small></li>
+        <li><b>Carole Mundell (ESA):</b> Mercury and Earth are the only rocky planets whose magnetic fields are generated in their cores<small>蒙德爾（ESA）：水星和地球是唯二磁場產生於核心的岩石行星</small></li>
+        <li><b>Josef Aschbacher, ESA (to Reuters):</b> “Now, actually, the work really starts.”<small>ESA 署長阿施巴赫（對路透社）：「現在，工作才真正開始。」</small></li>
+        <li><b>Hiroshi Yamakawa, JAXA (ESA statement):</b> the mission is “a symbol of the trust and cooperation that Japan and Europe have built over many years”<small>JAXA 理事長山川宏（ESA 新聞稿）：這項任務是「日本和歐洲多年來建立的信任與合作的象徵」</small></li>
+        <li><b>ESA:</b> both orbiters are healthy, and MPO should reach its 480 × 1,500 km science orbit in March 2027<small>ESA：兩艘軌道器都很健康，MPO 預計 2027 年 3 月進入 480 × 1,500 公里的科學軌道</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Check the time zone.</b> The separation happened at 23:47 on 9 December in Central Europe. In Taiwan, that was 06:47 on 10 December. Reports can give different dates for the same moment.<small>注意時區：分離發生在中歐時間 12 月 9 日 23:47，台灣時間是 12 月 10 日 06:47。同一刻，不同報導可能寫不同日期。</small></li>
+      <li><b>What does “first” mean?</b> BepiColombo is not the first mission to orbit Mercury. It is the second, but the first with two spacecraft. Read “first” claims carefully.<small>「第一」指的是什麼？BepiColombo 不是第一個繞行水星的任務，而是第二個，但它是第一個有兩艘太空船的。看到「第一」要仔細讀。</small></li>
+      <li><b>Rounded numbers.</b> ESA gives 8,847 km, while another report says “about 8,850 km”. Small differences like this usually come from rounding.<small>四捨五入：ESA 寫 8,847 公里，另一篇報導寫「約 8,850 公里」，這種小差異通常來自四捨五入。</small></li>
+      <li><b>Who is speaking?</b> ESA and JAXA describe their own mission, so their words are naturally proud. A news agency like Reuters adds outside facts and context.<small>是誰在說話？ESA 和 JAXA 在介紹自己的任務，語氣自然很驕傲；路透社這類通訊社會補充外部的事實與背景。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Europe and Japan worked together on BepiColombo. Should countries share big space missions, or is it better for each country to go alone?</b><br><span class="zh" style="color:var(--soft)">歐洲和日本合作完成 BepiColombo。大型太空任務應該由各國合作，還是各自進行比較好？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      A year on Mercury is very short! Mercury goes around the Sun in only about 88 Earth days, so you would have a birthday about every three months.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">水星上的一年非常短！水星繞太陽一圈只要大約 88 個地球日，所以大約每三個月就能過一次生日。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://kfgo.com/2026/12/10/bepicolombo-spacecraft-successfully-separates-into-two-in-mercury-orbit/">Reuters, via KFGO — BepiColombo spacecraft successfully separates into two in Mercury orbit (10 Dec 2026)</a></li>
+    <li><a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury">ESA — Arrival: BepiColombo becomes first two-spacecraft mission at Mercury (Dec 2026)</a></li>
+    <li><a href="https://www.sciencedaily.com/releases/2026/12/261210215136.htm">ESA, via ScienceDaily — After eight years in space, two spacecraft make history at Mercury (11 Dec 2026)</a></li>
+    <li><a href="https://www.natureworldnews.com/articles/74403/20261211/bepicolombo-splits-two-mercury-japans-mio-orbiter-separates-successfully.htm">Nature World News — BepiColombo splits in two at Mercury (11 Dec 2026)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/BepiColombo">Wikipedia — BepiColombo (flybys, the 2024 thruster problem and the mission’s name)</a></li>
+  </ol>
+</section>
+
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'Mercury is the smallest planet and the closest one to the Sun. Two spacecraft from Europe and Japan have just arrived there, and now they are working on their own.',
+secs:[
+['A long trip','漫長的旅程',
+ 'BepiColombo is a [[mission|任務|an important job, often a trip into space]] from Europe and Japan. It left Earth in October 2018. It travelled for about eight years to reach Mercury. On the way, it flew past Earth once, Venus twice and Mercury six times. These [[flybys|飛掠|trips close past a planet without stopping]] helped it slow down, because it is not easy to stop near the Sun.',
+ 'BepiColombo 是歐洲和日本的一項任務。它在 2018 年 10 月離開地球，飛了大約八年才到達水星。一路上，它飛掠地球一次、金星兩次、水星六次。這些飛掠幫助它減速，因為在太陽附近要停下來並不容易。'],
+['One becomes two','一分為二',
+ 'BepiColombo was really two spacecraft joined together. In November 2026, they started to [[orbit|繞行|travel around a planet again and again]] Mercury. On 9 December, they [[separated|分開|moved apart from each other]] about 8,847 kilometres above the planet. Europe’s spacecraft is called MPO. Japan’s spacecraft is called Mio. Mio sent its first signal home, and MPO’s signal came about an hour later.',
+ 'BepiColombo 其實是兩艘連在一起的太空船。2026 年 11 月，它們開始繞行水星。12 月 9 日，它們在水星上方約 8,847 公里處分開。歐洲的太空船叫 MPO，日本的叫 Mio。Mio 先把第一個訊號傳回地球，大約一小時後才收到 MPO 的訊號。'],
+['A very hard place','非常艱難的地方',
+ 'Mercury is a hard place for a spacecraft. In the day, its [[surface|表面|the outside or top part of something]] can get to about 430°C. At night, it can drop to about minus 180°C. There is also a lot of [[radiation|輻射|dangerous energy that comes from the Sun]]. Carole Mundell of the European Space Agency called it “a very, very [[hostile|惡劣的|very unfriendly and dangerous]] environment”.',
+ '水星對太空船來說是很艱難的地方。白天，表面溫度可以達到約攝氏 430 度；晚上可以降到約攝氏零下 180 度。那裡還有大量的輻射。歐洲太空總署的卡蘿・蒙德爾說，那是「非常、非常惡劣的環境」。'],
+['What comes next','接下來呢',
+ 'The two spacecraft will study Mercury in different ways. MPO will look at the ground and look for ice in dark [[craters|隕石坑|big round holes made when space rocks hit a planet]]. Mio will study Mercury’s [[magnetic field|磁場|an area of force around a magnet or a planet that you cannot see]]. Their science work will start in April 2027. Josef Aschbacher, the head of the European Space Agency, said, “Now, actually, the work really starts.”',
+ '兩艘太空船會用不同的方式研究水星。MPO 會觀察地面，並在黑暗的隕石坑裡尋找冰；Mio 會研究水星的磁場。它們的科學工作將在 2027 年 4 月開始。歐洲太空總署署長約瑟夫・阿施巴赫說：「現在，工作才真正開始。」']],
+qs:[
+['When did BepiColombo leave Earth?','BepiColombo 什麼時候離開地球？','In October 2018. 2018 年 10 月。'],
+['How many spacecraft were joined together?','有幾艘太空船連在一起？','Two. 兩艘。'],
+['Where did they separate?','它們在哪裡分開？','About 8,847 kilometres above Mercury. 在水星上方約 8,847 公里處。'],
+['How hot can Mercury’s surface get in the day?','水星表面白天可以多熱？','About 430°C. 大約攝氏 430 度。'],
+['When will the science work start?','科學工作什麼時候開始？','In April 2027. 2027 年 4 月。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new phone from Japan','Two spacecraft that are going to study the planet Mercury','A race between two cars','A new kind of star'],a:1,why:'The headline talks about two spacecraft and Mercury, and the picture shows two small spacecraft moving apart near a grey planet.',wzh:'標題提到兩艘太空船和水星，圖片中兩艘小太空船在一顆灰色行星旁分開。'},
+{q:'Which planet is closest to the Sun?',zh:'哪一顆行星離太陽最近？',o:['Venus','Earth','Mercury','Mars'],a:2,why:'Mercury is the closest planet to the Sun. Venus is second, and Earth is third.',wzh:'水星是離太陽最近的行星，金星第二，地球第三。'}],
+quiz:[
+{q:'Where is BepiColombo from?',zh:'BepiColombo 來自哪裡？',o:['Europe and Japan','America and China','India and Korea','Brazil and Canada'],a:0,why:'The article says BepiColombo is a mission from Europe and Japan.',wzh:'文章說 BepiColombo 是歐洲和日本的任務。'},
+{q:'What helped BepiColombo slow down?',zh:'什麼幫助 BepiColombo 減速？',o:['A big sail','Flybys of planets','A parachute','The Moon'],a:1,why:'It flew past Earth, Venus and Mercury, and these flybys helped it slow down.',wzh:'它飛掠地球、金星和水星，這些飛掠幫助它減速。'},
+{q:'Which spacecraft sent its signal home first?',zh:'哪一艘太空船先把訊號傳回地球？',o:['MPO','Both at the same time','Mio','Neither of them'],a:2,why:'Mio sent its first signal home, and MPO’s signal came about an hour later.',wzh:'Mio 先傳回訊號，大約一小時後才收到 MPO 的訊號。'},
+{q:'Why is Mercury a hard place for a spacecraft?',zh:'為什麼水星對太空船來說很艱難？',o:['It is cold all the time','It has big oceans','It has too many moons','It is very hot in the day and has a lot of radiation'],a:3,why:'The surface can reach about 430°C in the day, and there is a lot of radiation.',wzh:'白天表面可達約攝氏 430 度，而且有大量的輻射。'},
+{q:'What will Mio study?',zh:'Mio 會研究什麼？',o:['Mercury’s magnetic field','Mercury’s oceans','People on Mercury','Mercury’s rings'],a:0,why:'The article says Mio will study Mercury’s magnetic field.',wzh:'文章說 Mio 會研究水星的磁場。'}]},
+B:{name:'國二版 · B1–B2 · about 370 words',
+lead:'After an eight-year journey, the European and Japanese mission BepiColombo has split into two spacecraft above Mercury. It is the first time two orbiters have worked around the planet at the same time.',
+secs:[
+['The long way to Mercury','前往水星的漫長路程',
+ 'BepiColombo is a joint [[mission|任務|a planned trip or job with a special purpose]] of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA). It was [[launched|發射|sent up into space]] on 20 October 2018. Reaching Mercury is surprisingly hard, because a spacecraft falls faster and faster towards the Sun. To slow down, BepiColombo used nine flybys: one of Earth, two of Venus and six of Mercury. A problem with its engines in 2024 also added almost a year to the trip. The mission is named after Giuseppe “Bepi” Colombo, an Italian scientist who helped plan the route of an earlier spacecraft to Mercury. BepiColombo is only the third spacecraft ever to visit the planet.',
+ 'BepiColombo 是歐洲太空總署（ESA）和日本宇宙航空研究開發機構（JAXA）的合作任務，2018 年 10 月 20 日發射。到水星出奇地難，因為太空船會朝太陽越掉越快。為了減速，它飛掠了九次：地球一次、金星兩次、水星六次。2024 年引擎出問題，又讓旅程多了將近一年。任務以義大利科學家朱塞佩・「貝皮」・科倫坡命名，他曾協助規劃更早一艘水星探測船的路線。BepiColombo 只是史上第三艘造訪水星的太空船。'],
+['One spacecraft becomes two','一艘變兩艘',
+ 'The two orbiters entered orbit together on 21 November. A software [[glitch|小故障|a small problem that stops something working properly]] cut one engine burn short, so the team had to fix their path. Then, late on 9 December (European time), while controllers in Darmstadt, Germany, watched from about 200 million kilometres away, the spacecraft separated about 8,847 km above Mercury. A blade cut a wire, and a spring pushed them apart. According to Reuters, Japan’s orbiter, Mio, sent its first signal home, and Europe’s Mercury Planetary Orbiter (MPO) followed about an hour later. ESA said both were healthy.',
+ '兩艘軌道器在 11 月 21 日一起進入軌道。一個軟體小故障讓一次引擎點火提早結束，團隊只好修正路徑。12 月 9 日深夜（歐洲時間），在德國達姆施塔特的控制人員從約兩億公里外的地方注視下，兩艘太空船在水星上方約 8,847 公里處分開：刀片切斷一條線，彈簧把它們推開。路透社報導，日本的 Mio 先傳回訊號，歐洲的 MPO 大約一小時後才傳回。ESA 說兩艘都很健康。'],
+['Why Mercury is hard to study','為什麼水星很難研究',
+ 'Mercury is only a little larger than Earth’s Moon, and it is about 60% closer to the Sun than Earth is. Reuters reports that its daytime [[temperature|溫度|how hot or cold something is]] reaches about 430°C, while nights fall to about −180°C. “It’s hot, there’s lots of [[radiation|輻射|harmful energy sent out by the Sun]], there’s lots of charged particles,” said Carole Mundell, ESA’s director of science. “It’s a very, very [[hostile|惡劣的|very dangerous and difficult to work in]] environment.” Only one mission, NASA’s MESSENGER, had orbited Mercury before. It circled the planet from 2011 to 2015 and found ice in dark craters near the poles.',
+ '水星只比月球大一點，離太陽比地球近約六成。路透社報導，它白天溫度可達約攝氏 430 度，晚上則降到約零下 180 度。ESA 科學部主任卡蘿・蒙德爾說：「那裡很熱，有大量輻射和帶電粒子，是非常、非常惡劣的環境。」在這之前，只有美國太空總署的信使號繞行過水星；它在 2011 到 2015 年間繞行，並在兩極附近黑暗的隕石坑裡發現了冰。'],
+['Two jobs, one planet','兩份工作，一顆行星',
+ 'The two orbiters have different jobs. MPO will move into a lower, rounder orbit to [[map|繪製地圖|to make a drawing or picture of an area]] the surface, study what it is made of and look for water ice in dark craters near the poles. Mio will stay in a higher, longer orbit and study Mercury’s [[magnetic field|磁場|an area of force around a planet that you cannot see]] and how it meets the [[solar wind|太陽風|a stream of tiny pieces that blow out from the Sun]]. Over the next few months, Mio, which spins to keep itself steady, will open two long arms and four wire antennas. Science work is planned to start in April 2027. “Now, actually, the work really starts,” said ESA’s Director General, Josef Aschbacher.',
+ '兩艘軌道器分工不同。MPO 會移到更低、更圓的軌道，繪製地表地圖、研究地表成分，並在兩極附近黑暗的隕石坑裡找水冰。Mio 則留在較高、較扁長的軌道，研究水星的磁場以及它和太陽風的互動。接下來幾個月，靠自轉保持穩定的 Mio 會展開兩支長臂和四條線狀天線。科學工作預計 2027 年 4 月開始。ESA 署長阿施巴赫說：「現在，工作才真正開始。」']],
+qs:[
+['Which two space agencies run BepiColombo?','哪兩個太空機構負責 BepiColombo？','ESA and JAXA. 歐洲太空總署和日本宇宙航空研究開發機構。'],
+['How did BepiColombo slow down?','BepiColombo 怎麼減速？','It used nine flybys of Earth, Venus and Mercury. 飛掠地球、金星和水星共九次。'],
+['What happened because of the software glitch?','軟體小故障造成了什麼結果？','One engine burn was cut short, so the team had to fix their path. 一次引擎點火提早結束，團隊必須修正路徑。'],
+['According to Reuters, which orbiter sent its signal first?','根據路透社，哪一艘軌道器先傳回訊號？','Mio, Japan’s orbiter. 日本的 Mio。'],
+['What will Mio study?','Mio 會研究什麼？','Mercury’s magnetic field and how it meets the solar wind. 水星的磁場，以及它和太陽風的互動。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new mission to the Moon','A European and Japanese mission that split into two spacecraft at Mercury','A plan to build a city on Mercury','A satellite that fell to Earth'],a:1,why:'The headline says two spacecraft split up to study Mercury, and the picture shows two craft moving apart.',wzh:'標題說兩艘太空船分開來研究水星，圖片也畫出兩艘太空船分開。'},
+{q:'Why might it be difficult to send a spacecraft to the planet closest to the Sun?',zh:'為什麼把太空船送到離太陽最近的行星可能很困難？',o:['It is too far away to see','Mercury has no surface','Spacecraft cannot fly in space','The Sun’s strong pull and heat make it hard'],a:3,why:'Near the Sun, gravity pulls very strongly and it is extremely hot, so slowing down and staying safe is difficult.',wzh:'靠近太陽時引力很強、溫度極高，所以減速和保護太空船都很困難。'}],
+quiz:[
+{q:'When was BepiColombo launched?',zh:'BepiColombo 什麼時候發射？',o:['In November 2026','On 20 October 2018','In April 2027','In 2024'],a:1,why:'The article says it was launched on 20 October 2018.',wzh:'文章說它在 2018 年 10 月 20 日發射。'},
+{q:'Why is it hard to reach Mercury?',zh:'為什麼很難到達水星？',o:['A spacecraft falls faster and faster towards the Sun','Mercury moves away from the Sun','Mercury has thick clouds','There is no light near Mercury'],a:0,why:'A spacecraft speeds up as it falls towards the Sun, so it must find ways to slow down.',wzh:'太空船朝太陽掉落時會加速，所以必須想辦法減速。'},
+{q:'Who said Mercury is “a very, very hostile environment”?',zh:'是誰說水星是「非常、非常惡劣的環境」？',o:['Josef Aschbacher','Hiroshi Yamakawa','A Reuters reporter','Carole Mundell'],a:3,why:'Carole Mundell, ESA’s director of science, said this.',wzh:'這是 ESA 科學部主任卡蘿・蒙德爾說的。'},
+{q:'Which mission had orbited Mercury before BepiColombo?',zh:'在 BepiColombo 之前，哪一個任務繞行過水星？',o:['NASA’s MESSENGER','Apollo 11','No mission at all','Voyager 1'],a:0,why:'The article says only one mission, NASA’s MESSENGER, had orbited Mercury before.',wzh:'文章說之前只有美國太空總署的信使號繞行過水星。'},
+{q:'What will MPO do in its lower orbit?',zh:'MPO 在較低的軌道上會做什麼？',o:['Study only the solar wind','Land on the surface','Map the surface and look for ice','Fly back to Earth'],a:2,why:'MPO will map the surface, study what it is made of and look for water ice.',wzh:'MPO 會繪製地表地圖、研究成分並尋找水冰。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'Eight years after leaving Earth, BepiColombo has done something no mission had done at another planet: it has split in two. The European and Japanese orbiters now circling Mercury are designed to answer questions that a single spacecraft could not.',
+secs:[
+['A journey of patience','考驗耐心的旅程',
+ 'Launched on 20 October 2018, BepiColombo is a joint venture between the European Space Agency (ESA) and Japan’s space agency, JAXA. Getting there was less a matter of speed than of braking: a spacecraft heading inwards is constantly [[accelerated|加速|made to go faster]] by the Sun’s gravity. The mission therefore relied on nine [[gravity assists|重力助推|using a planet’s pull to change a spacecraft’s speed or path]], one at Earth, two at Venus and six at Mercury, to shed speed. A thruster fault found in 2024 forced a new route, pushing arrival back by about 11 months. The mission is named after the Italian scientist Giuseppe “Bepi” Colombo, who proposed the gravity-assist [[manoeuvre|操作；機動動作|a careful movement that needs skill and planning]] that sent NASA’s Mariner 10 past Mercury in 1974.',
+ '2018 年 10 月 20 日發射的 BepiColombo，是歐洲太空總署和日本 JAXA 的合作任務。去水星的關鍵不在速度，而在煞車：往內飛的太空船會不斷被太陽引力加速。因此任務靠九次重力助推（地球一次、金星兩次、水星六次）來減速。2024 年發現推進器故障，被迫改走新路線，抵達時間延後約 11 個月。任務以義大利科學家朱塞佩・「貝皮」・科倫坡命名，他提出的重力助推方法讓水手 10 號在 1974 年飛過水星。'],
+['A delicate separation','精細的分離',
+ 'Even arrival brought drama. When the still-joined orbiters were [[captured|捕獲|pulled into a fixed path around a planet]] by Mercury on 21 November, a software glitch ended a thruster burn early, leaving them in a wider orbit than planned. Engineers from ESA, JAXA and the manufacturer Airbus worked out a fix, and a final burn on 7 December put Mio on its intended path. Late on 9 December, controllers in Darmstadt, Germany, about 200 million kilometres away, gave the go-ahead. At 23:47 Central European Time, some 8,847 km above the surface, a blade cut the securing wire and a spring pushed the craft apart. Mio’s signal reached JAXA first; MPO, having rebooted to operate alone, was heard from about an hour later.',
+ '連抵達都充滿波折。11 月 21 日，仍連在一起的兩艘軌道器被水星捕獲時，軟體故障讓推進器點火提早結束，軌道比計畫的寬。ESA、JAXA 和製造商空中巴士想出修正方法，12 月 7 日的最後一次點火讓 Mio 進入預定路徑。12 月 9 日深夜，遠在約兩億公里外德國達姆施塔特的控制人員下令進行。中歐時間 23:47，在地表上方約 8,847 公里處，刀片切斷固定線，彈簧把兩艘推開。JAXA 先收到 Mio 的訊號；MPO 重新開機改為獨自運作，約一小時後才傳回訊號。'],
+['A planet that resists exploration','難以探索的行星',
+ 'Mercury is only slightly larger than Earth’s Moon, yet it remains the least explored of the four inner planets. Reuters notes that daytime temperatures reach about 430°C and nights [[plunge|驟降|fall suddenly and by a large amount]] to roughly −180°C, while radiation and charged particles from the Sun [[batter|猛烈打擊|hit again and again with great force]] anything nearby. Carole Mundell, ESA’s director of science, called it “a very, very hostile environment.” She also pointed out that Mercury and Earth are the only rocky planets in the Solar System whose magnetic fields are generated in their cores, which makes Mercury a useful natural [[laboratory|實驗室|a place where scientists test and study things]]. NASA’s MESSENGER, which orbited from 2011 to 2015, mapped the planet, yet questions about its magnetic field, its polar ice and the strange “hollows” on its surface remain.',
+ '水星只比月球稍大，卻仍是四顆內行星中探索最少的。路透社指出，水星白天溫度約攝氏 430 度，夜晚驟降到約零下 180 度，太陽的輻射和帶電粒子還不斷衝擊附近的一切。ESA 科學部主任蒙德爾稱之為「非常、非常惡劣的環境」。她也指出，水星和地球是太陽系中唯二磁場產生於核心的岩石行星，這讓水星成為很有用的天然實驗室。信使號在 2011 到 2015 年間繞行並繪製了水星地圖，但關於它的磁場、極區冰和地表奇特「凹地」的問題仍未解開。'],
+['Why two orbiters matter','為什麼兩艘很重要',
+ 'The real value of the mission lies in [[coordination|協調合作|working together in an organised way]]. In effect, MPO will look down while Mio looks around. Settling by March 2027 into a low orbit of 480 by 1,500 km, MPO will map the surface and its chemistry and search polar craters for ice. Mio, the first spacecraft to keep itself steady by spinning at Mercury, will study the magnetic field and how it reacts to the [[solar wind|太陽風|a stream of charged particles flowing out from the Sun]]. Working as a pair, the two craft can measure Mercury’s surroundings from two places at the same time. First, though, MPO is due to release Mio’s sunshield on 16 December, and over the coming months Mio will unfold two booms and four wire antennas. Science operations are scheduled to begin in April 2027. ESA’s director general, Josef Aschbacher, summed up the mood: “Now, actually, the work really starts.” For JAXA’s president, Hiroshi Yamakawa, the mission is also “a symbol of the trust and cooperation that Japan and Europe have built over many years.”',
+ '這項任務真正的價值在於協調合作。實際上，MPO 負責往下看，Mio 負責看四周。MPO 會在 2027 年 3 月前進入 480 乘 1,500 公里的低軌道，繪製地表與化學成分，並在極區隕石坑中找冰。Mio 是第一艘在水星靠自轉保持穩定的太空船，會研究磁場和它對太陽風的反應。兩艘一起，就能同時從兩個位置測量水星周圍的環境。不過在那之前，MPO 預定 12 月 16 日拋開 Mio 的遮陽罩，接下來幾個月 Mio 也會展開兩支吊桿和四條線狀天線。科學觀測預計 2027 年 4 月開始。ESA 署長阿施巴赫說：「現在，工作才真正開始。」JAXA 理事長山川宏則說，這項任務也是「日本和歐洲多年來建立的信任與合作的象徵」。']],
+qs:[
+['Why did BepiColombo need gravity assists?','BepiColombo 為什麼需要重力助推？','To lose speed, because the Sun’s gravity keeps speeding up a spacecraft heading inwards. 為了減速，因為往內飛的太空船會一直被太陽引力加速。'],
+['What problem happened on 21 November, and how was it solved?','11 月 21 日出了什麼問題？怎麼解決的？','A software glitch ended a thruster burn early; ESA, JAXA and Airbus worked out a fix, and a final burn on 7 December finished the job. 軟體故障讓推進器點火提早結束；ESA、JAXA 和空中巴士想出修正方法，12 月 7 日的最後一次點火完成任務。'],
+['How were the two orbiters pushed apart?','兩艘軌道器是怎麼被推開的？','A blade cut the securing wire, and a spring pushed them apart. 刀片切斷固定線，再由彈簧把它們推開。'],
+['Why does Carole Mundell think Mercury can help us understand Earth?','蒙德爾為什麼認為水星能幫助我們了解地球？','Mercury and Earth are the only rocky planets whose magnetic fields are generated in their cores. 水星和地球是唯二磁場產生於核心的岩石行星。'],
+['What is the advantage of having two orbiters?','有兩艘軌道器有什麼好處？','They can measure Mercury from two places at the same time, with one looking at the surface and one at its surroundings. 能同時從兩個位置測量水星，一艘看地表，一艘看周圍環境。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A spacecraft that crashed into Mercury','A new telescope on Earth','A study about the Moon','A two-part mission that has started to orbit Mercury'],a:3,why:'The headline and the picture show two spacecraft splitting up near Mercury to study it.',wzh:'標題和圖片都顯示兩艘太空船在水星附近分開，準備研究它。'},
+{q:'Which of these is true about Mercury?',zh:'下列關於水星的敘述，哪一個是正確的？',o:['It is the planet closest to the Sun','It has many moons','It is bigger than Earth','It has rings like Saturn'],a:0,why:'Mercury is the closest planet to the Sun. It has no moons or rings and is much smaller than Earth.',wzh:'水星是離太陽最近的行星，沒有衛星也沒有環，而且比地球小很多。'}],
+quiz:[
+{q:'What does “less a matter of speed than of braking” mean?',zh:'「與其說是速度問題，不如說是煞車問題」是什麼意思？',o:['Speed was more important than braking','The main challenge was slowing down, not going fast','The spacecraft had no brakes','Braking was not needed'],a:1,why:'The writer means the hard part was losing speed, because the Sun’s gravity keeps speeding the craft up.',wzh:'作者的意思是難處在於減速，因為太陽引力會一直讓太空船加速。'},
+{q:'Who called BepiColombo “a symbol of the trust and cooperation” between Japan and Europe?',zh:'是誰說 BepiColombo 是日本與歐洲「信任與合作的象徵」？',o:['Hiroshi Yamakawa','Carole Mundell','Josef Aschbacher','Giuseppe Colombo'],a:0,why:'JAXA’s president, Hiroshi Yamakawa, said this.',wzh:'這是 JAXA 理事長山川宏說的。'},
+{q:'Why does the writer mention that the controllers were about 200 million kilometres away?',zh:'作者為什麼提到控制人員在約兩億公里外？',o:['To show that Mercury is farther away than the Sun','To compare Mercury with the Moon','To show how far away the team was when it managed the separation','To give the size of MPO’s orbit'],a:2,why:'It stresses how difficult it was to control such a careful step from so far away.',wzh:'這強調了要從那麼遠的地方控制如此精細的步驟有多困難。'},
+{q:'In section 3, “batter” is closest in meaning to …',zh:'第 3 段的 batter 意思最接近……',o:['protect','cool down','ignore','hit hard again and again'],a:3,why:'Radiation and charged particles keep hitting anything near Mercury with great force.',wzh:'輻射和帶電粒子不斷猛烈衝擊水星附近的一切。'},
+{q:'Which statement does the article give as Reuters’ information, not as words from ESA or JAXA officials?',zh:'哪一個說法在文章中是路透社提供的資訊，而不是 ESA 或 JAXA 官員說的？',o:['Mercury and Earth are the only rocky planets with core-generated magnetic fields','Daytime temperatures reach about 430°C and nights fall to about −180°C','The work really starts now','BepiColombo is a symbol of trust and cooperation'],a:1,why:'The article says “Reuters notes” before the temperature figures. The other three are said by Mundell, Aschbacher and Yamakawa.',wzh:'文章在溫度數字前寫了「路透社指出」，其他三個分別是蒙德爾、阿施巴赫和山川宏說的。'}]}
+};
+const V=[
+['mission','n.','/ˈmɪʃn/','an important job, often a trip into space','任務','A','BepiColombo is a {mission} from Europe and Japan.','BepiColombo 是歐洲和日本的一項{任務}。'],
+['flyby','n.','/ˈflaɪbaɪ/','a trip close past a planet without stopping','飛掠','A','These {flybys} helped it slow down.','這些{飛掠}幫助它減速。'],
+['orbit','v.','/ˈɔːbɪt/','to travel around a planet or star again and again','繞行（軌道運行）','A','In November 2026, they started to {orbit} Mercury.','2026 年 11 月，它們開始{繞行}水星。'],
+['separate','v.','/ˈsepəreɪt/','to move apart from each other','分開','A','On 9 December, they {separated} above the planet.','12 月 9 日，它們在這顆行星上空{分開}了。'],
+['surface','n.','/ˈsɜːfɪs/','the outside or top part of something','表面','A','In the day, its {surface} can get to about 430°C.','白天，它的{表面}可以達到約攝氏 430 度。'],
+['crater','n.','/ˈkreɪtə/','a big round hole made when a space rock hits a planet','隕石坑','A','MPO will look for ice in dark {craters}.','MPO 會在黑暗的{隕石坑}裡尋找冰。'],
+['launch','v.','/lɔːntʃ/','to send something up into space','發射','B','It was {launched} on 20 October 2018.','它在 2018 年 10 月 20 日{發射}。'],
+['glitch','n.','/ɡlɪtʃ/','a small problem that stops something working properly','小故障','B','A software {glitch} cut one engine burn short.','一個軟體{小故障}讓一次引擎點火提早結束。'],
+['temperature','n.','/ˈtemprətʃə/','how hot or cold something is','溫度','B','Its daytime {temperature} reaches about 430°C.','它白天的{溫度}達到約攝氏 430 度。'],
+['radiation','n.','/ˌreɪdiˈeɪʃn/','harmful energy sent out by the Sun','輻射','B','There’s lots of {radiation} near Mercury.','水星附近有大量的{輻射}。'],
+['hostile','adj.','/ˈhɒstaɪl/','very dangerous and difficult to live or work in','惡劣的','B','It’s a very, very {hostile} environment.','那是一個非常、非常{惡劣的}環境。'],
+['map','v.','/mæp/','to make a drawing or picture of an area','繪製地圖','B','MPO will {map} the surface.','MPO 會為地表{繪製地圖}。'],
+['accelerate','v.','/əkˈseləreɪt/','to make something go faster','加速','C','A spacecraft heading inwards is constantly {accelerated} by the Sun’s gravity.','往內飛的太空船不斷被太陽的引力{加速}。'],
+['manoeuvre','n.','/məˈnuːvə/','a careful movement that needs skill and planning','操作；機動動作','C','Colombo proposed the gravity-assist {manoeuvre} that sent Mariner 10 past Mercury.','科倫坡提出了讓水手 10 號飛過水星的重力助推{操作}。'],
+['capture','v.','/ˈkæptʃə/','to pull something into a fixed path around a planet','捕獲','C','The orbiters were {captured} by Mercury on 21 November.','兩艘軌道器在 11 月 21 日被水星{捕獲}。'],
+['plunge','v.','/plʌndʒ/','to fall suddenly and by a large amount','驟降','C','Nights {plunge} to roughly −180°C.','夜晚溫度{驟降}到約攝氏零下 180 度。'],
+['batter','v.','/ˈbætə/','to hit again and again with great force','猛烈打擊','C','Radiation and charged particles {batter} anything nearby.','輻射和帶電粒子{猛烈打擊}附近的一切。'],
+['coordination','n.','/kəʊˌɔːdɪˈneɪʃn/','working together in an organised way','協調合作','C','The real value of the mission lies in {coordination}.','這項任務真正的價值在於{協調合作}。']];
+const GR={
+A:[['Past simple','過去簡單式','It <b>left</b> Earth in October 2018. It <b>travelled</b> for about eight years.','說過去已經發生的事用過去簡單式；不規則動詞如 leave → left 要特別記。'],
+['can for what is possible','用 can 表示「可能會」','In the day, its surface <b>can get</b> to about 430°C.','can + 原形動詞，可以表示某件事「有可能發生」，不一定每次都這樣。'],
+['will for the future','用 will 說未來','Their science work <b>will start</b> in April 2027.','will + 原形動詞表示未來會發生的事或計畫。']],
+B:[['Passive voice','被動語態','It <b>was launched</b> on 20 October 2018.','be + 過去分詞，重點放在接受動作的事物（太空船被發射），不必說是誰做的。'],
+['so for a result','用 so 表示結果','A software glitch cut one engine burn short, <b>so</b> the team had to fix their path.','so 連接原因和結果：前面是原因，後面是因此發生的事。'],
+['while for contrast','用 while 表示對比','Its daytime temperature reaches about 430°C, <b>while</b> nights fall to about −180°C.','while 可以連接兩個對比的事實，意思接近「而」。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Launched on 20 October 2018</b>, BepiColombo is a joint venture between ESA and JAXA.','過去分詞片語放句首，補充主詞的背景，讓句子更精簡；Settling by March 2027 into a low orbit 則是現在分詞的同類用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, MPO will look down while Mio looks around.','in effect 用來總結前面的內容，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','Getting there was <b>less</b> a matter of speed <b>than</b> of braking.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
