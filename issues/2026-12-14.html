@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-14</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a dry lakeshore at sunset with an elephant outline in the distance, a big tusk and two sharp stone tools and a round hammerstone in front
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Monday, 14 December 2026 · History · Science · Africa</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Stone Tools Show Human Relatives Cut Up an Elephant 2.6 Million Years Ago</h2>
+    <p class="sub" id="sub">At a lakeshore site in Ethiopia, scientists found more than 500 stone tools beside the bones of a giant elephant, the oldest known evidence of elephant butchery.</p>
+    <p class="subzh zh">石器顯示：260 萬年前的人類遠親曾切割大象！科學家在衣索比亞一處古老湖岸，發現一頭巨大大象的骨頭旁有 500 多件石器，這是目前已知最古老的大象屠宰證據。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a lakeshore at sunset with the outline of an elephant in the distance, and a large tusk, two sharp stone tools and a round hammerstone in the front">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c37a"/><stop offset=".6" stop-color="#f19a5b"/><stop offset="1" stop-color="#d9764a"/></linearGradient>
+        <linearGradient id="svg-lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fa3b8"/><stop offset="1" stop-color="#2f6f86"/></linearGradient>
+        <linearGradient id="svg-mud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5784f"/><stop offset="1" stop-color="#6b4a30"/></linearGradient>
+        <radialGradient id="svg-sunglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4cf"/><stop offset=".5" stop-color="#ffd98a"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-dusk)"/>
+      <circle cx="400" cy="120" r="70" fill="url(#svg-sunglow)"/>
+      <circle cx="400" cy="120" r="30" fill="#fff1c4"/>
+      <path d="M0 165 Q90 140 180 160 T360 150 T520 158 V200 H0 Z" fill="#b5835a" opacity=".55"/>
+      <rect y="175" width="520" height="40" fill="url(#svg-lake)"/>
+      <path d="M0 205 Q130 195 260 206 T520 202 V340 H0 Z" fill="url(#svg-mud)"/>
+      <g fill="#5b3a26" opacity=".8" transform="translate(110 118)">
+        <ellipse cx="40" cy="30" rx="42" ry="26"/>
+        <circle cx="86" cy="20" r="17"/>
+        <path d="M98 26 Q112 44 104 64" stroke="#5b3a26" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <rect x="10" y="44" width="10" height="26" rx="3"/><rect x="28" y="46" width="10" height="24" rx="3"/><rect x="50" y="46" width="10" height="24" rx="3"/><rect x="66" y="44" width="10" height="26" rx="3"/>
+      </g>
+      <path d="M250 300 Q330 250 430 262" stroke="#f3ead6" stroke-width="16" fill="none" stroke-linecap="round"/>
+      <path d="M250 300 Q330 250 430 262" stroke="#d9cdb2" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/>
+      <polygon points="150,300 178,262 196,298" fill="#4a4f5c"/><polygon points="160,296 178,268 188,294" fill="#6b7282"/>
+      <polygon points="200,312 236,286 238,316" fill="#3d4250"/><polygon points="208,310 232,292 233,312" fill="#5d6474"/>
+      <ellipse cx="460" cy="306" rx="26" ry="20" fill="#7c7466"/><ellipse cx="452" cy="300" rx="10" ry="6" fill="#9b9384"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#3b2416" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>2.6 million</b><span>years ago, when the elephant was cut up beside a lake in Ethiopia</span><span class="zh fzh">大象在衣索比亞湖邊被切割的時間（距今年數）</span><small>Reuters · National Geographic</small></div>
+  <div><b>500+</b><span>stone tools found with the elephant’s bones</span><span class="zh fzh">和大象骨頭一起找到的石器數量</span><small>Reuters · National Geographic · Archaeology</small></div>
+  <div><b>2</b><span>hammerstones, round stones used to hit and break other stones</span><span class="zh fzh">石鎚的數量，用來敲打、打碎其他石頭的圓石</span><small>National Geographic · Archaeology</small></div>
+  <div><b>3</b><span>groups of human relatives that could have made the tools</span><span class="zh fzh">可能製作這些石器的人類遠親類群數</span><small>Reuters · National Geographic</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">A giant elephant dies on a lakeshore<small>一頭巨大的大象死在湖岸上</small></div>
+          <div class="box a">Human relatives carry stones there and make sharp tools<small>人類遠親把石頭搬到那裡，做成鋒利的工具</small></div>
+          <div class="box a">They cut meat while crocodiles and hyenas want it too<small>他們切肉時，鱷魚和鬣狗也想分一杯羹</small></div>
+        </div>
+        <div class="lbl">↓ then<span class="zh"> 接著</span></div>
+        <div class="row">
+          <div class="box b">Mud from a rising lake covers everything<small>上漲的湖水帶來泥土，把一切蓋住</small></div>
+          <div class="box b">Bones, tools and cut marks stay safe for millions of years<small>骨頭、工具和切痕保存了數百萬年</small></div>
+          <div class="box b">Scientists dig up more than 500 tools and marked bones<small>科學家挖出 500 多件工具和有痕跡的骨頭</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">It is the oldest known evidence of elephant butchery<small>這是目前已知最古老的大象屠宰證據</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The site is about 2.6 million years old, in the Afar region of north-eastern Ethiopia<small>遺址距今約 260 萬年，位於衣索比亞東北部的阿法爾地區</small></li>
+        <li>The elephant was an extinct kind, bigger than today’s elephants<small>這頭大象屬於已滅絕的種類，比現在的大象更大</small></li>
+        <li>More than 500 stone tools were found, in the Oldowan style<small>找到 500 多件奧杜韋式石器</small></li>
+        <li>A rib has cut marks; crocodile bite marks and hyena droppings were also found<small>一根肋骨上有切痕，也發現鱷魚咬痕和鬣狗糞便</small></li>
+        <li>Nobody knows yet which species made the tools<small>目前還不知道是哪個物種做了這些工具</small></li>
+        <li>The study was led by David Braun and published in Nature<small>研究由大衛・布朗主持，發表在《自然》期刊</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>David Braun (to Reuters):</b> “This is the oldest known evidence of elephant butchery”<small>布朗（對路透社）：「這是已知最古老的大象屠宰證據」</small></li>
+        <li><b>Niguss Baraki (to Reuters):</b> “It is tempting to point to Homo, but that assumption no longer holds.”<small>巴拉基（對路透社）：「很容易就想說是人屬，但這個假設已經站不住了。」</small></li>
+        <li><b>Reuters:</b> the elephant was Elephas shungurensis and weighed about 10 tons; Popular Science says about 11 tons<small>路透社：這頭大象是 Elephas shungurensis，約 10 噸重；《大眾科學》則說約 11 噸</small></li>
+        <li><b>National Geographic:</b> the record before this was a 1.78-million-year-old site at Olduvai Gorge, Tanzania<small>國家地理：之前的紀錄是坦尚尼亞奧杜韋峽谷一處 178 萬年前的遺址</small></li>
+        <li><b>Manuel Domínguez-Rodrigo, Rice University (to National Geographic):</b> the marks could have other causes, such as crocodile bites, trampling or roots<small>萊斯大學的多明格斯・羅德里戈（對國家地理）：這些痕跡可能另有原因，例如鱷魚咬、踩踏或植物根</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Read past the headline.</b> One headline called this an “elephant hunt”, but the article itself, and Reuters, say there is no sign the elephant was hunted.<small>不要只看標題：有一則標題寫「獵象」，但那篇文章本身和路透社都說，沒有跡象顯示大象是被獵殺的。</small></li>
+      <li><b>Estimates can differ.</b> Reuters says the elephant weighed about 10 tons, and Popular Science says about 11 tons. Nobody weighed it, so these are estimates.<small>估計值可能不同：路透社說大象約 10 噸，《大眾科學》說約 11 噸。沒有人真的秤過，所以都是估計。</small></li>
+      <li><b>“Oldest known” means “so far”.</b> It is the oldest evidence found until now. A future discovery could break the record.<small>「已知最古老」是指「到目前為止」：未來的新發現可能打破紀錄。</small></li>
+      <li><b>Listen to outside experts.</b> Several scientists who were not in the team agree with it, but one thinks some marks may have other causes. Good reports show both.<small>聽聽團隊以外的專家：幾位沒參與研究的科學家同意結論，但有一位認為部分痕跡可能另有原因。好的報導會兩邊都呈現。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>What helped these early human relatives most: their stone tools or their teamwork?</b><br><span class="zh" style="color:var(--soft)">對這些早期人類遠親來說，最有幫助的是石器還是團隊合作？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      The name “Oldowan” comes from Olduvai Gorge in Tanzania, where scientists first studied this kind of simple stone tool. Today, African elephants are the largest animals living on land.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">「奧杜韋式」這個名稱來自坦尚尼亞的奧杜韋峽谷，科學家最早在那裡研究這種簡單的石器。現在，非洲象是陸地上最大的動物。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://dawn.com/news/2050127">Reuters, via Dawn — Here’s how human forerunners butchered an elephant 2.6 million years ago (9 Dec 2026)</a></li>
+    <li><a href="https://www.nationalgeographic.com/history/article/oldest-elephant-butchery-site">National Geographic — Scientists unearth oldest evidence of ancient hominins butchering an elephant (Dec 2026)</a></li>
+    <li><a href="https://archaeology.org/news/2026/12/11/butchered-elephant-carcass-dated-to-2-6-million-years-ago/">Archaeology Magazine — Butchered elephant carcass dated to 2.6 million years ago (11 Dec 2026)</a></li>
+    <li><a href="https://www.popsci.com/science/earliest-known-elephant-hunt-ethiopia/">Popular Science — Earliest known elephant hunt discovered in Ethiopia (Dec 2026)</a></li>
+    <li><a href="https://www.devdiscourse.com/article/international/4019679-reuters-science-news-summary">Reuters Science News Summary, via Devdiscourse (11 Dec 2026)</a></li>
+  </ol>
+</section>
+
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'Scientists in Ethiopia have found the oldest signs that early human relatives cut meat from an elephant. It happened about 2.6 million years ago.',
+secs:[
+['A find by an old lake','古老湖邊的發現',
+ 'About 2.6 million years ago, a very big elephant died next to a lake in Ethiopia, in Africa. It was larger than the elephants we see today. Soon after, mud from the lake covered its bones. The mud kept everything safe for millions of years. Now scientists have dug up the bones and found many [[clues|線索|things that help you find an answer]] around them.',
+ '大約 260 萬年前，一頭非常大的大象死在非洲衣索比亞的一座湖邊。牠比我們現在看到的大象還大。不久之後，湖裡的泥土蓋住了牠的骨頭，把一切保存了數百萬年。現在科學家挖出這些骨頭，並在周圍找到許多線索。'],
+['Sharp stone tools','鋒利的石器',
+ 'Next to the bones, the team found more than 500 stone [[tools|工具|things you hold in your hand to help you do a job]]. Early human relatives made them by hitting one stone with another to get a sharp edge. The team also found two hammerstones. One elephant [[rib|肋骨|one of the curved bones around the chest]] has cut marks on it. This shows that someone cut meat from the bones.',
+ '在骨頭旁邊，研究團隊找到 500 多件石器。早期的人類遠親用一塊石頭敲打另一塊石頭，做出鋒利的邊緣。團隊還找到兩塊石鎚。一根大象肋骨上有切痕，顯示有人從骨頭上切下肉來。'],
+['Other hungry animals','其他飢餓的動物',
+ 'They were not the only ones at the elephant. Some bones have bite marks from crocodiles, and the team found very old hyena [[droppings|糞便|solid waste from an animal]] nearby. So the early human relatives had to work fast and work together. Scientists say there is no sign that they [[hunted|獵殺|chased and killed an animal for food]] the elephant. It probably died on its own.',
+ '在大象旁邊的不只有他們。有些骨頭上有鱷魚的咬痕，附近還有很古老的鬣狗糞便。所以早期人類遠親必須動作快，而且一起合作。科學家說，沒有跡象顯示他們獵殺了這頭大象，牠可能是自己死掉的。'],
+['Who made the tools?','誰做了這些工具？',
+ 'Nobody knows who made the tools. Three kinds of early human relatives lived in the area at that time. Our own [[species|物種|a group of living things of the same kind]], Homo sapiens, came much later, about 300,000 years ago. The study is in the science journal Nature. Niguss Baraki, one of the scientists, said, “Unfortunately, we cannot say which species did it yet.”',
+ '沒有人知道是誰做了這些工具。當時有三種早期人類遠親住在那一帶。我們自己這個物種「智人」出現得晚很多，大約在 30 萬年前。這項研究刊登在科學期刊《自然》。研究人員之一尼古斯・巴拉基說：「很可惜，我們還不能說是哪個物種做的。」']],
+qs:[
+['Where did the elephant die?','大象死在哪裡？','Next to a lake in Ethiopia, in Africa. 在非洲衣索比亞的一座湖邊。'],
+['What kept the bones safe?','什麼讓骨頭保存下來？','Mud from the lake covered them. 湖裡的泥土把它們蓋住了。'],
+['How many stone tools did the team find?','研究團隊找到多少件石器？','More than 500. 500 多件。'],
+['Which other animals came to the elephant?','還有哪些動物來到大象旁邊？','Crocodiles and hyenas. 鱷魚和鬣狗。'],
+['Do scientists know who made the tools?','科學家知道是誰做了這些工具嗎？','No, they do not know yet. 不知道，目前還不知道。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A zoo that has a new baby elephant','Very old stone tools found next to the bones of an elephant','A race between elephants','A new kind of metal knife'],a:1,why:'The headline talks about stone tools and an elephant 2.6 million years ago, and the picture shows a tusk and stones.',wzh:'標題提到 260 萬年前的石器和大象，圖片裡也有象牙和石頭。'},
+{q:'Long, long ago, before people could make metal, what did they often use to make tools?',zh:'很久很久以前，人們還不會製造金屬時，常用什麼來做工具？',o:['Plastic','Glass','Stone','Paper'],a:2,why:'Before metal, people made tools from stone, and some stone tools are millions of years old.',wzh:'在有金屬之前，人們用石頭做工具，有些石器已經有數百萬年歷史。'}],
+quiz:[
+{q:'How old is the find?',zh:'這項發現有多古老？',o:['About 2.6 million years old','About 2,600 years old','About 300,000 years old','About 26 years old'],a:0,why:'The article says it happened about 2.6 million years ago.',wzh:'文章說那是大約 260 萬年前發生的事。'},
+{q:'How did the early human relatives make sharp tools?',zh:'早期人類遠親怎麼做出鋒利的工具？',o:['They used fire','They hit one stone with another','They bought them','They used elephant bones'],a:1,why:'They hit one stone with another to get a sharp edge.',wzh:'他們用一塊石頭敲打另一塊石頭，做出鋒利的邊緣。'},
+{q:'What do the cut marks on the rib show?',zh:'肋骨上的切痕顯示什麼？',o:['The elephant was very old','A crocodile ate the rib','Someone cut meat from the bones','The bones were broken by mud'],a:2,why:'The cut marks show that someone cut meat from the bones.',wzh:'切痕顯示有人從骨頭上切下肉來。'},
+{q:'Why did the early human relatives have to work fast?',zh:'為什麼早期人類遠親必須動作快？',o:['It was going to rain','The lake was too cold','They wanted to go home','Crocodiles and hyenas wanted the meat too'],a:3,why:'Other hungry animals, like crocodiles and hyenas, were also at the elephant.',wzh:'鱷魚和鬣狗等其他飢餓的動物也在大象旁邊。'},
+{q:'When did our own species, Homo sapiens, appear?',zh:'我們自己的物種「智人」什麼時候出現？',o:['About 2.6 million years ago','About 300,000 years ago','About 500 years ago','At the same time as the elephant'],a:1,why:'The article says Homo sapiens came much later, about 300,000 years ago.',wzh:'文章說智人出現得晚很多，大約在 30 萬年前。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:'A team working in Ethiopia has found the oldest known evidence of human relatives butchering an elephant. The 2.6-million-year-old site shows planning, teamwork and a dangerous contest for food with other animals.',
+secs:[
+['An elephant by the lake','湖邊的大象',
+ 'About 2.6 million years ago, a huge elephant died on the muddy shore of a lake in what is now the Afar region of north-eastern Ethiopia. It belonged to an [[extinct|滅絕的|no longer living anywhere on Earth]] species that was bigger than today’s elephants, and Reuters reports that it may have weighed about 10 tons. Rising lake water soon covered the body with mud, which [[preserved|保存|kept something in good condition for a long time]] the bones and the objects around them. The study, led by David Braun of George Washington University, was published on 9 December in the journal Nature. According to National Geographic, the team first spotted part of the elephant’s tusk in 2018 and then spent years digging carefully at the site.',
+ '大約 260 萬年前，一頭巨大的大象死在今天衣索比亞東北部阿法爾地區的一座泥濘湖岸上。牠屬於一個已滅絕、比現代大象更大的物種，路透社報導牠可能重約 10 噸。上漲的湖水很快用泥土蓋住牠，把骨頭和周圍的物品保存下來。這項由喬治華盛頓大學大衛・布朗主持的研究，12 月 9 日刊登在《自然》期刊。據國家地理報導，團隊在 2018 年先發現一段象牙，之後花了好幾年仔細挖掘。'],
+['Tools made on the spot','當場製作的工具',
+ 'The team found more than 500 stone tools, including two hammerstones. The tools are in the Oldowan style, made by striking one stone against another to create sharp edges. Many pieces fit back together like a [[puzzle|拼圖|a game where you put pieces together to make a picture]], which shows that larger stones were carried to the site and broken there. This kind of rock is not found naturally at the site. Cut marks on a rib show that the tool-makers removed meat from the bones. Braun called it “the oldest known evidence of elephant butchery.”',
+ '研究團隊找到 500 多件石器，其中包括兩塊石鎚。這些是奧杜韋式石器，用一塊石頭敲擊另一塊，做出鋒利的邊緣。許多碎片能像拼圖一樣拼回去，顯示較大的石頭是被搬到現場再敲開的。遺址本身並沒有這種岩石。肋骨上的切痕顯示製作工具的人把肉從骨頭上切下來。布朗稱這是「已知最古老的大象屠宰證據」。'],
+['Dangerous neighbours','危險的鄰居',
+ 'The early human relatives were not alone. Crocodile bite marks on the bones and [[fossilised|變成化石的|turned into stone over a very long time]] hyena droppings nearby show that other animals wanted the meat too. Reuters says there is no sign that the elephant was hunted, because weapons strong enough to kill it are not thought to have existed yet. Instead, the group seems to have [[scavenged|撿食（已死動物）|took food from an animal that was already dead]] the body. Braun described the tool-makers as “small-bodied, small-brained relative to us,” with “no fire and no weapons to speak of.”',
+ '早期人類遠親並不孤單。骨頭上的鱷魚咬痕和附近變成化石的鬣狗糞便，顯示其他動物也想吃這些肉。路透社說，沒有跡象顯示大象是被獵殺的，因為當時應該還沒有強到能殺死大象的武器。這群人比較像是撿食已經死掉的大象。布朗形容這些製作工具的人「和我們相比身體小、腦也小」，而且「沒有火，也幾乎沒有武器」。'],
+['A mystery remains','謎團仍在',
+ 'Which species made the tools is still unknown. Three groups of early human relatives lived in East Africa at the time: an early kind of Homo, Australopithecus and Paranthropus. “It is tempting to point to Homo, but that [[assumption|假設|something you believe is true without proof]] no longer holds,” said co-author Niguss Baraki. Our own species, Homo sapiens, did not appear until about 300,000 years ago, more than two million years later. Not every expert is convinced by the study, either. National Geographic reports that Manuel Domínguez-Rodrigo of Rice University thinks the marks could have other causes, such as crocodile bites or [[trampling|踩踏|stepping heavily on something again and again]].',
+ '到底是哪個物種做了這些工具，目前仍是未知數。當時東非住著三類早期人類遠親：早期的人屬、南方古猿和傍人。共同作者巴拉基說：「很容易就想說是人屬，但這個假設已經站不住了。」我們智人要到約 30 萬年前才出現，晚了兩百多萬年。也不是每位專家都被說服。國家地理報導，萊斯大學的多明格斯・羅德里戈認為，這些痕跡可能另有原因，例如鱷魚咬或踩踏。']],
+qs:[
+['Why were the bones so well preserved?','為什麼骨頭保存得這麼好？','Rising lake water covered the body with mud soon after it died. 大象死後不久，上漲的湖水就用泥土把牠蓋住。'],
+['What shows that stones were carried to the site?','什麼證據顯示石頭是被搬到現場的？','Many pieces fit back together like a puzzle, and the rock is not found naturally there. 許多碎片能像拼圖一樣拼回去，而且那裡本來沒有這種岩石。'],
+['Which animals also wanted the meat?','還有哪些動物也想吃這些肉？','Crocodiles and hyenas. 鱷魚和鬣狗。'],
+['Why do scientists think the elephant was not hunted?','科學家為什麼認為大象不是被獵殺的？','Weapons strong enough to kill it are not thought to have existed yet. 當時應該還沒有強到能殺死大象的武器。'],
+['What does Manuel Domínguez-Rodrigo think?','多明格斯・羅德里戈怎麼想？','He thinks the marks could have other causes, such as crocodile bites or trampling. 他認為這些痕跡可能另有原因，例如鱷魚咬或踩踏。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to protect elephants in zoos','A new museum for elephant toys','Ancient stone tools found with the bones of an elephant','A company that sells ivory'],a:2,why:'The headline says stone tools show that human relatives cut up an elephant long ago.',wzh:'標題說石器顯示很久以前人類遠親切割過大象。'},
+{q:'Why do scientists study very old bones and stone tools?',zh:'科學家為什麼要研究非常古老的骨頭和石器？',o:['To learn how early human relatives lived','To sell them for money','To build new houses','To make new kinds of elephants'],a:0,why:'Old bones and tools are clues about how early human relatives found food and worked together.',wzh:'古老的骨頭和工具是線索，能告訴我們早期人類遠親怎麼找食物、怎麼合作。'}],
+quiz:[
+{q:'Where is the site?',zh:'遺址在哪裡？',o:['In southern Egypt','In the Afar region of north-eastern Ethiopia','In Olduvai Gorge, Tanzania','Near a lake in Kenya'],a:1,why:'The article says the elephant died in what is now the Afar region of north-eastern Ethiopia.',wzh:'文章說大象死在今天衣索比亞東北部的阿法爾地區。'},
+{q:'How were Oldowan tools made?',zh:'奧杜韋式石器是怎麼做的？',o:['By melting rock','By cutting wood','By using fire to shape bones','By striking one stone against another'],a:3,why:'They were made by striking one stone against another to create sharp edges.',wzh:'用一塊石頭敲擊另一塊，做出鋒利的邊緣。'},
+{q:'Who said the find is “the oldest known evidence of elephant butchery”?',zh:'是誰說這是「已知最古老的大象屠宰證據」？',o:['David Braun','Niguss Baraki','Manuel Domínguez-Rodrigo','A National Geographic reporter'],a:0,why:'The lead scientist, David Braun, said this.',wzh:'這是主持研究的大衛・布朗說的。'},
+{q:'According to the article, how did the group probably get the meat?',zh:'根據文章，這群人可能是怎麼得到肉的？',o:['They hunted the elephant with spears','They took it from crocodiles','They scavenged an elephant that was already dead','They kept the elephant as a pet'],a:2,why:'There is no sign of hunting, so they seem to have scavenged the body.',wzh:'沒有獵殺的跡象，所以他們比較像是撿食已死的大象。'},
+{q:'Which statement comes from National Geographic’s report, not from the research team?',zh:'哪一個說法來自國家地理的報導，而不是研究團隊？',o:['The tools are in the Oldowan style','Rising water covered the body with mud','It is tempting to point to Homo','Domínguez-Rodrigo thinks the marks could have other causes'],a:3,why:'National Geographic reports the doubts of Manuel Domínguez-Rodrigo, an expert outside the team.',wzh:'國家地理報導了團隊以外的專家多明格斯・羅德里戈的疑問。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'Long before our species existed, small human relatives in Ethiopia carried stones to a dead elephant, shaped tools on the spot and cut away meat while crocodiles and hyenas circled. Published in Nature, the find is the oldest known evidence of elephant butchery.',
+secs:[
+['A moment sealed in mud','被泥土封存的一刻',
+ 'Some 2.6 million years ago, an elephant died on a lakeshore in the Ledi-Geraru area of Ethiopia’s Afar region. Belonging to an [[extinct|滅絕的|no longer existing anywhere]] species larger than any living elephant, the animal was soon buried by mud from a rising lake. Reuters names the species as Elephas shungurensis and puts its weight at about 10 tons, though Popular Science gives about 11. That rapid burial is what makes the site, known as Ali Toyta 2, so valuable: it preserved not only the bones but also the [[debris|殘留碎片|small broken pieces left after something has happened]] of a brief event, allowing researchers to reconstruct what took place around the body. For comparison, Homo sapiens appeared only about 300,000 years ago, so the scene predates our species by roughly 2.3 million years.',
+ '大約 260 萬年前，一頭大象死在衣索比亞阿法爾地區雷迪-格拉魯一帶的湖岸上。牠屬於比現存任何大象都大的已滅絕物種，不久就被上漲湖水帶來的泥土掩埋。路透社說這個物種是 Elephas shungurensis，重約 10 噸，《大眾科學》則說約 11 噸。正是快速掩埋，讓這個名叫 Ali Toyta 2 的遺址如此珍貴：它不但保存了骨頭，也保存了一次短暫事件留下的碎片，讓研究人員能重建當時發生的事。相較之下，智人約 30 萬年前才出現，所以這一幕比我們這個物種早了約 230 萬年。'],
+['Evidence of planning','事先計畫的證據',
+ 'The team, led by David Braun of George Washington University, recovered more than 500 flaked stone tools, including two hammerstones, made in the Oldowan tradition of striking stones together to produce sharp edges. Crucially, many flakes [[refit|拼合|fit back together into the original piece]] like puzzle pieces, and the rock does not occur naturally at the site. Taken together, these details suggest that the tool-makers carried raw material in and shaped it where it was needed, which Braun describes as “decisions taken in advance rather than improvised on the spot.” A rib bearing cut marks, along with skull fragments near a battered pounding stone, points to meat being removed and bones being broken open. National Geographic adds that more than 750 bone and tooth fragments were recovered, most of them from this single elephant.',
+ '由喬治華盛頓大學大衛・布朗主持的團隊，找到 500 多件打製石器，包括兩塊石鎚，屬於以石擊石做出鋒利邊緣的奧杜韋傳統。關鍵在於，許多石片能像拼圖一樣拼合，而遺址本身沒有這種岩石。綜合來看，製作工具的人是把原料帶進來、在需要的地方加工，布朗形容這是「事先做好的決定，而不是臨場即興」。帶有切痕的肋骨，以及敲擊石旁的頭骨碎片，顯示他們切下肉並把骨頭敲開。國家地理補充，團隊找到超過 750 塊骨頭和牙齒碎片，大多來自這一頭大象。'],
+['Competition, not hunting','是競爭，不是狩獵',
+ 'The tool-makers were far from alone. Crocodile tooth marks on the bones and fossilised hyena droppings indicate that [[formidable|令人畏懼的|powerful and frightening]] competitors were drawn to the same carcass. Reuters reports no indication that the elephant was hunted, since weapons capable of bringing one down are not thought to have existed yet; according to Archaeology Magazine, the animal is thought to have died of natural causes. In effect, the site tells less a story of hunting than of fast, organised scavenging by hominins that Braun says stood “not much more than 3-1/4 feet tall”, about one metre, with “no fire and no weapons to speak of.” National Geographic notes that the previous record for elephant butchery, a 1.78-million-year-old site at Olduvai Gorge in Tanzania, has now been pushed back by about 820,000 years.',
+ '製作工具的人絕不孤單。骨頭上的鱷魚齒痕和變成化石的鬣狗糞便，顯示同一具屍體也吸引了令人畏懼的競爭者。路透社報導，沒有跡象顯示大象是被獵殺的，因為當時應該還沒有能撂倒大象的武器；《考古》雜誌則說，大象被認為是自然死亡。實際上，這個遺址講的與其說是狩獵，不如說是一群人類遠親快速、有組織地撿食。布朗說他們身高「不比約一公尺高多少」，而且「沒有火，也幾乎沒有武器」。國家地理指出，之前的大象屠宰紀錄是坦尚尼亞奧杜韋峽谷一處 178 萬年前的遺址，如今往前推了約 82 萬年。'],
+['An open question','懸而未決的問題',
+ 'Who [[wielded|使用（工具）|held and used a tool or weapon]] the tools remains [[unresolved|未解決的|not yet answered or decided]]. Three groups of hominins lived in East Africa at the time: an early form of Homo, Australopithecus and Paranthropus. A 2.8-million-year-old Homo jaw has been found in the same area, yet co-author Niguss Baraki warned that “it is tempting to point to Homo, but that assumption no longer holds,” since other species also made stone tools. Nor is everyone persuaded by the butchery interpretation itself: National Geographic reports that Manuel Domínguez-Rodrigo of Rice University argues the marks could have other causes, while other independent experts back the team. The debate matters because it shapes how scientists picture the [[ingenuity|聰明才智|skill in finding clever ways to solve problems]] of our distant relatives.',
+ '究竟是誰使用這些工具，仍未有定論。當時東非住著三類人族：早期人屬、南方古猿和傍人。同一地區曾出土 280 萬年前的人屬下顎骨，但共同作者巴拉基提醒：「很容易就想說是人屬，但這個假設已經站不住了」，因為其他物種也會做石器。對「屠宰」這個解讀本身，也不是人人都同意：國家地理報導，萊斯大學的多明格斯・羅德里戈認為痕跡可能另有原因，但其他獨立專家支持研究團隊。這場辯論很重要，因為它影響科學家如何想像我們遠親的聰明才智。']],
+qs:[
+['Why does the rapid burial make Ali Toyta 2 so valuable?','為什麼快速掩埋讓 Ali Toyta 2 如此珍貴？','It preserved the bones and the debris of a brief event, so researchers can reconstruct what happened. 它保存了骨頭和一次短暫事件的碎片，讓研究人員能重建經過。'],
+['What two clues suggest the tool-makers planned ahead?','哪兩個線索顯示製作工具的人事先有計畫？','The flakes refit like puzzle pieces, and the rock does not occur naturally at the site, so it was carried in. 石片能像拼圖一樣拼合，而且遺址沒有這種岩石，所以是被帶進來的。'],
+['How do Reuters and Popular Science differ about the elephant?','路透社和《大眾科學》對大象的描述有什麼不同？','Reuters says about 10 tons, while Popular Science says about 11 tons. 路透社說約 10 噸，《大眾科學》說約 11 噸。'],
+['Why is the site described as scavenging rather than hunting?','為什麼這個遺址被描述成撿食而不是狩獵？','There is no sign of hunting, weapons strong enough probably did not exist, and the elephant probably died naturally. 沒有狩獵跡象，當時可能沒有夠強的武器，而且大象可能是自然死亡。'],
+['Why does Niguss Baraki warn against assuming Homo made the tools?','巴拉基為什麼提醒不要認定是人屬做的？','Because other species also made stone tools at that time. 因為當時其他物種也會做石器。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A modern ivory market','How elephants use stones as tools','A study of elephants in national parks','Ancient tools that show human relatives cut up an elephant'],a:3,why:'The headline and the picture point to stone tools used on an elephant long ago.',wzh:'標題和圖片都指向很久以前用在大象身上的石器。'},
+{q:'What does it mean when scientists call a species “extinct”?',zh:'科學家說一個物種「滅絕」是什麼意思？',o:['It no longer exists anywhere','It lives only in zoos','It has moved to a new continent','It has become very large'],a:0,why:'An extinct species has no living members left anywhere on Earth.',wzh:'滅絕的物種在地球上已經沒有任何活著的個體。'}],
+quiz:[
+{q:'In section 2, what does “refit” suggest about the stone flakes?',zh:'第 2 段的 refit 說明了石片的什麼特點？',o:['They were found in a museum','They were made of bone','They could be fitted back into the stones they came from','They were too small to use'],a:2,why:'Refitting flakes fit back together, showing that the stones were broken at the site.',wzh:'能拼合的石片可以拼回原來的石頭，顯示石頭是在現場被敲開的。'},
+{q:'What does Braun mean by “decisions taken in advance rather than improvised on the spot”?',zh:'布朗說「事先做好的決定，而不是臨場即興」是什麼意思？',o:['The group planned ahead, for example by bringing stones','The group acted without thinking','The elephant was killed by a trap','The tools were made long after the meal'],a:0,why:'Carrying stones to the site suggests they had a plan before they arrived.',wzh:'把石頭帶到現場，顯示他們抵達前就已經有計畫。'},
+{q:'Which source says the elephant probably died of natural causes?',zh:'哪個來源說大象可能是自然死亡？',o:['Popular Science','National Geographic','Archaeology Magazine','Niguss Baraki'],a:2,why:'The article attributes this point to Archaeology Magazine.',wzh:'文章把這一點歸於《考古》雜誌。'},
+{q:'Why does the writer say the site tells “less a story of hunting than of … scavenging”?',zh:'作者為什麼說這個遺址講的「與其說是狩獵，不如說是撿食」？',o:['To show that the group had strong weapons','To correct the idea that the elephant was hunted','To say the hyenas made the tools','To explain why the lake rose'],a:1,why:'The writer corrects a common expectation: the evidence points to using a dead animal, not killing one.',wzh:'作者在修正一般人的預期：證據指向利用已死的動物，而不是獵殺。'},
+{q:'Whose view is that the marks could have other causes?',zh:'認為痕跡可能另有原因的是誰？',o:['David Braun','Niguss Baraki','Reuters','Manuel Domínguez-Rodrigo, as reported by National Geographic'],a:3,why:'National Geographic reports this doubt from Manuel Domínguez-Rodrigo of Rice University.',wzh:'國家地理報導了萊斯大學多明格斯・羅德里戈的這項疑問。'}]}
+};
+const V=[
+['clue','n.','/kluː/','something that helps you find an answer','線索','A','Scientists found many {clues} around the bones.','科學家在骨頭周圍找到許多{線索}。'],
+['tool','n.','/tuːl/','a thing you hold in your hand to help you do a job','工具','A','The team found more than 500 stone {tools}.','研究團隊找到 500 多件石製{工具}。'],
+['rib','n.','/rɪb/','one of the curved bones around the chest','肋骨','A','One elephant {rib} has cut marks on it.','一根大象{肋骨}上有切痕。'],
+['dropping','n.','/ˈdrɒpɪŋ/','solid waste from an animal','（動物的）糞便','A','The team found very old hyena {droppings} nearby.','團隊在附近找到很古老的鬣狗{糞便}。'],
+['hunt','v.','/hʌnt/','to chase and kill an animal for food','獵殺；打獵','A','There is no sign that they {hunted} the elephant.','沒有跡象顯示他們{獵殺}了這頭大象。'],
+['species','n.','/ˈspiːʃiːz/','a group of living things of the same kind','物種','A','Our own {species} came much later.','我們自己這個{物種}出現得晚很多。'],
+['extinct','adj.','/ɪkˈstɪŋkt/','no longer living anywhere on Earth','滅絕的','B','It belonged to an {extinct} species.','牠屬於一個已{滅絕的}物種。'],
+['preserve','v.','/prɪˈzɜːv/','to keep something in good condition for a long time','保存','B','The mud {preserved} the bones.','泥土把骨頭{保存}了下來。'],
+['puzzle','n.','/ˈpʌzl/','a game where you put pieces together to make a picture','拼圖','B','Many pieces fit back together like a {puzzle}.','許多碎片能像{拼圖}一樣拼回去。'],
+['fossilised','adj.','/ˈfɒsəlaɪzd/','turned into stone over a very long time','變成化石的','B','The team found {fossilised} hyena droppings nearby.','團隊在附近找到{變成化石的}鬣狗糞便。'],
+['scavenge','v.','/ˈskævɪndʒ/','to take food from an animal that is already dead','撿食（已死動物）','B','The group seems to have {scavenged} the body.','這群人似乎{撿食}了這具屍體。'],
+['assumption','n.','/əˈsʌmpʃn/','something you believe is true without proof','假設','B','That {assumption} no longer holds.','那個{假設}已經站不住了。'],
+['debris','n.','/ˈdebriː/','small broken pieces left after something has happened','殘留碎片','C','The mud preserved the {debris} of a brief event.','泥土保存了一次短暫事件留下的{殘留碎片}。'],
+['refit','v.','/ˌriːˈfɪt/','to fit back together into the original piece','拼合','C','Many flakes {refit} like puzzle pieces.','許多石片能像拼圖一樣{拼合}。'],
+['formidable','adj.','/fəˈmɪdəbl/','powerful and frightening','令人畏懼的','C','{Formidable} competitors were drawn to the same carcass.','{令人畏懼的}競爭者也被同一具屍體吸引過來。'],
+['wield','v.','/wiːld/','to hold and use a tool or weapon','使用（工具、武器）','C','Who {wielded} the tools remains unresolved.','究竟是誰{使用}這些工具，仍未有定論。'],
+['unresolved','adj.','/ˌʌnrɪˈzɒlvd/','not yet answered or decided','未解決的','C','The question of the tool-makers remains {unresolved}.','製作工具者的問題仍然{未解決}。'],
+['ingenuity','n.','/ˌɪndʒəˈnjuːəti/','skill in finding clever ways to solve problems','聰明才智','C','The debate shapes how scientists picture the {ingenuity} of our distant relatives.','這場辯論影響科學家如何想像我們遠親的{聰明才智}。']];
+const GR={
+A:[['Past simple','過去簡單式','A very big elephant <b>died</b> next to a lake. The team <b>found</b> more than 500 stone tools.','說過去已經發生的事用過去簡單式；不規則動詞如 find → found 要特別記。'],
+['by + -ing for how','用 by + V-ing 說明方法','They made them <b>by hitting</b> one stone with another.','by + 動名詞，說明「用什麼方法」做到一件事。'],
+['so for a result','用 so 表示結果','<b>So</b> the early human relatives had to work fast and work together.','so 放在句首，帶出前面原因造成的結果。']],
+B:[['Passive voice','被動語態','The study <b>was published</b> on 9 December. Larger stones <b>were carried</b> to the site.','be + 過去分詞，重點放在接受動作的事物，不必說是誰做的。'],
+['which for a whole idea','用 which 指前面整件事','Many pieces fit back together like a puzzle, <b>which shows</b> that larger stones were carried to the site.','逗號後的 which 可以指前面整個句子的內容，補充說明它代表什麼。'],
+['because for a reason','用 because 說明原因','There is no sign that the elephant was hunted, <b>because</b> weapons strong enough to kill it are not thought to have existed yet.','because 後面接完整的句子，說明前面那件事的原因。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Belonging to an extinct species</b> larger than any living elephant, the animal was soon buried by mud.','分詞片語放句首，補充主詞的背景，讓句子更精簡；Taken together 則是過去分詞的同類用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the site tells less a story of hunting than of fast, organised scavenging.','in effect 用來總結前面的證據，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The site tells <b>less</b> a story of hunting <b>than</b> of fast, organised scavenging.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
