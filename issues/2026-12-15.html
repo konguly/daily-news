@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-15</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a big smartphone with a padlock on its screen, small app squares, a sunny sky over red desert
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Tuesday, 15 December 2026 · Technology · Society · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">One Year On, Australia’s Social Media Ban for Teens Has Mixed Results, and the UK Is Next</h2>
+    <p class="sub" id="sub">Millions of accounts belonging to under-16s have been closed, and TikTok has received the first fine, but surveys show most young teens are still online.</p>
+    <p class="subzh zh">澳洲禁止青少年使用社群媒體滿一年，成效好壞參半，英國將跟進！數百萬個 16 歲以下的帳號被關閉，TikTok 也收到第一張罰單，但調查顯示多數青少年仍在線上。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a large smartphone with a padlock on its screen and small app squares around it, against a sunny sky over a red desert">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0e8"/><stop offset="1" stop-color="#d9f0f7"/></linearGradient>
+        <linearGradient id="svg-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9824e"/><stop offset="1" stop-color="#a9532c"/></linearGradient>
+        <linearGradient id="svg-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5f7d"/><stop offset="1" stop-color="#0b3a4f"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <circle cx="430" cy="70" r="34" fill="#ffd66b"/>
+      <path d="M0 250 Q130 225 260 245 T520 238 V340 H0 Z" fill="url(#svg-sand)"/>
+      <ellipse cx="90" cy="252" rx="60" ry="14" fill="#8f4424" opacity=".6"/>
+      <rect x="190" y="40" width="140" height="260" rx="22" fill="#1f2a33"/>
+      <rect x="200" y="62" width="120" height="216" rx="10" fill="url(#svg-screen)"/>
+      <rect x="244" y="48" width="32" height="6" rx="3" fill="#44525e"/>
+      <g opacity=".45">
+        <rect x="212" y="76" width="26" height="26" rx="7" fill="#e86a5b"/><rect x="247" y="76" width="26" height="26" rx="7" fill="#f2b84b"/><rect x="282" y="76" width="26" height="26" rx="7" fill="#5ec08a"/>
+        <rect x="212" y="232" width="26" height="26" rx="7" fill="#7b8cf0"/><rect x="247" y="232" width="26" height="26" rx="7" fill="#e86ab0"/><rect x="282" y="232" width="26" height="26" rx="7" fill="#4fb3d9"/>
+      </g>
+      <path d="M240 160 V140 a20 20 0 0 1 40 0 V160" stroke="#f3ead6" stroke-width="9" fill="none" stroke-linecap="round"/>
+      <rect x="228" y="158" width="64" height="52" rx="10" fill="#f3a03b"/>
+      <circle cx="260" cy="180" r="7" fill="#1f2a33"/><rect x="257" y="182" width="6" height="14" rx="3" fill="#1f2a33"/>
+      <circle cx="120" cy="120" r="22" fill="#fff" opacity=".85"/><circle cx="142" cy="112" r="26" fill="#fff" opacity=".85"/><circle cx="166" cy="122" r="18" fill="#fff" opacity=".85"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#3b2416" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>4.7 million</b><span>accounts of under-16s removed in the first weeks of the ban</span><span class="zh fzh">禁令最初幾週被移除的 16 歲以下帳號數</span><small>eSafety, via Al Jazeera</small></div>
+  <div><b>8 in 10+</b><span>Australian teens still using social media three months after the ban began</span><span class="zh fzh">禁令上路三個月後，仍在使用社群媒體的澳洲青少年比例（超過八成）</span><small>eSafety, via Al Jazeera · Social Media Today</small></div>
+  <div><b>A$364,000</b><span>Australia’s first fine under the ban, given to TikTok</span><span class="zh fzh">澳洲依禁令開出的第一筆罰款（對象是 TikTok）</span><small>Reuters · Al Jazeera</small></div>
+  <div><b>26 May 2027</b><span>the day the UK’s ban for under-16s is due to start</span><span class="zh fzh">英國 16 歲以下禁令預定開始的日期</span><small>BBC and AFP, via BHRRC · Al Jazeera</small></div>
+</section>
+
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Worries about bullying, harmful content and mental health<small>擔心霸凌、有害內容和心理健康</small></div>
+          <div class="box a">Australia bans under-16s from holding accounts<small>澳洲禁止 16 歲以下的人持有帳號</small></div>
+          <div class="box a">Platforms must find and close young users’ accounts<small>平台必須找出並關閉年輕使用者的帳號</small></div>
+        </div>
+        <div class="lbl">↓ then<span class="zh"> 接著</span></div>
+        <div class="row">
+          <div class="box b">About 4.7 million accounts are removed<small>約 470 萬個帳號被移除</small></div>
+          <div class="box b">But more than 8 in 10 teens are still online<small>但超過八成青少年仍在線上</small></div>
+          <div class="box b">TikTok gets the first fine; a court challenge goes on<small>TikTok 收到第一張罰單；法院挑戰仍在進行</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Other countries copy the idea, while experts ask for more evidence<small>其他國家仿效，專家則呼籲需要更多證據</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The ban took effect on 10 December 2025 for under-16s<small>禁令在 2025 年 12 月 10 日對 16 歲以下的人生效</small></li>
+        <li>Platforms, not children or parents, face the penalties<small>受罰的是平台，不是孩子或父母</small></li>
+        <li>TikTok received the first fine, A$364,000, for not producing documents<small>TikTok 因未交出文件，收到第一筆罰款 36.4 萬澳幣</small></li>
+        <li>Most young teens are still using social media, according to eSafety surveys<small>根據電子安全專員的調查，多數青少年仍在使用社群媒體</small></li>
+        <li>Meta says it removed more than 1.5 million teen accounts<small>Meta 說它移除了超過 150 萬個青少年帳號</small></li>
+        <li>The UK will bar under-16s from holding accounts from May 2027<small>英國將從 2027 年 5 月起禁止 16 歲以下的人持有帳號</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Anthony Albanese, Prime Minister:</b> the fine is “the first time our laws have been used to hold big tech to account”<small>艾班尼斯總理：這是「我們的法律第一次被用來追究大型科技公司的責任」</small></li>
+        <li><b>TikTok spokesperson:</b> the company takes its obligations “extremely seriously”<small>TikTok 發言人：公司「非常認真」看待自己的義務</small></li>
+        <li><b>Julie Inman Grant, eSafety Commissioner:</b> she remains “concerned the platforms are not doing enough”<small>電子安全專員茵曼・格蘭特：她仍「擔心平台做得不夠」</small></li>
+        <li><b>Al Jazeera:</b> fines of up to A$49.5 million under the law; <b>Reuters:</b> the maximum for systemic non-compliance is A$99 million<small>半島電視台：法律規定最高罰 4,950 萬澳幣；路透社：系統性違規最高 9,900 萬澳幣</small></li>
+        <li><b>Reddit and the Digital Freedom Project:</b> the ban limits free political communication; government lawyers call its effect “indirect”<small>Reddit 和數位自由計畫：禁令限制自由的政治溝通；政府律師說影響是「間接的」</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Check what a number counts.</b> “4.7 million accounts” is not 4.7 million children: one person can have several accounts.<small>看清楚數字在算什麼：「470 萬個帳號」不等於 470 萬個孩子，一個人可能有好幾個帳號。</small></li>
+      <li><b>Notice who gives the figure.</b> Meta’s 1.5 million comes from the company itself; the 8-in-10 figure comes from the regulator’s survey.<small>注意數字是誰提供的：Meta 的 150 萬是公司自己說的；「八成」來自監管機關的調查。</small></li>
+      <li><b>Facts can change over time.</b> Al Jazeera gives the original maximum fine; Reuters gives the newer, higher one after the rules were made tougher.<small>事實會隨時間改變：半島電視台寫的是原本的最高罰款，路透社寫的是規定加嚴後較新、較高的金額。</small></li>
+      <li><b>“Mixed results” needs both sides.</b> A fair report shows what changed, what did not, and who disagrees.<small>「好壞參半」要兩邊都看：公平的報導會說明哪些改變了、哪些沒變，以及誰不同意。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should Taiwan have an age limit for social media accounts? Why or why not?</b><br><span class="zh" style="color:var(--soft)">台灣該不該對社群媒體帳號設年齡限制？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      The UK rule will not cover every app. Gaming, streaming, news, shopping and messaging services are left out, and about 200 services may have to follow it.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">英國的規定不會涵蓋所有 app：遊戲、串流影音、新聞、購物和通訊服務都不包括在內，大約有 200 個服務可能必須遵守。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.timeslive.co.za/news/world/2026-12-09-australia-hits-tiktok-with-first-fine-over-social-media-ban/">Reuters, via TimesLIVE — Australia hits TikTok with first fine over social media ban (9 Dec 2026)</a></li>
+    <li><a href="https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked">Al Jazeera — One year on, has Australia’s social media ban for under-16s worked? (9 Dec 2026)</a></li>
+    <li><a href="https://business-humanrights.org/en/latest-news/uk-under-16s-to-be-barred-from-social-media-from-26-may-as-government-leaves-platforms-to-determine-scope">Business &amp; Human Rights Resource Centre, citing BBC and AFP — UK: under-16s to be barred from social media from 26 May (8 Dec 2026)</a></li>
+    <li><a href="https://www.yahoo.com/news/world/articles/australians-under-age-16-still-043410569.html">Social Media Today, via Yahoo News — Australians under age 16 are still accessing social apps (13 Dec 2026)</a></li>
+  </ol>
+</section>
+
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 250 words',
+lead:'One year ago, Australia stopped children under 16 from having social media accounts. Now other countries, like the UK, are making rules like this too.',
+secs:[
+['A new rule in Australia','澳洲的新規定',
+ 'On 10 December 2025, Australia started a new [[law|法律|a rule made by a government that everyone must follow]]. Children under 16 cannot have [[accounts|帳號|your own place on an app, where you log in with a name]] on big social media apps like TikTok, Instagram, Snapchat and YouTube. The companies must find young users and close their accounts. Children and parents do not get in trouble. Only the companies do. In the first weeks, about 4.7 million accounts were closed.',
+ '2025 年 12 月 10 日，澳洲開始實施一條新法律：16 歲以下的孩子不能在 TikTok、Instagram、Snapchat、YouTube 等大型社群媒體開帳號。公司必須找出年紀太小的使用者，關掉他們的帳號。孩子和父母不會受罰，只有公司會。最初幾週，大約有 470 萬個帳號被關閉。'],
+['Why did Australia do it?','澳洲為什麼這麼做？',
+ 'The government says social media can hurt young people. Some children are [[bullied|被霸凌|hurt or frightened again and again by other people]] online. Some see videos that are bad for them. The government also worries about young people’s mental health. Prime Minister Anthony Albanese says big companies must follow Australian laws if they want to do business there.',
+ '政府說社群媒體可能傷害年輕人：有些孩子在網路上被霸凌，有些看到對他們不好的影片。政府也擔心年輕人的心理健康。總理艾班尼斯說，大公司如果想在澳洲做生意，就必須遵守澳洲的法律。'],
+['Does it work?','有用嗎？',
+ 'One year later, the answer is not clear. Australia’s online safety office asked young people about their apps. Three months after the start, more than 8 in 10 teens still used social media. This month, Australia gave TikTok its first [[fine|罰款|money you must pay because you broke a rule]]: 364,000 Australian dollars. TikTok did not share some papers about how it follows the rules. TikTok says it takes its duties “extremely seriously”.',
+ '一年後，答案還不清楚。澳洲的網路安全機關調查了年輕人使用 app 的情形：新規定上路三個月後，超過八成的青少年仍在使用社群媒體。這個月，澳洲開出第一張罰單給 TikTok，罰款 36.4 萬澳幣，原因是 TikTok 沒有交出一些說明它如何遵守規定的文件。TikTok 說它「非常認真」看待自己的責任。'],
+['Other countries follow','其他國家跟進',
+ 'Other countries are making [[similar|類似的|almost the same, but not exactly]] rules. In the UK, children under 16 will not be allowed to have social media accounts from 26 May 2027. Greece and Indonesia also have new age rules. But some experts are not sure the rules will work. One professor in the US says teens are often more [[clever|聰明的|quick to learn and understand things]] with technology than their parents.',
+ '其他國家也在訂類似的規定。英國從 2027 年 5 月 26 日起，16 歲以下的孩子不能擁有社群媒體帳號。希臘和印尼也有新的年齡規定。不過，有些專家不確定這些規定有沒有用。一位美國教授說，青少年使用科技常常比父母更聰明。']],
+qs:[
+['When did Australia’s new law start?','澳洲的新法律什麼時候開始？','On 10 December 2025. 2025 年 12 月 10 日。'],
+['Who gets in trouble if the rule is broken?','如果違反規定，誰會受罰？','Only the companies, not children or parents. 只有公司，孩子和父母不會。'],
+['Why does the government say it made the law?','政府說為什麼要訂這條法律？','Social media can hurt young people, for example through bullying. 社群媒體可能傷害年輕人，例如網路霸凌。'],
+['Why did TikTok get a fine?','TikTok 為什麼被罰款？','It did not share some papers about how it follows the rules. 它沒有交出一些說明如何遵守規定的文件。'],
+['When will the UK rule start?','英國的規定什麼時候開始？','On 26 May 2027. 2027 年 5 月 26 日。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of phone game','A new phone that is very cheap','A rule that stops young children from having social media accounts','A school that gives every student a phone'],a:2,why:'The headline talks about a ban for teens, and the picture shows a phone with a lock.',wzh:'標題提到給青少年的禁令，圖片是一支上了鎖的手機。'},
+{q:'Which of these is a social media app?',zh:'下面哪一個是社群媒體 app？',o:['A calculator','Instagram','A clock','A map of the world'],a:1,why:'Instagram is a social media app where people share photos and videos.',wzh:'Instagram 是讓人分享照片和影片的社群媒體 app。'}],
+quiz:[
+{q:'How old must you be to have an account on big social media apps in Australia now?',zh:'現在在澳洲，要幾歲才能在大型社群媒體開帳號？',o:['10','13','16','18'],a:2,why:'Children under 16 cannot have accounts, so you must be 16.',wzh:'16 歲以下不能開帳號，所以要滿 16 歲。'},
+{q:'About how many accounts were closed in the first weeks?',zh:'最初幾週大約關閉了多少帳號？',o:['About 4.7 million','About 4,700','About 47','About 470 million'],a:0,why:'The article says about 4.7 million accounts were closed.',wzh:'文章說大約有 470 萬個帳號被關閉。'},
+{q:'What did the online safety office find three months after the start?',zh:'新規定上路三個月後，網路安全機關發現什麼？',o:['No teens used social media','More than 8 in 10 teens still used social media','All apps were closed','Parents used more apps'],a:1,why:'More than 8 in 10 teens still used social media.',wzh:'超過八成的青少年仍在使用社群媒體。'},
+{q:'How much was TikTok’s fine?',zh:'TikTok 被罰多少錢？',o:['4.7 million US dollars','16 Australian dollars','1 million euros','364,000 Australian dollars'],a:3,why:'Australia gave TikTok a fine of 364,000 Australian dollars.',wzh:'澳洲罰了 TikTok 36.4 萬澳幣。'},
+{q:'What does one professor say about teens?',zh:'一位教授怎麼說青少年？',o:['They are often more clever with technology than their parents','They do not like phones','They never use apps','They always follow rules'],a:0,why:'The professor says teens are often more clever with technology than their parents.',wzh:'教授說青少年使用科技常常比父母更聰明。'}]},
+B:{name:'國二版 · B1–B2 · about 400 words',
+lead:'A year after Australia stopped under-16s from holding social media accounts, millions of accounts have been closed, but most young teens are still online. Other countries, including the UK, are now following its lead.',
+secs:[
+['A law the world is watching','全世界都在看的法律',
+ 'On 10 December 2025, Australia began to [[ban|禁止|officially say that something is not allowed]] children under 16 from holding accounts on major social media platforms, including TikTok, Instagram, Facebook, Snapchat and YouTube. The law puts the [[responsibility|責任|a duty to do something or take care of something]] on the companies, not on families. Platforms must find underage users, close their accounts and stop them from making new ones, while children and parents face no [[penalties|處罰|punishments for breaking a rule]]. According to early figures from the eSafety Commissioner, Australia’s online safety [[regulator|監管機關|an official group that checks that rules are followed]], platforms removed about 4.7 million accounts in the first weeks.',
+ '2025 年 12 月 10 日，澳洲開始禁止 16 歲以下的孩子在 TikTok、Instagram、Facebook、Snapchat、YouTube 等主要社群平台持有帳號。法律把責任放在公司身上，而不是家庭：平台必須找出未成年使用者、關閉帳號並阻止他們再開新帳號，孩子和父母則不會受罰。根據澳洲網路安全監管機關「電子安全專員」的初步數字，最初幾週平台移除了大約 470 萬個帳號。'],
+['The reasons behind it','背後的原因',
+ 'The government says the rule protects young people from [[cyberbullying|網路霸凌|hurting or frightening someone using the internet]], harmful content and risks to their mental health. Prime Minister Anthony Albanese has said, “If you want to do business in Australia, you need to follow Australian laws.” Under the original law, companies that fail to follow the rules can be fined up to 49.5 million Australian dollars, according to Al Jazeera. Reuters reports that the maximum penalty for systemic failures is now 99 million Australian dollars, after the government raised the fines.',
+ '政府說這項規定是為了保護年輕人，避免網路霸凌、有害內容和心理健康的風險。總理艾班尼斯說：「如果你想在澳洲做生意，就必須遵守澳洲的法律。」據半島電視台報導，依照原本的法律，不守規定的公司最高可罰 4,950 萬澳幣；路透社則報導，政府提高罰款後，系統性違規的最高罰款現在是 9,900 萬澳幣。'],
+['A mixed first year','好壞參半的第一年',
+ 'Has it worked? The results are mixed. In a survey three months after the ban began, eSafety found that more than 8 in 10 Australian teens were still using social media. Meta says it has removed more than 1.5 million teen accounts on Facebook and Instagram. This month, Australia issued its first fine, of 364,000 Australian dollars, to TikTok for failing to hand over documents about how it follows the rules. TikTok said it takes its obligations “extremely seriously”. eSafety Commissioner Julie Inman Grant said she remains “concerned the platforms are not doing enough.”',
+ '成效如何？結果好壞參半。禁令上路三個月後，電子安全專員的調查發現，超過八成的澳洲青少年仍在使用社群媒體。Meta 說它已在 Facebook 和 Instagram 移除超過 150 萬個青少年帳號。這個月，澳洲開出第一張罰單，因 TikTok 未交出說明如何守法的文件，罰款 36.4 萬澳幣。TikTok 說它「非常認真」看待自己的義務。電子安全專員茵曼・格蘭特說，她仍然「擔心平台做得不夠」。'],
+['Others follow, others doubt','有人跟進，也有人懷疑',
+ 'Other governments are making similar rules. On 8 December, the UK announced that under-16s will not be allowed to hold accounts on platforms such as Instagram, Snapchat and TikTok from 26 May 2027. Greece has passed a ban for under-15s, and Indonesia’s under-16 ban began in March. Not everyone is convinced, though. Reddit and a group called the Digital Freedom Project have [[challenged|挑戰；提出異議|questioned in court whether something is legal or fair]] the Australian law in court, arguing that it limits free political communication. Georgetown University professor Anupam Chander told Al Jazeera that “teens are often more clever than their parents in using technology.”',
+ '其他國家的政府也在訂類似規定。英國在 12 月 8 日宣布，從 2027 年 5 月 26 日起，16 歲以下的人不能在 Instagram、Snapchat、TikTok 等平台持有帳號。希臘已通過 15 歲以下的禁令，印尼的 16 歲以下禁令也在 3 月上路。不過並不是人人都被說服：Reddit 和「數位自由計畫」組織已在法院挑戰澳洲的法律，認為它限制了自由的政治溝通。喬治城大學教授錢德對半島電視台說：「青少年使用科技常常比父母更聰明。」']],
+qs:[
+['Who has the responsibility under Australia’s law?','依照澳洲的法律，責任在誰身上？','The social media companies, not children or parents. 社群媒體公司，不是孩子或父母。'],
+['What reasons does the government give for the ban?','政府為這項禁令提出哪些理由？','Cyberbullying, harmful content and risks to young people’s mental health. 網路霸凌、有害內容，以及對年輕人心理健康的風險。'],
+['How do Al Jazeera and Reuters describe the maximum fine?','半島電視台和路透社怎麼描述最高罰款？','Al Jazeera says up to 49.5 million Australian dollars under the original law; Reuters says the maximum for systemic failures is now 99 million. 半島電視台說原本的法律最高 4,950 萬澳幣；路透社說系統性違規現在最高 9,900 萬。'],
+['Why was TikTok fined?','TikTok 為什麼被罰款？','For failing to hand over documents about how it follows the rules. 因為沒有交出說明它如何遵守規定的文件。'],
+['Why are Reddit and the Digital Freedom Project challenging the law?','Reddit 和數位自由計畫為什麼挑戰這條法律？','They argue it limits free political communication. 他們認為它限制了自由的政治溝通。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new social media app for children','How Australia’s ban on teen social media accounts is going after one year','A phone company that is closing its shops','A sports competition in Australia'],a:1,why:'The headline mentions one year of Australia’s ban, and the picture shows a locked phone.',wzh:'標題提到澳洲禁令滿一年，圖片是一支上鎖的手機。'},
+{q:'Why do many apps ask for your age when you sign up?',zh:'為什麼很多 app 註冊時要問你的年齡？',o:['To choose the colour of the app','To make the app faster','To send you a birthday cake','To follow rules about which ages can use the service'],a:3,why:'Many services have age rules, so they ask your age when you make an account.',wzh:'很多服務有年齡規定，所以開帳號時會問年齡。'}],
+quiz:[
+{q:'Which platforms are covered by Australia’s ban?',zh:'澳洲的禁令涵蓋哪些平台？',o:['Only online games','Major platforms such as TikTok, Instagram, Facebook, Snapchat and YouTube','Only news websites','Only messaging apps'],a:1,why:'The article lists major social media platforms like TikTok and Instagram.',wzh:'文章列出 TikTok、Instagram 等主要社群平台。'},
+{q:'What does “mixed” mean in “The results are mixed”?',zh:'「The results are mixed」裡的 mixed 是什麼意思？',o:['Some results are good and some are not','The results are lost','The results are all bad','The results are secret'],a:0,why:'Many accounts were closed, but most teens are still online, so the results are partly good and partly not.',wzh:'很多帳號被關，但多數青少年仍在線上，所以結果有好有壞。'},
+{q:'Who said she remains “concerned the platforms are not doing enough”?',zh:'是誰說她仍然「擔心平台做得不夠」？',o:['A TikTok spokesperson','Anthony Albanese','Julie Inman Grant','Anupam Chander'],a:2,why:'eSafety Commissioner Julie Inman Grant said this.',wzh:'這是電子安全專員茵曼・格蘭特說的。'},
+{q:'Which claim comes from Meta, not from the government?',zh:'哪個說法來自 Meta，而不是政府？',o:['About 4.7 million accounts were removed in the first weeks','The rule protects young people from cyberbullying','Companies must follow Australian laws','More than 1.5 million teen accounts were removed on Facebook and Instagram'],a:3,why:'The article says “Meta says” it removed more than 1.5 million teen accounts.',wzh:'文章寫「Meta 說」它移除了超過 150 萬個青少年帳號。'},
+{q:'When will the UK’s rule begin?',zh:'英國的規定什麼時候開始？',o:['10 December 2025','8 December 2026','26 May 2027','March 2026'],a:2,why:'The UK announced the rule will start on 26 May 2027.',wzh:'英國宣布規定將在 2027 年 5 月 26 日開始。'}]},
+C:{name:'進階版 · B2–C1 · about 520 words',
+lead:'Twelve months after Australia barred under-16s from holding social media accounts, the law has closed millions of accounts without clearly changing how teenagers behave online. Even so, the UK and others are following its lead.',
+secs:[
+['A law aimed at platforms','針對平台的法律',
+ 'When Australia’s under-16 social media ban took effect on 10 December 2025, it was closely watched far beyond the country’s borders. Rather than punishing children or parents, the law places the [[burden|負擔；責任|a difficult duty that someone must carry]] squarely on platforms such as TikTok, Instagram, Facebook, Snapchat and YouTube, which must detect underage users, remove existing accounts and block new ones. The government framed the rule as a response to cyberbullying, harmful content and concern about young people’s mental health. In the first weeks, platforms removed access to about 4.7 million accounts identified as belonging to under-16s, according to early figures from the eSafety Commissioner, the country’s online safety regulator.',
+ '澳洲的 16 歲以下社群媒體禁令在 2025 年 12 月 10 日生效時，受到國外密切關注。這條法律不處罰孩子或父母，而是把責任直接放在 TikTok、Instagram、Facebook、Snapchat、YouTube 等平台身上：它們必須偵測未成年使用者、移除現有帳號並阻擋新帳號。政府把這項規定定位為對網路霸凌、有害內容和年輕人心理健康問題的回應。根據澳洲網路安全監管機關「電子安全專員」的初步數字，最初幾週平台移除了約 470 萬個被認定屬於 16 歲以下的帳號。'],
+['Enforcement, step by step','一步一步的執法',
+ 'Twelve months on, enforcement has been [[gradual|逐漸的|happening slowly, step by step]]. Australia issued its first penalty only this month: an infringement notice of 364,000 Australian dollars against TikTok, not for letting children in, but for failing to produce documents showing how it complies. A TikTok spokesperson said the company takes its obligations “extremely seriously”. Prime Minister Anthony Albanese called it “the first time our laws have been used to hold big tech to account for failing to act”, warning that it “won’t be the last”. Armed with stronger powers since September to demand internal information, eSafety is, in Commissioner Julie Inman Grant’s words, “playing the long game”. Reuters reports that the maximum penalty for systemic non-compliance is now 99 million Australian dollars.',
+ '一年過去，執法一直是循序漸進。澳洲這個月才開出第一張罰單：對 TikTok 開罰 36.4 萬澳幣，原因不是讓孩子進來，而是沒有交出說明如何守法的文件。TikTok 發言人說公司「非常認真」看待自己的義務。總理艾班尼斯說，這是「我們的法律第一次被用來追究大型科技公司不作為的責任」，並警告「不會是最後一次」。電子安全專員自 9 月起獲得更大的權力，可以要求平台交出內部資料；用茵曼・格蘭特的話說，她是在「打長期戰」。路透社報導，系統性違規的最高罰款現在是 9,900 萬澳幣。'],
+['Measuring success','如何衡量成效',
+ 'Whether the ban is working depends largely on what counts as success. Meta says it has removed more than 1.5 million teen accounts in Australia, yet eSafety’s own survey found that more than 8 in 10 teens were still using social media three months in. Reviewing the regulator’s six-month report, Social Media Today notes that the share of young people reporting high distress from social media stayed roughly the same. In effect, the law has changed how many accounts exist more clearly than how teenagers actually behave online. Experts urge caution in reading the numbers either way. University of Virginia professor Aaron Martin said that “no restriction will ever be 100 percent foolproof” and that rigorous studies will be needed, while Social Media Today points out that a survey of 4,121 young people cannot be [[definitive|決定性的；最終的|final and certain, so it cannot be questioned]].',
+ '禁令有沒有用，很大程度取決於怎樣才算成功。Meta 說它已在澳洲移除超過 150 萬個青少年帳號，但電子安全專員自己的調查發現，三個月後仍有超過八成青少年在使用社群媒體。《Social Media Today》檢視監管機關的六個月報告後指出，表示社群媒體讓自己高度苦惱的年輕人比例大致沒變。實際上，這條法律改變的，與其說是青少年在網路上的行為，不如說是帳號的數量。專家提醒，無論從哪個方向解讀數字都要小心：維吉尼亞大學教授馬丁說「任何限制都不可能百分之百萬無一失」，還需要嚴謹的研究；《Social Media Today》也指出，一份 4,121 名年輕人的調查不能當作定論。'],
+['A model for others?','其他國家的範本？',
+ 'Despite the uncertainty, the approach is spreading. The UK announced on 8 December that under-16s will be [[barred|被禁止|officially stopped from doing something]] from holding accounts on platforms such as Instagram, Snapchat and TikTok from 26 May 2027, with the regulator Ofcom able to fine companies up to £18 million or 10% of worldwide revenue. Greece has banned social media for under-15s, Indonesia’s ban took effect in March, and Canada has introduced legislation. The debate, however, is less about whether children need protection than about how to provide it without [[undermining|削弱|slowly making something weaker]] privacy or free expression. Reddit and the Digital Freedom Project are challenging the Australian law in court, while in the UK an online safety lawyer has warned that restrictions must remain [[proportionate|相稱的；適度的|not more than is needed or fair]]. As Martin put it, “time will tell if these measures have their intended effect.”',
+ '儘管成效不確定，這種做法仍在擴散。英國在 12 月 8 日宣布，從 2027 年 5 月 26 日起，16 歲以下的人不能在 Instagram、Snapchat、TikTok 等平台持有帳號，監管機關 Ofcom 可對公司處以最高 1,800 萬英鎊或全球營收 10% 的罰款。希臘已禁止 15 歲以下使用社群媒體，印尼的禁令在 3 月生效，加拿大也提出了法案。不過，這場辯論與其說是「孩子需不需要保護」，不如說是「如何在不削弱隱私和言論自由的前提下保護他們」。Reddit 和數位自由計畫正在法院挑戰澳洲的法律；在英國，一位網路安全律師則提醒，限制必須維持適度。正如馬丁所說：「這些措施能不能達到預期效果，時間會告訴我們。」']],
+qs:[
+['What makes Australia’s law different from rules that punish users?','澳洲的法律和處罰使用者的規定有什麼不同？','It places the burden on the platforms, and children and parents are not punished. 它把責任放在平台身上，孩子和父母不會受罰。'],
+['What was unusual about the reason for TikTok’s fine?','TikTok 被罰的原因有什麼特別？','It was not for letting children in, but for failing to produce documents about how it complies. 不是因為讓孩子進來，而是沒有交出說明如何守法的文件。'],
+['What two pieces of evidence point in different directions?','哪兩項證據指向不同的方向？','Meta says it removed more than 1.5 million teen accounts, but more than 8 in 10 teens were still using social media three months in. Meta 說移除了超過 150 萬個青少年帳號，但三個月後仍有超過八成青少年在使用社群媒體。'],
+['Why does Social Media Today say the survey cannot be definitive?','《Social Media Today》為什麼說這份調查不能當作定論？','It surveyed only 4,121 young people. 它只調查了 4,121 名年輕人。'],
+['According to the writer, what is the debate really about?','依作者的看法，這場辯論真正的重點是什麼？','How to protect children without undermining privacy or free expression. 如何在不削弱隱私和言論自由的前提下保護孩子。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A review of the best new smartphones','A study of how teens learn to code','The first year of Australia’s ban on social media accounts for under-16s','A new law that bans phones in all offices'],a:2,why:'The headline is about one year of Australia’s ban, and the picture shows a locked phone.',wzh:'標題講的是澳洲禁令的第一年，圖片是一支上鎖的手機。'},
+{q:'When a government makes a rule for companies, what does “enforcement” mean?',zh:'政府替公司訂規定時，enforcement（執法）是什麼意思？',o:['Making sure the rule is followed, for example with checks and fines','Writing the rule for the first time','Asking companies for money to build roads','Advertising the companies’ products'],a:0,why:'Enforcement means making people or companies obey a rule.',wzh:'執法是確保人或公司遵守規定。'}],
+quiz:[
+{q:'In section 1, what does “the burden” refer to?',zh:'第 1 段的 the burden 指的是什麼？',o:['The cost of buying phones','The duty to find underage users and remove their accounts','The fines that parents must pay','The weight of a phone'],a:1,why:'The burden is the platforms’ duty to detect underage users and remove or block accounts.',wzh:'負擔是指平台要偵測未成年使用者並移除或阻擋帳號的責任。'},
+{q:'Why does the writer add “not for letting children in” about TikTok’s fine?',zh:'作者為什麼特別寫 TikTok 被罰「不是因為讓孩子進來」？',o:['To show that TikTok broke no rules','To show that children like TikTok','To point out that the first fine was about documents, not about underage users','To say that the fine was very large'],a:2,why:'The phrase makes clear that the penalty was for failing to produce documents.',wzh:'這句話說明罰款的原因是沒交文件，而不是未成年使用者。'},
+{q:'Who said eSafety is “playing the long game”?',zh:'是誰說電子安全專員在「打長期戰」？',o:['Julie Inman Grant','Anthony Albanese','Aaron Martin','A TikTok spokesperson'],a:0,why:'The article quotes Commissioner Julie Inman Grant’s words.',wzh:'文章引用的是專員茵曼・格蘭特的話。'},
+{q:'What is the writer’s main point in “In effect, the law has changed how many accounts exist more clearly than how teenagers actually behave online”?',zh:'作者寫「實際上，這條法律改變帳號數量，比改變青少年的行為更明顯」，重點是什麼？',o:['The law has completely failed','Teens have stopped using phones','Platforms have added new accounts','Accounts were closed, but there is less clear evidence that teens’ habits changed'],a:3,why:'Millions of accounts were removed, yet most teens are still online, so behaviour changed less clearly.',wzh:'數百萬帳號被移除，但多數青少年仍在線上，所以行為的改變沒那麼明顯。'},
+{q:'Which claim does the article attribute to Reuters?',zh:'文章把哪個說法歸於路透社？',o:['About 4.7 million accounts were removed in the first weeks','The maximum penalty for systemic non-compliance is now 99 million Australian dollars','Teens are often more clever than their parents with technology','The UK rule starts on 26 May 2027'],a:1,why:'The article says “Reuters reports” the maximum penalty is now 99 million Australian dollars.',wzh:'文章寫「路透社報導」最高罰款現在是 9,900 萬澳幣。'}]}
+};
+const V=[
+['law','n.','/lɔː/','a rule made by a government that everyone must follow','法律','A','Australia started a new {law}.','澳洲開始實施一條新{法律}。'],
+['account','n.','/əˈkaʊnt/','your own place on an app, where you log in with a name','帳號','A','The companies must close their {accounts}.','公司必須關掉他們的{帳號}。'],
+['bully','v.','/ˈbʊli/','to hurt or frighten someone again and again','霸凌','A','Some children are {bullied} online.','有些孩子在網路上被{霸凌}。'],
+['fine','n.','/faɪn/','money you must pay because you broke a rule','罰款','A','Australia gave TikTok its first {fine}.','澳洲開給 TikTok 第一筆{罰款}。'],
+['similar','adj.','/ˈsɪmələ/','almost the same, but not exactly','類似的','A','Other countries are making {similar} rules.','其他國家也在訂{類似的}規定。'],
+['clever','adj.','/ˈklevə/','quick to learn and understand things','聰明的','A','Teens are often more {clever} with technology than their parents.','青少年使用科技常常比父母更{聰明}。'],
+['ban','v.','/bæn/','to officially say that something is not allowed','禁止','B','Australia began to {ban} children under 16 from holding accounts.','澳洲開始{禁止} 16 歲以下的孩子持有帳號。'],
+['responsibility','n.','/rɪˌspɒnsəˈbɪləti/','a duty to do something or take care of something','責任','B','The law puts the {responsibility} on the companies.','法律把{責任}放在公司身上。'],
+['penalty','n.','/ˈpenəlti/','a punishment for breaking a rule','處罰','B','Children and parents face no {penalties}.','孩子和父母不會受到{處罰}。'],
+['regulator','n.','/ˈreɡjuleɪtə/','an official group that checks that rules are followed','監管機關','B','eSafety is Australia’s online safety {regulator}.','電子安全專員是澳洲的網路安全{監管機關}。'],
+['cyberbullying','n.','/ˈsaɪbəbʊliɪŋ/','hurting or frightening someone using the internet','網路霸凌','B','The rule protects young people from {cyberbullying}.','這項規定保護年輕人不受{網路霸凌}。'],
+['challenge','v.','/ˈtʃælɪndʒ/','to question in court whether something is legal or fair','挑戰；提出異議','B','Reddit has {challenged} the law in court.','Reddit 已在法院{挑戰}這條法律。'],
+['burden','n.','/ˈbɜːdn/','a difficult duty that someone must carry','負擔；責任','C','The law places the {burden} on platforms.','這條法律把{責任}放在平台身上。'],
+['gradual','adj.','/ˈɡrædʒuəl/','happening slowly, step by step','逐漸的','C','Enforcement has been {gradual}.','執法一直是{循序漸進的}。'],
+['definitive','adj.','/dɪˈfɪnətɪv/','final and certain, so it cannot be questioned','決定性的；最終的','C','A small survey cannot be {definitive}.','一份小型調查不能當作{定論}。'],
+['bar','v.','/bɑː/','to officially stop someone from doing something','禁止','C','Under-16s will be {barred} from holding accounts.','16 歲以下的人將被{禁止}持有帳號。'],
+['undermine','v.','/ˌʌndəˈmaɪn/','to slowly make something weaker','削弱','C','Protection should not {undermine} privacy.','保護不應該{削弱}隱私。'],
+['proportionate','adj.','/prəˈpɔːʃənət/','not more than is needed or fair','相稱的；適度的','C','Restrictions must remain {proportionate}.','限制必須維持{適度}。']
+];
+const GR={
+A:[['Present simple for rules','用現在簡單式說規定','Children under 16 <b>cannot have</b> accounts. The companies <b>must find</b> young users.','說規定或事實用現在式；can’t（不能）和 must（必須）後面接原形動詞。'],
+['Past simple','過去簡單式','Australia <b>started</b> a new law. About 4.7 million accounts <b>were closed</b>.','說過去已經發生的事用過去式；were closed 是過去式的被動語態。'],
+['more … than','用 more … than 比較','Teens are often <b>more</b> clever with technology <b>than</b> their parents.','more + 形容詞 + than，比較兩者哪一個比較怎麼樣。']],
+B:[['Passive voice with will','未來式的被動語態','Under-16s <b>will not be allowed</b> to hold accounts from 26 May 2027.','will (not) be + 過去分詞，說未來會（不會）被怎麼樣。'],
+['Reporting verbs','轉述動詞','Reuters <b>reports</b> that the maximum penalty is now 99 million. Meta <b>says</b> it has removed 1.5 million accounts.','用 say、report、argue 等動詞，清楚說明消息是誰說的。'],
+['Present perfect','現在完成式','Meta <b>has removed</b> more than 1.5 million teen accounts. Reddit <b>has challenged</b> the law.','have/has + 過去分詞，說從過去到現在已經完成、和現在有關的事。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Armed with stronger powers</b> since September, eSafety is “playing the long game”.','過去分詞片語放句首，補充主詞的背景；Reviewing the regulator’s report 則是現在分詞的同類用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the law has changed how many accounts exist more clearly than how teenagers behave.','in effect 用來總結前面的證據，說出它實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The debate is <b>less</b> about whether children need protection <b>than</b> about how to provide it.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
