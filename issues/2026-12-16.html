@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-16</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a white rocket with a crew capsule on a launch pad at night, the Moon and stars above
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Wednesday, 16 December 2026 · Space · Science · World</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Europe Takes Its First Step Towards Launching Its Own Astronauts</h2>
+    <p class="sub" id="sub">Ministers meeting in Rome agreed to move €260 million into early work on a European crew spacecraft and new Moon missions, but the biggest decisions will come in 2028.</p>
+    <p class="subzh zh">歐洲邁出第一步，要用自己的太空船送太空人上太空！部長們在羅馬同意把 2.6 億歐元移到歐洲載人太空船的前期研究和新的月球任務上，但最重要的決定要等到 2028 年。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a white rocket with a small crew capsule on a launch pad at night, with the Moon and stars above">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset="1" stop-color="#2a4f7c"/></linearGradient>
+        <linearGradient id="svg-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d5a4a"/><stop offset="1" stop-color="#22362b"/></linearGradient>
+        <radialGradient id="svg-moonglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-night)"/>
+      <circle cx="418" cy="78" r="70" fill="url(#svg-moonglow)"/>
+      <circle cx="418" cy="78" r="34" fill="#f4ead0"/>
+      <circle cx="406" cy="70" r="6" fill="#d9cba6"/><circle cx="428" cy="90" r="8" fill="#d9cba6"/><circle cx="430" cy="64" r="4" fill="#d9cba6"/>
+      <g fill="#ffffff">
+        <circle cx="40" cy="40" r="1.6"/><circle cx="90" cy="96" r="1.2"/><circle cx="150" cy="30" r="1.8"/><circle cx="330" cy="40" r="1.4"/><circle cx="350" cy="140" r="1.2"/><circle cx="480" cy="170" r="1.6"/><circle cx="60" cy="150" r="1.3"/><circle cx="200" cy="80" r="1.1"/><circle cx="470" cy="20" r="1.3"/>
+      </g>
+      <path d="M0 280 Q160 262 300 276 T520 270 V340 H0 Z" fill="url(#svg-ground)"/>
+      <rect x="212" y="110" width="10" height="170" fill="#8a96a3"/>
+      <g stroke="#8a96a3" stroke-width="3"><line x1="222" y1="140" x2="238" y2="140"/><line x1="222" y1="190" x2="238" y2="190"/><line x1="222" y1="240" x2="238" y2="240"/></g>
+      <rect x="238" y="120" width="44" height="150" rx="6" fill="#f2f4f7"/>
+      <rect x="238" y="160" width="44" height="10" fill="#1f5fa8"/>
+      <rect x="238" y="226" width="44" height="8" fill="#f3a03b"/>
+      <path d="M244 120 L260 82 L276 120 Z" fill="#dfe5ec"/>
+      <circle cx="260" cy="104" r="5" fill="#1f5fa8"/>
+      <path d="M238 240 L222 272 L238 268 Z" fill="#c9d2dc"/><path d="M282 240 L298 272 L282 268 Z" fill="#c9d2dc"/>
+      <rect x="196" y="270" width="128" height="12" rx="3" fill="#5a6672"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b1e3a" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>€260 million</b><span>moved from Europe’s existing space exploration budgets</span><span class="zh fzh">從歐洲原有太空探索預算中轉移的經費</span><small>Reuters · The Guardian</small></div>
+  <div><b>€100 million</b><span>for early studies of a European crew spacecraft</span><span class="zh fzh">用於歐洲載人太空船前期研究的經費</span><small>Reuters · ESA resolution, via Memesita</small></div>
+  <div><b>2028</b><span>when the big funding decisions are expected</span><span class="zh fzh">重大經費決定預計做出的年份</span><small>Reuters · ESA resolution, via Memesita</small></div>
+  <div><b>2036</b><span>when ESA says a first European crewed flight could happen</span><span class="zh fzh">ESA 表示歐洲第一次載人飛行最快可能實現的年份</span><small>ESA, via Reuters</small></div>
+</section>
+
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Europe has never launched its own astronauts<small>歐洲從未自己發射太空人</small></div>
+          <div class="box a">The space station is due to retire around 2030<small>國際太空站預計在 2030 年前後退役</small></div>
+          <div class="box a">Tensions make Europe rethink its reliance on partners<small>緊張局勢讓歐洲重新思考對夥伴的依賴</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row">
+          <div class="box b">€100 million for crew spacecraft studies<small>1 億歐元做載人太空船研究</small></div>
+          <div class="box b">€100 million for robot Moon missions<small>1 億歐元做機器人月球任務</small></div>
+          <div class="box b">€60 million for Artemis service modules<small>6,000 萬歐元做阿提米絲服務艙</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">In 2028, governments decide whether to pay for a full spacecraft<small>2028 年，各國決定要不要出錢打造完整的太空船</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>ESA ministers met in Rome on 15 December 2026<small>ESA 部長們在 2026 年 12 月 15 日於羅馬開會</small></li>
+        <li>They approved €260 million for human spaceflight and exploration<small>他們通過 2.6 億歐元用於載人太空飛行和探索</small></li>
+        <li>The money is moved from existing budgets, not new contributions<small>這筆錢是從原有預算轉移，不是新的出資</small></li>
+        <li>€100 million is for early work on a crew transport vehicle<small>其中 1 億歐元用於載人運輸太空船的前期工作</small></li>
+        <li>A full spacecraft programme has not been approved yet<small>完整的太空船計畫還沒獲得批准</small></li>
+        <li>The next big decisions are expected in 2028<small>下一批重大決定預計在 2028 年做出</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Josef Aschbacher, ESA Director General:</b> the vote is a “historic decision”<small>ESA 署長阿施巴赫：這是「歷史性的決定」</small></li>
+        <li><b>Adolfo Urso, Italian industry minister:</b> “a more autonomous Europe will be a stronger and more authoritative international partner”<small>義大利工業部長烏爾索：「更自主的歐洲，會是更強大、更有份量的國際夥伴」</small></li>
+        <li><b>ESA, via Reuters:</b> a first European crewed flight could happen by 2036<small>ESA（路透社轉述）：歐洲第一次載人飛行最快可能在 2036 年</small></li>
+        <li><b>Reuters and The Guardian:</b> a full programme could cost about €10 billion over a decade, an estimate, not approved<small>路透社和《衛報》：完整計畫十年可能花約 100 億歐元；這是估計，尚未批准</small></li>
+        <li><b>Reuters:</b> the space station is due to retire in 2031; <b>The Guardian:</b> by 2030<small>路透社：太空站預計 2031 年退役；《衛報》：2030 年前</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Moved” is not “new”.</b> The €260 million comes from budgets that countries had already agreed, so it does not add to the total.<small>「移過來」不等於「新增」：2.6 億歐元來自各國早已同意的預算，總額並沒有增加。</small></li>
+      <li><b>An estimate is not a decision.</b> The €10 billion figure is what a full programme might cost; nobody has agreed to pay it yet.<small>估計不是決定：100 億歐元是完整計畫可能的花費，還沒有人同意出這筆錢。</small></li>
+      <li><b>Watch the word “could”.</b> “A flight could happen by 2036” is a possible date, not a promise.<small>注意 could 這個字：「最快可能在 2036 年飛行」是可能的日期，不是承諾。</small></li>
+      <li><b>Check money conversions.</b> Different reports turned €260 million into different dollar amounts, because they used different exchange rates. Compare figures in the original currency.<small>留意貨幣換算：不同報導把 2.6 億歐元換成不同的美元金額，因為用的匯率不同。比較數字時，用原本的幣別。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should a group of countries build its own way to send people into space, or share with partners? Why?</b><br><span class="zh" style="color:var(--soft)">一群國家應該自己打造送人上太空的方法，還是和夥伴共用？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Europe already builds an important part of NASA’s Orion spacecraft for the Artemis Moon missions: the European Service Module, which sits behind the crew capsule.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">歐洲已經在替 NASA 阿提米絲登月任務的獵戶座太空船製造一個重要部分：位在乘員艙後方的「歐洲服務艙」。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://uk.news.yahoo.com/esa-chief-seeks-backing-independent-162215565.html">Reuters, via Yahoo News UK — Europe backs plan to boost autonomy, develop crewed spacecraft (15 Dec 2026)</a></li>
+    <li><a href="https://www.inkl.com/news/europe-takes-eu260m-step-towards-becoming-independent-space-power">The Guardian, via inkl — Europe takes €260m step towards becoming independent space power (15 Dec 2026)</a></li>
+    <li><a href="https://www.memesita.com/esa-member-states-reallocate-e260m-for-crew-transport-lunar-and-mars-studies/">Memesita — ESA member states reallocate €260M for crew transport, lunar and Mars studies (15 Dec 2026)</a></li>
+    <li><a href="https://www.devdiscourse.com/article/international/4019424-reuters-science-news-summary">Reuters Science News Summary, via Devdiscourse — ESA seeks funds for human spaceflight (10 Dec 2026)</a></li>
+    <li><a href="https://hype.aero/cluster/esa-members-adopt-exploration-plan-with-260m-for-crew-transport-lunar-work/9c58b2f9-1b1a-4cb7-b7e9-931794092ec9/">Hype — ESA members adopt exploration plan with €260M for crew transport, lunar work (coverage round-up, 15 Dec 2026)</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 240 words',
+lead:'Europe wants to send its own astronauts into space one day. On 15 December, European countries agreed to spend money on the first steps.',
+secs:[
+['A big meeting in Rome','羅馬的重要會議',
+ 'On 15 December, [[ministers|部長|important people who lead parts of a government]] from the countries of the European Space Agency, or ESA, met in Rome, Italy. They all agreed on a new plan. ESA will move 260 million euros from other space work to new projects. One hundred million euros will pay for the first studies of a European [[spacecraft|太空船|a vehicle that travels into space]] for [[astronauts|太空人|people who travel into space]].',
+ '12 月 15 日，歐洲太空總署（ESA）各會員國的部長在義大利羅馬開會，全體同意一項新計畫。ESA 會把 2.6 億歐元從其他太空工作移到新計畫上，其中 1 億歐元用來做歐洲載人太空船的第一批研究。'],
+['Why does Europe want this?','歐洲為什麼想這麼做？',
+ 'Europe has astronauts, but it has never sent them into space on its own. They ride on spacecraft from other countries, like the United States. Europe wants to [[depend|依賴|need someone or something to help you]] less on other countries. It wants its own way to go to space. The head of ESA, Josef Aschbacher, called the plan a “historic decision”.',
+ '歐洲有太空人，但從來沒有靠自己把他們送上太空，他們搭的是美國等其他國家的太空船。歐洲希望少依賴別的國家，想要有自己上太空的方法。ESA 署長阿施巴赫說，這是一個「歷史性的決定」。'],
+['Going to the Moon too','也要去月球',
+ 'The plan is not only about astronauts. Another 100 million euros will pay for robot [[missions|任務|important trips with a special job to do]] to the Moon. Robots can go to places that are too dangerous for people. Europe will work with Japan on some of them. The last 60 million euros will help build parts for NASA’s Artemis Moon missions.',
+ '這個計畫不只和太空人有關。另外 1 億歐元會用在派機器人去月球的任務，機器人可以去對人來說太危險的地方。其中一些會和日本合作。最後 6,000 萬歐元用來幫 NASA 的阿提米絲登月任務製造零件。'],
+['A long road','還有很長的路',
+ 'This is only the beginning. A full astronaut programme could cost about 10 billion euros, and the countries have not said yes to that yet. They will make the big [[decision|決定|a choice you make after thinking]] in 2028. ESA has said that the first European flight with astronauts could happen by 2036. That is ten years from now!',
+ '這只是開始。完整的載人計畫可能要花大約 100 億歐元，各國還沒有同意。它們會在 2028 年做出重大決定。ESA 說，歐洲第一次載人飛行最快可能在 2036 年實現，也就是十年後！']],
+qs:[
+['Where did the ministers meet?','部長們在哪裡開會？','In Rome, Italy. 在義大利羅馬。'],
+['How much money will ESA move to the new projects?','ESA 會把多少錢移到新計畫？','260 million euros. 2.6 億歐元。'],
+['How do European astronauts go to space now?','歐洲太空人現在怎麼上太空？','They ride on spacecraft from other countries, like the United States. 他們搭美國等其他國家的太空船。'],
+['Which country will Europe work with on some Moon missions?','歐洲會和哪個國家合作一些月球任務？','Japan. 日本。'],
+['When will the countries make the big decision?','各國什麼時候會做重大決定？','In 2028. 在 2028 年。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new airport in Italy','Europe’s plan to send its own astronauts into space','A football match in Rome','A new kind of car'],a:1,why:'The headline talks about astronauts, and the picture shows a rocket and the Moon.',wzh:'標題提到太空人，圖片有火箭和月亮。'},
+{q:'What does an astronaut do?',zh:'太空人做什麼工作？',o:['Builds houses','Flies planes between cities','Travels into space','Grows vegetables on a farm'],a:2,why:'An astronaut is a person who travels into space.',wzh:'太空人是到太空旅行的人。'}],
+quiz:[
+{q:'What did the ministers do in Rome?',zh:'部長們在羅馬做了什麼？',o:['They agreed on a new space plan','They opened a new school','They built a rocket','They visited the Moon'],a:0,why:'They all agreed on a new plan for space.',wzh:'他們全體同意一項新的太空計畫。'},
+{q:'How much will pay for the first studies of a European spacecraft for astronauts?',zh:'歐洲載人太空船的第一批研究會用多少錢？',o:['10 billion euros','60 million euros','260 euros','100 million euros'],a:3,why:'One hundred million euros will pay for the first studies.',wzh:'1 億歐元會用在第一批研究。'},
+{q:'Why does Europe want its own spacecraft?',zh:'歐洲為什麼想要自己的太空船？',o:['It wants to depend less on other countries','It has no astronauts','It wants to sell rockets to Japan','The Moon is closer to Europe'],a:0,why:'Europe wants to depend less on other countries.',wzh:'歐洲希望少依賴別的國家。'},
+{q:'Who called the plan a “historic decision”?',zh:'是誰說這個計畫是「歷史性的決定」？',o:['A Japanese astronaut','The head of NASA','Josef Aschbacher, the head of ESA','A teacher in Rome'],a:2,why:'Josef Aschbacher, the head of ESA, said it.',wzh:'這是 ESA 署長阿施巴赫說的。'},
+{q:'When could the first European flight with astronauts happen, according to ESA?',zh:'根據 ESA，歐洲第一次載人飛行最快可能在什麼時候？',o:['Next year','By 2036','In 2028','In 2010'],a:1,why:'ESA has said it could happen by 2036.',wzh:'ESA 說最快可能在 2036 年。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:'Meeting in Rome on 15 December, Europe’s space ministers agreed to move €260 million into the first steps towards a European spacecraft for astronauts. The biggest decisions, however, will not come until 2028.',
+secs:[
+['A vote in Rome','羅馬的一場投票',
+ 'On 15 December, ministers from the member countries of the European Space Agency (ESA) met in Rome and [[unanimously|全體一致地|with every person agreeing]] approved a plan to build up Europe’s own human spaceflight. It was the first time European governments had put money into such a plan. Under the plan, €260 million will be moved from existing exploration [[budgets|預算|amounts of money planned for a purpose]], so it is not new money. According to Reuters, €100 million will go to studies and technology for a European crew vehicle, with the Ariane 6 rocket as the main rocket used in the studies.',
+ '12 月 15 日，歐洲太空總署（ESA）會員國的部長們在羅馬開會，全體一致通過一項計畫，要發展歐洲自己的載人太空飛行。這是歐洲各國政府第一次為這樣的計畫出錢。依照計畫，2.6 億歐元會從原有的探索預算中移過來，所以不是新的錢。據路透社報導，其中 1 億歐元用於歐洲載人太空船的研究和技術，研究以亞利安 6 號火箭為主要的發射火箭。'],
+['Why Europe wants its own ride','歐洲為什麼想要自己的「交通工具」',
+ 'Europe has its own astronauts, but it has never launched them into orbit by itself. They travel on spacecraft from partners, especially the United States. With the International Space Station due to [[retire|退役|stop working because it is old]] around the end of this decade, Europe wants to be more [[independent|獨立的|able to do things without help from others]], so that it can still reach space even if a partner changes its plans. The Guardian describes the decision as a step towards Europe becoming an independent space power. ESA Director General Josef Aschbacher called the vote a “historic decision”. Italy’s industry minister, Adolfo Urso, said that “a more autonomous Europe will be a stronger and more authoritative international partner.”',
+ '歐洲有自己的太空人，卻從沒靠自己把他們送進軌道，他們搭的是夥伴國家的太空船，尤其是美國的。國際太空站預計在這個十年的尾聲退役，歐洲希望更加獨立，這樣即使夥伴改變計畫，也還能上太空。《衛報》形容這是歐洲邁向獨立太空強權的一步。ESA 署長阿施巴赫說這次投票是「歷史性的決定」。義大利工業部長烏爾索說：「更自主的歐洲，會是更強大、更有份量的國際夥伴。」'],
+['Robots for the Moon','派機器人去月球',
+ 'The rest of the money is for exploration without people on board. Another €100 million will support robotic missions to the Moon, including missions planned with Japan. The last €60 million will pay for industrial work on the European Service Modules for NASA’s Artemis Moon programme. These modules are built in Europe and help [[supply|供應|give people something they need]] power, water and air to the Orion spacecraft that carries astronauts. In this way, Europe already plays a part in sending people towards the Moon, even without its own crew vehicle.',
+ '其餘的錢用在不載人的探索。另外 1 億歐元支持機器人月球任務，包括和日本合作規劃的任務。最後 6,000 萬歐元用在替 NASA 阿提米絲登月計畫製造「歐洲服務艙」的工業工作。這些服務艙在歐洲製造，為載太空人的獵戶座太空船提供電力、水和空氣。這樣一來，即使沒有自己的載人太空船，歐洲也已經參與送人前往月球。'],
+['The real test in 2028','真正的考驗在 2028 年',
+ 'The vote does not approve a full spacecraft programme. Reuters reports that such a programme could cost around €10 billion over the next decade, and The Guardian also describes a decade-long, €10 billion project. ESA has indicated that a first European crewed flight could happen by 2036. Major funding decisions are expected at ESA’s next ministerial meeting, in Matera, Italy, in November 2028. Until then, companies will [[compete|競爭|try to do better than others to win something]] to show what a European crew vehicle could look like.',
+ '這次投票並沒有通過完整的太空船計畫。路透社報導，這樣的計畫未來十年可能要花約 100 億歐元，《衛報》也說這是一個為期十年、100 億歐元的計畫。ESA 曾表示，歐洲第一次載人飛行最快可能在 2036 年。重大的經費決定預計在 2028 年 11 月於義大利馬特拉舉行的下一次部長會議做出。在那之前，各家公司會競爭，提出歐洲載人太空船可能的樣子。']],
+qs:[
+['Why is the €260 million not new money?','為什麼說這 2.6 億歐元不是新的錢？','It will be moved from existing exploration budgets. 它是從原有的探索預算中移過來的。'],
+['Which rocket is the main rocket for the crew vehicle studies?','載人太空船研究以哪一枚火箭為主？','Ariane 6. 亞利安 6 號。'],
+['What change makes the question of reaching orbit more urgent for Europe?','什麼改變讓歐洲更急著解決上太空的問題？','The International Space Station is due to retire around the end of this decade. 國際太空站預計在這個十年的尾聲退役。'],
+['What do the European Service Modules do?','歐洲服務艙有什麼作用？','They help supply power, water and air to the Orion spacecraft. 為獵戶座太空船提供電力、水和空氣。'],
+['Who reports that a full programme could cost around €10 billion?','是誰報導完整計畫可能要花約 100 億歐元？','Reuters, and The Guardian also describes a €10 billion project. 路透社；《衛報》也說是 100 億歐元的計畫。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new holiday flight from Europe to Japan','A competition to design the best toy rocket','Europe’s first step towards launching its own astronauts','A museum about old spacecraft'],a:2,why:'The headline mentions Europe and astronauts, and the picture shows a rocket ready to launch.',wzh:'標題提到歐洲和太空人，圖片是一枚準備發射的火箭。'},
+{q:'Which of these is in orbit around Earth with astronauts living on it?',zh:'下面哪一個在地球軌道上、有太空人住在裡面？',o:['The International Space Station','The Moon','The Sun','Mars'],a:0,why:'Astronauts live and work on the International Space Station as it goes around Earth.',wzh:'太空人在繞地球運行的國際太空站上生活和工作。'}],
+quiz:[
+{q:'What does “unanimously” tell you about the vote?',zh:'unanimously 告訴你這次投票的什麼事？',o:['Most countries said no','Only Italy voted','Every country agreed','The vote was secret'],a:2,why:'Unanimously means that everyone agreed.',wzh:'unanimously 是全體一致同意。'},
+{q:'How will the €260 million be divided?',zh:'2.6 億歐元會怎麼分配？',o:['€260 million for one new rocket','€100 million for crew vehicle studies, €100 million for Moon robots, €60 million for Artemis parts','€10 billion for a space station','Half for Italy and half for Japan'],a:1,why:'The article gives the three parts: 100, 100 and 60 million euros.',wzh:'文章列出三部分：1 億、1 億和 6,000 萬歐元。'},
+{q:'Who said that “a more autonomous Europe will be a stronger and more authoritative international partner”?',zh:'是誰說「更自主的歐洲，會是更強大、更有份量的國際夥伴」？',o:['Josef Aschbacher','A NASA astronaut','A reporter from The Guardian','Adolfo Urso'],a:3,why:'Italy’s industry minister, Adolfo Urso, said this.',wzh:'這是義大利工業部長烏爾索說的。'},
+{q:'Which statement is a claim the article attributes to ESA?',zh:'下面哪一句是文章歸於 ESA 的說法？',o:['A first European crewed flight could happen by 2036','The meeting was in Rome','The Orion spacecraft carries astronauts','The money comes from existing budgets'],a:0,why:'The article says “ESA has indicated” the first crewed flight could happen by 2036.',wzh:'文章寫「ESA 曾表示」最快可能在 2036 年載人飛行。'},
+{q:'What will happen before the 2028 meeting?',zh:'在 2028 年會議之前會發生什麼事？',o:['The first European astronaut will land on the Moon','Companies will compete to show what a crew vehicle could look like','The space station will be moved to Italy','ESA will close'],a:1,why:'The article says companies will compete until then.',wzh:'文章說在那之前各公司會競爭。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:'By moving €260 million into crew transport studies and robotic Moon missions, Europe’s space ministers have turned a long-held ambition into a funded plan, though the decision that really matters has been put off until 2028.',
+secs:[
+['From ambition to preparation','從雄心到準備',
+ 'Meeting in Rome on 15 December, the member states of the European Space Agency unanimously adopted a resolution aimed at giving Europe independent human spaceflight and exploration capabilities. The sums involved are modest by space-industry standards: €260 million, [[redirected|轉移用途|sent to a different use or place]] from existing exploration budgets rather than raised as fresh contributions. Of that, €100 million will fund preparatory studies and technology for a European crew transport vehicle, with Ariane 6 as the reference launcher; another €100 million will support robotic lunar exploration, including missions with Japan; and €60 million will go to industrial work on European Service Modules for NASA’s Artemis programme. ESA Director General Josef Aschbacher called it a “historic decision”, describing, according to Reuters, “the transition from political ambition to concrete preparation”.',
+ '12 月 15 日，歐洲太空總署各會員國在羅馬開會，一致通過一項決議，目標是讓歐洲擁有獨立的載人太空飛行和探索能力。以太空產業的標準來看，金額不大：2.6 億歐元，是從原有探索預算轉移而來，而不是新籌的經費。其中 1 億歐元用於歐洲載人運輸太空船的前期研究與技術，以亞利安 6 號為基準火箭；另外 1 億歐元支持機器人月球探索，包括與日本合作的任務；6,000 萬歐元用在 NASA 阿提米絲計畫的歐洲服務艙。ESA 署長阿施巴赫稱之為「歷史性的決定」；據路透社報導，他形容這是「從政治雄心走向具體準備的轉變」。'],
+['Why autonomy matters now','為什麼現在重視自主',
+ 'The vote reflects a growing sense that Europe cannot rely indefinitely on others for access to space. Although European astronauts have flown for decades, Europe has never launched any into orbit on its own vehicle, depending instead on partners, above all the United States. With the International Space Station scheduled to retire around the end of this decade, and with geopolitical tensions [[prompting|促使|causing someone to decide to do something]] governments to rethink their reliance on allies, the question of how Europeans will reach orbit has become harder to [[postpone|延後|move something to a later time]]. [[Autonomy|自主|the freedom to act and decide for yourself]], in other words, has moved from slogan to budget line. Member states had already committed €22.3 billion to ESA programmes in November 2025, so the Rome meeting was about direction more than size. Adolfo Urso, the Italian industry minister who chairs ESA’s Ministerial Council, said Europe would keep cooperating with other space powers “by choice, not out of necessity.”',
+ '這次投票反映出一種越來越強的感受：歐洲不能永遠依賴別人進入太空。雖然歐洲太空人已經飛行了幾十年，歐洲卻從來沒有用自己的太空船送任何人進入軌道，而是依靠夥伴，尤其是美國。國際太空站預定在這個十年的尾聲退役，地緣政治的緊張也促使各國政府重新思考對盟友的依賴，「歐洲人要怎麼上軌道」這個問題越來越難拖延。換句話說，「自主」已經從口號變成預算項目。各會員國早在 2025 年 11 月就承諾投入 223 億歐元給 ESA 計畫，所以羅馬會議談的是方向，而不是規模。主持 ESA 部長理事會的義大利工業部長烏爾索說，歐洲會繼續和其他太空強國合作，但那是「出於選擇，而不是出於不得不」。'],
+['What the money does not buy','這筆錢買不到什麼',
+ 'Crucially, the resolution stops well short of approving a spacecraft. Reuters reports that a full development programme could cost around €10 billion over the next decade; that figure is an estimate, not a commitment, and governments have not yet agreed to pay it. What the €100 million buys is, in effect, a competition of ideas: ESA is expected to invite proposals from industry, keeping the field open to other European rockets as they mature. Options for life after the space station are also being studied, from a European orbital outpost to buying access to commercial stations. ESA has indicated that a first European crewed flight could happen by 2036, but that timeline depends on decisions not yet taken.',
+ '關鍵在於，這項決議離「批准建造太空船」還很遠。路透社報導，完整的研發計畫未來十年可能要花約 100 億歐元，但這只是估計，不是承諾，各國政府也還沒同意出這筆錢。這 1 億歐元實際上買到的是一場點子的競賽：ESA 預計向業界徵求提案，也讓其他逐漸成熟的歐洲火箭保有參與機會。太空站退役後的選項也在研究中，從歐洲自己的軌道站，到購買商業太空站的使用權都有。ESA 曾表示，歐洲第一次載人飛行最快可能在 2036 年，但這個時程取決於還沒做出的決定。'],
+['The real test in 2028','真正的考驗在 2028 年',
+ 'Seen this way, the Rome vote is less about building a spacecraft than about keeping the option open. The [[decisive|決定性的|having the power to settle what will happen]] moment will come at ESA’s next ministerial meeting, in Matera, Italy, in November 2028, when governments must decide whether to fund full development and how to share the cost. That will be a test of political will as much as of engineering: according to Reuters, Aschbacher wants Europe to more than double public space investment by 2030 to keep pace with the United States and China. For now, Europe has signalled its intention; whether it can [[sustain|維持|keep something going for a long time]] that ambition remains an open question.',
+ '這樣看來，羅馬的投票與其說是要建造太空船，不如說是要保留這個選項。決定性的時刻會在 2028 年 11 月於義大利馬特拉舉行的下一次部長會議到來：各國政府必須決定要不要資助完整的研發，以及怎麼分攤費用。這既是工程的考驗，也是政治意志的考驗。據路透社報導，阿施巴赫希望歐洲在 2030 年前把公共太空投資增加一倍以上，才能跟上美國和中國。目前歐洲已表明了意圖；它能不能把這份雄心維持下去，仍是未知數。']],
+qs:[
+['Why does the writer call the sums “modest”?','作者為什麼說這筆金額「不大」？','Because €260 million is small by space-industry standards, and it was redirected from existing budgets rather than raised as new money. 因為以太空產業標準來看 2.6 億歐元不多，而且是從原有預算轉移，不是新錢。'],
+['How has Europe sent its astronauts into orbit so far?','到目前為止，歐洲怎麼把太空人送上軌道？','On partners’ vehicles, above all those of the United States. 搭夥伴的太空船，尤其是美國的。'],
+['What does Adolfo Urso mean by “by choice, not out of necessity”?','烏爾索說「出於選擇，而不是出於不得不」是什麼意思？','Europe would still work with other space powers, but because it wants to, not because it has no other way. 歐洲仍會和其他太空強國合作，但那是因為想合作，而不是別無選擇。'],
+['Why is the €10 billion figure not a commitment?','為什麼 100 億歐元這個數字不是承諾？','It is an estimate reported by Reuters for a full programme that has not been approved. 那是路透社報導的完整計畫估計值，而這個計畫還沒獲得批准。'],
+['According to the writer, what is the Rome vote really about?','依作者的看法，羅馬投票真正的重點是什麼？','Keeping the option of a European crew spacecraft open until the 2028 decision. 在 2028 年做決定之前，保留歐洲載人太空船這個選項。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A report on the cheapest airlines in Europe','Europe’s decision to fund the first steps towards its own crewed spacecraft','A new law about rockets in Italy','The history of the first Moon landing'],a:1,why:'The headline mentions Europe’s own astronauts, and the picture shows a rocket on a launch pad.',wzh:'標題提到歐洲自己的太空人，圖片是發射台上的火箭。'},
+{q:'In politics, what does “autonomy” mean?',zh:'在政治上，autonomy 是什麼意思？',o:['Making a lot of money from trade','Joining a larger group','Choosing a new leader every year','Being able to act and decide without depending on others'],a:3,why:'Autonomy is the freedom to act and decide for yourself.',wzh:'自主是能自己行動和做決定的自由。'}],
+quiz:[
+{q:'What does “redirected” mean in “€260 million, redirected from existing exploration budgets”?',zh:'「€260 million, redirected from existing exploration budgets」裡的 redirected 是什麼意思？',o:['Moved from one planned use to another','Borrowed from a bank','Lost by mistake','Sent back to the countries'],a:0,why:'The money was moved from existing budgets to new uses.',wzh:'這筆錢是從原有預算移到新的用途。'},
+{q:'Why does the writer say autonomy “has moved from slogan to budget line”?',zh:'作者為什麼說自主「從口號變成預算項目」？',o:['Because Europe has stopped talking about space','Because ESA printed new posters','Because the idea is now backed by real money, not only words','Because the budget was cut'],a:2,why:'The phrase means Europe is now putting money behind the idea.',wzh:'意思是歐洲現在真的拿錢支持這個想法。'},
+{q:'Which claim does the article attribute to Reuters?',zh:'文章把哪個說法歸於路透社？',o:['The vote was unanimous','A full development programme could cost around €10 billion over the next decade','The next meeting is in Matera','European astronauts have flown for decades'],a:1,why:'The article says “Reuters reports” the programme could cost around €10 billion.',wzh:'文章寫「路透社報導」計畫可能要花約 100 億歐元。'},
+{q:'What does “in effect, a competition of ideas” suggest about the €100 million?',zh:'「實際上是一場點子的競賽」暗示這 1 億歐元是什麼？',o:['It will be given as a prize to one astronaut','It pays for a finished spacecraft','It will be returned to the countries','It pays for proposals and studies, not for building a spacecraft yet'],a:3,why:'The money funds studies and proposals from industry, not a finished vehicle.',wzh:'這筆錢資助業界的研究和提案，不是完成的太空船。'},
+{q:'What is the writer’s main point in the last section?',zh:'最後一段作者的重點是什麼？',o:['The real test of Europe’s ambition will come with the 2028 decisions','Europe has already built its spacecraft','China has stopped exploring space','Engineering problems have ended the plan'],a:0,why:'The writer says the decisive moment comes in 2028 and the ambition must be sustained.',wzh:'作者說決定性的時刻在 2028 年，雄心還要能維持下去。'}]}
+};
+const V=[
+['minister','n.','/ˈmɪnɪstə/','an important person who leads part of a government','部長','A','{Ministers} from ESA countries met in Rome.','ESA 各國的{部長}在羅馬開會。'],
+['spacecraft','n.','/ˈspeɪskrɑːft/','a vehicle that travels into space','太空船','A','The money will pay for studies of a European {spacecraft}.','這筆錢會用來研究歐洲的{太空船}。'],
+['astronaut','n.','/ˈæstrənɔːt/','a person who travels into space','太空人','A','Europe has {astronauts}, but it has never sent them into space on its own.','歐洲有{太空人}，但從沒靠自己送他們上太空。'],
+['depend','v.','/dɪˈpend/','to need someone or something to help you','依賴','A','Europe wants to {depend} less on other countries.','歐洲希望少{依賴}別的國家。'],
+['mission','n.','/ˈmɪʃn/','an important trip with a special job to do','任務','A','The money will pay for robot {missions} to the Moon.','這筆錢會用在機器人月球{任務}。'],
+['decision','n.','/dɪˈsɪʒn/','a choice you make after thinking','決定','A','They will make the big {decision} in 2028.','他們會在 2028 年做出重大{決定}。'],
+['unanimously','adv.','/juˈnænɪməsli/','with every person agreeing','全體一致地','B','The ministers {unanimously} approved the plan.','部長們{全體一致}通過了這項計畫。'],
+['budget','n.','/ˈbʌdʒɪt/','an amount of money planned for a purpose','預算','B','The money will be moved from existing exploration {budgets}.','這筆錢會從原有的探索{預算}移過來。'],
+['retire','v.','/rɪˈtaɪə/','to stop working because it is old','退役','B','The International Space Station is due to {retire}.','國際太空站預計會{退役}。'],
+['independent','adj.','/ˌɪndɪˈpendənt/','able to do things without help from others','獨立的','B','Europe wants to be more {independent}.','歐洲希望更加{獨立}。'],
+['supply','v.','/səˈplaɪ/','to give people something they need','供應','B','The modules help {supply} power, water and air.','服務艙幫忙{供應}電力、水和空氣。'],
+['compete','v.','/kəmˈpiːt/','to try to do better than others to win something','競爭','B','Companies will {compete} to show what a crew vehicle could look like.','各公司會{競爭}，提出載人太空船可能的樣子。'],
+['redirect','v.','/ˌriːdəˈrekt/','to send something to a different use or place','轉移用途','C','The money was {redirected} from existing budgets.','這筆錢是從原有預算{轉移}過來的。'],
+['prompt','v.','/prɒmpt/','to cause someone to decide to do something','促使','C','Tensions are {prompting} governments to rethink their plans.','緊張局勢{促使}各國政府重新思考計畫。'],
+['postpone','v.','/pəˈspəʊn/','to move something to a later time','延後','C','The question has become harder to {postpone}.','這個問題越來越難{拖延}。'],
+['autonomy','n.','/ɔːˈtɒnəmi/','the freedom to act and decide for yourself','自主','C','{Autonomy} has moved from slogan to budget line.','{自主}已經從口號變成預算項目。'],
+['decisive','adj.','/dɪˈsaɪsɪv/','having the power to settle what will happen','決定性的','C','The {decisive} moment will come in 2028.','{決定性的}時刻會在 2028 年到來。'],
+['sustain','v.','/səˈsteɪn/','to keep something going for a long time','維持','C','Can Europe {sustain} that ambition?','歐洲能{維持}這份雄心嗎？']
+];
+const GR={
+A:[['Future with will','用 will 說未來','ESA <b>will move</b> 260 million euros. Europe <b>will work</b> with Japan.','will + 原形動詞，說未來會發生的事。'],
+['Past simple','過去簡單式','Ministers <b>met</b> in Rome. They all <b>agreed</b> on a new plan.','說已經發生的事用過去式；met 是 meet 的不規則過去式。'],
+['could for possibility','用 could 說「可能」','The first flight with astronauts <b>could happen</b> by 2036.','could + 原形動詞，表示有可能，但還不確定。']],
+B:[['Passive voice with will','未來式的被動語態','€260 million <b>will be moved</b> from existing exploration budgets.','will be + 過去分詞，說未來某件事會「被」怎麼做。'],
+['Reporting verbs','轉述動詞','Reuters <b>reports</b> that a programme could cost €10 billion. ESA <b>has indicated</b> a flight could happen by 2036.','用 report、say、indicate 等動詞，清楚說明是誰說的。'],
+['Relative clause with that','用 that 的關係子句','the Orion spacecraft <b>that carries astronauts</b>','that 引導的子句放在名詞後面，說明是哪一個。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Meeting in Rome on 15 December</b>, the member states adopted a resolution.','現在分詞片語放句首，交代主詞的背景；Seen this way 則是過去分詞的同類用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','What the €100 million buys is, <b>in effect</b>, a competition of ideas.','in effect 用來說出一件事實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The vote is <b>less</b> about building a spacecraft <b>than</b> about keeping the option open.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
