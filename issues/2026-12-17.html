@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-17</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a white rocket with a crew capsule on a launch pad at night, the Moon and stars above
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Thursday, 17 December 2026 · Environment · Nature · South America</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Tiny Octopuses off Brazil Are Moving into Bottles and Cans</h2>
+    <p class="sub" id="sub">A small octopus found only along Brazil’s coast is hiding and laying its eggs in rubbish on the sea floor, because the empty shells it normally uses are getting harder to find.</p>
+    <p class="subzh zh">巴西外海的小章魚搬進了瓶子和罐子！這種只住在巴西海岸的小章魚，正躲在海底的垃圾裡，甚至在裡面產卵，因為牠平常住的空貝殼越來越難找。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a small orange octopus looking out of an old can on the sandy sea floor, next to a bottle and an empty snail shell">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9bb3"/><stop offset="1" stop-color="#0b4f6c"/></linearGradient>
+        <linearGradient id="svg-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6cf98"/><stop offset="1" stop-color="#c8a96a"/></linearGradient>
+        <linearGradient id="svg-can" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa6b2"/><stop offset=".5" stop-color="#d9e0e6"/><stop offset="1" stop-color="#7d8995"/></linearGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-water)"/>
+      <g fill="#ffffff" opacity=".18"><path d="M60 0 L110 0 L190 260 L150 260 Z"/><path d="M260 0 L300 0 L360 240 L330 240 Z"/></g>
+      <g fill="none" stroke="#e8fbff" stroke-width="2" opacity=".7"><circle cx="300" cy="120" r="6"/><circle cx="312" cy="92" r="4"/><circle cx="306" cy="66" r="3"/><circle cx="420" cy="60" r="5"/><circle cx="430" cy="34" r="3"/></g>
+      <path d="M60 340 Q70 250 90 200 M96 340 Q100 270 120 230" stroke="#3c8f5a" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M0 262 Q130 244 260 258 T520 252 V340 H0 Z" fill="url(#svg-sand)"/>
+      <g transform="rotate(-8 250 250)">
+        <rect x="190" y="210" width="130" height="64" rx="10" fill="url(#svg-can)"/>
+        <rect x="190" y="228" width="130" height="22" fill="#c0392b" opacity=".75"/>
+        <ellipse cx="190" cy="242" rx="14" ry="32" fill="#2b3a44"/>
+        <ellipse cx="190" cy="242" rx="14" ry="32" fill="none" stroke="#b9c3cc" stroke-width="4"/>
+      </g>
+      <g>
+        <ellipse cx="176" cy="232" rx="22" ry="20" fill="#f07b3f"/>
+        <circle cx="168" cy="228" r="5" fill="#fff"/><circle cx="168" cy="228" r="2.4" fill="#222"/>
+        <circle cx="182" cy="226" r="5" fill="#fff"/><circle cx="182" cy="226" r="2.4" fill="#222"/>
+        <path d="M160 246 Q140 260 150 272 M168 250 Q160 270 172 276 M182 250 Q186 268 176 278" stroke="#f07b3f" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g>
+      <g transform="rotate(25 400 250)"><rect x="372" y="236" width="80" height="26" rx="12" fill="#8fd3c7" opacity=".75"/><rect x="448" y="242" width="20" height="14" rx="3" fill="#5aa99c" opacity=".85"/></g>
+      <path d="M86 262 q-14 -26 10 -34 q24 -6 26 18 q2 18 -18 18 q-14 0 -12 -12" fill="#f4e3c3" stroke="#b08a55" stroke-width="3"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#0b2e3f" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>15 grams</b><span>the octopus’s average weight</span><span class="zh fzh">這種章魚的平均體重</span><small>Reuters · AFP</small></div>
+  <div><b>2019</b><span>first female seen laying eggs inside a can in Guanabara Bay</span><span class="zh fzh">第一次在瓜納巴拉灣看到雌章魚在罐子裡產卵</span><small>Reuters · AFP</small></div>
+  <div><b>2021</b><span>the year scientists formally named the species</span><span class="zh fzh">科學家正式替這個物種命名的年份</span><small>Reuters · Marine Biodiversity</small></div>
+  <div><b>1 country</b><span>Brazil is the only place it is known to live</span><span class="zh fzh">已知牠只生活在巴西</span><small>Reuters · AFP</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">People take empty shells from beaches<small>人們把海灘上的空貝殼帶走</small></div>
+          <div class="box a">The sea absorbs carbon dioxide and shells get weaker<small>海洋吸收二氧化碳，貝殼變得脆弱</small></div>
+          <div class="box a">Bottles and cans pile up on the sea floor<small>瓶罐堆積在海底</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Fewer empty shells for the octopuses<small>章魚可用的空殼變少</small></div>
+          <div class="box b">Octopuses hide and lay eggs in trash<small>章魚躲在垃圾裡，也在裡面產卵</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Chemicals from the trash may harm them, and scientists need more data<small>垃圾釋出的化學物質可能傷害牠們，科學家需要更多資料</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The octopus is Paroctopus cthulu, known only from Brazil<small>這種章魚叫 Paroctopus cthulu，已知只生活在巴西</small></li>
+        <li>It weighs about 15 grams on average<small>牠平均約重 15 公克</small></li>
+        <li>It now shelters and lays eggs in bottles and cans<small>牠現在躲在瓶罐裡，也在裡面產卵</small></li>
+        <li>In 2019 a female was seen laying eggs in a can in Guanabara Bay<small>2019 年在瓜納巴拉灣看到雌章魚在罐子裡產卵</small></li>
+        <li>Empty snail shells are becoming scarce, partly because of ocean acidification<small>空海螺殼越來越少，部分原因是海洋酸化</small></li>
+        <li>Brazil lists the species as “data deficient”<small>巴西把這個物種列為「資料不足」</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Ricardo Gomes, Instituto Mar Urbano:</b> the 2019 discovery “set off an alarm for researchers”<small>海洋生物學家戈梅斯：2019 年的發現「讓研究人員警鈴大作」</small></li>
+        <li><b>Ricardo Gomes:</b> the animals are already affected by toxic substances from plastic<small>戈梅斯：這些動物已經受到塑膠釋出的有毒物質影響</small></li>
+        <li><b>Tatiana Leite, Federal University of Santa Catarina:</b> it is “the most intelligent invertebrate we have in the ocean”<small>聖卡塔琳娜聯邦大學的萊特：牠是「海洋裡最聰明的無脊椎動物」</small></li>
+        <li><b>Tatiana Leite:</b> a species that was just described may already be threatened with extinction<small>萊特：一個才剛被描述的物種，可能已經面臨滅絕威脅</small></li>
+        <li><b>Reuters:</b> beachgoers collect empty shells as souvenirs; <b>Instituto Mar Urbano, via AFP:</b> beach pollution is also to blame<small>路透社：遊客把空貝殼帶走當紀念品；海洋城市研究所（法新社轉述）：海灘污染也是原因</small></li>
+        <li><b>AFP:</b> a female lays only about 30 eggs at a time<small>法新社：雌章魚一次只產約 30 顆卵</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“On average” matters.</b> 15 grams is a typical weight, not the weight of every octopus.<small>「平均」很重要：15 公克是一般的重量，不是每隻章魚都這麼重。</small></li>
+      <li><b>A nickname is not a fact.</b> “The octopus of the apocalypse” is one scientist’s colourful description, so reports put it in quotation marks.<small>綽號不是事實：「末日章魚」是一位科學家生動的形容，所以報導加上引號。</small></li>
+      <li><b>“Data deficient” does not mean “safe”.</b> It means there is not enough information to say how many there are or whether they are in danger.<small>「資料不足」不等於「安全」：意思是資訊不夠，無法判斷數量多少、是否有危險。</small></li>
+      <li><b>Compare the reasons.</b> Reuters mentions shell collecting; AFP quotes beach pollution. Both mention ocean acidification. A good reader notices which reasons all sources share.<small>比較原因：路透社提到撿貝殼，法新社引述海灘污染，兩者都提到海洋酸化。好的讀者會注意各來源共同的說法。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should people be allowed to take shells home from the beach? Why or why not?</b><br><span class="zh" style="color:var(--soft)">人們應該可以把海灘上的貝殼帶回家嗎？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      An octopus has eight arms, three hearts and no bones, so it can squeeze into very small spaces, like the opening of a can.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">章魚有八隻腕、三顆心臟，而且沒有骨頭，所以能擠進很小的空間，像是罐子的開口。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.timeslive.co.za/news/sci-tech/2026-12-09-scientists-alarmed-as-brazils-octopuses-use-plastic-for-shelter-as-shells-vanish/">Reuters, via TimesLIVE — Scientists alarmed as Brazil’s octopuses use plastic for shelter as shells vanish (9 Dec 2026)</a></li>
+    <li><a href="https://www.bairdmaritime.com/work-boat-world/research-environment-training/rare-tiny-octopuses-off-brazil-use-trash-as-homes-as-shells-vanish">Reuters, via Baird Maritime — Rare tiny octopuses off Brazil use trash as homes as shells vanish (9 Dec 2026)</a></li>
+    <li><a href="https://kuwaittimes.com/article/55427/health/pollution-drives-brazil-octopus-to-seek-shelter-in-cans-bottles/">AFP, via Kuwait Times — Pollution drives Brazil octopus to seek shelter in cans, bottles (12 Dec 2026)</a></li>
+    <li><a href="https://demersais.furg.br/images/producao/2021_leite_paroctopus_mar_biodiversity.pdf">Leite and colleagues, Marine Biodiversity (2021) — A new species of pygmy Paroctopus: the smallest southwestern Atlantic octopod, found in sea debris</a></li>
+  </ol>
+</section>
+
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 220 words',
+lead:'In the sea near Brazil, tiny octopuses are living in old bottles and cans. Scientists are worried about them.',
+secs:[
+['A tiny octopus','一種很小的章魚',
+ 'A very small octopus lives in the sea along the [[coast|海岸|the land next to the sea]] of Brazil. Its name is Paroctopus cthulu. On average, it weighs only about 15 grams, so it can sit in the palm of your hand. Scientists gave it its official name in 2021. It lives in Brazil and nowhere else in the world.',
+ '有一種很小的章魚住在巴西海岸邊的海裡，名字叫 Paroctopus cthulu。牠平均只有大約 15 公克重，可以放在你的手掌上。科學家在 2021 年替牠正式命名。牠只住在巴西，世界上其他地方都沒有。'],
+['A home in the trash','住在垃圾裡',
+ 'These octopuses like to hide in empty sea snail [[shells|殼|the hard outside part of some sea animals]]. But now many of them live in [[trash|垃圾|things people throw away]] instead: plastic pieces, glass bottles and old cans. In 2019, a scientist named Ricardo Gomes saw a female octopus laying her eggs inside a can at the bottom of Guanabara Bay, in Rio de Janeiro. He said this “set off an alarm” for scientists.',
+ '這些章魚喜歡躲在空的海螺殼裡。可是現在很多章魚改住在垃圾裡：塑膠碎片、玻璃瓶和舊罐子。2019 年，一位叫戈梅斯的科學家在里約熱內盧瓜納巴拉灣的海底，看到一隻雌章魚在罐子裡產卵。他說這件事讓科學家「警鈴大作」。'],
+['Where did the shells go?','貝殼到哪裡去了？',
+ 'Why are the octopuses using trash? There are fewer empty shells now. According to Reuters, people take shells from beaches as [[souvenirs|紀念品|things you keep to remember a place]]. The ocean is also changing. It is taking in more carbon dioxide from the air, and this is making the shells in the water weaker.',
+ '章魚為什麼要用垃圾？因為空貝殼變少了。據路透社報導，人們把海灘上的貝殼帶走當紀念品。海洋也在改變：它從空氣中吸收越來越多二氧化碳，讓水裡的貝殼變得更脆弱。'],
+['Is the trash safe?','垃圾安全嗎？',
+ 'Scientists think the trash is bad for the octopuses. Plastic and old metal can let out harmful [[chemicals|化學物質|substances that can change other things, sometimes in a bad way]]. Tatiana Leite, a scientist in Brazil, called this octopus “the most intelligent invertebrate we have in the ocean.” She hopes it can help people [[protect|保護|keep someone or something safe]] the sea, for example by putting shells back in the water.',
+ '科學家認為垃圾對章魚不好，塑膠和舊金屬可能釋放有害的化學物質。巴西科學家萊特說，這種章魚是「海洋裡最聰明的無脊椎動物」。她希望牠能幫助人們保護海洋，例如把貝殼放回水裡。']],
+qs:[
+['How much does the octopus weigh on average?','這種章魚平均多重？','About 15 grams. 大約 15 公克。'],
+['Where does this octopus live?','這種章魚住在哪裡？','Only along the coast of Brazil. 只住在巴西海岸。'],
+['What did Ricardo Gomes see in 2019?','戈梅斯在 2019 年看到了什麼？','A female octopus laying her eggs inside a can. 一隻雌章魚在罐子裡產卵。'],
+['Why are there fewer empty shells?','為什麼空貝殼變少了？','People take them from beaches, and the changing ocean makes shells weaker. 人們把貝殼帶走，而且改變中的海洋讓貝殼變脆弱。'],
+['What does Tatiana Leite hope people will do?','萊特希望人們做什麼？','Protect the sea, for example by putting shells back in the water. 保護海洋，例如把貝殼放回水裡。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of canned fish','Octopuses that live in bottles and cans','A beach party in Brazil','A toy octopus for children'],a:1,why:'The headline talks about octopuses moving into bottles and cans, and the picture shows an octopus in a can.',wzh:'標題說章魚搬進瓶罐，圖片裡也有一隻在罐子裡的章魚。'},
+{q:'How many arms does an octopus have?',zh:'章魚有幾隻腕？',o:['Four','Six','Eight','Ten'],a:2,why:'An octopus has eight arms.',wzh:'章魚有八隻腕。'}],
+quiz:[
+{q:'How big is this octopus?',zh:'這種章魚有多大？',o:['As big as a car','Small enough to sit in your hand','As tall as a door','Bigger than a dog'],a:1,why:'It weighs about 15 grams and can sit in the palm of your hand.',wzh:'牠大約 15 公克，可以放在手掌上。'},
+{q:'Where do these octopuses usually like to hide?',zh:'這些章魚通常喜歡躲在哪裡？',o:['In empty sea snail shells','In trees','In boats','In sand castles'],a:0,why:'They like to hide in empty sea snail shells.',wzh:'牠們喜歡躲在空的海螺殼裡。'},
+{q:'Where did Ricardo Gomes see the octopus laying eggs?',zh:'戈梅斯在哪裡看到章魚產卵？',o:['In a fish shop','In a glass box at a zoo','In a river in Europe','Inside a can in Guanabara Bay'],a:3,why:'He saw it inside a can at the bottom of Guanabara Bay.',wzh:'他在瓜納巴拉灣海底的罐子裡看到的。'},
+{q:'Which of these is a reason for fewer shells, according to Reuters?',zh:'根據路透社，下面哪一個是貝殼變少的原因？',o:['Octopuses eat the shells','Fish build houses with them','People take them as souvenirs','The shells fly away'],a:2,why:'Reuters says people take shells from beaches as souvenirs.',wzh:'路透社說人們把貝殼帶走當紀念品。'},
+{q:'Who called the octopus “the most intelligent invertebrate we have in the ocean”?',zh:'是誰說這種章魚是「海洋裡最聰明的無脊椎動物」？',o:['Tatiana Leite','Ricardo Gomes','A fisherman','A teacher in Rio'],a:0,why:'Tatiana Leite, a scientist in Brazil, said it.',wzh:'這是巴西科學家萊特說的。'}]},
+B:{name:'國二版 · B1–B2 · about 360 words',
+lead:'Off the coast of Brazil, a tiny octopus that scientists named only in 2021 is moving into bottles and cans, and even laying its eggs in them, because the empty shells it normally uses are getting harder to find.',
+secs:[
+['A newly named species','一個剛命名的物種',
+ 'Paroctopus cthulu is one of the smallest octopuses in Brazil. It weighs about 15 grams on average and fits in an adult’s palm. Scientists formally described and named the [[species|物種|a group of animals or plants of the same kind]] in 2021, and it is known only along Brazil’s coast, from the state of Santa Catarina to Espírito Santo. Brazil’s Chico Mendes Institute for Biodiversity Conservation lists it as “data deficient”, which means there is not enough reliable information about how many of these octopuses there are. Without those numbers, it is hard to know whether the population is growing or falling.',
+ 'Paroctopus cthulu 是巴西最小的章魚之一，平均約重 15 公克，可以放在大人的手掌上。科學家在 2021 年正式描述並命名這個物種，已知牠只生活在巴西海岸，從聖卡塔琳娜州到聖埃斯皮里圖州。巴西的奇科門德斯生物多樣性保育研究所把牠列為「資料不足」，意思是關於牠們有多少隻，還沒有足夠可靠的資訊。沒有這些數字，就很難知道牠們的數量是在增加還是減少。'],
+['Moving into trash','搬進垃圾裡',
+ 'Normally, these octopuses [[shelter|棲身|stay in a place that keeps you safe]] in empty sea snail shells. In 2019, marine biologist Ricardo Gomes, president of the Instituto Mar Urbano (Urban Sea Institute), recorded a female laying eggs inside an aluminium can at the bottom of Guanabara Bay, in Rio de Janeiro. He said the discovery “set off an alarm for researchers.” Since then, Tatiana Leite of the Federal University of Santa Catarina has found females [[guarding|守護|watching something to keep it safe]] their eggs in rusted cans, glass bottles and pieces of plastic further south. According to AFP, scientists have been photographing these octopuses for seven years.',
+ '這些章魚平常棲身在空的海螺殼裡。2019 年，海洋城市研究所所長、海洋生物學家戈梅斯，在里約熱內盧瓜納巴拉灣海底記錄到一隻雌章魚在鋁罐裡產卵。他說這個發現「讓研究人員警鈴大作」。之後，聖卡塔琳娜聯邦大學的萊特在更南邊，也發現雌章魚在生鏽的罐子、玻璃瓶和塑膠碎片裡守護牠們的卵。據法新社報導，科學家已經拍攝這種章魚七年了。'],
+['Why shells are disappearing','貝殼為什麼消失',
+ 'Both Reuters and AFP report that empty shells are becoming harder to find. According to Reuters, beachgoers collect shells as souvenirs, while the institute led by Gomes, quoted by AFP, also blames pollution on beaches. At the same time, ocean acidification is weakening the shells that are left in the water. This happens because the sea [[absorbs|吸收|takes in a liquid, gas or other substance]] carbon dioxide from the air, and the water slowly becomes more acidic. People release huge amounts of this gas when they burn fuels such as coal, oil and gas.',
+ '路透社和法新社都報導，空貝殼越來越難找。據路透社報導，遊客把貝殼撿走當紀念品；法新社引述戈梅斯領導的研究所，也指出海灘污染是原因。同時，海洋酸化讓留在水裡的貝殼變得脆弱。這是因為海洋從空氣中吸收二氧化碳，海水慢慢變得更酸。人們燒煤、石油和天然氣時，會排放大量這種氣體。'],
+['What happens next?','接下來會怎樣？',
+ 'Scientists do not yet know exactly how the trash affects the octopuses. Gomes said the animals are already affected by [[toxic|有毒的|able to harm or kill living things]] substances released by plastic. Leite said, “There will certainly be damage, though we do not know exactly what yet.” She warned that a species that was only just described could already be [[threatened|受威脅的|in danger, especially of dying out]] with extinction. AFP reports that a female lays only about 30 eggs at a time, while other octopus species lay thousands. She also hopes the octopus can become a symbol that encourages people to return shells to the ocean.',
+ '科學家還不清楚垃圾對章魚到底有什麼影響。戈梅斯說，這些動物已經受到塑膠釋出的有毒物質影響。萊特說：「一定會有傷害，只是我們還不知道確切是什麼。」她警告，一個才剛被描述的物種，可能已經面臨滅絕的威脅。法新社報導，雌章魚一次只產約 30 顆卵，而其他章魚物種會產上千顆。她也希望這種章魚能成為一個象徵，鼓勵人們把貝殼還給海洋。']],
+qs:[
+['What does “data deficient” mean?','「資料不足」是什麼意思？','There is not enough reliable information about how many there are. 關於牠們有多少隻，沒有足夠可靠的資訊。'],
+['What did Ricardo Gomes record in 2019?','戈梅斯在 2019 年記錄到什麼？','A female laying eggs inside an aluminium can in Guanabara Bay. 一隻雌章魚在瓜納巴拉灣的鋁罐裡產卵。'],
+['Where has Tatiana Leite found females guarding their eggs?','萊特在哪裡發現雌章魚守護牠們的卵？','In rusted cans, glass bottles and pieces of plastic further south. 在更南邊的生鏽罐子、玻璃瓶和塑膠碎片裡。'],
+['Which reason for fewer shells do both Reuters and AFP mention?','路透社和法新社都提到哪個貝殼變少的原因？','Ocean acidification. 海洋酸化。'],
+['What does Leite hope the octopus can become?','萊特希望這種章魚能成為什麼？','A symbol that encourages people to return shells to the ocean. 鼓勵人們把貝殼還給海洋的象徵。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A factory that puts fish in cans','A new recycling machine in Brazil','A small octopus using rubbish as a home','A film about sea monsters'],a:2,why:'The headline says tiny octopuses are moving into bottles and cans, and the picture shows one in a can.',wzh:'標題說小章魚搬進瓶罐，圖片裡也有一隻在罐子裡。'},
+{q:'Which gas, released when people burn coal and oil, is also taken in by the sea?',zh:'人們燒煤和石油時會排放、也會被海洋吸收的是哪種氣體？',o:['Oxygen','Carbon dioxide','Helium','Hydrogen'],a:1,why:'Burning coal and oil releases carbon dioxide, and the sea absorbs some of it.',wzh:'燒煤和石油會排放二氧化碳，海洋會吸收一部分。'}],
+quiz:[
+{q:'Which statement about Paroctopus cthulu is true?',zh:'關於 Paroctopus cthulu，哪一句是正確的？',o:['It lives all over the world','Scientists named it in 2021','It weighs about 15 kilograms','It has been studied for 100 years'],a:1,why:'Scientists formally described and named the species in 2021.',wzh:'科學家在 2021 年正式描述並命名這個物種。'},
+{q:'Who said the 2019 discovery “set off an alarm for researchers”?',zh:'是誰說 2019 年的發現「讓研究人員警鈴大作」？',o:['Ricardo Gomes','Tatiana Leite','A Reuters reporter','A beachgoer'],a:0,why:'Ricardo Gomes, president of the Instituto Mar Urbano, said it.',wzh:'這是海洋城市研究所所長戈梅斯說的。'},
+{q:'Which claim does the article attribute to Reuters?',zh:'文章把哪個說法歸於路透社？',o:['Octopuses have three hearts','The sea is getting colder','Beachgoers collect shells as souvenirs','Plastic is safe for octopuses'],a:2,why:'The article says “According to Reuters, beachgoers collect shells as souvenirs.”',wzh:'文章寫「據路透社報導，遊客把貝殼撿走當紀念品」。'},
+{q:'Why does ocean acidification happen?',zh:'海洋酸化為什麼會發生？',o:['Because octopuses release acid','Because there are too many shells','Because fish eat plastic','Because the sea absorbs carbon dioxide from the air'],a:3,why:'The sea absorbs carbon dioxide and slowly becomes more acidic.',wzh:'海洋吸收二氧化碳，慢慢變得更酸。'},
+{q:'What do scientists know about the damage caused by the trash?',zh:'關於垃圾造成的傷害，科學家知道什麼？',o:['They know there will be damage, but not exactly what yet','They know there is no damage','They know exactly how many octopuses died','They have stopped studying it'],a:0,why:'Leite said there will certainly be damage, though they do not know exactly what yet.',wzh:'萊特說一定會有傷害，只是還不知道確切是什麼。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'For a tiny octopus found only off Brazil, a discarded can has become a nursery, an adaptation that says less about the animal’s cleverness than about how quickly human waste and a changing ocean are reshaping its home.',
+secs:[
+['An unexpected nursery','意想不到的育兒室',
+ 'Paroctopus cthulu, a species weighing about 15 grams on average and formally described only in 2021, is [[endemic|特有的|found naturally in only one place]] to Brazil’s coast, ranging from Santa Catarina to Espírito Santo. Its natural [[refuge|避難所|a place that gives safety]] is the empty shell of a sea snail. Yet in 2019, marine biologist Ricardo Gomes, president of the Instituto Mar Urbano, documented a female laying her eggs inside an aluminium can on the floor of Rio de Janeiro’s Guanabara Bay, a finding he said “set off an alarm for researchers.” Further south, Tatiana Leite of the Federal University of Santa Catarina has since found females guarding eggs in rusted cans, glass bottles and fragments of plastic. Speaking to AFP, Gomes put it bluntly: the species, he said, now “prefers to live in a bottle rather than a shell.”',
+ 'Paroctopus cthulu 平均約重 15 公克，直到 2021 年才被正式描述，是巴西海岸特有的物種，分布在聖卡塔琳娜州到聖埃斯皮里圖州之間。牠天然的避難所是空的海螺殼。然而在 2019 年，海洋城市研究所所長、海洋生物學家戈梅斯，在里約熱內盧瓜納巴拉灣的海底記錄到一隻雌章魚在鋁罐裡產卵；他說這個發現「讓研究人員警鈴大作」。之後，聖卡塔琳娜聯邦大學的萊特在更南邊，也發現雌章魚在生鏽的罐子、玻璃瓶和塑膠碎片裡守護卵。戈梅斯對法新社說得很直白：這個物種現在「寧願住在瓶子裡，也不住貝殼」。'],
+['A shortage of shells','貝殼短缺',
+ 'The behaviour is, in effect, a response to a housing shortage. Reuters reports that beachgoers collect empty shells as souvenirs, while ocean acidification, caused as the sea absorbs carbon dioxide from the atmosphere, is weakening the shells that remain. The Instituto Mar Urbano, quoted by AFP, also points to pollution on beaches. Faced with fewer shells, the octopuses are turning to what humans have left behind. That octopuses are resourceful is hardly news; Leite calls this one “the most intelligent invertebrate we have in the ocean.” What is striking is how [[pervasive|無所不在的|spreading widely through every part of something]] litter has become in its habitat. Indeed, the 2021 paper that first described the species, led by Leite, reported that most of the specimens studied were found sheltering in marine debris.',
+ '這種行為實際上是對「房屋短缺」的回應。路透社報導，遊客把空貝殼撿走當紀念品；海洋吸收大氣中的二氧化碳造成的海洋酸化，則讓剩下的貝殼變得脆弱。法新社引述的海洋城市研究所也指出海灘污染。面對越來越少的貝殼，章魚轉而使用人類留下的東西。章魚很機靈並不是新聞，萊特就說牠是「海洋裡最聰明的無脊椎動物」；真正令人震驚的是，垃圾在牠的棲地裡變得多麼無所不在。事實上，萊特領導的團隊在 2021 年首次描述這個物種的論文中就指出，研究的標本大多是在海洋垃圾裡發現的。'],
+['Shelter at a cost','有代價的棲身之所',
+ 'A bottle may offer somewhere to hide, but it is far from a harmless home. Gomes said the animals are already affected by toxic substances released by plastic, and his institute warns that chemicals from plastics and rusted metal pose “serious risks”. The 2021 paper, for its part, suggested that debris might act as an alternative shelter for the species, while also linking it to the wider harm caused by marine litter. Exactly how serious the damage is remains unclear. Leite acknowledged, “There will certainly be damage, though we do not know exactly what yet.” [[Compounding|使…更嚴重|making a problem worse]] the [[uncertainty|不確定性|the state of not knowing something for sure]], Brazil’s Chico Mendes Institute for Biodiversity Conservation classifies the species as “data deficient”, meaning there are no reliable population figures against which any decline could be measured.',
+ '瓶子也許提供了藏身的地方，但遠遠稱不上無害的家。戈梅斯說，這些動物已經受到塑膠釋出的有毒物質影響；他的研究所也警告，塑膠和生鏽金屬釋出的化學物質構成「嚴重風險」。另一方面，2021 年的論文認為垃圾可能成為這個物種的替代棲身處，同時也把它和海洋垃圾造成的廣泛傷害連在一起。傷害到底有多嚴重，仍不清楚。萊特承認：「一定會有傷害，只是我們還不知道確切是什麼。」讓不確定性更嚴重的是，巴西的奇科門德斯生物多樣性保育研究所把這個物種列為「資料不足」，意思是沒有可靠的族群數字，可以拿來衡量數量是否減少。'],
+['Why it matters','為什麼重要',
+ 'Leite’s greatest worry is that “we run the risk of having a species that was just described already threatened with extinction.” Seen this way, the story is less about an octopus adapting cleverly than about how little time science may have to understand a species before human activity [[alters|改變|changes something]] its world. Leite has suggested the octopus could become a symbol, encouraging visitors to return shells to the sea rather than take them home. Gomes, for his part, called it “the octopus of the apocalypse,” describing it as a warning about what is happening to marine life more broadly. Whether that warning is [[heeded|聽從|listened to and acted on]] will depend on choices made far from the laboratory: on beaches, and in how people throw away their rubbish.',
+ '萊特最大的擔憂是：「我們冒著一個剛被描述的物種就已經面臨滅絕威脅的風險。」這樣看來，這個故事與其說是章魚聰明地適應環境，不如說是在人類活動改變牠的世界之前，科學可能只剩很少的時間去了解一個物種。萊特建議讓這種章魚成為一個象徵，鼓勵遊客把貝殼還給大海，而不是帶回家。戈梅斯則稱牠為「末日章魚」，形容牠是海洋生物整體處境的警訊。這個警訊會不會被聽進去，取決於實驗室之外的選擇：在海灘上，以及人們怎麼丟垃圾。']],
+qs:[
+['What does “endemic to Brazil’s coast” tell us about the species?','「巴西海岸特有」告訴我們這個物種的什麼？','It is found naturally only along Brazil’s coast and nowhere else. 牠天然只分布在巴西海岸，其他地方沒有。'],
+['Why does the writer call the behaviour “a response to a housing shortage”?','作者為什麼說這種行為是「對房屋短缺的回應」？','Because the empty shells the octopuses use as homes are becoming scarce, so they use trash instead. 因為章魚當家的空貝殼越來越少，牠們只好改用垃圾。'],
+['What did the 2021 paper suggest about debris?','2021 年的論文對垃圾有什麼看法？','That it might act as an alternative shelter, while also linking it to the wider harm of marine litter. 垃圾可能是替代的棲身處，但也和海洋垃圾的廣泛傷害有關。'],
+['Why is it hard to measure whether the population is falling?','為什麼很難判斷族群數量是否減少？','The species is “data deficient”, so there are no reliable population figures to compare with. 這個物種「資料不足」，沒有可靠的族群數字可以比較。'],
+['According to the writer, what is the story really about?','依作者的看法，這個故事真正的重點是什麼？','How little time science may have to understand a species before human activity changes its world. 在人類活動改變牠的世界之前，科學可能沒有多少時間了解一個物種。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A recipe for octopus with canned vegetables','A tiny octopus adapting to a sea full of litter','A company selling bottled water in Brazil','A new aquarium in Rio de Janeiro'],a:1,why:'The headline and the picture show an octopus making its home in a can.',wzh:'標題和圖片都顯示章魚在罐子裡安家。'},
+{q:'What is ocean acidification?',zh:'什麼是海洋酸化？',o:['Fish becoming more colourful','The sea getting saltier because of ice','The sea becoming more acidic as it absorbs carbon dioxide','Waves getting bigger in winter'],a:2,why:'Ocean acidification happens as the sea absorbs carbon dioxide from the air.',wzh:'海洋吸收空氣中的二氧化碳，就會發生海洋酸化。'}],
+quiz:[
+{q:'What does “pervasive” mean in “how pervasive litter has become in its habitat”?',zh:'「how pervasive litter has become in its habitat」裡的 pervasive 是什麼意思？',o:['Rare and hard to find','Bright and colourful','Easy to clean','Spread widely through every part'],a:3,why:'Pervasive means spreading widely through every part of something.',wzh:'pervasive 是「遍布各處、無所不在」。'},
+{q:'Which claim does the article attribute to the Instituto Mar Urbano, quoted by AFP?',zh:'文章把哪個說法歸於法新社引述的海洋城市研究所？',o:['Pollution on beaches is one reason for fewer shells','Octopuses have three hearts','The species was named in 2021','Beachgoers return shells to the sea'],a:0,why:'The article says the institute, quoted by AFP, also points to pollution on beaches.',wzh:'文章寫法新社引述該研究所，也指出海灘污染。'},
+{q:'Why does the writer say “That octopuses are resourceful is hardly news”?',zh:'作者為什麼說「章魚很機靈並不是新聞」？',o:['To show that the story is false','To move the focus from the octopus’s cleverness to how much litter there is','To praise the reporters','To say that octopuses are not intelligent'],a:1,why:'The writer then says what is striking is how pervasive litter has become.',wzh:'作者接著說，真正令人震驚的是垃圾多麼無所不在。'},
+{q:'How does the 2021 paper add balance to the story?',zh:'2021 年的論文怎麼讓這個故事更平衡？',o:['It says trash is completely safe','It says the octopus is not endemic','It suggests debris might be an alternative shelter, while also linking it to the harm of litter','It says no octopuses live in debris'],a:2,why:'The paper suggested debris might act as an alternative shelter, while also linking it to wider harm.',wzh:'論文認為垃圾可能是替代棲身處，同時也指出垃圾的廣泛傷害。'},
+{q:'What is the writer’s main point in the last section?',zh:'最後一段作者的重點是什麼？',o:['The octopus is already extinct','Scientists should stop studying octopuses','Only laboratories can solve the problem','Science may have little time to understand the species before people change its world'],a:3,why:'The writer says the story is less about clever adaptation than about how little time science may have.',wzh:'作者說重點不在章魚聰明地適應，而是科學可能沒有多少時間。'}]}
+};
+const V=[
+['coast','n.','/kəʊst/','the land next to the sea','海岸','A','A very small octopus lives in the sea along the {coast} of Brazil.','有一種很小的章魚住在巴西{海岸}邊的海裡。'],
+['shell','n.','/ʃel/','the hard outside part of some sea animals','殼','A','These octopuses like to hide in empty sea snail {shells}.','這些章魚喜歡躲在空的海螺{殼}裡。'],
+['trash','n.','/træʃ/','things people throw away','垃圾','A','Many of them now live in {trash} instead.','現在很多章魚改住在{垃圾}裡。'],
+['souvenir','n.','/ˌsuːvəˈnɪə/','something you keep to remember a place','紀念品','A','People take shells from beaches as {souvenirs}.','人們把海灘上的貝殼帶走當{紀念品}。'],
+['chemical','n.','/ˈkemɪkl/','a substance that can change other things, sometimes in a bad way','化學物質','A','Plastic and old metal can let out harmful {chemicals}.','塑膠和舊金屬可能釋放有害的{化學物質}。'],
+['protect','v.','/prəˈtekt/','to keep someone or something safe','保護','A','She hopes the octopus can help people {protect} the sea.','她希望這種章魚能幫助人們{保護}海洋。'],
+['species','n.','/ˈspiːʃiːz/','a group of animals or plants of the same kind','物種','B','Scientists formally named the {species} in 2021.','科學家在 2021 年正式替這個{物種}命名。'],
+['shelter','v.','/ˈʃeltə/','to stay in a place that keeps you safe','棲身','B','Normally, these octopuses {shelter} in empty sea snail shells.','這些章魚平常{棲身}在空的海螺殼裡。'],
+['guard','v.','/ɡɑːd/','to watch something to keep it safe','守護','B','Leite has found females {guarding} their eggs in rusted cans.','萊特發現雌章魚在生鏽的罐子裡{守護}牠們的卵。'],
+['absorb','v.','/əbˈzɔːb/','to take in a liquid, gas or other substance','吸收','B','The sea {absorbs} carbon dioxide from the air.','海洋從空氣中{吸收}二氧化碳。'],
+['toxic','adj.','/ˈtɒksɪk/','able to harm or kill living things','有毒的','B','The animals are affected by {toxic} substances released by plastic.','這些動物受到塑膠釋出的{有毒}物質影響。'],
+['threatened','adj.','/ˈθretnd/','in danger, especially of dying out','受威脅的','B','A new species could already be {threatened} with extinction.','一個新物種可能已經{受到滅絕威脅}。'],
+['endemic','adj.','/enˈdemɪk/','found naturally in only one place','特有的','C','The octopus is {endemic} to Brazil’s coast.','這種章魚是巴西海岸{特有的}物種。'],
+['refuge','n.','/ˈrefjuːdʒ/','a place that gives safety','避難所','C','Its natural {refuge} is the empty shell of a sea snail.','牠天然的{避難所}是空的海螺殼。'],
+['pervasive','adj.','/pəˈveɪsɪv/','spreading widely through every part of something','無所不在的','C','Litter has become {pervasive} in its habitat.','垃圾在牠的棲地裡已經{無所不在}。'],
+['compound','v.','/kəmˈpaʊnd/','to make a problem worse','使更嚴重','C','The lack of data is {compounding} the problem.','缺乏資料讓問題{更嚴重}。'],
+['uncertainty','n.','/ʌnˈsɜːtnti/','the state of not knowing something for sure','不確定性','C','The lack of reliable figures adds to the {uncertainty}.','缺少可靠的數字，增加了{不確定性}。'],
+['heed','v.','/hiːd/','to listen to advice or a warning and act on it','聽從','C','Will the warning be {heeded}?','這個警訊會被{聽從}嗎？']
+];
+const GR={
+A:[['Present simple for facts','用現在簡單式說事實','It <b>lives</b> in Brazil. These octopuses <b>like</b> to hide in empty shells.','說一直都是真的事實用現在簡單式；主詞是 it 時動詞加 s。'],
+['Past simple','過去簡單式','Ricardo Gomes <b>saw</b> a female octopus. He <b>said</b> this “set off an alarm”.','說已經發生的事用過去式；saw、said 是 see、say 的不規則過去式。'],
+['Present continuous for change','用現在進行式說正在發生的改變','The ocean <b>is changing</b>. It <b>is making</b> the shells weaker.','am/is/are + V-ing，說現在這段時間正在發生、正在改變的事。']],
+B:[['Passive voice','被動語態','It <b>is known</b> only along Brazil’s coast. The species <b>was</b> only just <b>described</b>.','be + 過去分詞，重點放在「被怎樣」，不強調是誰做的。'],
+['Reporting verbs','轉述動詞','Both Reuters and AFP <b>report</b> that shells are harder to find. Leite <b>warned</b> that the species could be threatened.','用 report、say、warn 等動詞，清楚說明是誰說的。'],
+['Relative clause with that','用 that 的關係子句','a symbol <b>that encourages people</b> to return shells','that 引導的子句放在名詞後面，說明是哪一個、什麼樣的。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Faced with fewer shells</b>, the octopuses are turning to what humans have left behind.','過去分詞片語放句首，交代主詞的處境；Compounding the uncertainty 則是現在分詞的同類用法。'],
+['in effect','用 in effect 表示「實際上；等於是」','The behaviour is, <b>in effect</b>, a response to a housing shortage.','in effect 用來說出一件事實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','The story is <b>less</b> about an octopus adapting cleverly <b>than</b> about how little time science may have.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
