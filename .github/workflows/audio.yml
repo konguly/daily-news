@@ -43,7 +43,7 @@ jobs:
 
       - name: Install Kokoro
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
           pip install "kokoro>=0.9.4" soundfile numpy
           python -m spacy download en_core_web_sm
 
