@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-19</title>
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a white rocket with a crew capsule on a launch pad at night, the Moon and stars above
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Saturday, 19 December 2026 · Health · Science · North America</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">A Handful of Canadian Farm Soil Gives Scientists a Powerful New Antibiotic Against TB</h2>
+    <p class="sub" id="sub">A substance made by bacteria in soil from a Saskatchewan field kills the germs that cause tuberculosis in lab tests, and it attacks them in a way no medicine has used before.</p>
+    <p class="subzh zh">加拿大農田的一把泥土，讓科學家找到對抗結核病的強效新抗生素！這種物質來自薩斯喀徹溫省一塊田裡泥土中的細菌，在實驗室測試中能殺死造成結核病的病菌，而且攻擊病菌的方式是過去的藥從來沒用過的。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a golden wheat field under a blue sky, with a cut-away view of brown soil full of tiny microbes and a glass lab dish in front">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8e6"/><stop offset="1" stop-color="#e3f1fa"/></linearGradient>
+        <linearGradient id="svg-soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5434"/><stop offset="1" stop-color="#4a3120"/></linearGradient>
+        <radialGradient id="svg-dish" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#f4fbff"/><stop offset="1" stop-color="#c9dfe9"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <circle cx="440" cy="60" r="28" fill="#ffe08a"/>
+      <path d="M0 150 Q130 128 260 142 T520 136 V190 H0 Z" fill="#e2b24f"/>
+      <g stroke="#b9862c" stroke-width="2" stroke-linecap="round">
+        <path d="M20 160 l0 -22 M45 158 l0 -24 M70 160 l0 -20 M95 157 l0 -25 M120 159 l0 -21 M150 156 l0 -24 M180 158 l0 -22 M210 155 l0 -25 M240 157 l0 -20 M270 155 l0 -24 M300 156 l0 -22 M330 154 l0 -25 M360 156 l0 -21 M390 153 l0 -24 M420 155 l0 -22 M450 152 l0 -25 M480 154 l0 -21 M505 152 l0 -23"/>
+      </g>
+      <rect x="0" y="186" width="520" height="154" fill="url(#svg-soil)"/>
+      <path d="M0 186 Q130 178 260 188 T520 184" stroke="#5c3d24" stroke-width="4" fill="none"/>
+      <g fill="#a37a52" opacity=".7"><ellipse cx="60" cy="230" rx="14" ry="8"/><ellipse cx="190" cy="300" rx="18" ry="9"/><ellipse cx="470" cy="250" rx="16" ry="8"/><ellipse cx="330" cy="320" rx="12" ry="6"/></g>
+      <g stroke="#9fe0a6" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M110 230 q8 -6 16 0 t16 0"/><path d="M250 250 q8 -6 16 0 t16 0 t16 0"/><path d="M400 215 q6 -5 12 0 t12 0"/><path d="M80 290 q7 -5 14 0 t14 0"/>
+      </g>
+      <g fill="#c6f0c9"><circle cx="160" cy="220" r="4"/><circle cx="168" cy="226" r="3"/><circle cx="300" cy="290" r="4"/><circle cx="430" cy="300" r="3.5"/><circle cx="438" cy="294" r="2.5"/></g>
+      <ellipse cx="330" cy="268" rx="96" ry="30" fill="#2c4a5a" opacity=".35"/>
+      <ellipse cx="330" cy="258" rx="96" ry="30" fill="url(#svg-dish)" stroke="#8fb3c4" stroke-width="3"/>
+      <ellipse cx="330" cy="256" rx="80" ry="22" fill="#f6e6c8" opacity=".85"/>
+      <g fill="#d9a441"><circle cx="300" cy="252" r="7"/><circle cx="350" cy="262" r="9"/><circle cx="372" cy="248" r="5"/></g>
+      <circle cx="330" cy="254" r="16" fill="none" stroke="#6bb7d8" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#2b2118" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>10.6 million</b><span>people who fell ill with TB in 2025</span><span class="zh fzh">2025 年罹患結核病的人數</span><small>WHO, via Reuters · Benin Web TV</small></div>
+  <div><b>1.13 million</b><span>people who died of TB in 2025</span><span class="zh fzh">2025 年死於結核病的人數</span><small>WHO, via Reuters · Benin Web TV</small></div>
+  <div><b>0</b><span>medicines now in use that attack the same spot on the ribosome</span><span class="zh fzh">目前使用中、攻擊核糖體同一個位置的藥物數量</span><small>Reuters · Science News · study</small></div>
+  <div><b>80+ years</b><span>since streptomycin, the first effective TB drug, was also found in farm soil</span><span class="zh fzh">第一種有效的結核病藥「鏈黴素」同樣在農田泥土中被發現，距今已超過 80 年</span><small>Science News</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">TB kills more than a million people a year<small>結核病每年奪走超過一百萬人的生命</small></div>
+          <div class="box a">Treatment takes months of several drugs<small>治療要好幾個月、同時吃好幾種藥</small></div>
+          <div class="box a">TB germs keep becoming resistant<small>結核菌不斷產生抗藥性</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Scientists search for drugs that work in new ways<small>科學家尋找用新方式作用的藥</small></div>
+          <div class="box b">Saskemycin hits a new spot and kills TB germs fast in lab dishes<small>薩斯克黴素攻擊新的位置，在培養皿裡很快殺死結核菌</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Make a safer version and test it in animals before any human trials<small>做出更安全的版本，先在動物身上測試，之後才可能進行人體試驗</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The new antibiotic is called saskemycin<small>這種新抗生素叫做薩斯克黴素（saskemycin）</small></li>
+        <li>It was found in soil from a farm field in Saskatchewan, Canada<small>它是在加拿大薩斯喀徹溫省一塊農田的泥土裡發現的</small></li>
+        <li>Gerry Wright of McMaster University in Ontario led the work; it was published in Nature on 16 December<small>安大略省麥克馬斯特大學的萊特帶領研究；12 月 16 日刊登在《自然》期刊</small></li>
+        <li>In lab tests it was very strong against the bacteria that cause TB<small>在實驗室測試中，它對造成結核病的細菌非常有效</small></li>
+        <li>It blocks the ribosome at a spot no medicine now in use targets<small>它卡住核糖體上一個目前沒有任何藥物針對的位置</small></li>
+        <li>The results so far come only from lab tests, and animal tests are next<small>目前的結果只來自實驗室測試，下一步是動物實驗</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Gerry Wright, to Reuters:</b> it is “the most potent antibiotic we have ever managed to isolate in my laboratory”<small>萊特對路透社說：這是「我的實驗室分離出來最強效的抗生素」</small></li>
+        <li><b>Science News:</b> the microbes were kept frozen for nearly two decades before the TB search began<small>《科學新聞》：這些微生物在開始找結核病藥之前，已經冷凍了將近二十年</small></li>
+        <li><b>Gerry Wright, to Science News:</b> the first version harmed mice in early, unpublished tests<small>萊特對《科學新聞》說：最初的版本在尚未發表的早期測試中傷害了小鼠</small></li>
+        <li><b>Ann Eakin, to Science News:</b> the long, charged “tail” could harm the kidneys and put drug makers off<small>伊金對《科學新聞》說：那條帶電的長「尾巴」可能傷害腎臟，讓藥廠卻步</small></li>
+        <li><b>Reuters:</b> a changed version also worked in the lab against other drug-resistant bacteria, such as Staphylococcus aureus<small>路透社：改造過的版本在實驗室中也能對付其他抗藥性細菌，例如金黃色葡萄球菌</small></li>
+        <li><b>Gerry Wright, to Reuters:</b> drug companies have shown little interest, so he plans to ask groups such as TB Alliance for support<small>萊特對路透社說：藥廠興趣不大，所以他打算向「結核病藥物研發聯盟」等組織尋求支持</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“In the lab” is a big condition.</b> Killing germs in a dish is not the same as curing a person. Good reports say clearly that no human tests have happened.<small>「在實驗室裡」是很重要的條件：在培養皿裡殺死病菌，不等於能治好病人。好的報導會清楚說明還沒有做過人體測試。</small></li>
+      <li><b>Look for the problems too.</b> Science News also reported the kidney worry and the harm to mice. A fair story gives both the hope and the risks.<small>也要看問題：《科學新聞》也報導了對腎臟的疑慮和小鼠受害的情況。公平的報導會同時呈現希望和風險。</small></li>
+      <li><b>Check where a number comes from.</b> The 10.6 million and 1.13 million figures come from a WHO report, not from the new study.<small>查清楚數字的出處：1,060 萬和 113 萬這兩個數字來自世界衛生組織的報告，不是這項新研究。</small></li>
+      <li><b>Unpublished means unchecked.</b> The mouse results Wright described have not been published yet, so we write “according to Wright”.<small>未發表代表還沒經過審查：萊特提到的小鼠結果尚未發表，所以我們寫「據萊特說」。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Drug companies often do not pay to develop new antibiotics. Who should pay for them: governments, charities or companies? Why?</b><br><span class="zh" style="color:var(--soft)">藥廠常常不願出錢研發新抗生素。應該由誰出錢：政府、慈善團體還是公司？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Many antibiotics come from tiny living things in soil. Penicillin came from a mould, and streptomycin came from soil bacteria. That is why scientists still dig in the dirt to look for new medicines.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">很多抗生素都來自泥土裡的微小生物。盤尼西林來自一種黴菌，鏈黴素來自土壤中的細菌。所以科學家到現在還會挖泥土找新藥。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb">Science News — A lucky soil sample yields a potent new antibiotic against TB (16 Dec 2026)</a></li>
+    <li><a href="https://unn.ua/en/news/a-new-type-of-antibiotic-has-been-discovered-in-canada-what-is-known-about-its-action-and-effectiveness">Reuters report, via UNN — A new type of antibiotic discovered in Canada (16 Dec 2026)</a></li>
+    <li><a href="https://www.devdiscourse.com/article/international/4022403-reuters-science-news-summary">Reuters Science News Summary, via Devdiscourse (17 Dec 2026)</a></li>
+    <li><a href="https://experts.mcmaster.ca/scholarly-works/3797299">McMaster University — Saskemycin, a potent and selective antimycobacterial agent targeting a unique site on the ribosome (study preprint)</a></li>
+    <li><a href="https://beninwebtv.bj/en/tuberculosis-1-13-million-deaths-2-2-million-undiagnosed-or-unreported-cases/">Benin Web TV — Tuberculosis: 1.13 million deaths (WHO Global TB Report)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 210 words',
+lead:'Scientists in Canada have found a new medicine in farm soil. In lab tests, it killed the germs that cause TB very quickly.',
+secs:[
+['A medicine from the ground','來自泥土的藥',
+ 'Scientists in Canada have found a new [[antibiotic|抗生素|a medicine that kills bacteria]]. It is called saskemycin. It was found in soil from a farm field in Saskatchewan, a large farming area in Canada. Tiny living things in the soil make it. The scientists work at McMaster University. They shared their findings in the science journal Nature on 16 December.',
+ '加拿大的科學家發現一種新的抗生素，叫做薩斯克黴素。它是在加拿大大型農業區薩斯喀徹溫省一塊農田的泥土裡找到的，由泥土裡的微小生物製造出來。這些科學家在麥克馬斯特大學工作，12 月 16 日在科學期刊《自然》發表研究結果。'],
+['Why TB matters','為什麼結核病很重要',
+ 'TB, or tuberculosis, is a serious [[disease|疾病|an illness]] that usually attacks the lungs. It is caused by [[bacteria|細菌|very small living things that can cause illness]]. In 2025, 10.6 million people became ill with TB, and 1.13 million people died, says the World Health Organization. People with TB must take several medicines for months.',
+ '結核病是一種嚴重的疾病，通常會攻擊肺部，是由細菌引起的。世界衛生組織說，2025 年有 1,060 萬人罹患結核病，113 萬人死亡。結核病人必須同時吃好幾種藥，吃好幾個月。'],
+['How it works','它怎麼作用',
+ 'In lab dishes, saskemycin killed TB bacteria very fast. It stops the bacteria from making the things they need to grow. It does this in a new way, so old [[tricks|招數|clever ways of doing something]] that bacteria use against medicines may not work. The team leader, Gerry Wright, said it was the most powerful antibiotic his lab had ever found.',
+ '在培養皿裡，薩斯克黴素很快就殺死了結核菌。它讓細菌無法製造生長需要的東西，而且用的是新方法，所以細菌過去對付藥物的老招數可能沒有用。研究負責人萊特說，這是他的實驗室找到過最強的抗生素。'],
+['Not ready yet','還不能用',
+ 'This is not a medicine for people yet. It has only been [[tested|測試|tried to see if something works]] in the lab. Wright says the first version harmed mice, so his team is making a safer one. No one has tested it on people. Next, they will test it on animals. It may take many years before it can [[help|幫助|make things better for someone]] sick people.',
+ '這還不是給人用的藥，目前只在實驗室裡測試過。萊特說，最初的版本傷害了小鼠，所以他的團隊正在做更安全的版本。還沒有人在人身上測試過它。下一步是在動物身上測試。可能還要很多年，它才能幫助病人。']],
+qs:[
+['Where was the soil from?','這些泥土是從哪裡來的？','From a farm field in Saskatchewan, Canada. 來自加拿大薩斯喀徹溫省的一塊農田。'],
+['What part of the body does TB usually attack?','結核病通常攻擊身體哪個部位？','The lungs. 肺部。'],
+['How many people died of TB in 2025?','2025 年有多少人死於結核病？','1.13 million people. 113 萬人。'],
+['Why may bacteria’s old tricks not work against saskemycin?','為什麼細菌的老招數對薩斯克黴素可能沒用？','Because it works in a new way. 因為它用新的方式作用。'],
+['What will the scientists do next?','科學家下一步要做什麼？','Make a safer version and test it on animals. 做出更安全的版本，並在動物身上測試。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of wheat','A farmer who won a prize','A new medicine found in soil','A storm in Canada'],a:2,why:'The headline talks about farm soil and a new antibiotic, and the picture shows soil and a lab dish.',wzh:'標題提到農田泥土和新抗生素，圖片也有泥土和培養皿。'},
+{q:'What do antibiotics usually fight?',zh:'抗生素通常是用來對付什麼的？',o:['Bacteria','Bad weather','Broken bones','Insects in gardens'],a:0,why:'Antibiotics are medicines that kill bacteria.',wzh:'抗生素是殺死細菌的藥。'}],
+quiz:[
+{q:'What is the new antibiotic called?',zh:'這種新抗生素叫什麼名字？',o:['Penicillin','Saskemycin','Nature','McMaster'],a:1,why:'It is called saskemycin.',wzh:'它叫做薩斯克黴素。'},
+{q:'What makes saskemycin?',zh:'薩斯克黴素是由什麼製造的？',o:['Farmers','Wheat plants','A factory','Tiny living things in the soil'],a:3,why:'Tiny living things in the soil make it.',wzh:'是泥土裡的微小生物製造的。'},
+{q:'How long must people with TB take medicine?',zh:'結核病人必須吃藥多久？',o:['For months','For one day','For one hour','For one week'],a:0,why:'People with TB must take several medicines for months.',wzh:'結核病人必須同時吃好幾種藥，吃好幾個月。'},
+{q:'What happened to mice with the first version?',zh:'最初的版本對小鼠有什麼影響？',o:['They grew bigger','They got TB','It harmed them','Nothing happened'],a:2,why:'Wright says the first version harmed mice.',wzh:'萊特說最初的版本傷害了小鼠。'},
+{q:'Can doctors give saskemycin to sick people now?',zh:'醫生現在可以給病人用薩斯克黴素嗎？',o:['Yes, in every country','Yes, but only in Canada','No, it has only been tested in the lab','Yes, for children only'],a:2,why:'It is not a medicine for people yet; it has only been tested in the lab.',wzh:'它還不是給人用的藥，只在實驗室裡測試過。'}]},
+B:{name:'國二版 · B1–B2 · about 350 words',
+lead:'A substance made by bacteria in soil from a Saskatchewan farm field killed the germs that cause tuberculosis in lab tests, by attacking a spot that no medicine in use today targets.',
+secs:[
+['A surprise from the soil','泥土裡的驚喜',
+ 'Scientists at McMaster University in Hamilton, Ontario, have [[discovered|發現|found something for the first time]] a new antibiotic in soil from a farm field in Saskatchewan, Canada. Called saskemycin, it is a natural substance made by soil bacteria. Soil is full of tiny living things, and several famous antibiotics were first found there. The team, led by Gerry Wright, reported its findings in the journal Nature on 16 December. According to Science News, the microbes from the soil had been kept frozen for nearly two decades before the team began searching for a TB drug.',
+ '安大略省漢密爾頓的麥克馬斯特大學科學家，在加拿大薩斯喀徹溫省一塊農田的泥土裡發現一種新的抗生素。它叫做薩斯克黴素，是土壤細菌製造的天然物質。泥土裡充滿微小的生物，好幾種有名的抗生素最早都是在泥土裡發現的。由萊特帶領的團隊在 12 月 16 日於《自然》期刊發表研究結果。據《科學新聞》報導，這些來自泥土的微生物在團隊開始尋找結核病藥之前，已經冷凍了將近二十年。'],
+['A disease that is hard to treat','很難治療的疾病',
+ 'Tuberculosis, or TB, mostly attacks the lungs, and it spreads through the air when people with the disease cough or sneeze. According to a World Health Organization report, 10.6 million people fell ill with TB in 2025, and 1.13 million died. Curing it usually takes months of several drugs, and many patients find the [[treatment|治療|the medical care given to a sick person]] hard to finish. At the same time, TB bacteria keep becoming [[resistant|有抗藥性的|not affected or harmed by a medicine]] to existing medicines, so doctors need new ones.',
+ '結核病主要攻擊肺部，病人咳嗽或打噴嚏時會經由空氣傳染。根據世界衛生組織的報告，2025 年有 1,060 萬人罹患結核病，113 萬人死亡。治好它通常要好幾個月、同時吃好幾種藥，很多病人覺得很難把療程完成。同時，結核菌對現有的藥不斷產生抗藥性，所以醫生需要新藥。'],
+['A new target','新的攻擊目標',
+ 'In lab tests, saskemycin killed TB bacteria quickly, even in very small amounts, while leaving most helpful gut bacteria unharmed. It blocks the [[ribosome|核糖體|the part of a cell that builds proteins]], the part of a cell that builds proteins. Without new proteins, the bacteria cannot grow. Many antibiotics also attack the ribosome, but saskemycin [[attaches|附著|joins or sticks to something]] to a spot that no medicine in use today targets. Because of this, scientists hope bacteria will find it harder to defend themselves. Wright told Reuters it was “the most potent antibiotic we have ever managed to isolate in my laboratory.”',
+ '在實驗室測試中，薩斯克黴素就算用量很少，也能很快殺死結核菌，而且大部分對人有益的腸道細菌都不受傷害。它會卡住核糖體，也就是細胞裡製造蛋白質的部分。沒有新的蛋白質，細菌就無法生長。很多抗生素也攻擊核糖體，但薩斯克黴素附著的位置，是目前使用中的藥都沒有針對的。因此科學家希望細菌更難保護自己。萊特對路透社說，這是「我的實驗室分離出來最強效的抗生素」。'],
+['A long road ahead','前面還有很長的路',
+ 'The results so far come only from lab dishes, and no tests in people have been done. Wright told Science News that the first version harmed mice in early tests, which have not been published. Another expert, Ann Eakin, warned that part of the molecule could damage the kidneys. The team has made a version with a shorter “tail” that they hope will be [[safer|更安全的|less likely to cause harm]], and animal tests come next. Wright also said drug companies have shown little interest, so he plans to ask [[charities|慈善團體|groups that raise money to help people]] such as TB Alliance for support.',
+ '目前的結果只來自培養皿，還沒有做過人體測試。萊特對《科學新聞》說，最初的版本在尚未發表的早期測試中傷害了小鼠。另一位專家伊金警告，這種分子的某個部分可能傷害腎臟。團隊已經做出「尾巴」比較短的版本，希望更安全，下一步是動物實驗。萊特也說，藥廠興趣不大，所以他打算向「結核病藥物研發聯盟」等慈善團體尋求支持。']],
+qs:[
+['Who led the team that found saskemycin?','誰帶領發現薩斯克黴素的團隊？','Gerry Wright of McMaster University. 麥克馬斯特大學的萊特。'],
+['Why do doctors need new TB medicines?','醫生為什麼需要新的結核病藥？','Because TB bacteria keep becoming resistant to existing medicines. 因為結核菌對現有的藥不斷產生抗藥性。'],
+['What does the ribosome do?','核糖體的功能是什麼？','It builds proteins in a cell. 它在細胞裡製造蛋白質。'],
+['What is special about where saskemycin attaches?','薩斯克黴素附著的位置有什麼特別？','No medicine in use today targets that spot. 目前使用中的藥都沒有針對那個位置。'],
+['Why does Wright plan to ask charities for support?','萊特為什麼打算向慈善團體尋求支持？','Because drug companies have shown little interest. 因為藥廠興趣不大。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['How to grow better wheat','A new antibiotic found in farm soil','A disease that affects farm animals','Pollution in Canadian rivers'],a:1,why:'The headline says farm soil gave scientists a new antibiotic, and the picture shows soil and a lab dish.',wzh:'標題說農田泥土讓科學家找到新抗生素，圖片也有泥土和培養皿。'},
+{q:'Why can antibiotics stop working over time?',zh:'為什麼抗生素用久了可能會失效？',o:['Because they get old in the bottle','Because people forget to take them','Because bacteria can change and become resistant','Because doctors stop believing in them'],a:2,why:'Bacteria can change so that a medicine no longer harms them. This is called resistance.',wzh:'細菌會改變，讓藥物傷不到它們，這就叫抗藥性。'}],
+quiz:[
+{q:'According to Science News, how long were the microbes kept frozen?',zh:'據《科學新聞》報導，這些微生物冷凍了多久？',o:['About two weeks','Nearly two decades','About two hundred years','Only two days'],a:1,why:'Science News reports they were kept frozen for nearly two decades.',wzh:'《科學新聞》報導，它們冷凍了將近二十年。'},
+{q:'Which claim does the article attribute to Ann Eakin?',zh:'文章把哪個說法歸於伊金？',o:['Part of the molecule could damage the kidneys','It is the most potent antibiotic ever found','The soil came from Saskatchewan','TB killed 1.13 million people'],a:0,why:'The article says Ann Eakin warned that part of the molecule could damage the kidneys.',wzh:'文章寫伊金警告這種分子的某個部分可能傷害腎臟。'},
+{q:'What happened to helpful gut bacteria in the lab tests?',zh:'在實驗室測試中，有益的腸道細菌怎麼了？',o:['They all died','They became TB bacteria','They made saskemycin','Most were not harmed'],a:3,why:'Saskemycin left most helpful gut bacteria unharmed.',wzh:'薩斯克黴素讓大部分有益的腸道細菌不受傷害。'},
+{q:'Why has the team made a version with a shorter “tail”?',zh:'團隊為什麼做出「尾巴」比較短的版本？',o:['To make it taste better','To make it cheaper','Because they hope it will be safer','Because the journal asked them to'],a:2,why:'They hope the shorter-tail version will be safer.',wzh:'他們希望短尾巴的版本比較安全。'},
+{q:'What can we infer about saskemycin’s future?',zh:'關於薩斯克黴素的未來，我們可以推論出什麼？',o:['It will be sold next week','It still has to pass many tests before people can use it','It has already cured millions of people','Scientists have stopped working on it'],a:1,why:'Results come only from lab dishes, and animal tests come next, so many steps remain.',wzh:'結果只來自培養皿，下一步才是動物實驗，所以還有很多步驟。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'Nearly two decades after microbes from a Saskatchewan wheat field went into a freezer, they have produced a strikingly potent antibiotic against tuberculosis, though turning it into a safe medicine will be a long and uncertain journey.',
+secs:[
+['Treasure in a freezer','冰箱裡的寶藏',
+ 'Some scientific discoveries begin with a brilliant idea; this one began with a handful of dirt. Researchers led by Gerry Wright, a chemical biologist at McMaster University in Ontario, reported in Nature on 16 December that a compound they have named saskemycin is highly effective against the bacteria that cause tuberculosis. The compound is produced by microbes from soil collected in a farm field in Saskatchewan. According to Science News, those microbes sat in a freezer for nearly two decades before the team began [[screening|篩檢|testing many things to find the ones you want]] them for a TB drug. “It was an insane amount of luck,” Wright told the magazine.',
+ '有些科學發現始於一個絕妙的點子，這一次卻始於一把泥土。由安大略省麥克馬斯特大學化學生物學家萊特帶領的研究人員，12 月 16 日在《自然》期刊發表，他們命名為薩斯克黴素的化合物，對造成結核病的細菌非常有效。這種化合物由薩斯喀徹溫省一塊農田泥土中的微生物製造。據《科學新聞》報導，這些微生物在冷凍庫裡放了將近二十年，團隊才開始篩檢它們、尋找結核病藥。萊特對該雜誌說：「這真是運氣好到不可思議。」'],
+['A stubborn killer','頑強的殺手',
+ 'Tuberculosis remains one of the world’s deadliest infections. A World Health Organization report published in November estimated that 10.6 million people fell ill with TB in 2025 and 1.13 million died. Treatment typically means months of several drugs taken together, a burden that many patients struggle to [[sustain|維持|keep something going for a long time]]. Such long courses can also wipe out helpful gut bacteria, and every incomplete treatment gives TB another chance to become resistant. Paul Hergenrother, a chemist who reviewed the paper, described the goal to Science News: “Imagine treating TB with a short course of antibiotics, like you treat another infection.”',
+ '結核病至今仍是全世界最致命的傳染病之一。世界衛生組織 11 月發表的報告估計，2025 年有 1,060 萬人罹患結核病，113 萬人死亡。治療通常要好幾個月、同時吃好幾種藥，很多病人難以撐完。這麼長的療程也可能消滅有益的腸道細菌，而每一次沒做完的治療，都讓結核菌多一次產生抗藥性的機會。審查這篇論文的化學家赫根羅瑟向《科學新聞》描述目標：「想像一下，治療結核病只要短短一個療程的抗生素，就像治療其他感染一樣。」'],
+['A lock no one had picked','沒人撬開過的鎖',
+ 'What makes saskemycin stand out is less its strength than its [[target|目標|the thing that something is aimed at]]. Like many antibiotics, it jams the ribosome, the cell’s protein-building machinery. Yet it binds to a site that no medicine in clinical use exploits, so the defences bacteria have evolved against older drugs may be useless against it. In laboratory tests, it killed TB bacteria rapidly at very low doses while sparing most gut microbes. Its precision, the study suggests, comes from a chemical tag that protects this site in most other bacteria but is missing in mycobacteria, the group that includes TB. In effect, the drug is [[tailored|量身打造的|made for one particular purpose]] to the one family it is meant to kill. Reuters reports that a modified version also worked in the lab against other drug-resistant bacteria, including Staphylococcus aureus.',
+ '薩斯克黴素與眾不同之處，與其說是它的強度，不如說是它的攻擊目標。和很多抗生素一樣，它會卡住核糖體，也就是細胞製造蛋白質的機器。但它附著的位置，是目前臨床使用的藥都沒有利用過的，所以細菌針對舊藥演化出來的防禦，對它可能沒有用。在實驗室測試中，它用很低的劑量就能很快殺死結核菌，同時放過大部分腸道微生物。研究指出，它的精準來自一個化學標記：這個標記在大多數其他細菌裡會保護這個位置，但分枝桿菌（包括結核菌）沒有。實際上，這種藥等於是專門為它要殺的這一類細菌量身打造的。路透社報導，改造過的版本在實驗室裡也能對付其他抗藥性細菌，包括金黃色葡萄球菌。'],
+['Between hope and reality','希望與現實之間',
+ 'For all the excitement, saskemycin is far from a cure. Every result so far comes from lab dishes. The molecule carries a long, electrically charged “tail”, a feature that tends to build up in the kidneys, and Ann Eakin, a former US government antibiotics scientist, told Science News this alone could [[deter|使卻步|make someone decide not to do something]] drug developers. Wright said that in early, unpublished tests, the original compound harmed mice. Believing the tail mainly helps the drug enter cells, his team has built a shorter-tailed version that they hope will be safer. Money is another obstacle: Wright told Reuters that drug companies have shown little interest, and he plans to seek help from non-profit groups such as TB Alliance. “The poorest people on the planet are the ones who suffer from tuberculosis,” he said. The discovery is ultimately less about one molecule than about an old idea [[revived|復興|made popular or active again]]: streptomycin, the first effective TB drug, came from farm soil more than 80 years ago, and Wright believes there is still much more to be found.',
+ '儘管令人興奮，薩斯克黴素離成為治療藥還很遠，目前所有結果都只來自培養皿。這種分子帶著一條帶電的長「尾巴」，這種結構容易累積在腎臟裡。曾任美國政府抗生素科學家的伊金對《科學新聞》說，光是這一點就可能讓藥物研發者卻步。萊特說，在尚未發表的早期測試中，原本的化合物傷害了小鼠。他認為尾巴主要是幫助藥物進入細胞，所以團隊做了尾巴較短的版本，希望更安全。錢是另一個障礙：萊特對路透社說，藥廠興趣不大，他打算向「結核病藥物研發聯盟」等非營利組織求助。他說：「受結核病所苦的，是地球上最貧窮的人。」說到底，這個發現的重點與其說是一個分子，不如說是一個老方法的復興：第一種有效的結核病藥鏈黴素，八十多年前就是從農田泥土裡找到的；萊特相信，還有很多東西等著被發現。']],
+qs:[
+['Why does the writer say this discovery “began with a handful of dirt”?','作者為什麼說這個發現「始於一把泥土」？','Because the antibiotic came from microbes in soil collected from a farm field, not from a designed idea. 因為這種抗生素來自農田泥土裡的微生物，而不是設計出來的點子。'],
+['How can incomplete treatment make TB harder to fight?','沒做完的治療為什麼會讓結核病更難對付？','It gives the bacteria another chance to become resistant to medicines. 它讓細菌多一次產生抗藥性的機會。'],
+['Why might bacteria’s existing defences fail against saskemycin?','為什麼細菌現有的防禦可能對薩斯克黴素無效？','Because it binds to a site on the ribosome that no medicine in clinical use exploits. 因為它附著在核糖體上一個臨床藥物都沒利用過的位置。'],
+['What two obstacles does the last section describe?','最後一段描述了哪兩個障礙？','Safety problems (the kidneys and harm to mice) and a lack of money from drug companies. 安全問題（腎臟和小鼠受害）以及藥廠不出錢。'],
+['What “old idea” does the writer say has been revived?','作者說哪個「老方法」復興了？','Searching farm soil for new antibiotics, as with streptomycin. 從農田泥土中找新抗生素，就像當年的鏈黴素。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A dispute between farmers and scientists','How farm chemicals pollute the soil','A new antibiotic discovered in soil','A new vaccine tested on wheat'],a:2,why:'The headline and the picture point to soil and a lab, and the headline names an antibiotic.',wzh:'標題和圖片都指向泥土和實驗室，標題也提到抗生素。'},
+{q:'Why is antibiotic resistance a worry for doctors around the world?',zh:'為什麼抗生素抗藥性讓全世界的醫生擔心？',o:['Because it makes infections harder to treat with existing drugs','Because it makes medicines more expensive to print','Because it only affects animals','Because it makes people allergic to food'],a:0,why:'When bacteria become resistant, the usual medicines stop working against them.',wzh:'細菌產生抗藥性後，常用的藥就對它們無效了。'}],
+quiz:[
+{q:'What does “deter” mean in “this alone could deter drug developers”?',zh:'「this alone could deter drug developers」裡的 deter 是什麼意思？',o:['Encourage','Make someone decide not to do something','Pay for something','Test something carefully'],a:1,why:'Deter means to make someone decide not to do something.',wzh:'deter 是「使人打消念頭、卻步」。'},
+{q:'Which claim does the article attribute to Reuters?',zh:'文章把哪個說法歸於路透社？',o:['A modified version also worked against Staphylococcus aureus in the lab','The microbes were frozen for nearly two decades','The tail could harm the kidneys','It was an insane amount of luck'],a:0,why:'The article says “Reuters reports that a modified version also worked in the lab against … Staphylococcus aureus.”',wzh:'文章寫「路透社報導，改造過的版本在實驗室裡也能對付……金黃色葡萄球菌」。'},
+{q:'According to the study, why does saskemycin mostly harm mycobacteria?',zh:'根據研究，為什麼薩斯克黴素主要傷害分枝桿菌？',o:['Because mycobacteria are larger','Because it is taken with food','Because mycobacteria live in soil','Because most other bacteria have a chemical tag that protects the site'],a:3,why:'A chemical tag protects the site in most other bacteria but is missing in mycobacteria.',wzh:'大多數其他細菌有化學標記保護那個位置，分枝桿菌沒有。'},
+{q:'Why does the writer quote Paul Hergenrother?',zh:'作者為什麼引用赫根羅瑟的話？',o:['To show that saskemycin is already in use','To criticise the study','To describe what a better TB treatment could look like','To explain where the soil came from'],a:2,why:'His quote describes the goal: treating TB with a short course, like other infections.',wzh:'他的話描述了目標：像治療其他感染一樣，用短療程治結核病。'},
+{q:'What is the writer’s overall view of saskemycin?',zh:'作者對薩斯克黴素的整體看法是什麼？',o:['It is useless and should be dropped','It is exciting but still far from being a safe medicine','It has already replaced older TB drugs','It is dangerous and should be banned'],a:1,why:'The writer calls it exciting but says it is “far from a cure” and faces obstacles.',wzh:'作者說它令人興奮，但「離成為治療藥還很遠」，還有障礙。'}]}
+};
+const V=[
+['antibiotic','n.','/ˌæntibaɪˈɒtɪk/','a medicine that kills bacteria','抗生素','A','Scientists in Canada have found a new {antibiotic}.','加拿大的科學家發現一種新的{抗生素}。'],
+['soil','n.','/sɔɪl/','the top layer of the ground where plants grow','泥土；土壤','A','It was found in {soil} from a farm field.','它是在一塊農田的{泥土}裡找到的。'],
+['disease','n.','/dɪˈziːz/','an illness','疾病','A','TB is a serious {disease}.','結核病是一種嚴重的{疾病}。'],
+['bacteria','n.','/bækˈtɪəriə/','very small living things that can cause illness','細菌','A','It is caused by {bacteria}.','它是由{細菌}引起的。'],
+['lung','n.','/lʌŋ/','one of the two parts inside your chest that you breathe with','肺','A','TB usually attacks the {lungs}.','結核病通常攻擊{肺部}。'],
+['test','v.','/test/','to try something to see if it works','測試','A','It has only been {tested} in the lab.','它目前只在實驗室裡{測試}過。'],
+['discover','v.','/dɪˈskʌvə/','to find something for the first time','發現','B','Scientists have {discovered} a new antibiotic.','科學家{發現}了一種新的抗生素。'],
+['treatment','n.','/ˈtriːtmənt/','the medical care given to a sick person','治療','B','Many patients find the {treatment} hard to finish.','很多病人覺得很難把{療程}完成。'],
+['resistant','adj.','/rɪˈzɪstənt/','not affected or harmed by a medicine','有抗藥性的','B','TB bacteria keep becoming {resistant} to existing medicines.','結核菌對現有的藥不斷產生{抗藥性}。'],
+['ribosome','n.','/ˈraɪbəsəʊm/','the part of a cell that builds proteins','核糖體','B','It blocks the {ribosome}.','它會卡住{核糖體}。'],
+['attach','v.','/əˈtætʃ/','to join or stick to something','附著','B','Saskemycin {attaches} to a new spot.','薩斯克黴素{附著}在一個新的位置。'],
+['charity','n.','/ˈtʃærəti/','a group that raises money to help people','慈善團體','B','He plans to ask {charities} for support.','他打算向{慈善團體}尋求支持。'],
+['screen','v.','/skriːn/','to test many things to find the ones you want','篩檢','C','The team began {screening} the microbes for a TB drug.','團隊開始{篩檢}這些微生物，尋找結核病藥。'],
+['sustain','v.','/səˈsteɪn/','to keep something going for a long time','維持；撐下去','C','It is a burden many patients struggle to {sustain}.','這是很多病人難以{撐下去}的負擔。'],
+['target','n.','/ˈtɑːɡɪt/','the thing that something is aimed at','目標','C','What makes it stand out is its {target}.','它與眾不同之處在於它的攻擊{目標}。'],
+['tailored','adj.','/ˈteɪləd/','made for one particular purpose','量身打造的','C','The drug is {tailored} to the one family it is meant to kill.','這種藥是專門為它要殺的這一類細菌{量身打造的}。'],
+['deter','v.','/dɪˈtɜː/','to make someone decide not to do something','使卻步','C','This alone could {deter} drug developers.','光是這一點就可能讓藥物研發者{卻步}。'],
+['revive','v.','/rɪˈvaɪv/','to make something popular or active again','使復興','C','The discovery is about an old idea {revived}.','這個發現關乎一個老方法的{復興}。']
+];
+const GR={
+A:[['Present perfect for news','用現在完成式報新聞','Scientists in Canada <b>have found</b> a new antibiotic. It <b>has</b> only <b>been tested</b> in the lab.','have/has + 過去分詞，說剛發生、和現在有關的事，新聞很常用。'],
+['Passive voice (simple)','簡單的被動語態','It <b>is called</b> saskemycin. It <b>was found</b> in soil from a farm field.','be + 過去分詞，重點放在東西「被怎樣」。'],
+['must + verb','用 must 說「必須」','People with TB <b>must take</b> several medicines for months.','must 後面接原形動詞，表示一定要做的事。']],
+B:[['Reporting verbs','轉述動詞','Wright <b>told</b> Reuters it was the most potent antibiotic. Ann Eakin <b>warned</b> that part of the molecule could damage the kidneys.','用 tell、warn、say 等動詞，清楚說明是誰說的。'],
+['Past perfect','過去完成式','The microbes <b>had been kept</b> frozen for nearly two decades before the team began searching.','had + 過去分詞，說比另一件過去的事更早發生的事。'],
+['while + -ing','用 while 接 -ing 說同時發生','It killed TB bacteria quickly, <b>while leaving</b> most helpful gut bacteria unharmed.','while + 動詞 -ing，表示同時發生的另一個動作或對比。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Believing the tail mainly helps the drug enter cells</b>, his team has built a shorter-tailed version.','分詞片語放句首，說明主詞這樣做的原因或狀態。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the drug is tailored to the one family it is meant to kill.','in effect 用來說出一件事實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','What makes saskemycin stand out is <b>less</b> its strength <b>than</b> its target.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
