@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-20</title>
+<meta name="claude:search" content="A one-page English news reading lesson for students about a lab study testing whether dried tardigrades (water bears) could survive Mars-like conditions. Readers pick one of three reading levels, listen to the article, tap words for meanings and answer quizzes. Printed school-newspaper look with a drawn Mars scene.">
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: a curled-up water bear resting on red Mars soil under a pale peach sky
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Sunday, 20 December 2026 · Space · Science · Nature</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Tiny Water Bears Could Survive on Mars for More Than 1,000 Years, a Lab Test Suggests</h2>
+    <p class="sub" id="sub">Scientists put nearly 6,000 dried tardigrades into boxes that copied Mars. The thin air did not hurt them, but the fake Mars soil did.</p>
+    <p class="subzh zh">實驗顯示：小小的水熊蟲可能在火星上存活超過 1,000 年！科學家把將近 6,000 隻乾燥的水熊蟲放進模擬火星環境的箱子裡。稀薄的空氣沒有傷到牠們，模擬的火星土壤卻造成傷害。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a red Mars landscape with hills and a pale sky, and a large friendly drawing of a curled-up water bear resting on the reddish soil">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-marsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c9a0"/><stop offset="1" stop-color="#f8e3cc"/></linearGradient>
+        <linearGradient id="svg-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8643a"/><stop offset="1" stop-color="#8e3f22"/></linearGradient>
+        <radialGradient id="svg-tun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f6e7cf"/><stop offset="1" stop-color="#d9b98e"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-marsky)"/>
+      <circle cx="430" cy="62" r="22" fill="#fff6e6" opacity=".9"/>
+      <circle cx="110" cy="48" r="6" fill="#fff" opacity=".6"/>
+      <path d="M0 190 Q70 150 140 176 T300 160 T420 150 T520 170 V340 H0 Z" fill="#d77a4c"/>
+      <path d="M0 225 Q120 200 250 218 T520 210 V340 H0 Z" fill="url(#svg-ground)"/>
+      <g fill="#7a3418" opacity=".55"><ellipse cx="80" cy="280" rx="22" ry="7"/><ellipse cx="420" cy="300" rx="30" ry="8"/><ellipse cx="470" cy="245" rx="12" ry="4"/><circle cx="150" cy="310" r="6"/><circle cx="360" cy="250" r="5"/></g>
+      <ellipse cx="260" cy="282" rx="96" ry="16" fill="#6e2c14" opacity=".35"/>
+      <g class="drop">
+        <ellipse cx="260" cy="236" rx="92" ry="52" fill="url(#svg-tun)" stroke="#a9825a" stroke-width="3"/>
+        <g fill="none" stroke="#b8946a" stroke-width="3" stroke-linecap="round">
+          <path d="M200 198 q-6 38 2 76"/><path d="M232 188 q-6 48 0 96"/><path d="M266 186 q-4 50 2 100"/><path d="M300 190 q-2 44 4 90"/>
+        </g>
+        <circle cx="330" cy="222" r="5" fill="#4a3424"/>
+        <path d="M322 240 q8 6 16 0" stroke="#4a3424" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <g fill="#d9b98e" stroke="#a9825a" stroke-width="2"><ellipse cx="200" cy="284" rx="12" ry="7"/><ellipse cx="240" cy="290" rx="12" ry="7"/><ellipse cx="282" cy="290" rx="12" ry="7"/><ellipse cx="320" cy="282" rx="12" ry="7"/></g>
+      </g>
+      <g fill="#fff" opacity=".7"><path d="M120 130 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 z"/></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#3a1b0e" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>~6,000</b><span>dried tardigrades tested</span><span class="zh fzh">接受測試的乾燥水熊蟲數量</span><small>Penn State · Space.com</small></div>
+  <div><b>28 days</b><span>in boxes that copied Mars</span><span class="zh fzh">待在模擬火星環境箱子裡的天數</span><small>Penn State · Popular Science</small></div>
+  <div><b>6,000 Gy</b><span>top radiation dose, about twice what Mars collects in 39,000 years</span><span class="zh fzh">最高輻射劑量，大約是火星 39,000 年累積量的兩倍</span><small>Penn State · Popular Science</small></div>
+  <div><b>1,000+ years</b><span>how long dried tardigrades might last on Mars if shielded from UV light (a model)</span><span class="zh fzh">若能擋住紫外線，乾燥水熊蟲可能在火星撐過的時間（模型推算）</span><small>Penn State · Gizmodo</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Spacecraft travel from Earth to Mars<small>太空船從地球飛往火星</small></div>
+          <div class="box a">Tiny Earth life could ride along by accident<small>地球的微小生物可能意外搭便車</small></div>
+          <div class="box a">Tardigrades are among the toughest animals<small>水熊蟲是最強韌的動物之一</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Scientists test dried tardigrades in Mars-like boxes for 28 days<small>科學家把乾燥的水熊蟲放進模擬火星的箱子 28 天</small></div>
+          <div class="box b">The air does no harm, but the soil and radiation do<small>空氣沒有傷害，土壤和輻射卻會</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Learn what in the soil harms them and test more Mars conditions<small>找出土壤裡傷害牠們的東西，並測試更多火星條件</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>The study was led by scientists at Penn State Altoona and published in the journal Astrobiology<small>研究由賓州州立大學阿爾圖納分校的科學家主導，刊登在《天體生物學》期刊</small></li>
+        <li>Nearly 6,000 dried, dormant tardigrades were tested for 28 days<small>將近 6,000 隻乾燥、休眠的水熊蟲接受了 28 天的測試</small></li>
+        <li>The tests used fake Mars soil, Mars-like air and radiation<small>測試使用了模擬火星土壤、類似火星的空氣和輻射</small></li>
+        <li>The Mars-like air did not lower survival<small>類似火星的空氣沒有降低存活率</small></li>
+        <li>The fake soil lowered survival and made radiation more harmful; washing it helped<small>模擬土壤降低了存活率，也讓輻射更傷；把土壤洗過有幫助</small></li>
+        <li>A model suggests survival for more than 1,000 years, but only if shielded from UV light<small>模型推算可存活超過 1,000 年，但前提是擋住紫外線</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Corien Bakermans, to Popular Science:</b> “We saw no decrease in survival over four weeks.”<small>巴克曼斯對《大眾科學》說：「四個星期裡，我們沒看到存活率下降。」</small></li>
+        <li><b>Corien Bakermans, in a Penn State release:</b> dormant tardigrades “could survive in the Martian atmospheric conditions for a very long time”<small>巴克曼斯在賓州州立大學的新聞稿中說：休眠的水熊蟲「可以在火星的大氣條件下存活非常久」</small></li>
+        <li><b>Corien Bakermans, to Popular Science:</b> the work “gives us a framework for how less hardy organisms, including humans, might or might not survive”<small>巴克曼斯對《大眾科學》說：這項研究「讓我們有個架構，去了解不那麼強韌的生物，包括人類，能不能存活」</small></li>
+        <li><b>Gizmodo:</b> washing the soil helped, which suggests that things in it that dissolve in water add to the damage<small>Gizmodo：洗過土壤有幫助，表示土壤中會溶於水的物質加重了傷害</small></li>
+        <li><b>Penn State:</b> 6,000 Gray is the highest known deadly dose for dormant tardigrades<small>賓州州立大學：6,000 戈雷是已知對休眠水熊蟲最高的致命劑量</small></li>
+        <li><b>Space.com:</b> the study helps show how life from Earth might affect other worlds<small>Space.com：這項研究有助於了解地球生物可能如何影響其他星球</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Simulated” is not the real thing.</b> The tests happened in boxes on Earth, with fake Mars soil. No water bear has been sent to Mars.<small>「模擬」不等於真的：測試是在地球上的箱子裡、用假的火星土壤做的，沒有任何水熊蟲被送上火星。</small></li>
+      <li><b>Read the conditions behind a big number.</b> “More than 1,000 years” only applies to dried animals shielded from UV light, and it comes from a computer model.<small>看清楚大數字背後的條件：「超過 1,000 年」只適用於乾燥、擋住紫外線的水熊蟲，而且是電腦模型推算的。</small></li>
+      <li><b>Check the date.</b> The study came out in November and Penn State announced it on 2 December, but news sites were still reporting it this week.<small>查看日期：研究在 11 月發表，賓州州立大學 12 月 2 日公布，但這週仍有新聞網站在報導。</small></li>
+      <li><b>Separate facts from explanations.</b> That washing the soil helped is a result. Why it helped is still unclear, so we say who offered the explanation.<small>分清事實和解釋：洗過土壤有幫助是實驗結果；為什麼有幫助還不清楚，所以我們註明是誰提出的解釋。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should space agencies spend extra time and money to make sure no life from Earth reaches other planets? Why or why not?</b><br><span class="zh" style="color:var(--soft)">太空機構應不應該多花時間和金錢，確保地球的生物不會跑到其他星球？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      The name “tardigrade” comes from Latin and means “slow stepper”. These tiny animals walk slowly on their eight stubby legs.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">「tardigrade（水熊蟲）」這個名字來自拉丁文，意思是「慢慢走的傢伙」。這種小動物用八隻短短的腳慢慢地走。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.eurekalert.org/news-releases/1154222">Penn State, via EurekAlert! — Dehydrated tardigrades may survive a millennium on Mars (2 Dec 2026)</a></li>
+    <li><a href="https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say">Space.com — Tiny tardigrades could survive on Mars for 1,000 years, scientists say</a></li>
+    <li><a href="https://popsci.com/science/tardigrade-survive-on-mars">Popular Science — Hibernating tardigrades could survive over 1,000 years on Mars (3 Dec 2026)</a></li>
+    <li><a href="https://gizmodo.com/tardigrades-may-be-tough-enough-to-survive-1000-years-on-mars-but-they-have-a-surprising-weak-spot-2000850350">Gizmodo — Tardigrades may be tough enough to survive 1,000 years on Mars, but they have a surprising weak spot (8 Dec 2026)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 220 words',
+lead:'Scientists put tiny animals called water bears into boxes that copied Mars. Many of them lived, but the fake Mars soil hurt them.',
+secs:[
+['Tiny animals, big survivors','小小動物，超強生存者',
+ '[[Tardigrades|水熊蟲|very small animals with eight legs]] are tiny animals with eight legs. They are less than one millimetre long, and many people call them water bears. They live almost everywhere on Earth. When they dry out, they curl up into a small ball and sleep for a long time. In this [[dormant|休眠的|sleeping and not active for a while]] state, they can survive very hard conditions.',
+ '水熊蟲是有八隻腳的小動物，身長不到一毫米，很多人叫牠們「水熊」。牠們幾乎住在地球上的每個地方。身體變乾的時候，牠們會縮成一顆小球，睡上很久。在這種休眠狀態下，牠們能撐過非常艱難的環境。'],
+['A test of Mars','火星大考驗',
+ 'Scientists at Penn State, a university in the US, wanted to know if water bears could live on Mars. They put nearly 6,000 dried water bears into boxes for 28 days. Some boxes had air like the air on Mars. Some had fake Mars [[soil|土壤|the top layer of the ground]], and some animals got strong [[radiation|輻射|strong energy that can harm living things]]. Then the scientists added water and checked which animals woke up.',
+ '美國賓州州立大學的科學家想知道水熊蟲能不能在火星上生存。他們把將近 6,000 隻乾燥的水熊蟲放進箱子裡 28 天。有些箱子裡的空氣像火星的空氣，有些放了假的火星土壤，有些水熊蟲則受到強烈的輻射。之後科學家加水，看看哪些水熊蟲醒過來。'],
+['What happened','結果如何',
+ 'The Mars air did not hurt the water bears. “We saw no decrease in survival over four weeks,” said Corien Bakermans, a scientist on the team. But the Mars soil was a problem. It made the animals weaker against radiation. When the scientists [[washed|清洗|cleaned something with water]] the soil, more water bears woke up.',
+ '火星的空氣沒有傷到水熊蟲。團隊裡的科學家巴克曼斯說：「四個星期裡，我們沒看到存活率下降。」但是火星土壤是個問題，它讓水熊蟲更禁不起輻射。科學家把土壤洗過以後，醒過來的水熊蟲變多了。'],
+['A thousand years?','一千年？',
+ 'A computer model says sleeping water bears could [[survive|存活|stay alive]] on Mars for more than 1,000 years if they are kept away from the Sun’s strong UV light. But this was only a test in a lab, not on real Mars. Scientists want to know this because tiny living things from Earth could [[travel|旅行|go from one place to another]] to Mars on spacecraft.',
+ '電腦模型推算，如果擋住太陽強烈的紫外線，睡著的水熊蟲可能在火星上存活超過 1,000 年。不過這只是實驗室裡的測試，不是在真的火星上。科學家想知道這件事，是因為地球上的微小生物可能會搭著太空船跑到火星。']],
+qs:[
+['What do many people call tardigrades?','很多人怎麼稱呼水熊蟲？','Water bears. 水熊。'],
+['What do tardigrades do when they dry out?','水熊蟲身體變乾的時候會做什麼？','They curl up into a small ball and sleep for a long time. 牠們縮成一顆小球，睡上很久。'],
+['How long were the water bears in the boxes?','水熊蟲在箱子裡待了多久？','For 28 days. 28 天。'],
+['What happened when the scientists washed the soil?','科學家把土壤洗過以後發生了什麼事？','More water bears woke up. 醒過來的水熊蟲變多了。'],
+['Why do scientists want to know if water bears can survive on Mars?','科學家為什麼想知道水熊蟲能不能在火星上存活？','Because tiny living things from Earth could travel to Mars on spacecraft. 因為地球的微小生物可能搭太空船跑到火星。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new game about Mars','A bear that lives in the sea','People who moved to Mars','Tiny animals tested in Mars-like conditions'],a:3,why:'The headline talks about tiny water bears and Mars, and the picture shows a small animal on red Mars soil.',wzh:'標題提到小小的水熊蟲和火星，圖片也畫了一隻小動物在紅色的火星土地上。'},
+{q:'Why is it hard for living things to stay alive on Mars?',zh:'為什麼生物很難在火星上活下去？',o:['It is cold and dry, with very thin air','It has too many trees','It is full of oceans','It is too close to the Sun'],a:0,why:'Mars is very cold and dry, and its air is very thin.',wzh:'火星非常冷又乾，空氣也非常稀薄。'}],
+quiz:[
+{q:'How many legs does a tardigrade have?',zh:'水熊蟲有幾隻腳？',o:['Two','Four','Eight','Ten'],a:2,why:'Tardigrades are tiny animals with eight legs.',wzh:'水熊蟲是有八隻腳的小動物。'},
+{q:'How many water bears did the scientists test?',zh:'科學家測試了多少隻水熊蟲？',o:['Nearly 6,000','About 60','Exactly 28','More than 1,000,000'],a:0,why:'They put nearly 6,000 dried water bears into boxes.',wzh:'他們把將近 6,000 隻乾燥的水熊蟲放進箱子裡。'},
+{q:'What did the Mars air do to the water bears?',zh:'火星的空氣對水熊蟲有什麼影響？',o:['It killed all of them','It made them grow','It made them wake up','It did not hurt them'],a:3,why:'The Mars air did not hurt the water bears.',wzh:'火星的空氣沒有傷到水熊蟲。'},
+{q:'What was the problem with the fake Mars soil?',zh:'假的火星土壤有什麼問題？',o:['It was too wet','It made the animals weaker against radiation','It smelled bad','It was too heavy'],a:1,why:'The soil made the animals weaker against radiation.',wzh:'土壤讓水熊蟲更禁不起輻射。'},
+{q:'Where did this test happen?',zh:'這個測試是在哪裡進行的？',o:['On Mars','On the Moon','In a lab on Earth','On a spacecraft'],a:2,why:'It was only a test in a lab, not on real Mars.',wzh:'這只是實驗室裡的測試，不是在真的火星上。'}]},
+B:{name:'國二版 · B1–B2 · about 360 words',
+lead:'In tests that copied conditions on Mars, dried tardigrades handled the thin air well, but fake Mars soil made them far more easily harmed by radiation.',
+secs:[
+['The toughest animals on Earth','地球上最強韌的動物',
+ 'Tardigrades, often called water bears, are eight-legged animals less than a millimetre long. They are famous for being very hard to kill. When their [[environment|環境|the conditions and place where something lives]] dries out, they pull in their legs, lose most of their water and curl into a tiny ball called a “tun”. In this dormant state they can wait out conditions that would kill most living things, then come back to life when water returns.',
+ '水熊蟲是身長不到一毫米、有八隻腳的動物，以非常難殺死而出名。當環境變乾，牠們會把腳縮起來，失去大部分水分，捲成一顆叫做「酒桶狀」（tun）的小球。在這種休眠狀態下，牠們能熬過會殺死大多數生物的環境，等水回來時再復活。'],
+['Mars in a box','箱子裡的火星',
+ 'A team led by Penn State Altoona, working with scientists in Germany, Italy and the UK, wanted to [[measure|測量|find out the size or amount of something]] how well water bears could handle Mars. They placed nearly 6,000 dried tardigrades in boxes for 28 days. Some boxes held a fake Mars soil called MGS-1, some had thin air made mostly of carbon dioxide, like the air on Mars, and some animals were hit with radiation. A control group stayed in Earth soil and air. Afterwards, the animals were given water for 24 hours and checked for signs of life.',
+ '由賓州州立大學阿爾圖納分校主導、和德國、義大利及英國科學家合作的團隊，想測量水熊蟲應付火星環境的能力。他們把將近 6,000 隻乾燥的水熊蟲放進箱子裡 28 天。有些箱子放了叫做 MGS-1 的模擬火星土壤，有些是主要由二氧化碳組成、像火星一樣稀薄的空氣，有些水熊蟲則受到輻射照射。對照組留在地球的土壤和空氣中。之後，水熊蟲泡水 24 小時，再檢查有沒有生命跡象。'],
+['The air was fine, the soil was not','空氣沒問題，土壤卻有問題',
+ 'The Mars-like air turned out to be no problem. “We saw no decrease in survival over four weeks,” Corien Bakermans, a microbiology professor on the team, told Popular Science. Radiation was harder: the more the animals received, the fewer woke up. Only a few survived the highest dose, which is about twice what Mars would collect in 39,000 years. The fake soil was the biggest surprise. It lowered survival and made the animals more [[sensitive|敏感的|easily harmed by something]] to radiation. Washing the soil with water helped. According to Gizmodo, this suggests that something in the soil [[dissolves|溶解|mixes into water and disappears]] in water and adds to the damage.',
+ '類似火星的空氣結果沒造成問題。團隊裡的微生物學教授巴克曼斯對《大眾科學》說：「四個星期裡，我們沒看到存活率下降。」輻射就比較難熬：受到的輻射越多，醒來的越少。只有少數撐過了最高劑量，那大約是火星 39,000 年累積量的兩倍。模擬土壤是最大的意外，它降低了存活率，也讓水熊蟲對輻射更敏感。用水洗過土壤有幫助。據 Gizmodo 報導，這表示土壤裡有某種會溶於水的東西加重了傷害。'],
+['Why it matters','為什麼這很重要',
+ 'Using a computer model, the team [[estimated|估計|guessed an amount using the facts you have]] that dried water bears could survive on Mars for more than 1,000 years if they were [[shielded|遮蔽|protected from something harmful]] from ultraviolet light. However, the researchers say their tests did not include every condition on Mars, and fake soil may not be the same as the real thing. Scientists also still do not know exactly what in the soil causes the harm. The work matters because spacecraft could carry tiny life from Earth to Mars by accident. Bakermans also said it gives a framework for how less hardy living things, including humans, might survive.',
+ '團隊用電腦模型估計，如果能擋住紫外線，乾燥的水熊蟲可以在火星上存活超過 1,000 年。不過研究人員說，他們的測試沒有包含火星上的所有條件，而模擬土壤也可能和真的不一樣。科學家也還不知道土壤裡到底是什麼造成傷害。這項研究很重要，因為太空船可能意外把地球的微小生物帶到火星。巴克曼斯也說，這讓我們有個架構，了解比較不強韌的生物，包括人類，能不能存活。']],
+qs:[
+['What is a “tun”?','什麼是「tun」？','The tiny dried ball a tardigrade curls into when it loses its water. 水熊蟲失去水分時捲成的乾燥小球。'],
+['What was the control group for?','對照組的用途是什麼？','To compare: those animals stayed in Earth soil and air. 用來比較：這些水熊蟲留在地球的土壤和空氣中。'],
+['How did more radiation affect the animals?','輻射越多，對水熊蟲有什麼影響？','The more radiation they received, the fewer woke up. 受到的輻射越多，醒來的越少。'],
+['What did washing the soil show?','把土壤洗過顯示了什麼？','That something in the soil that dissolves in water may add to the damage. 土壤裡某種會溶於水的東西可能加重傷害。'],
+['What limits do the researchers admit?','研究人員承認哪些限制？','Their tests did not include every condition on Mars, and fake soil may differ from real soil. 測試沒有包含火星上的所有條件，模擬土壤也可能和真的不同。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to send bears into space','A test of how long tiny animals could survive on Mars','A new zoo on Mars','How to grow plants in red soil'],a:1,why:'The headline says water bears could survive on Mars and mentions a lab test, and the picture shows a tiny animal on Mars.',wzh:'標題說水熊蟲可能在火星上存活，也提到實驗室測試，圖片也畫了火星上的小動物。'},
+{q:'Why might scientists worry about life from Earth reaching Mars?',zh:'科學家為什麼會擔心地球的生物跑到火星？',o:['It could make Mars too crowded','It could make Mars warmer','It could confuse the search for life that began on Mars','It could change the colour of Mars'],a:2,why:'If Earth life gets to Mars, it could be hard to tell whether any life found there really started on Mars.',wzh:'如果地球生物跑到火星，以後就很難分辨在那裡找到的生命是不是真的起源於火星。'}],
+quiz:[
+{q:'Where were the scientists who worked with Penn State Altoona from?',zh:'和賓州州立大學阿爾圖納分校合作的科學家來自哪裡？',o:['Germany, Italy and the UK','China and Japan','Canada and Mexico','Only the US'],a:0,why:'The team worked with scientists in Germany, Italy and the UK.',wzh:'團隊和德國、義大利及英國的科學家合作。'},
+{q:'Which claim does the article attribute to Gizmodo?',zh:'文章把哪個說法歸於 Gizmodo？',o:['The Mars air caused no harm','Something in the soil that dissolves in water adds to the damage','Nearly 6,000 tardigrades were tested','Tardigrades have eight legs'],a:1,why:'The article says that, according to Gizmodo, something in the soil dissolves in water and adds to the damage.',wzh:'文章寫，據 Gizmodo 報導，土壤裡某種會溶於水的東西加重了傷害。'},
+{q:'What was the air in some boxes mostly made of?',zh:'有些箱子裡的空氣主要是由什麼組成？',o:['Oxygen','Water','Helium','Carbon dioxide'],a:3,why:'Some boxes had thin air made mostly of carbon dioxide, like the air on Mars.',wzh:'有些箱子是主要由二氧化碳組成、像火星一樣稀薄的空氣。'},
+{q:'Under what condition could dried water bears last more than 1,000 years on Mars?',zh:'乾燥的水熊蟲在什麼條件下能在火星撐過 1,000 年以上？',o:['If they were given water','If they were shielded from ultraviolet light','If they were kept in washed soil','If they were very young'],a:1,why:'The model says this is possible only if they are shielded from ultraviolet light.',wzh:'模型說，只有在擋住紫外線的情況下才可能。'},
+{q:'What can we infer from the study?',zh:'從這項研究我們可以推論出什麼？',o:['Water bears already live on Mars','Mars soil is completely safe for life','Mars soil may be a bigger danger to Earth life than Mars air','Radiation does not harm water bears'],a:2,why:'The air caused no harm, but the soil lowered survival and made radiation worse.',wzh:'空氣沒有造成傷害，但土壤降低了存活率，也讓輻射更傷。'}]},
+C:{name:'進階版 · B2–C1 · about 490 words',
+lead:'Exposed to a month of simulated Martian conditions, dormant tardigrades shrugged off the thin atmosphere but proved surprisingly vulnerable to Martian-style soil, a finding with implications for how we protect other worlds.',
+secs:[
+['Built to wait','為等待而生',
+ 'If any animal on Earth could [[endure|撐過|survive something difficult for a long time]] the conditions on Mars, it would probably be the tardigrade. Less than a millimetre long and found almost everywhere on Earth, these eight-legged “water bears” have a remarkable trick: when their surroundings dry out, they shed most of their water and curl into a shrivelled ball called a tun. In this dormant state, with their bodies almost shut down, they can survive conditions that would quickly kill most other creatures, reviving only when water returns. The question scientists wanted to answer was simple: just how far can this ability be pushed?',
+ '如果地球上有哪種動物撐得過火星的環境，大概就是水熊蟲。這種身長不到一毫米、幾乎遍布全球、有八隻腳的「水熊」有個驚人的本事：環境一變乾，牠們就排掉大部分水分，捲成一顆皺縮的小球，叫做 tun。在這種身體幾乎停擺的休眠狀態下，牠們能熬過會迅速殺死大多數生物的環境，直到水回來才復活。科學家想回答的問題很簡單：這種能力究竟能撐到什麼程度？'],
+['Mars, without the rocket','不用火箭的火星',
+ 'To find out how far that toughness stretches, a team co-led by Penn State Altoona, with partners at the German Aerospace Center, the University of Parma and Aston University, exposed nearly 6,000 dried tardigrades of the species Ramazzottius cf. varieornatus to simulated Martian conditions for 28 days. Some were placed in MGS-1, a Mars soil [[simulant|模擬物|a material made to copy the features of something real]]; others sat in a thin, carbon-dioxide-rich atmosphere, received doses of radiation, or faced combinations of these. By testing each threat separately and together, the team could tell which part of the Martian environment did the most harm. A control group was kept in Earth soil and air. The animals were then rehydrated for 24 hours and checked for activity. The results appeared in the journal Astrobiology in November.',
+ '為了弄清楚這種強韌的極限在哪裡，由賓州州立大學阿爾圖納分校共同主導、與德國航太中心、帕爾馬大學和阿斯頓大學合作的團隊，把將近 6,000 隻乾燥的水熊蟲（物種為 Ramazzottius cf. varieornatus）放在模擬火星的條件下 28 天。有些被放進模擬火星土壤 MGS-1；有些待在富含二氧化碳的稀薄大氣中、接受不同劑量的輻射，或同時面對這些條件。藉由分開及合併測試每種威脅，團隊能分辨火星環境的哪個部分傷害最大。對照組留在地球的土壤和空氣中。之後，水熊蟲補水 24 小時，再檢查活動情形。研究結果 11 月刊登在《天體生物學》期刊。'],
+['The soil, not the sky','問題在土，不在天',
+ 'The thin atmosphere proved surprisingly harmless. “We saw no decrease in survival over four weeks,” said Corien Bakermans, a microbiologist at Penn State Altoona and the study’s first author. Radiation was a different matter: the share of active animals fell as doses rose, and only a handful survived 6,000 Gray, the highest known deadly dose for dormant tardigrades and roughly double what Mars would [[accumulate|累積|slowly collect more and more of something]] in 39,000 years. Yet the real villain was the soil. The simulant reduced survival on its own and, more strikingly, left the animals more [[vulnerable|脆弱的；易受傷的|easily hurt or damaged]] to radiation; in effect, the two threats worked together. Rinsing the simulant improved survival, implying, as Gizmodo reported, that compounds which dissolve in water add to the damage.',
+ '稀薄的大氣出乎意料地無害。賓州州立大學阿爾圖納分校的微生物學家、研究第一作者巴克曼斯說：「四個星期裡，我們沒看到存活率下降。」輻射就是另一回事了：劑量越高，還能活動的比例越低，只有少數撐過 6,000 戈雷，那是已知對休眠水熊蟲最高的致命劑量，大約是火星 39,000 年累積量的兩倍。但真正的元兇是土壤。模擬土壤本身就降低存活率，更驚人的是，它讓水熊蟲更容易受輻射傷害；實際上，兩種威脅聯手了。把模擬土壤沖洗過能提高存活率，據 Gizmodo 報導，這表示會溶於水的化合物加重了傷害。'],
+['A thousand-year question','一千年的問題',
+ 'Feeding their data into a statistical model, the team estimated that a dried tardigrade shielded from ultraviolet light could last more than 1,000 years on Mars, though it would struggle once rehydrated in unwashed soil. That figure is less a forecast than a measure of [[resilience|韌性|the ability to survive and recover from difficult conditions]], and the authors acknowledge that their experiments did not include every condition on the Martian surface. What exactly makes the soil so harmful remains unclear, and a simulant, however carefully made, may not behave quite like real Martian ground, so future experiments will need to dig deeper. Even so, the question carries real weight. Spacecraft could carry hitchhiking life from Earth, and knowing how long the hardiest of it might last helps scientists judge the risk of [[contaminating|污染|making a place impure by adding something that does not belong]] another world. As Bakermans put it, the work “gives us a framework for how less hardy organisms, including humans, might or might not survive.”',
+ '團隊把數據放進統計模型，估計擋住紫外線的乾燥水熊蟲可以在火星上撐過 1,000 年以上，不過一旦在沒洗過的土壤裡補水，牠就很難活下去。這個數字與其說是預測，不如說是對韌性的衡量；作者也承認，實驗並沒有涵蓋火星表面的所有條件。土壤究竟為什麼這麼有害仍不清楚，而模擬土壤再怎麼精心製作，也可能和真正的火星地面不太一樣，所以未來的實驗還得更深入。即使如此，這個問題仍然很有分量。太空船可能載著搭便車的地球生物，知道其中最強韌的能撐多久，有助於科學家判斷污染其他星球的風險。正如巴克曼斯所說，這項研究「讓我們有個架構，去了解不那麼強韌的生物，包括人類，能不能存活」。']],
+qs:[
+['Why does the writer say the tardigrade would “probably” be the animal to endure Mars?','作者為什麼說「大概」是水熊蟲能撐過火星？','Because its dormant tun state lets it survive conditions that kill most other creatures. 因為牠的休眠狀態讓牠能熬過會殺死大多數生物的環境。'],
+['What was the purpose of the control group?','對照組的目的是什麼？','To compare survival in Earth soil and air with survival in Mars-like conditions. 用來比較在地球土壤和空氣中與在類似火星條件下的存活情形。'],
+['In what way did the soil and radiation “work together”?','土壤和輻射是怎麼「聯手」的？','The soil made the animals more vulnerable to radiation, so the two together did more harm. 土壤讓水熊蟲更容易受輻射傷害，兩者合起來傷害更大。'],
+['Why does the writer call the 1,000-year figure “less a forecast than a measure of resilience”?','作者為什麼說 1,000 年這個數字「與其說是預測，不如說是韌性的衡量」？','Because it comes from a model under special conditions, not a prediction of what will really happen on Mars. 因為它來自特定條件下的模型，不是對火星上實際情況的預測。'],
+['Why does the study matter for space exploration?','這項研究對太空探索有什麼重要性？','It helps scientists judge the risk that life carried by spacecraft could contaminate Mars. 它幫助科學家判斷太空船帶去的生物污染火星的風險。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A debate about naming new animals','A plan to farm on Mars','A lab experiment on whether tiny animals could survive Mars','The discovery of living animals on Mars'],a:2,why:'The headline says a lab test suggests water bears could survive on Mars, and the picture shows a tiny animal on Martian ground.',wzh:'標題說實驗室測試顯示水熊蟲可能在火星存活，圖片也畫了火星地面上的小動物。'},
+{q:'What is “planetary protection” most likely about?',zh:'「行星保護」最可能是關於什麼？',o:['Defending Earth from asteroids only','Avoiding carrying Earth life to other worlds, and the reverse','Building walls around planets','Protecting astronauts from loud noise'],a:1,why:'Planetary protection means trying not to spread life between worlds, so that we do not contaminate them or bring harm back.',wzh:'行星保護是指盡量避免在星球之間散播生物，不要污染其他星球，也不要把危害帶回來。'}],
+quiz:[
+{q:'What does “vulnerable” mean in “left the animals more vulnerable to radiation”?',zh:'「left the animals more vulnerable to radiation」中的 vulnerable 是什麼意思？',o:['Easily hurt or damaged','Hidden from view','Used to something','Full of energy'],a:0,why:'Vulnerable means easily hurt or damaged.',wzh:'vulnerable 的意思是容易受傷、脆弱。'},
+{q:'Which statement does the article attribute to Gizmodo?',zh:'文章把哪個說法歸於 Gizmodo？',o:['The atmosphere caused no harm','6,000 Gray is the highest known deadly dose','Compounds that dissolve in water add to the damage','The study appeared in Astrobiology'],a:2,why:'The article says, as Gizmodo reported, that compounds which dissolve in water add to the damage.',wzh:'文章寫，據 Gizmodo 報導，會溶於水的化合物加重了傷害。'},
+{q:'Why did the team choose a top dose of 6,000 Gray?',zh:'團隊為什麼選擇 6,000 戈雷作為最高劑量？',o:['Because Mars receives it every year','Because it is the highest known deadly dose for dormant tardigrades','Because it was the cheapest dose','Because humans can survive it'],a:1,why:'It is the highest known deadly dose for dormant tardigrades.',wzh:'因為那是已知對休眠水熊蟲最高的致命劑量。'},
+{q:'Why does the writer mention that the experiments did not include every Martian condition?',zh:'作者為什麼提到實驗沒有涵蓋所有火星條件？',o:['To prove the study is wrong','To make the result sound more exciting','To praise the German Aerospace Center','To show that the results have limits'],a:3,why:'Mentioning this reminds readers that the findings come with limits.',wzh:'提到這一點是提醒讀者，研究結果有它的限制。'},
+{q:'According to the article, what was the “real villain”?',zh:'根據文章，真正的「元兇」是什麼？',o:['The soil','The thin atmosphere','The cold','The lack of light'],a:0,why:'The article says the real villain was the soil.',wzh:'文章說真正的元兇是土壤。'}]}
+};
+const V=[
+['tiny','adj.','/ˈtaɪni/','very small','很小的','A','Tardigrades are {tiny} animals with eight legs.','水熊蟲是有八隻腳的{小}動物。'],
+['soil','n.','/sɔɪl/','the top layer of the ground','土壤','A','Some boxes had fake Mars {soil}.','有些箱子放了假的火星{土壤}。'],
+['radiation','n.','/ˌreɪdiˈeɪʃn/','strong energy that can harm living things','輻射','A','Some animals got strong {radiation}.','有些水熊蟲受到強烈的{輻射}。'],
+['wash','v.','/wɒʃ/','to clean something with water','清洗','A','The scientists {washed} the soil.','科學家把土壤{洗}過。'],
+['survive','v.','/səˈvaɪv/','to stay alive','存活','A','Water bears could {survive} on Mars for more than 1,000 years.','水熊蟲可能在火星上{存活}超過 1,000 年。'],
+['travel','v.','/ˈtrævl/','to go from one place to another','旅行；移動','A','Tiny living things could {travel} to Mars on spacecraft.','微小的生物可能搭太空船{跑}到火星。'],
+['environment','n.','/ɪnˈvaɪrənmənt/','the conditions and place where something lives','環境','B','Their {environment} dries out.','牠們的{環境}變乾了。'],
+['measure','v.','/ˈmeʒə/','to find out the size or amount of something','測量','B','The team wanted to {measure} how well water bears could handle Mars.','團隊想{測量}水熊蟲應付火星環境的能力。'],
+['sensitive','adj.','/ˈsensətɪv/','easily harmed by something','敏感的','B','The soil made the animals more {sensitive} to radiation.','土壤讓水熊蟲對輻射更{敏感}。'],
+['dissolve','v.','/dɪˈzɒlv/','to mix into water and disappear','溶解','B','Something in the soil {dissolves} in water.','土壤裡有某種東西會{溶}於水。'],
+['estimate','v.','/ˈestɪmeɪt/','to guess an amount using the facts you have','估計','B','The team {estimated} that they could survive for 1,000 years.','團隊{估計}牠們可以存活 1,000 年。'],
+['shield','v.','/ʃiːld/','to protect from something harmful','遮蔽；保護','B','They must be {shielded} from ultraviolet light.','牠們必須{擋住}紫外線。'],
+['endure','v.','/ɪnˈdjʊə/','to survive something difficult for a long time','撐過；忍受','C','Which animal could {endure} the conditions on Mars?','哪種動物能{撐過}火星的環境？'],
+['simulant','n.','/ˈsɪmjələnt/','a material made to copy the features of something real','模擬物','C','Some were placed in a Mars soil {simulant}.','有些被放進火星土壤的{模擬物}裡。'],
+['accumulate','v.','/əˈkjuːmjəleɪt/','to slowly collect more and more of something','累積','C','It is double what Mars would {accumulate} in 39,000 years.','那是火星 39,000 年會{累積}的量的兩倍。'],
+['vulnerable','adj.','/ˈvʌlnərəbl/','easily hurt or damaged','脆弱的；易受傷的','C','The soil left the animals more {vulnerable} to radiation.','土壤讓水熊蟲對輻射更{脆弱}。'],
+['resilience','n.','/rɪˈzɪliəns/','the ability to survive and recover from difficult conditions','韌性','C','The figure is a measure of {resilience}.','這個數字是對{韌性}的衡量。'],
+['contaminate','v.','/kənˈtæmɪneɪt/','to make a place impure by adding something that does not belong','污染','C','Scientists judge the risk of {contaminating} another world.','科學家判斷{污染}其他星球的風險。']
+];
+const GR={
+A:[['can + verb','用 can 說「能夠」','In this dormant state, they <b>can survive</b> very hard conditions.','can 後面接原形動詞，表示有能力做到的事。'],
+['Past simple','簡單過去式','They <b>put</b> nearly 6,000 dried water bears into boxes. Then the scientists <b>added</b> water.','說已經發生、結束的事，用過去式；put 的過去式還是 put。'],
+['if + present','用 if 說條件','They could survive on Mars <b>if they are kept</b> away from the Sun’s strong UV light.','if 後面接現在式，說明要在什麼條件下才會發生。']],
+B:[['Reporting verbs','轉述動詞','Corien Bakermans <b>told</b> Popular Science, “We saw no decrease in survival.” Bakermans also <b>said</b> it gives a framework.','用 tell、say 等動詞，清楚說明是誰說的。'],
+['the more …, the fewer …','越……就越少……','<b>The more</b> the animals received, <b>the fewer</b> woke up.','the + 比較級……, the + 比較級……，表示一個變化跟著另一個變化。'],
+['Passive voice','被動語態','Some animals <b>were hit</b> with radiation. The animals <b>were given</b> water for 24 hours.','be + 過去分詞，重點放在接受動作的人或東西。']],
+C:[['Participle phrase at the start','句首的分詞片語','<b>Feeding their data into a statistical model</b>, the team estimated that a dried tardigrade could last more than 1,000 years.','分詞片語放句首，說明主詞同時或先做的動作。'],
+['in effect','用 in effect 表示「實際上；等於是」','<b>In effect</b>, the two threats worked together.','in effect 用來說出一件事實際代表的意義。'],
+['less … than …','與其說是 A，不如說是 B','That figure is <b>less</b> a forecast <b>than</b> a measure of resilience.','less A than B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
