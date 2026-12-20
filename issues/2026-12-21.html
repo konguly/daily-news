@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-21</title>
+<meta name="claude:search" content="A one-page English news reading lesson for students about three research teams that set a new temperature record for superconductors, materials that carry electricity with no energy loss. Readers pick one of three reading levels, listen to the article, tap words for meanings and answer quizzes. Printed school-newspaper look with a drawn picture of two diamonds squeezing a glowing sample.">
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: two diamonds squeezing a tiny glowing sample, with electricity flowing through it on a dark blue night
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Monday, 21 December 2026 · Science · Technology · Physics</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">Scientists Set a New Record for a Material That Carries Electricity Without Losing Energy</h2>
+    <p class="sub" id="sub">Three teams found that a mix of lanthanum, scandium and hydrogen becomes a superconductor at about minus 3°C, but only when it is crushed between two diamonds.</p>
+    <p class="subzh zh">科學家創下新紀錄：一種導電時完全不損失能量的材料！三個團隊發現，由鑭、鈧和氫組成的材料在約攝氏零下 3 度就會變成超導體，但前提是要被兩顆鑽石用力夾住。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: two large diamonds pressing a tiny glowing sample between their tips, with dots of electricity flowing smoothly through it and snowflakes in a dark blue background">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3550"/><stop offset="1" stop-color="#1c5a78"/></linearGradient>
+        <linearGradient id="svg-gem" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f8ff"/><stop offset=".5" stop-color="#a9dcf2"/><stop offset="1" stop-color="#6fb7d8"/></linearGradient>
+        <radialGradient id="svg-core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6c8"/><stop offset=".6" stop-color="#ffcf5a"/><stop offset="1" stop-color="#ffcf5a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-night)"/>
+      <g fill="#fff" opacity=".55">
+        <path d="M70 60 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 z"/>
+        <path d="M440 90 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 z"/>
+        <path d="M400 260 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 z"/>
+        <path d="M110 250 l2 -6 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 z"/>
+      </g>
+      <g class="drop">
+        <path d="M200 30 H320 L345 70 L260 158 L175 70 Z" fill="url(#svg-gem)" stroke="#e9f8ff" stroke-width="2"/>
+        <path d="M175 70 H345 M200 30 L225 70 L260 158 L295 70 L320 30" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="1.5"/>
+      </g>
+      <path d="M200 310 H320 L345 270 L260 182 L175 270 Z" fill="url(#svg-gem)" stroke="#e9f8ff" stroke-width="2"/>
+      <path d="M175 270 H345 M200 310 L225 270 L260 182 L295 270 L320 310" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="1.5"/>
+      <circle cx="260" cy="170" r="34" fill="url(#svg-core)"/>
+      <rect x="248" y="164" width="24" height="12" rx="3" fill="#f0b43c" stroke="#fff3c4" stroke-width="1.5"/>
+      <path d="M20 170 H248 M272 170 H500" stroke="#ffd774" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" opacity=".9"/>
+      <path d="M470 160 l14 10 l-14 10" fill="none" stroke="#ffd774" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#06212f" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>−3°C</b><span>new record: where superconducting begins (about 270 K)</span><span class="zh fzh">新紀錄：開始出現超導的溫度（約 270 K）</span><small>SCMP · Tom’s Hardware</small></div>
+  <div><b>−23°C</b><span>the previous record, set in 2019</span><span class="zh fzh">前一個紀錄，2019 年創下</span><small>SCMP · Tom’s Hardware</small></div>
+  <div><b>2 million+</b><span>times normal air pressure needed</span><span class="zh fzh">需要的壓力，是一般大氣壓力的兩百萬倍以上</span><small>SCMP · Tom’s Hardware</small></div>
+  <div><b>3 teams</b><span>worked separately, in China and Germany</span><span class="zh fzh">分別在中國和德國獨立進行研究的團隊數</span><small>SCMP · Gizmodo</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Normal wires lose some energy as heat<small>一般電線會有部分能量變成熱散失</small></div>
+          <div class="box a">Superconductors lose no energy<small>超導體完全不損失能量</small></div>
+          <div class="box a">But most only work when extremely cold<small>但大多數只在極冷時才能運作</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Three teams squeeze a lanthanum, scandium and hydrogen material between diamonds<small>三個團隊用鑽石擠壓由鑭、鈧和氫組成的材料</small></div>
+          <div class="box b">It becomes a superconductor at about −3°C, a new record<small>它在約零下 3 度變成超導體，創下新紀錄</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Look for similar materials that need far less pressure<small>尋找需要的壓力小得多的類似材料</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Three teams reported a superconductor made of lanthanum, scandium and hydrogen<small>三個團隊發表了由鑭、鈧和氫組成的超導體</small></li>
+        <li>Two teams are based at Jilin University in China; a third is led by Germany’s Max Planck Institutes<small>兩個團隊在中國吉林大學，第三個由德國馬克斯·普朗克研究所主導</small></li>
+        <li>The material begins to superconduct at about −3°C<small>這種材料在約零下 3 度開始出現超導</small></li>
+        <li>The previous record, about −23°C, was set in 2019<small>前一個紀錄約為零下 23 度，在 2019 年創下</small></li>
+        <li>It works only when crushed between diamonds at more than two million times normal air pressure<small>只有在鑽石之間、以兩百萬倍以上大氣壓力擠壓時才有效</small></li>
+        <li>The results were reported in the journal Nature<small>研究結果發表在《自然》期刊</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Eva Zurek, to Scientific American:</b> “It is a record, not a huge record, but it is an improvement.”<small>祖雷克對《科學人》說：「這是紀錄，不是很大的紀錄，但確實是進步。」</small></li>
+        <li><b>Paul Canfield, to Gizmodo:</b> the findings are “fantastically important”<small>坎菲爾德對 Gizmodo 說：這些發現「極為重要」</small></li>
+        <li><b>Chunyu Guo, German team:</b> a room-temperature, normal-pressure superconductor is the “obvious holy grail”, but “we’re not yet very close to that”<small>德國團隊的 Chunyu Guo 說：常溫常壓超導體是「顯而易見的聖杯」，但「我們離那個目標還不太近」</small></li>
+        <li><b>Tom’s Hardware:</b> the German team saw superconducting begin at about −6°C, and the samples were thinner than a human hair<small>Tom’s Hardware：德國團隊觀察到約零下 6 度開始超導，樣本比頭髮還薄</small></li>
+        <li><b>Gizmodo:</b> adding scandium raised the temperature but barely changed the pressure needed<small>Gizmodo：加入鈧提高了溫度，但幾乎沒有降低所需的壓力</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>“Near room temperature” can mislead.</b> Minus 3°C is still below freezing, and the material needs enormous pressure. Read past the headline.<small>「接近常溫」可能誤導：零下 3 度仍低於冰點，而且材料需要極大的壓力。別只看標題。</small></li>
+      <li><b>Independent teams make a claim stronger.</b> In 2022 and 2023, Nature took back two papers from another lab that claimed room-temperature superconductors. This time, three separate teams found similar results.<small>獨立團隊讓說法更可信：2022 和 2023 年，《自然》撤回了另一個實驗室宣稱常溫超導的兩篇論文；這次是三個獨立團隊得到相似結果。</small></li>
+      <li><b>Notice when numbers differ.</b> One report said about 0°C, while most said about −3°C. We use the number that most sources agree on.<small>留意數字不同的地方：有一篇報導說約 0 度，多數說約零下 3 度。我們採用多數來源一致的數字。</small></li>
+      <li><b>A record is not a product.</b> The result shows what is possible in a lab. It does not mean you can buy these materials soon.<small>紀錄不等於產品：結果顯示的是實驗室裡做得到的事，不代表很快就買得到這種材料。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Should governments pay for science research that may not be useful for many years, like work on superconductors? Why or why not?</b><br><span class="zh" style="color:var(--soft)">政府應不應該出錢支持可能很多年後才派得上用場的科學研究，例如超導體研究？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Superconductivity was discovered in 1911 by the Dutch scientist Heike Kamerlingh Onnes. He cooled the metal mercury to about minus 269°C, and its electrical resistance suddenly disappeared.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">超導現象是荷蘭科學家昂內斯在 1911 年發現的。他把金屬汞冷卻到約零下 269 度，汞的電阻突然消失了。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.scmp.com/news/china/science/article/3378351/scientists-could-be-one-step-closer-high-temperature-superconductors">South China Morning Post — Scientists could be one step closer to high-temperature superconductors (17 Dec 2026)</a></li>
+    <li><a href="https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit">Tom’s Hardware — For the first time in 7 years, research teams unlock new superconductivity record (18 Dec 2026)</a></li>
+    <li><a href="https://gizmodo.com/physicists-finally-cracked-room-temperature-superconductivity-but-its-still-a-bit-chilly-2000854096">Gizmodo — Physicists finally cracked room-temperature superconductivity, but it’s still a bit chilly (18 Dec 2026)</a></li>
+    <li><a href="https://www.sciencenews.org/?p=3122545">Science News — Is this the superconductor of scientists’ dreams? A new claim faces scrutiny (2023, updated with the retraction)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'Scientists found a special material that carries electricity with no energy loss at about minus 3°C. That is a new record, but it only works under huge pressure.',
+secs:[
+['Magic wires?','神奇的電線？',
+ 'When electricity moves through a normal wire, some of its [[energy|能量|the power that makes things work]] is lost as heat. But some special materials can carry electricity with no loss at all. They are called [[superconductors|超導體|materials that carry electricity with no energy loss]]. There is one big problem: most of them only work when they are very, very cold.',
+ '電流通過一般電線時，有一部分能量會變成熱散失掉。但有些特別的材料可以完全不損失能量地導電，它們叫做超導體。不過有個大問題：大多數超導體只有在非常非常冷的時候才能運作。'],
+['A new record','新紀錄',
+ 'Now three teams of scientists, two in China and one in Germany, have found a material that works at about minus 3°C. That is a new [[record|紀錄|the best result anyone has ever had]]. It is only a little colder than the [[temperature|溫度|how hot or cold something is]] at which water turns into ice. The old record was about minus 23°C. It was set in 2019.',
+ '現在，三個科學家團隊（兩個在中國、一個在德國）找到一種在約零下 3 度就能運作的材料，這是新紀錄。這個溫度只比水結冰的溫度冷一點點。舊紀錄大約是零下 23 度，是在 2019 年創下的。'],
+['Squeezed between diamonds','被鑽石夾住',
+ 'The new material is made of three things: two metals called lanthanum and scandium, and hydrogen. But it only works under huge [[pressure|壓力|the force of something pushing on something else]]. Scientists [[squeeze|擠壓|press something hard from two sides]] a very small piece of it between two diamonds. The pressure is about two million times the pressure of the air around us.',
+ '這種新材料由三樣東西組成：兩種叫做鑭和鈧的金屬，還有氫。但它只有在極大的壓力下才有效。科學家把一小塊材料夾在兩顆鑽石之間用力擠壓，壓力大約是我們周圍空氣壓力的兩百萬倍。'],
+['Why it matters','為什麼重要',
+ 'Superconductors are already used in MRI machines in hospitals, but these machines need a lot of cooling. One day, materials that work at warmer temperatures could help save energy in power lines. “It is a record, not a huge record, but it is an improvement,” Eva Zurek, a scientist in the US, told Scientific American. Scientists still need materials that work without such strong pressure.',
+ '醫院裡的核磁共振（MRI）機器已經在使用超導體，但這些機器需要大量冷卻。將來，在較溫暖的溫度下就能運作的材料，可能幫助輸電線路節省能源。美國科學家祖雷克對《科學人》說：「這是紀錄，不是很大的紀錄，但確實是進步。」科學家還需要不用這麼強大壓力就能運作的材料。']],
+qs:[
+['What happens to some energy in a normal wire?','一般電線裡的部分能量會怎麼樣？','It is lost as heat. 它會變成熱散失掉。'],
+['What is a superconductor?','什麼是超導體？','A material that carries electricity with no energy loss. 一種導電時完全不損失能量的材料。'],
+['What is the new record temperature?','新紀錄的溫度是多少？','About minus 3°C. 大約零下 3 度。'],
+['What is the new material made of?','新材料是由什麼組成的？','Lanthanum, scandium and hydrogen. 鑭、鈧和氫。'],
+['Where are superconductors already used?','超導體已經用在哪裡？','In MRI machines in hospitals. 用在醫院的核磁共振（MRI）機器裡。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of phone','A material that carries electricity very well','A cold winter in Europe','A shop that sells diamonds'],a:1,why:'The headline talks about a material that carries electricity without losing energy, and the picture shows electricity flowing through a small piece between two diamonds.',wzh:'標題提到一種導電不損失能量的材料，圖片也畫了電流流過兩顆鑽石之間的小東西。'},
+{q:'What happens to water at 0°C?',zh:'水在攝氏 0 度會發生什麼事？',o:['It boils','It turns into ice','It turns red','It disappears'],a:1,why:'Water turns into ice at 0°C.',wzh:'水在攝氏 0 度會結成冰。'}],
+quiz:[
+{q:'How many teams found the new material?',zh:'有幾個團隊找到這種新材料？',o:['One','Two','Three','Ten'],a:2,why:'Three teams of scientists, two in China and one in Germany, found it.',wzh:'有三個科學家團隊，兩個在中國、一個在德國。'},
+{q:'What was the old record?',zh:'舊紀錄是多少？',o:['About minus 23°C','About 0°C','About 100°C','About minus 3°C'],a:0,why:'The old record was about minus 23°C.',wzh:'舊紀錄大約是零下 23 度。'},
+{q:'What do scientists squeeze the material between?',zh:'科學家把材料夾在什麼之間擠壓？',o:['Two rocks','Two pieces of ice','Two magnets','Two diamonds'],a:3,why:'They squeeze a very small piece between two diamonds.',wzh:'他們把一小塊材料夾在兩顆鑽石之間擠壓。'},
+{q:'What is the big problem with most superconductors?',zh:'大多數超導體有什麼大問題？',o:['They are too heavy','They only work when they are very cold','They are too bright','They are too noisy'],a:1,why:'Most of them only work when they are very, very cold.',wzh:'大多數超導體只有在非常冷的時候才能運作。'},
+{q:'Why is the work not finished yet?',zh:'為什麼這項研究還沒有完成？',o:['Scientists still need materials that work without such strong pressure','The scientists lost the material','Diamonds are too cheap','Water is too warm'],a:0,why:'Scientists still need materials that work without such strong pressure.',wzh:'科學家還需要不用這麼強大壓力就能運作的材料。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:'Three research teams have broken a seven-year-old record for superconductors, materials that carry electricity with no energy loss. The catch: their material must be crushed between diamonds.',
+secs:[
+['Electricity with no energy lost','完全不損失能量的電',
+ 'Every time electricity flows through an ordinary copper wire, a little of its energy is lost as heat. Superconductors are different. Below a certain temperature, they carry an electric [[current|電流|a flow of electricity]] with no [[resistance|電阻|something that slows down the flow of electricity]] at all, so no energy is wasted. They are already used in MRI scanners in hospitals. The problem is that most superconductors must be cooled to extremely low temperatures, which is difficult and expensive.',
+ '電流每次通過一般的銅線，都有一點能量變成熱散失掉。超導體不一樣：在某個溫度以下，它們傳導電流時完全沒有電阻，所以不會浪費能量。醫院的核磁共振（MRI）掃描機已經在用超導體。問題是大多數超導體必須冷卻到極低的溫度，既困難又昂貴。'],
+['Three teams, one result','三個團隊，同一個結果',
+ 'This week, scientists reported in the journal Nature that a material made of lanthanum, scandium and hydrogen becomes a superconductor at about minus 3°C, or roughly 270 kelvin. Two teams based at Jilin University in China and a third group led by Germany’s Max Planck Institutes worked [[independently|獨立地|separately, without help from each other]] and reached similar results. According to Tom’s Hardware, the German team saw the effect begin at about minus 6°C. The previous record, about minus 23°C, was set by a German team in 2019, and nobody had beaten it until now.',
+ '這週，科學家在《自然》期刊發表：一種由鑭、鈧和氫組成的材料，在約零下 3 度（大約 270 K）就會變成超導體。中國吉林大學的兩個團隊和德國馬克斯·普朗克研究所主導的第三個團隊各自獨立研究，得到相似的結果。據 Tom’s Hardware 報導，德國團隊觀察到約零下 6 度開始出現這種效應。前一個紀錄約為零下 23 度，是德國團隊在 2019 年創下的，直到現在都沒有人打破。'],
+['A very big squeeze','超大的擠壓',
+ 'The material only works under extreme pressure. The researchers [[compressed|壓縮|pressed something into a smaller space]] tiny samples between the tips of two diamonds, creating more than two million times normal air pressure. Tom’s Hardware compared this to the weight of a 20-ton truck pressing on an area smaller than the tip of a pen. Without that pressure, the material does not work, so it cannot yet be used outside a lab.',
+ '這種材料只有在極大的壓力下才有效。研究人員把微小的樣本夾在兩顆鑽石的尖端之間壓縮，產生超過一般大氣壓力兩百萬倍的壓力。Tom’s Hardware 把它比喻成一輛 20 噸重的卡車壓在比筆尖還小的面積上。沒有這個壓力，材料就沒有效果，所以目前還不能在實驗室以外使用。'],
+['Still a long way to go','還有很長的路',
+ 'Scientists welcomed the result but kept their [[expectations|期待|what people think will happen]] realistic. “It is a record, not a huge record, but it is an improvement,” chemist Eva Zurek of the University at Buffalo told Scientific American. Paul Canfield of Ames National Laboratory, who was not involved, told Gizmodo the findings were “fantastically important”. The real goal is a superconductor that works at room temperature and normal pressure. Such a material could make power grids much more [[efficient|有效率的|using energy without wasting much]]. But Chunyu Guo, a member of the German team, said “we’re not yet very close to that.”',
+ '科學家對這個結果表示歡迎，但期待仍然很實際。美國水牛城大學的化學家祖雷克對《科學人》說：「這是紀錄，不是很大的紀錄，但確實是進步。」沒有參與研究的艾姆斯國家實驗室學者坎菲爾德對 Gizmodo 說，這些發現「極為重要」。真正的目標是在常溫常壓下就能運作的超導體，這種材料可以讓電網更有效率。但德國團隊成員 Chunyu Guo 說：「我們離那個目標還不太近。」']],
+qs:[
+['Why are ordinary copper wires a little wasteful?','為什麼一般銅線有點浪費？','Because some of the energy is lost as heat. 因為部分能量會變成熱散失掉。'],
+['What does “independently” tell us about the three teams?','「independently」告訴我們這三個團隊怎麼樣？','They worked separately and still reached similar results. 他們各自研究，仍得到相似的結果。'],
+['How much pressure did the material need?','這種材料需要多大的壓力？','More than two million times normal air pressure. 超過一般大氣壓力的兩百萬倍。'],
+['Why can’t the material be used outside a lab yet?','為什麼這種材料還不能在實驗室外使用？','Because it only works under extreme pressure. 因為它只有在極大的壓力下才有效。'],
+['What is the “real goal”?','「真正的目標」是什麼？','A superconductor that works at room temperature and normal pressure. 在常溫常壓下就能運作的超導體。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new record for a material that carries electricity with no energy loss','A diamond mine in China','A plan to make ice in the desert','A new type of phone battery'],a:0,why:'The headline mentions a new record for a material that carries electricity without losing energy, and the picture shows it between two diamonds.',wzh:'標題提到導電不損失能量的材料創下新紀錄，圖片也畫了夾在兩顆鑽石之間的材料。'},
+{q:'Where might you find a machine that uses superconductors?',zh:'你可能在哪裡找到使用超導體的機器？',o:['In a pencil','In a wooden chair','In a hospital MRI scanner','In a sandwich'],a:2,why:'MRI scanners in hospitals use superconductors.',wzh:'醫院的核磁共振（MRI）掃描機就使用超導體。'}],
+quiz:[
+{q:'Which claim does the article attribute to Tom’s Hardware?',zh:'文章把哪個說法歸於 Tom’s Hardware？',o:['Superconductors are used in MRI scanners','The German team saw the effect begin at about minus 6°C','The material contains hydrogen','The record was reported in Nature'],a:1,why:'The article says, according to Tom’s Hardware, the German team saw the effect begin at about minus 6°C.',wzh:'文章寫，據 Tom’s Hardware 報導，德國團隊觀察到約零下 6 度開始出現效應。'},
+{q:'What is roughly 270 kelvin?',zh:'大約 270 K 指的是什麼？',o:['The pressure needed','The weight of a truck','The old record','The new record temperature'],a:3,why:'About minus 3°C is roughly 270 kelvin, the new record.',wzh:'約零下 3 度大約是 270 K，也就是新紀錄。'},
+{q:'Who told Gizmodo the findings were “fantastically important”?',zh:'是誰對 Gizmodo 說這些發現「極為重要」？',o:['Eva Zurek','Chunyu Guo','Paul Canfield','A student at Jilin University'],a:2,why:'Paul Canfield of Ames National Laboratory told Gizmodo this.',wzh:'是艾姆斯國家實驗室的坎菲爾德對 Gizmodo 說的。'},
+{q:'Where was the research reported?',zh:'這項研究發表在哪裡？',o:['In the journal Nature','On a TV show','In a school newspaper','In a novel'],a:0,why:'Scientists reported it in the journal Nature.',wzh:'科學家把它發表在《自然》期刊。'},
+{q:'What can we infer from the article?',zh:'從文章我們可以推論出什麼？',o:['Room-temperature superconductors are already in shops','Making superconductors work at normal pressure is still a big challenge','Diamonds are made of hydrogen','MRI scanners no longer need cooling'],a:1,why:'The material needs extreme pressure, and a team member says the real goal is not yet close.',wzh:'材料需要極大的壓力，團隊成員也說真正的目標還不太近。'}]},
+C:{name:'進階版 · B2–C1 · about 500 words',
+lead:'Three independent teams have pushed superconductivity to about minus 3°C, breaking a record that had stood since 2019, though only under pressures found nowhere on Earth’s surface.',
+secs:[
+['The promise of zero resistance','零電阻的承諾',
+ 'Ordinary electrical wires are quietly wasteful: as current flows through copper, part of its energy escapes as heat. Superconductors avoid that loss entirely. Cooled below a critical temperature, they carry current with zero resistance, which is why they sit at the heart of MRI scanners and have long been imagined in [[lossless|無損耗的|without losing any energy]] power lines. The obstacle has always been the cold. Most practical superconductors need extreme cooling, an expensive and [[cumbersome|麻煩笨重的|difficult to handle or use]] requirement that keeps them out of everyday technology.',
+ '一般電線默默地浪費著能量：電流通過銅線時，部分能量會變成熱散失。超導體則完全避免了這種損失。冷卻到臨界溫度以下時，它們以零電阻傳導電流，因此成為核磁共振掃描機的核心，也一直被想像用在無損耗的輸電線路上。障礙始終是低溫。大多數實用的超導體需要極度冷卻，這個昂貴又麻煩的條件讓它們進不了日常科技。'],
+['A record broken, three times over','一項紀錄，三次證實',
+ 'This week, three groups reported in Nature that a hydride made of lanthanum, scandium and hydrogen begins to superconduct at about minus 3°C, roughly 270 kelvin. Two teams based at Jilin University in China, one led by Yanming Ma, and a third led by Germany’s Max Planck Institutes worked independently, using different preparation methods and, according to Tom’s Hardware, even different crystal structures. The German group observed an onset at about minus 6°C. The previous record, about minus 23°C, had stood since 2019, so the result ends a seven-year [[plateau|停滯期|a period when progress stops]]. Crucially, the fact that separate laboratories [[converged|趨於一致|came together to the same point or result]] on similar numbers makes the claim far harder to dismiss.',
+ '這週，三個團隊在《自然》期刊發表：一種由鑭、鈧和氫組成的氫化物在約零下 3 度（大約 270 K）開始超導。中國吉林大學的兩個團隊（其中一個由馬琰銘領導）和德國馬克斯·普朗克研究所主導的第三個團隊各自獨立研究，用了不同的製備方法；據 Tom’s Hardware 報導，甚至用了不同的晶體結構。德國團隊觀察到約零下 6 度開始超導。前一個紀錄約為零下 23 度，從 2019 年保持至今，所以這項結果結束了七年的停滯期。關鍵是，不同實驗室得到相近的數字，讓這個說法難以被否定。'],
+['The price of pressure','壓力的代價',
+ 'The achievement comes with a formidable condition. Each sample, thinner than a human hair according to Tom’s Hardware, had to be crushed between two diamond tips at more than two million times atmospheric pressure. Without that pressure the effect disappears, so the material is, in effect, a laboratory [[phenomenon|現象|something that happens and can be observed]] rather than a usable product. Adding scandium raised the temperature but, as Gizmodo noted, barely changed the pressure required. For engineers, then, the result is less about building better cables than about proving what hydrogen-rich materials can do.',
+ '這項成就附帶一個艱鉅的條件。據 Tom’s Hardware 報導，每個比頭髮還薄的樣本，都必須在兩顆鑽石尖端之間，以超過大氣壓力兩百萬倍的壓力擠壓。沒有這個壓力，效應就消失，所以這種材料實際上是實驗室裡的現象，而不是能用的產品。正如 Gizmodo 指出，加入鈧提高了溫度，卻幾乎沒改變所需的壓力。因此對工程師來說，這項結果的意義與其說是做出更好的電纜，不如說是證明富含氫的材料能做到什麼。'],
+['Why a modest step matters','小小一步為什麼重要',
+ 'Researchers have been careful not to overstate the advance. “It is a record, not a huge record, but it is an improvement,” University at Buffalo chemist Eva Zurek told Scientific American. That caution is understandable: in 2022 and 2023, Nature retracted two papers from another lab claiming room-temperature superconductors, after other scientists raised doubts and could not reproduce the results. Independent [[replication|重複驗證|doing an experiment again to check the result]] is precisely what sets this week’s work apart. Paul Canfield of Ames National Laboratory called the findings “fantastically important”, arguing that “if we know it can be done, then we’re good at figuring out how to get there.” The ultimate prize remains a superconductor that works at room temperature and ordinary pressure, which Chunyu Guo of the Max Planck team called the “obvious holy grail in condensed matter physics”, while [[conceding|承認|admitting that something is true, often unwillingly]] that “we’re not yet very close to that.”',
+ '研究人員小心不誇大這項進展。水牛城大學化學家祖雷克對《科學人》說：「這是紀錄，不是很大的紀錄，但確實是進步。」這種謹慎可以理解：2022 和 2023 年，《自然》撤回了另一個實驗室宣稱常溫超導的兩篇論文，因為其他科學家提出質疑，也無法重現結果。獨立的重複驗證，正是這週研究與眾不同之處。艾姆斯國家實驗室的坎菲爾德說這些發現「極為重要」，因為「只要知道做得到，我們就很擅長找出方法達成」。終極目標仍是常溫常壓下運作的超導體，馬克斯·普朗克團隊的 Chunyu Guo 稱它是「凝態物理顯而易見的聖杯」，同時也承認「我們離那個目標還不太近」。']],
+qs:[
+['Why does the writer call ordinary wires “quietly wasteful”?','作者為什麼說一般電線「默默地浪費」？','Because they lose part of their energy as heat without anyone noticing. 因為它們在不知不覺中把部分能量變成熱散失掉。'],
+['Why does it matter that separate laboratories got similar numbers?','不同實驗室得到相近的數字，為什麼很重要？','It makes the claim much harder to dismiss. 這讓這個說法很難被否定。'],
+['In what sense is the material “a laboratory phenomenon rather than a usable product”?','為什麼說這種材料「是實驗室現象，而不是能用的產品」？','It only works under extreme pressure that can be created only in a lab. 它只在實驗室才能產生的極大壓力下有效。'],
+['Why does the writer mention the retracted papers?','作者為什麼提到被撤回的論文？','To explain why scientists are cautious and why independent replication matters. 為了說明科學家為什麼謹慎，以及獨立重複驗證為什麼重要。'],
+['What is the “ultimate prize”?','「終極目標」是什麼？','A superconductor that works at room temperature and ordinary pressure. 在常溫常壓下運作的超導體。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A debate over electricity prices','A new superconductivity record reached under extreme pressure','The discovery of diamonds on another planet','A ban on copper wires'],a:1,why:'The headline mentions a new record for a material that carries electricity without losing energy, and the picture shows it pressed between diamonds.',wzh:'標題提到導電不損失能量的材料創新紀錄，圖片畫了被鑽石夾住的材料。'},
+{q:'Why might scientists be cautious about a new superconductor claim?',zh:'科學家為什麼可能對新的超導體說法保持謹慎？',o:['Because superconductors are illegal','Because diamonds are rare','Because electricity is dangerous','Because some past claims could not be reproduced'],a:3,why:'Some earlier claims of room-temperature superconductors could not be reproduced and were retracted.',wzh:'過去有些常溫超導的說法無法被重現，後來被撤回。'}],
+quiz:[
+{q:'What does “plateau” mean in “a seven-year plateau”?',zh:'「a seven-year plateau」中的 plateau 是什麼意思？',o:['A period when progress stops','A high, flat mountain area','A sudden jump forward','A type of crystal'],a:0,why:'Here plateau means a period when progress stops.',wzh:'這裡的 plateau 指進展停滯的時期。'},
+{q:'Which statement does the article attribute to Gizmodo?',zh:'文章把哪個說法歸於 Gizmodo？',o:['The record is about minus 3°C','Two teams are based at Jilin University','Adding scandium barely changed the pressure required','Superconductors are used in MRI scanners'],a:2,why:'The article says, as Gizmodo noted, that scandium barely changed the pressure required.',wzh:'文章寫，正如 Gizmodo 指出，鈧幾乎沒改變所需的壓力。'},
+{q:'Why does the writer say the result is “less about building better cables than about proving what hydrogen-rich materials can do”?',zh:'作者為什麼說這項結果「與其說是做更好的電纜，不如說是證明富含氫的材料能做到什麼」？',o:['To suggest the study failed','To show the result matters mainly as proof of what is possible','To advertise a cable company','To criticise the German team'],a:1,why:'Because the material cannot yet be used, its value lies in showing what is possible.',wzh:'因為材料還不能實際使用，它的價值在於證明什麼是可能的。'},
+{q:'What does Chunyu Guo concede?',zh:'Chunyu Guo 承認了什麼？',o:['That the record is wrong','That Nature made a mistake','That diamonds are too expensive','That room-temperature, normal-pressure superconductors are still far off'],a:3,why:'Guo said “we’re not yet very close to that.”',wzh:'他說「我們離那個目標還不太近」。'},
+{q:'What makes this week’s work different from the retracted claims?',zh:'這週的研究和被撤回的說法有什麼不同？',o:['It was done in a warmer country','It used more diamonds','Separate labs independently reached similar results','It was never published'],a:2,why:'Independent replication by separate labs sets it apart.',wzh:'不同實驗室獨立得到相似結果，是它與眾不同之處。'}]}
+};
+const V=[
+['energy','n.','/ˈenədʒi/','the power that makes things work','能量','A','Some of its {energy} is lost as heat.','它的部分{能量}會變成熱散失掉。'],
+['superconductor','n.','/ˈsuːpəkəndʌktə/','a material that carries electricity with no energy loss','超導體','A','These materials are called {superconductors}.','這些材料叫做{超導體}。'],
+['record','n.','/ˈrekɔːd/','the best result anyone has ever had','紀錄','A','That is a new {record}.','這是新{紀錄}。'],
+['temperature','n.','/ˈtemprətʃə/','how hot or cold something is','溫度','A','It is a little colder than the {temperature} at which water turns into ice.','它只比水結冰的{溫度}冷一點點。'],
+['pressure','n.','/ˈpreʃə/','the force of something pushing on something else','壓力','A','It only works under huge {pressure}.','它只有在極大的{壓力}下才有效。'],
+['squeeze','v.','/skwiːz/','to press something hard from two sides','擠壓','A','Scientists {squeeze} a small piece between two diamonds.','科學家把一小塊材料夾在兩顆鑽石之間{擠壓}。'],
+['current','n.','/ˈkʌrənt/','a flow of electricity','電流','B','They carry an electric {current} with no resistance.','它們傳導{電流}時完全沒有電阻。'],
+['resistance','n.','/rɪˈzɪstəns/','something that slows down the flow of electricity','電阻','B','Superconductors have no {resistance} at all.','超導體完全沒有{電阻}。'],
+['independently','adv.','/ˌɪndɪˈpendəntli/','separately, without help from each other','獨立地','B','The teams worked {independently} and reached similar results.','這些團隊{各自獨立}研究，得到相似的結果。'],
+['compress','v.','/kəmˈpres/','to press something into a smaller space','壓縮','B','The researchers {compressed} tiny samples between two diamonds.','研究人員把微小樣本夾在兩顆鑽石之間{壓縮}。'],
+['expectation','n.','/ˌekspekˈteɪʃn/','what people think will happen','期待；預期','B','Scientists kept their {expectations} realistic.','科學家的{期待}仍然很實際。'],
+['efficient','adj.','/ɪˈfɪʃnt/','using energy without wasting much','有效率的','B','Such a material could make power grids much more {efficient}.','這種材料可以讓電網更{有效率}。'],
+['lossless','adj.','/ˈlɒsləs/','without losing any energy','無損耗的','C','Superconductors have long been imagined in {lossless} power lines.','超導體一直被想像用在{無損耗的}輸電線路上。'],
+['cumbersome','adj.','/ˈkʌmbəsəm/','difficult to handle or use','麻煩笨重的','C','Extreme cooling is an expensive and {cumbersome} requirement.','極度冷卻是個昂貴又{麻煩}的條件。'],
+['plateau','n.','/ˈplætəʊ/','a period when progress stops','停滯期','C','The result ends a seven-year {plateau}.','這項結果結束了七年的{停滯期}。'],
+['converge','v.','/kənˈvɜːdʒ/','to come together to the same point or result','趨於一致','C','Separate laboratories {converged} on similar numbers.','不同的實驗室得到{相近}的數字。'],
+['replication','n.','/ˌreplɪˈkeɪʃn/','doing an experiment again to check the result','重複驗證','C','Independent {replication} sets this week’s work apart.','獨立的{重複驗證}讓這週的研究與眾不同。'],
+['concede','v.','/kənˈsiːd/','to admit that something is true, often unwillingly','承認','C','Guo called it the holy grail, while {conceding} that it is still far away.','Guo 稱它是聖杯，同時也{承認}它還很遙遠。']
+];
+const GR={
+A:[['Present simple for facts','用簡單現在式說事實','Superconductors <b>carry</b> electricity with no loss. Most of them only <b>work</b> when they are very cold.','說一般事實，用簡單現在式；主詞是複數時，動詞不加 s。'],
+['Comparatives','比較級','It is only a little <b>colder than</b> the temperature at which water turns into ice.','形容詞加 -er，再加 than，用來比較兩樣東西。'],
+['Passive voice','被動語態','They <b>are called</b> superconductors. The old record <b>was set</b> in 2019.','be + 過去分詞，重點放在接受動作的人或東西。']],
+B:[['Reporting verbs','轉述動詞','Eva Zurek <b>told</b> Scientific American, “It is a record.” Chunyu Guo <b>said</b> “we’re not yet very close to that.”','用 tell、say 等動詞，清楚說明是誰說的。'],
+['so for results','用 so 帶出結果','They carry an electric current with no resistance at all, <b>so</b> no energy is wasted.','so 連接原因和結果，前面的事造成後面的結果。'],
+['Past perfect','過去完成式','The previous record was set in 2019, and nobody <b>had beaten</b> it until now.','had + 過去分詞，表示到過去某個時間點為止已經（或還沒）發生的事。']],
+C:[['Past participle phrase at the start','句首的過去分詞片語','<b>Cooled below a critical temperature</b>, they carry current with zero resistance.','過去分詞片語放句首，說明主詞在什麼條件或狀態下。'],
+['in effect','用 in effect 表示「實際上；等於是」','The material is, <b>in effect</b>, a laboratory phenomenon rather than a usable product.','in effect 用來說出一件事實際代表的意義。'],
+['less about … than about …','與其說是 A，不如說是 B','The result is <b>less about</b> building better cables <b>than about</b> proving what hydrogen-rich materials can do.','less about A than about B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
