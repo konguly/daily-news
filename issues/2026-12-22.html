@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-22</title>
+<meta name="claude:search" content="A one-page English news reading lesson for students about SpaceX's giant Starship rocket, whose booster flew back and was caught in mid-air by its launch tower on the 16th test flight. Readers pick one of three reading levels, listen to the article, tap words for meanings and answer quizzes. Printed school-newspaper look with a drawn picture of a launch tower holding a rocket booster at dusk.">
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: two diamonds squeezing a tiny glowing sample, with electricity flowing through it on a dark blue night
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Tuesday, 22 December 2026 · Space · Technology · Science</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">A Giant Rocket Flies Home, and a Tower Catches It in Mid-Air</h2>
+    <p class="sub" id="sub">On its 16th test flight, SpaceX’s Starship sent its booster back to Texas, where two huge metal arms caught it. Next, the ship itself will try to land the same way.</p>
+    <p class="subzh zh">巨型火箭飛回家，被發射塔在半空中接住！SpaceX 的星艦在第 16 次試飛中，讓助推器飛回德州，被兩支巨大的金屬手臂接住。接下來，上層的太空船也要試著用同樣的方式降落。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a tall launch tower at dusk with two metal arms holding a rocket booster, while a small spaceship with a bright trail climbs into a starry sky above the curve of the Earth">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2240"/><stop offset=".65" stop-color="#2d4f7c"/><stop offset="1" stop-color="#f0a86a"/></linearGradient>
+        <linearGradient id="svg-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fb2c4"/><stop offset=".5" stop-color="#e8eef3"/><stop offset="1" stop-color="#8b9eb0"/></linearGradient>
+        <radialGradient id="svg-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff4cf"/><stop offset=".5" stop-color="#ffb347"/><stop offset="1" stop-color="#ff7a2f" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-sky)"/>
+      <g fill="#fff" opacity=".7">
+        <circle cx="60" cy="40" r="1.6"/><circle cx="150" cy="70" r="1.2"/><circle cx="420" cy="30" r="1.5"/><circle cx="480" cy="110" r="1.1"/><circle cx="330" cy="55" r="1.3"/><circle cx="250" cy="25" r="1"/>
+      </g>
+      <path d="M-20 300 Q260 250 540 300 V340 H-20 Z" fill="#0e2a1e"/>
+      <path d="M330 150 Q390 110 440 50" fill="none" stroke="#ffd28a" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round" opacity=".8"/>
+      <g transform="translate(446 44) rotate(38)">
+        <rect x="-6" y="-26" width="12" height="40" rx="6" fill="url(#svg-steel)"/>
+        <path d="M-6 -16 L-12 -8 L-6 -8 Z M6 -16 L12 -8 L6 -8 Z" fill="#c9d4de"/>
+        <circle cx="0" cy="20" r="10" fill="url(#svg-glow)"/>
+      </g>
+      <rect x="150" y="70" width="30" height="236" fill="#3b4652"/>
+      <g stroke="#6b7a88" stroke-width="2">
+        <path d="M150 90 L180 120 M180 90 L150 120 M150 130 L180 160 M180 130 L150 160 M150 170 L180 200 M180 170 L150 200 M150 210 L180 240 M180 210 L150 240 M150 250 L180 280 M180 250 L150 280"/>
+      </g>
+      <rect x="178" y="118" width="70" height="10" rx="3" fill="#56636f"/>
+      <rect x="178" y="146" width="70" height="10" rx="3" fill="#56636f"/>
+      <rect x="236" y="96" width="44" height="190" rx="10" fill="url(#svg-steel)"/>
+      <rect x="236" y="96" width="44" height="14" rx="6" fill="#c9d4de"/>
+      <path d="M240 286 h36 l-4 12 h-28 z" fill="#5d6873"/>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#06212f" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>16th</b><span>test flight of Starship, on Monday in Texas</span><span class="zh fzh">星艦的第 16 次試飛，週一在德州</span><small>AP · ABC News</small></div>
+  <div><b>33</b><span>engines on the Super Heavy booster</span><span class="zh fzh">超重型助推器上的引擎數量</span><small>Interesting Engineering</small></div>
+  <div><b>24</b><span>Starlink internet satellites carried by the ship</span><span class="zh fzh">太空船載運的星鏈網路衛星數量</span><small>AP · ABC News</small></div>
+  <div><b>22+ hours</b><span>planned time in orbit before the ship’s catch try</span><span class="zh fzh">太空船試著被接住之前，預計在軌道上停留的時間</span><small>AP · ABC News</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">Most rockets are used only once<small>大多數火箭只用一次</small></div>
+          <div class="box a">That makes space travel very expensive<small>這讓太空飛行非常昂貴</small></div>
+          <div class="box a">SpaceX wants to catch and reuse both parts<small>SpaceX 想接住並重複使用兩節火箭</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">The tower’s arms catch the booster on Flight 16<small>第 16 次試飛時，發射塔的手臂接住了助推器</small></div>
+          <div class="box b">The ship tries its own catch after more than 22 hours in orbit<small>太空船在軌道上停留 22 小時以上後，也要試著被接住</small></div>
+        </div>
+        <div class="lbl">↓ next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">Launches from Florida, and Moon landers for NASA<small>從佛州發射，以及為美國太空總署打造登月艇</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Starship lifted off on Monday from Starbase, Texas, on its 16th test flight<small>星艦週一從德州星際基地升空，是第 16 次試飛</small></li>
+        <li>The tower’s mechanical arms caught the booster minutes after liftoff<small>升空幾分鐘後，發射塔的機械手臂接住了助推器</small></li>
+        <li>Sunday’s attempt was called off because of a fuel leak in ground equipment<small>週日那次因為地面設備燃料外漏而取消</small></li>
+        <li>In November, the ship was caught for the first time, but the booster was lost in the Gulf of Mexico<small>11 月時太空船第一次被接住，但助推器掉進墨西哥灣損毀</small></li>
+        <li>The ship carried 24 Starlink satellites and planned to orbit for more than 22 hours before its catch try<small>太空船載著 24 顆星鏈衛星，計畫繞軌道 22 小時以上，再試著被接住</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>SpaceX:</b> catching both parts would be “the first full recovery of an orbital launch system”<small>SpaceX 表示：兩節都接住，將是「軌道發射系統第一次完整回收」</small></li>
+        <li><b>SpaceX’s Dan Huot:</b> “And the booster has landed!”<small>SpaceX 的 Dan Huot 宣布：「助推器降落了！」</small></li>
+        <li><b>SpaceX, to ABC News:</b> it would try the ship catch only if the vehicle is healthy<small>SpaceX 表示：只有在太空船狀況良好時才會嘗試接住它</small></li>
+        <li><b>Experts, to ABC News:</b> the heat shield may need repairs after re-entry, so fast reuse is not yet proven<small>專家對 ABC 新聞說：隔熱罩重返大氣層後可能需要整修，所以快速重複使用還沒被證實</small></li>
+        <li><b>AP:</b> if this flight goes well, Starship could launch from Florida in a month or two<small>美聯社報導：如果這次試飛順利，星艦可能在一兩個月內從佛州發射</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Breaking news is unfinished.</b> This page was written after the booster catch but before the ship’s catch try. Check later reports for the result.<small>突發新聞還沒結束：這一頁寫在助推器被接住之後、太空船嘗試降落之前。之後要再查最新報導才知道結果。</small></li>
+      <li><b>Whose words are they?</b> “The first full recovery of an orbital launch system” is how SpaceX describes its own goal. Reporters quote it, but it is still the company’s claim.<small>這是誰說的？「軌道發射系統第一次完整回收」是 SpaceX 對自己目標的描述，記者引用它，但它仍然是公司的說法。</small></li>
+      <li><b>Mind the time zone.</b> Monday afternoon in Texas was early Tuesday morning in Taiwan. Always check which time a report uses.<small>注意時區：德州的週一下午，是台灣的週二清晨。看報導時要確認用的是哪裡的時間。</small></li>
+      <li><b>One success is not a routine.</b> Experts say quick, cheap reuse is not yet proven. A single good test does not show that something works every time.<small>一次成功不代表常態：專家說快速又便宜的重複使用還沒被證實。一次測試成功，不能證明每次都會成功。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Is it worth spending huge amounts of money to send people back to the Moon? Why or why not?</b><br><span class="zh" style="color:var(--soft)">花大筆的錢再把人送上月球，值得嗎？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Neil Armstrong and Buzz Aldrin first landed on the Moon in 1969. During NASA’s Apollo program, 24 astronauts flew to the Moon. In April 2026, the four astronauts of Artemis II flew around it too.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">阿姆斯壯和艾德林在 1969 年第一次登上月球。在美國太空總署的阿波羅計畫中，共有 24 位太空人飛往月球。2026 年 4 月，阿提米絲二號的四位太空人也繞行了月球。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.click2houston.com/tech/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/">Associated Press (via KPRC Click2Houston) — SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad (21 Dec 2026)</a></li>
+    <li><a href="https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353">ABC News — Starship flight 16: SpaceX will try again for a historic double catch (19 Dec 2026)</a></li>
+    <li><a href="https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch">Interesting Engineering — SpaceX catches massive Super Heavy booster during Starship Flight 16 (21 Dec 2026)</a></li>
+    <li><a href="https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/">Starlust — Starship Flight 16 live updates from Starbase, Texas (21 Dec 2026)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 210 words',
+lead:'A huge rocket called Starship flew from Texas on Monday. Minutes later, its bottom part flew back, and two big metal arms caught it in the air.',
+secs:[
+['A giant rocket','一枚巨大的火箭',
+ 'On Monday, the company SpaceX sent its huge [[rocket|火箭|a long machine that flies into space]], Starship, up from Texas, in the US. It is about 124 metres tall. That is taller than a 40-storey building! Starship has two parts. The bottom part pushes the rocket up into the sky. The top part, called the ship, goes on into space.',
+ '週一，SpaceX 公司從美國德州發射了它的巨型火箭「星艦」。星艦大約 124 公尺高，比 40 層樓的大樓還高！星艦分成兩節：下面那節負責把火箭推上天空，上面那節叫做「太空船」，會繼續飛進太空。'],
+['Caught in the air','在空中被接住',
+ 'A few minutes after it went up, the bottom part turned around and flew back to the launch [[tower|塔|a tall, thin building]]. Two big metal arms on the tower [[caught|接住|took hold of something that was moving through the air]] it. “And the booster has landed!” a SpaceX worker said. Last month, the bottom part did not reach the tower. It fell into the sea and broke into pieces.',
+ '升空幾分鐘後，下面那節轉身飛回發射塔，塔上兩支巨大的金屬手臂把它接住了。一位 SpaceX 員工說：「助推器降落了！」上個月，下面那節沒有飛到塔邊，而是掉進海裡摔成碎片。'],
+['A day in space','在太空待一天',
+ 'The ship carried 24 [[satellites|人造衛星|machines that travel around the Earth in space]]. It will go around the Earth, or [[orbit|繞軌道運行|to travel around a planet again and again]] it, for more than 22 hours. Then it will fly back to the same tower, and the arms will try to catch it too. Last month, the arms caught the ship for the first time.',
+ '太空船載著 24 顆人造衛星，它會繞著地球飛行，也就是繞軌道運行超過 22 小時。之後它會飛回同一座塔，手臂也會試著把它接住。上個月，手臂第一次接住了太空船。'],
+['Why catch a rocket?','為什麼要接住火箭？',
+ 'Most rockets are used only once, and that costs a lot of money. SpaceX wants to use the same rocket again and again, like a plane. This flight is a [[test|測試|a way to check if something works well]]. NASA, the US space agency, is paying SpaceX to make a kind of Starship that can land astronauts on the Moon.',
+ '大多數火箭只用一次，花費非常大。SpaceX 想像飛機一樣，一次又一次使用同一枚火箭。這次飛行是一次測試。美國太空總署（NASA）正付錢請 SpaceX 打造一種能把太空人送上月球的星艦。']],
+qs:[
+['Where did Starship fly from?','星艦是從哪裡起飛的？','From Texas, in the US. 從美國德州。'],
+['How tall is Starship?','星艦有多高？','About 124 metres. 大約 124 公尺。'],
+['What caught the bottom part?','什麼接住了下面那節？','Two big metal arms on the launch tower. 發射塔上兩支巨大的金屬手臂。'],
+['How many satellites did the ship carry?','太空船載了幾顆衛星？','24 satellites. 24 顆衛星。'],
+['Why does SpaceX want to catch its rockets?','SpaceX 為什麼想接住它的火箭？','To use them again and again and save money. 為了一再重複使用、節省金錢。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new phone game','A giant rocket that flies up and comes back','A storm at sea','A new plane for tourists'],a:1,why:'The headline talks about a giant rocket flying home, and the picture shows a tower holding a rocket.',wzh:'標題說巨型火箭飛回家，圖片畫的是一座塔抓著一節火箭。'},
+{q:'What travels around the Earth in space and helps our phones, TV and maps work?',zh:'什麼東西在太空中繞著地球轉，讓手機、電視和地圖能運作？',o:['Satellites','Clouds','Birds','Trains'],a:0,why:'Satellites travel around the Earth and send signals for phones, TV and maps.',wzh:'人造衛星繞著地球轉，替手機、電視和地圖傳送訊號。'}],
+quiz:[
+{q:'What caught the bottom part of the rocket?',zh:'什麼接住了火箭下面那節？',o:['A big net','The sea','Two big metal arms on the tower','A helicopter'],a:2,why:'Two big metal arms on the tower caught it.',wzh:'是塔上兩支巨大的金屬手臂接住的。'},
+{q:'What happened to the bottom part last month?',zh:'上個月下面那節發生了什麼事？',o:['It fell into the sea and broke','It flew to the Moon','It was caught by the tower','It stayed on the ground'],a:0,why:'Last month it fell into the sea and broke into pieces.',wzh:'上個月它掉進海裡摔成碎片。'},
+{q:'How long will the ship go around the Earth?',zh:'太空船會繞地球飛多久？',o:['About 2 hours','More than 22 hours','One week','One month'],a:1,why:'It will orbit the Earth for more than 22 hours.',wzh:'它會繞地球飛行超過 22 小時。'},
+{q:'Why do most rockets cost a lot of money?',zh:'為什麼大多數火箭很花錢？',o:['They are painted gold','They carry too many people','They are very small','They are used only once'],a:3,why:'Most rockets are used only once.',wzh:'大多數火箭只用一次。'},
+{q:'Who is paying SpaceX to make a Starship that can land on the Moon?',zh:'誰付錢請 SpaceX 打造能登月的星艦？',o:['A school in Taiwan','NASA, the US space agency','A football club','A car company'],a:1,why:'NASA, the US space agency, is paying SpaceX.',wzh:'是美國太空總署（NASA）付錢給 SpaceX。'}]},
+B:{name:'國二版 · B1–B2 · about 360 words',
+lead:'SpaceX’s giant Starship rocket flew its 16th test flight on Monday, and the launch tower’s metal arms caught its booster in mid-air. The next big test, catching the ship itself, comes after a day in space.',
+secs:[
+['Up from Texas','從德州升空',
+ 'SpaceX’s Starship, the biggest rocket in the world, lifted off from Starbase, Texas, on Monday afternoon, local time. It was the rocket’s 16th test flight. Starship stands about 124 metres tall and has two stages. The lower stage, a [[booster|助推器|the bottom part of a rocket that pushes it up at the start]] called Super Heavy, uses 33 engines to push the rocket off the ground. The upper stage, simply called the ship, continues into space. The [[launch|發射|the moment a rocket leaves the ground]] had been planned for Sunday, but it was called off when fuel began to [[leak|外漏|to come out through a hole or crack by accident]] from equipment on the ground.',
+ 'SpaceX 的星艦是世界上最大的火箭，在當地時間週一下午從德州星際基地升空，這是它的第 16 次試飛。星艦約 124 公尺高，分成兩節：下面一節是叫做「超重型」的助推器，用 33 具引擎把火箭推離地面；上面一節就叫「太空船」，會繼續飛進太空。這次發射原本排在週日，但因為地面設備開始漏出燃料而取消。'],
+['A catch in mid-air','半空中的接捕',
+ 'Minutes after liftoff, the booster turned around and flew back to the launch pad. Two huge mechanical arms on the tower, nicknamed the “chopsticks”, closed around it and held it in mid-air. “And the booster has landed!” SpaceX’s Dan Huot announced. Catching it was an important [[milestone|里程碑|an important event or step in a process]] for the team. On the previous flight in November, the booster had failed to reach the tower and ended up in pieces in the Gulf of Mexico, even though the ship was caught for the first time.',
+ '升空幾分鐘後，助推器轉身飛回發射台，塔上兩支外號叫「筷子」的巨大機械手臂合起來，在半空中把它抓住。SpaceX 的 Dan Huot 宣布：「助推器降落了！」接住它對團隊是重要的里程碑。上一次在 11 月的試飛，助推器沒能飛回塔邊，最後在墨西哥灣摔成碎片，雖然那次太空船第一次被接住了。'],
+['The second catch','第二次接捕',
+ 'The ship carried 24 Starlink internet [[satellites|人造衛星|machines that travel around the Earth in space]]. It was planned to circle the Earth for more than 22 hours. After that, it would fire its engines to slow down, come back through the air around the Earth and fly to the same tower to be caught. SpaceX said it would try only if the ship was healthy. If both parts are caught on the same flight, SpaceX says it will be “the first full recovery of an orbital launch system”. When this page was written, the ship’s catch had not happened yet.',
+ '太空船載著 24 顆星鏈網路衛星，計畫繞地球飛行 22 小時以上。之後它會點燃引擎減速，穿過大氣層回來，飛到同一座塔讓手臂接住。SpaceX 說，只有太空船狀況良好才會嘗試。SpaceX 表示，如果兩節在同一次飛行都被接住，將是「軌道發射系統第一次完整回收」。這一頁完成時，太空船還沒有進行接捕。'],
+['Why it matters','為什麼重要',
+ 'Most rockets are thrown away after one flight, which makes space travel very expensive. SpaceX wants to [[recover|回收|to get something back after it has been used]] both parts of Starship and [[reuse|重複使用|to use something again]] them quickly, the way airlines reuse planes. Experts say that is not yet proven, because the ship’s heat shield can be damaged when it comes back and may need repairs. NASA is watching closely too. It is paying SpaceX to build a version of Starship that could land astronauts on the Moon. If this flight goes well, Starship could also make its first launch from Florida in a month or two, the AP reported.',
+ '大多數火箭飛一次就丟掉，讓太空飛行非常昂貴。SpaceX 想回收星艦的兩節，並且像航空公司重複使用飛機一樣，很快再拿來用。專家說這還沒被證實，因為太空船返回時隔熱罩可能受損、需要修理。美國太空總署也密切關注，它正付錢請 SpaceX 打造能把太空人送上月球的星艦。美聯社報導，如果這次試飛順利，星艦也可能在一兩個月內第一次從佛州發射。']],
+qs:[
+['Why did the launch not happen on Sunday?','為什麼週日沒有發射？','Fuel began to leak from equipment on the ground. 地面設備開始漏出燃料。'],
+['How many engines does the Super Heavy booster use?','超重型助推器有幾具引擎？','33 engines. 33 具引擎。'],
+['What happened to the booster on the November flight?','11 月那次試飛，助推器怎麼了？','It failed to reach the tower and ended up in pieces in the Gulf of Mexico. 它沒能飛回塔邊，最後在墨西哥灣摔成碎片。'],
+['What does SpaceX say catching both parts would be?','SpaceX 說兩節都接住會是什麼？','“The first full recovery of an orbital launch system.” 「軌道發射系統第一次完整回收」。'],
+['Why do experts say quick reuse is not yet proven?','專家為什麼說快速重複使用還沒被證實？','The ship’s heat shield can be damaged when it comes back and may need repairs. 太空船返回時隔熱罩可能受損，需要修理。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new tall building in Texas','A plane that lands on a tower','A rocket part that flies back and is caught by a tower','A crane that builds rockets'],a:2,why:'The headline says a giant rocket flies home and a tower catches it.',wzh:'標題說巨型火箭飛回家，被塔接住。'},
+{q:'Why might a company want to reuse a rocket instead of building a new one each time?',zh:'公司為什麼可能想重複使用火箭，而不是每次都造新的？',o:['To save money','To make the rocket heavier','Because new rockets are not allowed','To make flights slower'],a:0,why:'Building a new rocket for every flight is very expensive, so reuse can save money.',wzh:'每次飛行都造新火箭非常貴，重複使用可以省錢。'}],
+quiz:[
+{q:'Who announced, “And the booster has landed!”?',zh:'是誰宣布「助推器降落了！」？',o:['NASA’s boss','A TV reporter','SpaceX’s Dan Huot','An astronaut on the ship'],a:2,why:'SpaceX’s Dan Huot announced it.',wzh:'是 SpaceX 的 Dan Huot 宣布的。'},
+{q:'What did the ship carry on this flight?',zh:'這次太空船載了什麼？',o:['Four astronauts','24 Starlink satellites','A Moon lander','Nothing at all'],a:1,why:'The ship carried 24 Starlink internet satellites.',wzh:'太空船載著 24 顆星鏈網路衛星。'},
+{q:'According to SpaceX, what would catching both parts be?',zh:'根據 SpaceX 的說法，兩節都接住會是什麼？',o:['The first full recovery of an orbital launch system','The last flight of Starship','A world speed record','The first trip to Mars'],a:0,why:'SpaceX says it will be “the first full recovery of an orbital launch system”.',wzh:'SpaceX 說那將是「軌道發射系統第一次完整回收」。'},
+{q:'What problem do experts mention?',zh:'專家提到什麼問題？',o:['The tower is too short','The engines are too quiet','The satellites are too heavy','The heat shield may need repairs after coming back'],a:3,why:'Experts say the heat shield can be damaged and may need repairs.',wzh:'專家說隔熱罩可能受損、需要修理。'},
+{q:'Why was catching the booster important for the team?',zh:'為什麼接住助推器對團隊很重要？',o:['It was the first launch ever','The booster was lost on the previous flight','The ship landed on the Moon','It was the cheapest flight ever'],a:1,why:'On the November flight, the booster failed to reach the tower and was lost.',wzh:'11 月那次試飛，助推器沒能飛回塔邊而損毀。'}]},
+C:{name:'進階版 · B2–C1 · about 510 words',
+lead:'A day after a fuel leak scrubbed its first attempt, SpaceX’s Starship flew for the 16th time on Monday, and the launch tower plucked its returning booster out of the air. Whether the company can repeat the trick with the ship, and do so routinely, is a different question.',
+secs:[
+['Second time lucky for the booster','助推器這次成功了',
+ 'Rising from Starbase, Texas, on Monday afternoon local time, the roughly 124-metre Starship cleared the pad on the thrust of 33 Raptor engines. Sunday’s attempt had been scrubbed after [[propellant|推進劑|the fuel and oxygen that a rocket burns]] began leaking from ground equipment, a reminder of how much can go wrong before a rocket even moves. Minutes into the flight, the Super Heavy booster reversed course and raced back towards the tower at nearly the speed of sound, according to the Associated Press. The tower’s mechanical arms then closed around it. For the engineers, it was a kind of redemption: in November, the booster on Flight 15 never made it back and was lost in the Gulf of Mexico.',
+ '當地時間週一下午，約 124 公尺高的星艦靠著 33 具猛禽引擎的推力從德州星際基地升空。週日那次因為地面設備漏出推進劑而取消，提醒人們火箭還沒動之前就可能出很多差錯。美聯社報導，飛行幾分鐘後，超重型助推器掉頭，以接近音速飛回發射塔，接著被塔上的機械手臂抓住。對工程師來說，這算是扳回一城：11 月第 15 次試飛時，助推器沒能飛回來，損毀在墨西哥灣。'],
+['The harder half','比較難的另一半',
+ 'Catching the ship is, in effect, a far more demanding task. Carrying 24 Starlink satellites to release in orbit, the ship was due to circle the Earth for more than 22 hours, then fire its engines to drop out of orbit, survive the fierce heat of re-entry and steer itself back to the same tower. SpaceX said it would attempt the catch only if the vehicle was healthy. Last month, the ship pulled off exactly that for the first time. Doing both on one flight would, in SpaceX’s words, be “the first full recovery of an orbital launch system”. At the time of writing, that second catch was still ahead, so its outcome could not be reported.',
+ '接住太空船實際上難得多。太空船載著 24 顆要在軌道上釋放的星鏈衛星，預計繞地球飛行 22 小時以上，然後點燃引擎脫離軌道，撐過重返大氣層的高熱，再自己飛回同一座塔。SpaceX 說只有在太空船狀況良好時才會嘗試。上個月太空船第一次做到了。用 SpaceX 的話說，在同一次飛行做到兩次接捕，將是「軌道發射系統第一次完整回收」。這一頁完成時，第二次接捕還沒發生，所以無法報導結果。'],
+['Reuse is the real prize','重複使用才是真正的目標',
+ 'The catches are less about spectacle than about economics. Conventional rockets are discarded after a single flight; recovering both stages could, in principle, let SpaceX fly the same hardware again and again and bring down the cost of reaching space. Yet rapid reuse remains [[unproven|未經證實的|not yet shown to work or to be true]]. Experts quoted by ABC News noted that the heat shield can be damaged during re-entry and may need to be [[refurbished|翻修|repaired and cleaned so that it can be used again]] between flights. They added that reaching high reliability would take time, while describing the pace of development as exceptional. Progress, in other words, has been [[incremental|逐步漸進的|happening in small steps over time]]: one stage caught here, another lost there. Each recovered booster that flies again without major repairs would strengthen the company’s case; each one that needs weeks of work in a hangar would weaken it.',
+ '這些接捕與其說是為了壯觀，不如說是為了經濟效益。傳統火箭飛一次就丟棄；回收兩節原則上可以讓 SpaceX 一再使用同一套硬體，降低上太空的成本。但快速重複使用仍未經證實。ABC 新聞引述的專家指出，隔熱罩在重返大氣層時可能受損，每次飛行之間可能需要翻修。他們也說，要達到高可靠度還需要時間，同時形容研發速度非常驚人。換句話說，進展是一步一步來的：這次接住一節，那次又損失一節。每一具不需大修就能再飛的助推器，都會讓這家公司更有說服力；每一具需要在機庫修上好幾週的，則會削弱它。'],
+['The road to the Moon','通往月球的路',
+ 'The stakes extend well beyond SpaceX. NASA is paying both SpaceX and Jeff Bezos’ Blue Origin to build lunar landers, and its Moon plans are largely [[contingent|取決於…的|depending on something else happening first]] on those landers being ready in time. According to the Associated Press, the Artemis III crew is expected to test the landers in Earth orbit next summer, with two Artemis IV astronauts landing on the Moon a year or two later. For an agency that has not landed astronauts on the Moon since the Apollo era, the timetable matters as much as the technology. If this flight goes well, Starship could make its Florida debut within a month or two. Greeting the first Starship booster to arrive at NASA’s Kennedy Space Center, NASA Administrator Jared Isaacman said: “Make yourself at home and come and go as often as you like.” The pressure to deliver is [[mounting|日益增加的|growing larger over time]], and each flight now carries far more than its 24 satellites.',
+ '影響遠不只 SpaceX 一家。美國太空總署正付錢請 SpaceX 和貝佐斯的藍色起源打造登月艇，它的登月計畫很大程度取決於登月艇能不能及時完成。根據美聯社報導，阿提米絲三號的太空人預計明年夏天在地球軌道上測試登月艇，再過一兩年，阿提米絲四號的兩位太空人將登陸月球。對一個從阿波羅時代以後就沒再把太空人送上月球的機構來說，時程和技術一樣重要。如果這次試飛順利，星艦可能在一兩個月內首次從佛州發射。美國太空總署署長艾薩克曼迎接第一具抵達甘迺迪太空中心的星艦助推器時說：「別客氣，就當自己家，想來就來、想走就走。」交出成果的壓力越來越大，每次飛行承載的早已不只是那 24 顆衛星。']],
+qs:[
+['Why was Sunday’s launch attempt scrubbed?','週日的發射為什麼取消？','Propellant began leaking from ground equipment. 地面設備開始漏出推進劑。'],
+['Why does the writer call Monday’s booster catch “a kind of redemption”?','作者為什麼說週一接住助推器「算是扳回一城」？','Because on Flight 15 in November, the booster never made it back and was lost in the Gulf of Mexico. 因為 11 月第 15 次試飛時，助推器沒能飛回來，損毀在墨西哥灣。'],
+['Why is catching the ship harder than catching the booster?','為什麼接住太空船比接住助推器難？','It must orbit for more than 22 hours, leave orbit, survive the heat of re-entry and steer itself back to the tower. 它必須繞軌道 22 小時以上、脫離軌道、撐過重返大氣層的高熱，再自己飛回塔邊。'],
+['What do experts quoted by ABC News say about rapid reuse?','ABC 新聞引述的專家怎麼看快速重複使用？','It is unproven: the heat shield may need refurbishing between flights, and high reliability will take time. 還未經證實：隔熱罩每次飛行之間可能需要翻修，要達到高可靠度也需要時間。'],
+['Why does Starship matter to NASA?','星艦為什麼對美國太空總署很重要？','NASA is paying for lunar landers, and its Moon plans depend on them being ready in time. 美國太空總署正付錢打造登月艇，它的登月計畫取決於登月艇能否及時完成。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A crane lifting a satellite','A plane landing on a skyscraper','A building that can fly','A returning rocket stage being caught by its launch tower'],a:3,why:'The headline says a tower catches a giant rocket in mid-air.',wzh:'標題說發射塔在半空中接住一枚巨型火箭。'},
+{q:'Which part of a spaceflight is usually the hottest for a spacecraft?',zh:'太空飛行的哪個階段，太空船通常最熱？',o:['Sitting on the launch pad','Coming back through the atmosphere','Floating in orbit','Being built in a factory'],a:1,why:'Air rubbing and pressing against a fast spacecraft during re-entry creates fierce heat.',wzh:'重返大氣層時，高速的太空船擠壓、摩擦空氣，會產生極高溫。'}],
+quiz:[
+{q:'Who described a double catch as “the first full recovery of an orbital launch system”?',zh:'是誰把兩次接捕形容為「軌道發射系統第一次完整回收」？',o:['NASA','Experts quoted by ABC News','SpaceX','Blue Origin'],a:2,why:'The article says this is “in SpaceX’s words”.',wzh:'文章說這是「用 SpaceX 的話說」。'},
+{q:'In paragraph 3, “incremental” progress means progress that…',zh:'第 3 段中，「incremental」的進展是指什麼樣的進展？',o:['happens in small steps','stops completely','happens all at once','goes backwards'],a:0,why:'The writer explains it as “one stage caught here, another lost there”: small steps over time.',wzh:'作者用「這次接住一節，那次又損失一節」說明：一步一步慢慢來。'},
+{q:'Why does the writer say the catches are “less about spectacle than about economics”?',zh:'作者為什麼說這些接捕「與其說是為了壯觀，不如說是為了經濟效益」？',o:['The flights are boring to watch','The main goal is reusing hardware to cut costs','Tickets to watch the launch are expensive','Economics students built the rocket'],a:1,why:'Recovering both stages could let SpaceX reuse hardware and bring down costs.',wzh:'回收兩節可以讓 SpaceX 重複使用硬體、降低成本。'},
+{q:'Why could the article not report the result of the ship’s catch?',zh:'文章為什麼無法報導太空船接捕的結果？',o:['It was cancelled','The ship was lost','SpaceX kept it secret','It had not happened when the page was written'],a:3,why:'“At the time of writing, that second catch was still ahead.”',wzh:'「這一頁完成時，第二次接捕還沒發生。」'},
+{q:'According to the AP, what will the Artemis III crew do?',zh:'根據美聯社，阿提米絲三號的太空人會做什麼？',o:['Land on the Moon next summer','Test the landers in Earth orbit next summer','Fly to Mars','Build a new tower in Florida'],a:1,why:'The AP says the Artemis III crew will test the landers in Earth orbit next summer.',wzh:'美聯社說，阿提米絲三號的太空人明年夏天會在地球軌道上測試登月艇。'}]}
+};
+const V=[
+['rocket','n.','/ˈrɒkɪt/','a long machine that flies into space','火箭','A','SpaceX sent its huge {rocket} up from Texas.','SpaceX 從德州發射了它的巨型{火箭}。'],
+['tower','n.','/ˈtaʊə/','a tall, thin building','塔','A','The bottom part flew back to the launch {tower}.','下面那節飛回了發射{塔}。'],
+['catch','v.','/kætʃ/','to take hold of something that is moving through the air','接住','A','Two big metal arms on the tower {caught} it.','塔上兩支巨大的金屬手臂把它{接住}了。'],
+['satellite','n.','/ˈsætəlaɪt/','a machine that travels around the Earth in space','人造衛星','A','The ship carried 24 {satellites}.','太空船載著 24 顆{人造衛星}。'],
+['orbit','v.','/ˈɔːbɪt/','to travel around a planet again and again','繞軌道運行','A','It will {orbit} the Earth for more than 22 hours.','它會{繞著}地球飛行超過 22 小時。'],
+['test','n.','/test/','a way to check if something works well','測試','A','This flight is a {test}.','這次飛行是一次{測試}。'],
+['booster','n.','/ˈbuːstə/','the bottom part of a rocket that pushes it up at the start','助推器','B','The {booster} uses 33 engines to push the rocket off the ground.','{助推器}用 33 具引擎把火箭推離地面。'],
+['launch','n.','/lɔːntʃ/','the moment a rocket leaves the ground','發射','B','The {launch} had been planned for Sunday.','這次{發射}原本排在週日。'],
+['leak','v.','/liːk/','to come out through a hole or crack by accident','外漏','B','Fuel began to {leak} from equipment on the ground.','燃料開始從地面設備{漏出來}。'],
+['milestone','n.','/ˈmaɪlstəʊn/','an important event or step in a process','里程碑','B','Catching it was an important {milestone} for the team.','接住它對團隊是重要的{里程碑}。'],
+['recover','v.','/rɪˈkʌvə/','to get something back after it has been used','回收','B','SpaceX wants to {recover} both parts of Starship.','SpaceX 想{回收}星艦的兩節。'],
+['reuse','v.','/ˌriːˈjuːz/','to use something again','重複使用','B','Airlines {reuse} their planes again and again.','航空公司一再{重複使用}它們的飛機。'],
+['propellant','n.','/prəˈpelənt/','the fuel and oxygen that a rocket burns','推進劑','C','{Propellant} began leaking from ground equipment.','{推進劑}開始從地面設備漏出來。'],
+['unproven','adj.','/ʌnˈpruːvn/','not yet shown to work or to be true','未經證實的','C','Rapid reuse remains {unproven}.','快速重複使用仍{未經證實}。'],
+['refurbish','v.','/ˌriːˈfɜːbɪʃ/','to repair and clean something so that it can be used again','翻修','C','The heat shield may need to be {refurbished} between flights.','隔熱罩在每次飛行之間可能需要{翻修}。'],
+['incremental','adj.','/ˌɪŋkrəˈmentl/','happening in small steps over time','逐步漸進的','C','Progress has been {incremental}.','進展是{一步一步}來的。'],
+['contingent','adj.','/kənˈtɪndʒənt/','depending on something else happening first','取決於…的','C','NASA’s Moon plans are largely {contingent} on the landers being ready.','美國太空總署的登月計畫很大程度{取決於}登月艇是否完成。'],
+['mounting','adj.','/ˈmaʊntɪŋ/','growing larger over time','日益增加的','C','The pressure to deliver is {mounting}.','交出成果的壓力{越來越大}。']
+];
+const GR={
+A:[['Past simple (irregular verbs)','簡單過去式（不規則動詞）','The bottom part <b>flew</b> back. Two big metal arms <b>caught</b> it.','fly 的過去式是 flew，catch 的過去式是 caught，要特別記。'],
+['will for the future','用 will 說未來的事','It <b>will go</b> around the Earth for more than 22 hours. The arms <b>will try</b> to catch it too.','will + 原形動詞，表示將來會發生的事。'],
+['Comparatives','比較級','It is <b>taller than</b> a 40-storey building!','形容詞加 -er，再加 than，用來比較兩樣東西。']],
+B:[['Past perfect','過去完成式','The launch <b>had been planned</b> for Sunday. The booster <b>had failed</b> to reach the tower.','had + 過去分詞，表示比另一件過去的事更早發生的事。'],
+['First conditional','第一類條件句','<b>If</b> both parts <b>are caught</b> on the same flight, SpaceX says it <b>will be</b> a first.','If + 現在式，主要子句用 will，說未來可能發生的情況。'],
+['Reporting verbs','轉述動詞','“And the booster has landed!” Dan Huot <b>announced</b>. SpaceX <b>says</b> it will be a first.','用 announce、say 等動詞，清楚說明是誰說的。']],
+C:[['Present participle phrase at the start','句首的現在分詞片語','<b>Rising from Starbase, Texas</b>, the roughly 124-metre Starship cleared the pad.','現在分詞片語放句首，描述主詞同時在做的動作。'],
+['in effect','用 in effect 表示「實際上；等於是」','Catching the ship is, <b>in effect</b>, a far more demanding task.','in effect 用來說出一件事實際代表的意義。'],
+['less about … than about …','與其說是 A，不如說是 B','The catches are <b>less about</b> spectacle <b>than about</b> economics.','less about A than about B 用來修正讀者的預期，把重點放在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
