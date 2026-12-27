@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-24</title>
+<meta name="claude:search" content="A one-page English news reading lesson for students about NORAD, the US and Canadian air defence command, tracking Santa on Christmas Eve for the 71st year, and the 1955 wrong-number phone call that started the tradition, at three reading levels.">
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: the Earth seen from space with a thin glowing ozone shell, a pale patch over Antarctica circled by a ring of wind arrows, and sunlight from the side
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Thursday, 24 December 2026 · Culture · History · North America</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">For the 71st Year, a Defence Command Is Tracking Santa, a Tradition That Began with a Wrong Number</h2>
+    <p class="sub" id="sub">Every Christmas Eve, the US and Canadian command that guards North American skies follows Santa’s trip around the world. It all started with a child’s phone call in 1955.</p>
+    <p class="subzh zh">美國和加拿大的防空司令部第 71 年追蹤聖誕老人，這個傳統來自一通打錯的電話！每年聖誕夜，守護北美天空的司令部都會追蹤聖誕老人環遊世界的旅程，而這一切都從 1955 年一個小朋友的電話開始。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a radar dish on a snowy hill at night, with radar rings in the sky and a small sleigh pulled by reindeer flying past the moon, led by a glowing red dot">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a3a"/><stop offset="1" stop-color="#23406e"/></linearGradient>
+        <radialGradient id="svg-moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbe8"/><stop offset=".6" stop-color="#f4e7b5"/><stop offset="1" stop-color="#f4e7b5" stop-opacity="0"/></radialGradient>
+        <radialGradient id="svg-nose" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#ff3b3b" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-night)"/>
+      <g fill="#fff" opacity=".75"><circle cx="40" cy="40" r="1.4"/><circle cx="120" cy="80" r="1"/><circle cx="210" cy="30" r="1.3"/><circle cx="300" cy="60" r="1"/><circle cx="470" cy="30" r="1.5"/><circle cx="500" cy="120" r="1.1"/><circle cx="60" cy="150" r="1"/><circle cx="250" cy="120" r="1.2"/></g>
+      <circle cx="420" cy="78" r="48" fill="url(#svg-moon)"/>
+      <g fill="none" stroke="#7fe0c9" stroke-width="2" opacity=".45"><path d="M120 250 A90 90 0 0 1 210 160"/><path d="M120 250 A140 140 0 0 1 260 110"/><path d="M120 250 A190 190 0 0 1 310 60"/></g>
+      <path d="M180 130 C 260 110, 320 90, 400 70" fill="none" stroke="#ffd98a" stroke-width="2" stroke-dasharray="5 7" opacity=".7"/>
+      <g transform="translate(330 78)">
+        <circle cx="62" cy="-6" r="12" fill="url(#svg-nose)"/>
+        <circle cx="62" cy="-6" r="3" fill="#ff4d4d"/>
+        <g fill="#5b3a29"><ellipse cx="50" cy="-2" rx="9" ry="4"/><ellipse cx="30" cy="2" rx="9" ry="4"/><ellipse cx="10" cy="6" rx="9" ry="4"/></g>
+        <path d="M-30 10 q10 12 34 8 l4 -10 h-38z" fill="#c0392b"/>
+        <path d="M-34 22 q20 6 44 -2" stroke="#ffd98a" stroke-width="2" fill="none"/>
+        <path d="M4 12 L50 0" stroke="#ffd98a" stroke-width="1.2"/>
+      </g>
+      <path d="M0 290 Q130 230 260 280 T520 270 V340 H0z" fill="#e9f1fa"/>
+      <path d="M0 310 Q160 280 320 305 T520 300 V340 H0z" fill="#cfdcec"/>
+      <g transform="translate(120 250)">
+        <rect x="-6" y="0" width="12" height="34" fill="#9fb3c8"/>
+        <path d="M-40 -6 Q0 -52 40 -6 Q0 14 -40 -6z" fill="#dfe8f2" stroke="#6f8aa6" stroke-width="2"/>
+        <line x1="0" y1="-10" x2="18" y2="-34" stroke="#6f8aa6" stroke-width="2"/>
+        <circle cx="18" cy="-34" r="3" fill="#ffd98a"/>
+      </g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#06212f" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>71st</b><span>year NORAD has tracked Santa on Christmas Eve</span><span class="zh fzh">NORAD 在聖誕夜追蹤聖誕老人的第 71 年</span><small>Stars and Stripes · WKYT</small></div>
+  <div><b>1955</b><span>the year a child’s call reached a secret military line</span><span class="zh fzh">小朋友的電話打到軍方祕密專線的那一年</span><small>Smithsonian · Military Times</small></div>
+  <div><b>1,000+</b><span>military and civilian volunteers who answer the calls</span><span class="zh fzh">接聽電話的軍人和平民志工人數</span><small>Military Times</small></div>
+  <div><b>9</b><span>languages the tracker’s website uses</span><span class="zh fzh">追蹤網站使用的語言數</span><small>Associated Press (2024)</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">A Sears advert invites children to call Santa<small>Sears 的廣告邀請小朋友打電話給聖誕老人</small></div>
+          <div class="box a">A child reaches a secret military phone line<small>一個小朋友打到軍方的祕密專線</small></div>
+          <div class="box a">Colonel Shoup takes the call kindly<small>Shoup 上校友善地接了電話</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Staff draw Santa’s sleigh on the tracking map<small>工作人員在追蹤地圖上畫了聖誕老人的雪橇</small></div>
+          <div class="box b">News agencies spread the story across the US<small>通訊社把故事傳遍全美國</small></div>
+        </div>
+        <div class="lbl">↓ and<span class="zh"> 於是</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">NORAD keeps the tradition going for 71 years<small>NORAD 把這個傳統延續了 71 年</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>2026 is the 71st year of NORAD tracking Santa<small>2026 年是 NORAD 追蹤聖誕老人的第 71 年</small></li>
+        <li>NORAD is run by the United States and Canada together<small>NORAD 由美國和加拿大共同經營</small></li>
+        <li>It began in 1955, when a child’s call after a Sears advert reached Colonel Harry Shoup<small>1955 年，一個小朋友看了 Sears 的廣告打電話，結果打給了 Harry Shoup 上校</small></li>
+        <li>The tracker runs on 24 December from 4 a.m. to midnight Mountain Standard Time<small>追蹤活動在 12 月 24 日山區標準時間早上 4 點到午夜進行</small></li>
+        <li>Volunteers answer calls at Peterson Space Force Base in Colorado<small>志工在科羅拉多州的彼得森太空軍基地接電話</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>Colonel Harry Shoup, later:</b> the store had misprinted the number<small>Shoup 上校後來表示：商店把號碼印錯了</small></li>
+        <li><b>A 1955 wire report:</b> the child had reversed two digits<small>1955 年的通訊社報導表示：小朋友把兩個數字弄顛倒了</small></li>
+        <li><b>Military Times:</b> the Christmas Eve date and some other details were added later<small>《軍事時報》表示：聖誕夜這個日期和其他一些細節是後來加上的</small></li>
+        <li><b>Associated Press (2024):</b> at least 100,000 children call each year<small>美聯社（2024 年）表示：每年至少有 10 萬名小朋友打電話來</small></li>
+        <li><b>Gen. Gregory Guillot, NORAD:</b> its satellites can see the glow of Rudolph’s nose (a joke)<small>NORAD 指揮官 Guillot 將軍表示：衛星看得到魯道夫鼻子的光（這是玩笑）</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>Stories grow over time.</b> The 1955 call is now told with extra details, like a Christmas Eve date. Reports from the time and later memories do not always match.<small>故事會越傳越多：1955 年的電話現在被加上了許多細節，例如「聖誕夜」這個日期。當年的報導和後來的回憶不一定一樣。</small></li>
+      <li><b>Look for the oldest source.</b> A news report written in 1955 is closer to the event than a story someone tells years later.<small>找最早的來源：1955 年寫的新聞，比多年後才講的故事更接近事件本身。</small></li>
+      <li><b>Spot the joke.</b> When a general says satellites can see Rudolph’s nose, he is playing along with a holiday game, not giving a science fact.<small>分辨玩笑：將軍說衛星看得到魯道夫的鼻子，是在配合節日遊戲，不是在說科學事實。</small></li>
+      <li><b>Check the year of a number.</b> “100,000 children” comes from a 2024 report, and “1,000 volunteers” from 2025. This year’s numbers may be different.<small>注意數字的年份：「10 萬名小朋友」來自 2024 年的報導，「1,000 位志工」來自 2025 年，今年的數字可能不一樣。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>A small mistake became a happy tradition. Should serious organisations, like the military, do fun things for children? Why or why not?</b><br><span class="zh" style="color:var(--soft)">一個小錯誤變成了快樂的傳統。像軍隊這樣嚴肅的單位，應該替小朋友做好玩的事嗎？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      Colorado uses Mountain Standard Time, which is 15 hours behind Taiwan in winter. So the tracker runs from 7 p.m. on 24 December to 3 p.m. on 25 December in Taiwan. By the time Santa reaches North America, it is already Christmas afternoon here.
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">科羅拉多州使用山區標準時間，冬天比台灣慢 15 小時。所以追蹤活動在台灣是從 12 月 24 日晚上 7 點進行到 25 日下午 3 點。等聖誕老人飛到北美洲時，台灣已經是聖誕節下午了。</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html">Stars and Stripes — NORAD is ready to track Santa’s Christmas Eve journey for 71st year (1 Dec 2026)</a></li>
+    <li><a href="https://www.wkyt.com/2026/12/23/norad-prepares-track-santa-71st-time/">WKYT — NORAD prepares to track Santa for 71st time (23 Dec 2026)</a></li>
+    <li><a href="https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/">Military Times — The real story of how NORAD began tracking Santa Claus (24 Dec 2025)</a></li>
+    <li><a href="https://www.ksl.com/article/51215429/norads-santa-tracker-was-a-cold-war-morale-boost-now-it-attracts-millions-of-kids">Associated Press (via KSL) — NORAD’s Santa Tracker was a Cold War morale boost. Now it attracts millions of kids (24 Dec 2024)</a></li>
+    <li><a href="https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa">Smithsonian National Air and Space Museum — Why NORAD tracks Santa (2020)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'Tonight is Christmas Eve. For the 71st year, a group that watches the skies over North America is “tracking” Santa Claus, and children around the world can follow along.',
+secs:[
+['A special job','聖誕夜的特別任務',
+ 'NORAD is a group from the United States and Canada. Its job is to watch the sky over North America with [[radar|雷達|a machine that uses radio waves to find planes in the sky]] and satellites. But every Christmas Eve, NORAD does something fun. It says it [[tracks|追蹤|follows where something goes]] Santa Claus as he flies around the world. This year is the 71st time.',
+ 'NORAD 是美國和加拿大共同的單位，它的工作是用雷達和人造衛星注意北美洲的天空。不過每年聖誕夜，NORAD 會做一件好玩的事：它說它會追蹤聖誕老人在全世界飛行的路線。今年已經是第 71 次了。'],
+['A wrong number','打錯的電話',
+ 'It all started with a [[mistake|錯誤|something that is not right]] in 1955. A shop called Sears put an advert in a newspaper in Colorado, in the US. It asked children to call Santa. But one child called a secret phone at a military base! Colonel Harry Shoup [[answered|接聽|picked up the phone and spoke]] it. Nobody knows for sure if the number in the advert was wrong or if the child called the wrong number.',
+ '一切都從 1955 年的一個錯誤開始。美國科羅拉多州一家叫 Sears 的商店在報紙上登廣告，請小朋友打電話給聖誕老人。可是有一個小朋友打到了軍事基地的祕密電話！接電話的是 Harry Shoup 上校。到現在沒有人確定，是廣告上的號碼印錯了，還是小朋友打錯了。'],
+['Santa on the map','地圖上的聖誕老人',
+ 'After the call, the workers drew Santa and his sleigh on their big [[map|地圖|a picture that shows where places are]]. The story was in newspapers all over the US. NORAD started in 1958, and it kept the fun going. Today, more than 1,000 [[volunteers|志工|people who do a job without pay]] answer phone calls from children on Christmas Eve.',
+ '那通電話之後，工作人員在他們的大地圖上畫了聖誕老人和雪橇。這個故事登上了全美國的報紙。NORAD 在 1958 年成立，並把這個好玩的活動延續下去。現在每年聖誕夜，有超過 1,000 位志工接聽小朋友打來的電話。'],
+['Follow Santa tonight','今晚一起追蹤聖誕老人',
+ 'Children can [[follow|跟著看|watch where something goes]] Santa on NORAD’s website or on an app. The tracker starts at 4 a.m. in Colorado on 24 December. That is 7 p.m. in Taiwan. General Gregory Guillot, the leader of NORAD, said Santa does not really need their help. He also said the tracker helps children go to bed on time!',
+ '小朋友可以在 NORAD 的網站或 App 上追蹤聖誕老人。追蹤在 12 月 24 日科羅拉多州時間早上 4 點開始，也就是台灣時間晚上 7 點。NORAD 的指揮官 Gregory Guillot 將軍說，聖誕老人其實不太需要他們幫忙。他還說，這個追蹤活動能幫助小朋友準時上床睡覺！']],
+qs:[
+['Which two countries run NORAD?','哪兩個國家共同經營 NORAD？','The United States and Canada. 美國和加拿大。'],
+['What does NORAD use to watch the sky?','NORAD 用什麼注意天空？','Radar and satellites. 雷達和人造衛星。'],
+['What did the Sears advert ask children to do?','Sears 的廣告請小朋友做什麼？','To call Santa. 打電話給聖誕老人。'],
+['Who answered the child’s call in 1955?','1955 年是誰接了那通電話？','Colonel Harry Shoup. Harry Shoup 上校。'],
+['What time does the tracker start in Taiwan?','追蹤活動在台灣幾點開始？','At 7 p.m. on 24 December. 12 月 24 日晚上 7 點。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new kind of Christmas tree','A plane that crashed in the snow','A military group that “tracks” Santa every Christmas Eve','A shop that sells radios'],a:2,why:'The headline says a group follows Santa’s trip on Christmas Eve, and the picture shows radar and a sleigh in the sky.',wzh:'標題說有一個單位在聖誕夜追蹤聖誕老人的旅程，圖片裡有雷達和天空中的雪橇。'},
+{q:'What does radar help people find?',zh:'雷達能幫助人們找到什麼？',o:['Lost keys at home','Planes and other things in the sky','Fish in a lake','Words in a book'],a:1,why:'Radar uses radio waves to find planes and other things in the sky.',wzh:'雷達用無線電波找出天空中的飛機和其他東西。'}],
+quiz:[
+{q:'How many times has NORAD tracked Santa, counting this year?',zh:'算上今年，NORAD 追蹤聖誕老人幾次了？',o:['7','17','71','170'],a:2,why:'The article says this year is the 71st time.',wzh:'文章說今年是第 71 次。'},
+{q:'How did the tradition start?',zh:'這個傳統是怎麼開始的？',o:['A child called a secret military phone by mistake','Santa called NORAD','A plane saw a sleigh','A teacher wrote a letter'],a:0,why:'In 1955, a child’s call to Santa reached a secret phone at a military base.',wzh:'1955 年，一個小朋友打給聖誕老人的電話，打到了軍事基地的祕密電話。'},
+{q:'What do we NOT know for sure about the 1955 call?',zh:'關於 1955 年那通電話，哪件事我們不確定？',o:['The year it happened','The name of the shop','The name of the man who answered','Whether the advert or the child got the number wrong'],a:3,why:'Nobody knows for sure if the advert was wrong or if the child called the wrong number.',wzh:'沒有人確定是廣告印錯，還是小朋友打錯。'},
+{q:'What did the workers draw on their map?',zh:'工作人員在地圖上畫了什麼？',o:['A Christmas tree','Santa and his sleigh','A big red phone','Their own faces'],a:1,why:'They drew Santa and his sleigh on their big map.',wzh:'他們在大地圖上畫了聖誕老人和雪橇。'},
+{q:'Who answers children’s calls on Christmas Eve today?',zh:'現在聖誕夜是誰在接小朋友的電話？',o:['Santa’s reindeer','Shop workers at Sears','More than 1,000 volunteers','Only one colonel'],a:2,why:'More than 1,000 volunteers answer the calls.',wzh:'超過 1,000 位志工接聽電話。'}]},
+B:{name:'國二版 · B1–B2 · about 390 words',
+lead:'For the 71st year, NORAD, the US–Canadian command that guards North American skies, is “tracking” Santa Claus on Christmas Eve. The tradition began with a phone call to the wrong number in 1955.',
+secs:[
+['Guarding the sky, and Santa','守護天空，也守護聖誕老人',
+ 'The North American Aerospace Defense Command, or NORAD, is run by the United States and Canada together. Its everyday job is serious: it uses radar and satellites to watch for planes and missiles coming towards North America. But on 24 December, it takes on a lighter [[mission|任務|an important job that a group is given]]. From 4 a.m. to midnight Mountain Standard Time, its website, an app and live phone operators show where Santa is, the US military newspaper Stars and Stripes reported. In Taiwan, that starts at 7 p.m. on Christmas Eve.',
+ '北美空防司令部（NORAD）由美國和加拿大共同經營。它平常的工作很嚴肅：用雷達和人造衛星監看飛向北美洲的飛機和飛彈。不過在 12 月 24 日，它會接下一個比較輕鬆的任務。美國軍方報紙《星條旗報》報導，從美國山區標準時間早上 4 點到午夜，它的網站、App 和真人接聽的電話會告訴大家聖誕老人在哪裡。在台灣，這是從聖誕夜晚上 7 點開始。'],
+['A call to the wrong number','打錯的電話',
+ 'The story began on 30 November 1955. A Sears store in Colorado Springs had placed a newspaper [[advertisement|廣告|a notice that tells people about something to buy or do]] inviting children to phone Santa. One child reached a secret line at the Continental Air Defense Command, the group that came before NORAD. Colonel Harry Shoup, who was on duty, picked up the phone. Reports disagree on how it happened. Shoup later said the store had printed the wrong number, but one 1955 news report said the child had mixed up two [[digits|數字（位數）|single numbers from 0 to 9]].',
+ '故事開始於 1955 年 11 月 30 日。科羅拉多泉市的一家 Sears 商店在報紙上登廣告，邀請小朋友打電話給聖誕老人。有一個小朋友打到了「大陸防空司令部」的祕密電話，那是 NORAD 的前身。值班的 Harry Shoup 上校接了電話。各方說法不一：Shoup 後來說是商店印錯了號碼，但 1955 年有一則新聞報導說，是小朋友把兩個數字弄顛倒了。'],
+['From a joke to a tradition','從玩笑變成傳統',
+ 'Shoup’s team drew Santa’s sleigh on the large map they used to follow aircraft, and the command told reporters it would “track and guard” Santa. NORAD, created in 1958, kept the idea going. According to the Associated Press, the tracker helped [[boost|提振|to make something stronger or better]] people’s spirits during the Cold War, a time of fear between the US and the Soviet Union. Today, more than 1,000 military and civilian [[volunteers|志工|people who do a job without being paid]] answer calls at a base in Colorado, and the website appears in nine languages.',
+ 'Shoup 的團隊在他們用來追蹤飛機的大地圖上畫了聖誕老人的雪橇，司令部還告訴記者，會「追蹤並保護」聖誕老人。1958 年成立的 NORAD 把這個點子延續下去。根據美聯社，冷戰期間美國和蘇聯彼此恐懼，這個追蹤活動幫忙提振了人們的心情。現在有超過 1,000 位軍人和平民志工在科羅拉多州的基地接電話，網站也有九種語言。'],
+['A kind answer that lasted','一個延續下來的善意回應',
+ 'This week, NORAD’s commander, General Gregory Guillot, joked to the TV station WKYT that its satellites can see the glow of Rudolph’s red nose. “He doesn’t need our help,” he said of Santa. “We can certainly give it.” Last year, another NORAD officer, Brigadier General Steven Gorski, said the event also helps people learn about NORAD’s real work. The story [[reminds|提醒|makes someone remember something]] us that a kind [[response|回應|something you say or do as an answer]] to a small mistake can grow into a [[tradition|傳統|something people have done in the same way for a long time]] that millions of families enjoy.',
+ '這週，NORAD 指揮官 Gregory Guillot 將軍向 WKYT 電視台開玩笑說，他們的衛星看得到馴鹿魯道夫紅鼻子的光。他說到聖誕老人：「他不需要我們幫忙，但我們當然可以幫。」去年另一位 NORAD 軍官 Steven Gorski 准將說，這個活動也能幫助大家認識 NORAD 真正的工作。這個故事提醒我們，對一個小錯誤做出善意的回應，可能變成數百萬家庭喜愛的傳統。']],
+qs:[
+['What is NORAD’s everyday job?','NORAD 平常的工作是什麼？','To watch for planes and missiles coming towards North America with radar and satellites. 用雷達和衛星監看飛向北美洲的飛機和飛彈。'],
+['When does the tracker start in Taiwan time?','追蹤活動在台灣時間幾點開始？','At 7 p.m. on Christmas Eve. 聖誕夜晚上 7 點。'],
+['What are the two different explanations for the wrong number?','關於打錯電話，有哪兩種不同的說法？','Shoup said the store printed the wrong number; a 1955 report said the child mixed up two digits. Shoup 說商店印錯號碼；1955 年的報導說小朋友弄顛倒了兩個數字。'],
+['According to the AP, how did the tracker help during the Cold War?','根據美聯社，追蹤活動在冷戰時幫了什麼忙？','It helped boost people’s spirits. 它幫忙提振了人們的心情。'],
+['What did Steven Gorski say the event helps people do?','Steven Gorski 說這個活動能幫助大家做什麼？','Learn about NORAD’s real work. 認識 NORAD 真正的工作。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to build radar at the North Pole','A Christmas tradition that started with a wrong phone number','A new phone app for shopping','A war between two countries'],a:1,why:'The headline is about NORAD tracking Santa, a tradition that began with a wrong number.',wzh:'標題講的是 NORAD 追蹤聖誕老人，這個傳統從一通打錯的電話開始。'},
+{q:'What does a “tradition” mean?',zh:'「tradition（傳統）」是什麼意思？',o:['Something that happens only once','A rule made by a government','A kind of machine','Something people have done in the same way for a long time'],a:3,why:'A tradition is something people have done in the same way for a long time, like eating rice dumplings at the Dragon Boat Festival.',wzh:'傳統就是人們長久以來用同樣方式做的事，例如端午節吃粽子。'}],
+quiz:[
+{q:'Who reported the tracker’s hours and ways to follow Santa?',zh:'是誰報導了追蹤活動的時間和追蹤方式？',o:['Stars and Stripes','Sears','The Soviet Union','Colonel Harry Shoup'],a:0,why:'The article says the US military newspaper Stars and Stripes reported it.',wzh:'文章說是美國軍方報紙《星條旗報》報導的。'},
+{q:'Who said that the store had printed the wrong number?',zh:'是誰說商店印錯了號碼？',o:['General Gregory Guillot','A 1955 news report','Colonel Harry Shoup, later on','The Associated Press'],a:2,why:'Shoup later said the store had printed the wrong number. A 1955 report said something different.',wzh:'是 Shoup 後來說的；1955 年的報導說法不同。'},
+{q:'What was the Continental Air Defense Command?',zh:'「大陸防空司令部」是什麼？',o:['A shop in Colorado','The group that came before NORAD','A newspaper','A Canadian TV station'],a:1,why:'The article calls it the group that came before NORAD.',wzh:'文章說它是 NORAD 的前身。'},
+{q:'Why does the writer say General Guillot “joked”?',zh:'作者為什麼說 Guillot 將軍是在「開玩笑」？',o:['Because he laughed at the volunteers','Because the satellites are broken','Because NORAD does not have satellites','Because seeing Rudolph’s glowing nose is part of the fun story, not a real fact'],a:3,why:'Rudolph’s glowing nose belongs to the playful Santa story, so the statement is a joke.',wzh:'魯道夫的紅鼻子屬於好玩的聖誕故事，所以這句話是玩笑。'},
+{q:'What is the main lesson in the last paragraph?',zh:'最後一段的主要啟示是什麼？',o:['A kind answer to a small mistake can become a lasting tradition','Military bases should not have phones','Children should never call Santa','Newspapers often print wrong numbers'],a:0,why:'The writer says a kind response to a small mistake can grow into a tradition that millions enjoy.',wzh:'作者說，對小錯誤的善意回應，可能變成數百萬人喜愛的傳統。'}]},
+C:{name:'進階版 · B2–C1 · about 530 words',
+lead:'Seventy-one years after a child’s phone call reached a secret military line, the command that guards North American airspace is once again devoting Christmas Eve to Santa Claus, a ritual that says as much about public relations as about holiday cheer.',
+secs:[
+['A serious command, a playful mission','嚴肅的司令部，好玩的任務',
+ 'The North American Aerospace Defense Command, a [[binational|兩國共同的|run by two countries together]] organisation operated by the United States and Canada, spends most of the year monitoring the skies for aircraft and missiles. On 24 December, however, it turns its attention to a rather different flight. Its Santa tracker, now in its 71st year, runs from 4 a.m. to midnight Mountain Standard Time through a website, a mobile app and a call centre staffed by live operators, according to Stars and Stripes, with updates also shared on social media. Speaking ahead of this year’s event, NORAD’s commander, General Gregory Guillot, told WKYT that the command “started tracking Santa by accident,” adding, with a straight face, that its satellites are “the right type to see the glow of Rudolph’s nose.”',
+ '北美空防司令部是由美國和加拿大共同經營的兩國組織，一年中大部分時間都在監看天空中的飛機和飛彈。不過到了 12 月 24 日，它把注意力轉向一趟很不一樣的飛行。根據《星條旗報》，今年已邁入第 71 年的聖誕老人追蹤活動，從山區標準時間早上 4 點進行到午夜，透過網站、手機 App 和真人接聽的客服中心提供資訊，也會在社群媒體更新。NORAD 指揮官 Guillot 將軍在今年活動前告訴 WKYT，司令部「是意外開始追蹤聖誕老人的」，還一本正經地補充，他們的衛星「正好能看見魯道夫鼻子的光」。'],
+['An origin story with gaps','有缺口的起源故事',
+ 'The accident dates to 30 November 1955. A Sears store in Colorado Springs had placed a newspaper advertisement inviting children to call Santa, and at least one call reached the desk of Colonel Harry Shoup at the Continental Air Defense Command, NORAD’s predecessor. Beyond that, accounts [[diverge|分歧|become different from each other]]. Shoup later said the store had misprinted the number, while a 1955 wire report claimed the child had reversed two digits. Reports from the time quote him as saying Santa was “not the one I worry about coming from that direction”; the warmer version, in which he answered “Ho, ho, ho!” in character, came from his own later retellings, and Military Times has described details such as a Christmas Eve date as later [[embellishments|渲染、加油添醋|details added to a story to make it more interesting, often not true]].',
+ '這場意外發生在 1955 年 11 月 30 日。科羅拉多泉市一家 Sears 商店在報紙上刊登廣告，邀請小朋友打電話給聖誕老人，至少有一通電話打到了 NORAD 前身「大陸防空司令部」Harry Shoup 上校的辦公桌上。除此之外，各方說法就分歧了：Shoup 後來說是商店把號碼印錯，而 1955 年的一則通訊社報導則說是小朋友把兩個數字弄顛倒。當年的報導引述他說，聖誕老人「不是我擔心會從那個方向來的人」；比較溫馨、說他用聖誕老人口吻回答「呵呵呵！」的版本，則來自他自己後來的回憶。《軍事時報》也指出，像「聖誕夜那天」這類細節是後來添加的渲染。'],
+['Morale, media and the Cold War','士氣、媒體與冷戰',
+ 'What turned an [[awkward|尷尬的|embarrassing or difficult to deal with]] wrong number into a tradition was less luck than publicity. Shoup’s staff drew Santa’s sleigh on the command’s large tracking map, and the command told the press it would “track and guard” Santa and his sleigh. The base’s public affairs director, Colonel Barney Oldfield, is believed to have passed the story to the major news agencies, which carried it nationwide. At a time when the command’s radars watched the northern skies for Soviet bombers, a story about friendly operators guarding Santa was, in effect, a gentle [[reassurance|安心的保證|something said or done to make people feel less worried]]. NORAD, created in 1958, inherited the custom and expanded it.',
+ '讓一通尷尬的錯誤電話變成傳統的，與其說是運氣，不如說是宣傳。Shoup 的部下在司令部的大型追蹤地圖上畫了聖誕老人的雪橇，司令部也告訴媒體，會「追蹤並保護」聖誕老人和他的雪橇。據信，基地的公關主任 Barney Oldfield 上校把這個故事交給了各大通訊社，於是傳遍全美。在司令部雷達監看北方天空、提防蘇聯轟炸機的年代，一則友善的值班人員守護聖誕老人的故事，實際上成了一種溫和的安心保證。1958 年成立的 NORAD 承接了這個習俗，並把它擴大。'],
+['Why it endures','為什麼能延續下去',
+ 'Today more than 1,000 military and civilian volunteers answer calls at Peterson Space Force Base in Colorado, and the Associated Press reported in 2024 that at least 100,000 children phone in each year, with millions more following online in nine languages. For NORAD, the benefit is not merely [[sentimental|感情上的|connected with feelings such as love or happy memories]]: Brigadier General Steven Gorski said last year that the program “helps to educate about our mission.” The tracker’s [[longevity|長久持續|the fact of lasting for a long time]] suggests that an institution is remembered less for its machines than for how it treats people, including a small child who dialled the wrong number.',
+ '現在有超過 1,000 位軍人和平民志工在科羅拉多州的彼得森太空軍基地接電話；美聯社在 2024 年報導，每年至少有 10 萬名小朋友打電話來，還有數百萬人用九種語言在網路上追蹤。對 NORAD 來說，好處不只是感情上的：Steven Gorski 准將去年說，這個活動「有助於讓大家了解我們的任務」。這個追蹤活動能延續這麼久，顯示一個機構被人記住，靠的不是它的機器，而是它如何對待人，包括一個打錯電話的小孩。']],
+qs:[
+['What does NORAD do for most of the year?','NORAD 一年中大部分時間在做什麼？','It monitors the skies for aircraft and missiles. 監看天空中的飛機和飛彈。'],
+['Why do the accounts of the 1955 call “diverge”?','為什麼 1955 年那通電話的說法會「分歧」？','Shoup said the number was misprinted, but a 1955 report said the child reversed two digits. Shoup 說號碼印錯，但 1955 年的報導說小朋友把數字弄顛倒。'],
+['Which version of Shoup’s reply comes from reports at the time?','哪一個版本的 Shoup 回答來自當年的報導？','That Santa was “not the one I worry about coming from that direction.” 聖誕老人「不是我擔心會從那個方向來的人」。'],
+['According to the writer, what turned the call into a tradition?','根據作者，是什麼讓這通電話變成傳統？','Publicity more than luck, such as the map drawing and news agencies spreading the story. 主要是宣傳而不是運氣，例如地圖上的畫和通訊社的傳播。'],
+['What does the tracker’s longevity suggest, according to the writer?','作者認為追蹤活動能延續這麼久代表什麼？','That an institution is remembered less for its machines than for how it treats people. 一個機構被記住，靠的是它如何對待人，而不是機器。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A defence command’s long-running Santa tradition and how it began','A new missile test over Canada','A shop that sold military radios','A study of reindeer in the Arctic'],a:0,why:'The headline is about NORAD tracking Santa for the 71st year and the wrong number that started it.',wzh:'標題講的是 NORAD 第 71 年追蹤聖誕老人，以及開啟這個傳統的錯誤電話。'},
+{q:'The Cold War was mainly a long period of tension between which two sides?',zh:'冷戰主要是哪兩方之間長期的緊張關係？',o:['Japan and China','The UK and France','The US and the Soviet Union','Canada and Mexico'],a:2,why:'The Cold War (about 1947–1991) was a long rivalry between the United States and the Soviet Union.',wzh:'冷戰（約 1947–1991 年）是美國和蘇聯之間長期的對立。'}],
+quiz:[
+{q:'Which claim does the article attribute to a 1955 wire report?',zh:'文章把哪一個說法歸給 1955 年的通訊社報導？',o:['The store misprinted the number','The child reversed two digits','Shoup answered “Ho, ho, ho!”','The call came on Christmas Eve'],a:1,why:'The 1955 wire report claimed the child had reversed two digits; Shoup later blamed a misprint.',wzh:'1955 年的通訊社報導說小朋友弄顛倒了兩個數字；Shoup 後來則說是印錯。'},
+{q:'In section 2, “embellishments” is closest in meaning to…',zh:'第 2 段中，「embellishments」的意思最接近…',o:['official records','spelling mistakes','phone numbers','details added to make a story more interesting'],a:3,why:'Embellishments are details added to a story to make it more interesting, often not true.',wzh:'embellishments 是為了讓故事更有趣而加上的細節，常常不是真的。'},
+{q:'Why does the writer say Guillot spoke “with a straight face”?',zh:'作者為什麼說 Guillot「一本正經」地說話？',o:['He was making a joke while sounding serious','He was angry with reporters','He was reading a secret report','He did not believe in the tracker'],a:0,why:'Seeing Rudolph’s nose is part of the playful story, but he said it as if it were serious.',wzh:'看見魯道夫的鼻子是好玩故事的一部分，但他說得像是正經事。'},
+{q:'What does the writer mean by “less luck than publicity”?',zh:'作者說「與其說是運氣，不如說是宣傳」是什麼意思？',o:['The call never really happened','Sears paid NORAD to start the tracker','The story spread mainly because people chose to share it with the press','Luck had nothing to do with the first call'],a:2,why:'The writer points to the map drawing, the statement to the press and the news agencies spreading the story.',wzh:'作者指的是地圖上的畫、對媒體的聲明，以及通訊社的傳播。'},
+{q:'Who said the program “helps to educate about our mission”?',zh:'是誰說這個活動「有助於讓大家了解我們的任務」？',o:['General Gregory Guillot','Colonel Barney Oldfield','The Associated Press','Brigadier General Steven Gorski'],a:3,why:'Brigadier General Steven Gorski said this last year.',wzh:'這是 Steven Gorski 准將去年說的。'}]}
+};
+const V=[
+['radar','n.','/ˈreɪdɑː/','a machine that uses radio waves to find planes in the sky','雷達','A','NORAD watches the sky with {radar} and satellites.','NORAD 用{雷達}和人造衛星注意天空。'],
+['track','v.','/træk/','to follow where something goes','追蹤','A','NORAD says it {tracks} Santa Claus as he flies around the world.','NORAD 說它會{追蹤}聖誕老人在全世界飛行的路線。'],
+['mistake','n.','/mɪˈsteɪk/','something that is not right','錯誤','A','It all started with a {mistake} in 1955.','一切都從 1955 年的一個{錯誤}開始。'],
+['answer','v.','/ˈɑːnsə/','to pick up the phone and speak','接聽','A','Colonel Harry Shoup {answered} the phone.','Harry Shoup 上校{接}了電話。'],
+['map','n.','/mæp/','a picture that shows where places are','地圖','A','The workers drew Santa on their big {map}.','工作人員在他們的大{地圖}上畫了聖誕老人。'],
+['follow','v.','/ˈfɒləʊ/','to watch where something goes','跟著看','A','Children can {follow} Santa on NORAD’s website.','小朋友可以在 NORAD 的網站上{跟著看}聖誕老人。'],
+['mission','n.','/ˈmɪʃn/','an important job that a group is given','任務','B','On 24 December, NORAD takes on a lighter {mission}.','12 月 24 日，NORAD 會接下一個比較輕鬆的{任務}。'],
+['advertisement','n.','/ədˈvɜːtɪsmənt/','a notice that tells people about something to buy or do','廣告','B','A store placed a newspaper {advertisement} inviting children to phone Santa.','一家商店在報紙上登{廣告}，邀請小朋友打電話給聖誕老人。'],
+['digit','n.','/ˈdɪdʒɪt/','a single number from 0 to 9','數字（位數）','B','The child had mixed up two {digits}.','小朋友把兩個{數字}弄顛倒了。'],
+['boost','v.','/buːst/','to make something stronger or better','提振','B','The tracker helped {boost} people’s spirits during the Cold War.','冷戰期間，這個追蹤活動幫忙{提振}了人們的心情。'],
+['volunteer','n.','/ˌvɒlənˈtɪə/','a person who does a job without being paid','志工','B','More than 1,000 {volunteers} answer calls in Colorado.','超過 1,000 位{志工}在科羅拉多州接電話。'],
+['tradition','n.','/trəˈdɪʃn/','something people have done in the same way for a long time','傳統','B','A kind answer can grow into a {tradition} that millions enjoy.','一個善意的回應，可能變成數百萬人喜愛的{傳統}。'],
+['binational','adj.','/baɪˈnæʃnəl/','run by two countries together','兩國共同的','C','NORAD is a {binational} organisation operated by the United States and Canada.','NORAD 是由美國和加拿大共同經營的{兩國}組織。'],
+['diverge','v.','/daɪˈvɜːdʒ/','to become different from each other','分歧','C','Beyond that, accounts {diverge}.','除此之外，各方說法就{分歧}了。'],
+['embellishment','n.','/ɪmˈbelɪʃmənt/','a detail added to a story to make it more interesting, often not true','渲染、加油添醋','C','Some details were later {embellishments}.','有些細節是後來{加油添醋}的。'],
+['awkward','adj.','/ˈɔːkwəd/','embarrassing or difficult to deal with','尷尬的','C','Publicity turned an {awkward} wrong number into a tradition.','宣傳讓一通{尷尬的}錯誤電話變成了傳統。'],
+['reassurance','n.','/ˌriːəˈʃʊərəns/','something said or done to make people feel less worried','安心的保證','C','The story was, in effect, a gentle {reassurance}.','這個故事實際上成了一種溫和的{安心保證}。'],
+['longevity','n.','/lɒnˈdʒevəti/','the fact of lasting for a long time','長久持續','C','The tracker’s {longevity} says something about how NORAD treats people.','這個追蹤活動能{長久持續}，說明了 NORAD 如何對待人。']
+];
+const GR={
+A:[['Present simple for facts','用現在簡單式說事實','NORAD <b>is</b> a group from the United States and Canada. Its job <b>is</b> to watch the sky.','說一直都成立的事實時用現在式。'],
+['Past simple','簡單過去式','A shop called Sears <b>put</b> an advert in a newspaper. Colonel Harry Shoup <b>answered</b> it.','已經發生的事用過去式：put → put，answer → answered。'],
+['can + verb','can 加原形動詞','Children <b>can follow</b> Santa on NORAD’s website or on an app.','can 表示「可以、能夠」，後面接原形動詞。']],
+B:[['Passive voice','被動語態','NORAD <b>is run</b> by the United States and Canada together.','be 動詞 + 過去分詞，表示主詞「被」做某事；by 後面是做事的人。'],
+['Past perfect','過去完成式','A Sears store <b>had placed</b> a newspaper advertisement inviting children to phone Santa.','had + 過去分詞，表示在過去某件事之前就已經發生的事。'],
+['Reported speech','間接引述','Shoup later <b>said</b> the store <b>had printed</b> the wrong number.','轉述過去的話時，原本的過去式常退一步變成過去完成式。']],
+C:[['Participle phrases','分詞片語','<b>Speaking ahead of this year’s event</b>, NORAD’s commander said the command “started tracking Santa by accident.”','句首的現在分詞片語，補充主詞在什麼情況下做這件事。'],
+['Cleft sentence with what','what 引導的強調句','<b>What turned</b> an awkward wrong number into a tradition <b>was</b> less luck than publicity.','What + 子句 + was …，把重點放在 was 後面的答案。'],
+['less … than …','與其說是 A，不如說是 B','An institution is remembered <b>less</b> for its machines <b>than</b> for how it treats people.','less A than B 表示「與其說是 A，不如說是 B」，重點在 B。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>今日新知 2026-12-25</title>
+<meta name="claude:search" content="A one-page English news reading lesson for students about NASA's Curiosity rover becoming the longest-operating spacecraft on another world on 23 December 2026, at three reading levels.">
+<meta name="theme-color" content="#0b4f6c">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a clear, friendly school newspaper for ages 11-14, calm and fair
+   IDEA: a printed classroom news sheet, one story a day, three reading levels
+   PICTURE: the Earth seen from space with a thin glowing ozone shell, a pale patch over Antarctica circled by a ring of wind arrows, and sunlight from the side
+   COLOUR and TYPE: white paper, ocean navy, warm orange accent; Archivo + Source Sans 3 + Noto Sans TC
+   LAYOUT: masthead, level switch, hero story + picture, fact strip, article with side panels, learning blocks */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#141a2e,#e8ecf6);--soft:light-dark(#5a6378,#a3adc6);
+--blue:light-dark(#1f3a7a,#8fb0ff);--blueBg:light-dark(#e8eefb,#16224a);
+--terra:light-dark(#c2410c,#fb923c);--terraBg:light-dark(#fdeee4,#3a2214);
+--line:light-dark(#d6dceb,#27345e);--card:light-dark(#f6f8fc,#121a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.zh{font-family:"Noto Sans TC",sans-serif}
+header.mast{border-bottom:3px solid var(--ink);padding:18px 0 10px}
+.mast .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between}
+.mast h1{font-size:clamp(30px,5vw,46px);font-weight:800}
+.mast .meta{color:var(--soft);font-size:15px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:2px solid var(--blue);border-radius:999px;overflow:hidden}
+.seg button{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 18px;border:0;background:transparent;color:var(--blue);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+@media(max-width:600px){.seg button{padding:0 11px;font-size:15px}}
+.tog{font:600 16px "Noto Sans TC",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--terra);background:transparent;color:var(--terra);cursor:pointer}
+.tog[aria-pressed=true]{background:var(--terra);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lvl{font-size:14px;color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding:26px 0}
+.hero h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--ink)}
+.hero .sub{font-size:20px;margin:10px 0 0;color:var(--blue);font-weight:600}
+.hero .subzh{font-size:17px;color:var(--soft);margin:4px 0 0}
+.lead{margin-top:18px;padding:14px 18px;background:var(--blueBg);border-radius:12px;font-size:18px}
+.fig{position:relative;min-height:300px;border-radius:16px;overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:2px solid var(--terra);border-radius:14px;overflow:hidden}
+.facts div{padding:14px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;color:var(--terra);white-space:nowrap}
+.facts span{font-size:15px}.facts small{display:block;color:var(--soft);font-size:13px}
+.facts .fzh{display:block;font:14px/1.5 "Noto Sans TC",sans-serif;color:var(--soft);margin-top:2px}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:28px 0}
+.sec{margin-bottom:26px}
+.sec h3{font-size:22px;display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--blue);padding-bottom:6px;margin-bottom:10px;color:var(--blue)}
+.sec h3 .n{background:var(--blue);color:var(--bg);border-radius:6px;padding:0 9px;font-size:18px}
+.sec h3 .t2{font:500 16px "Noto Sans TC";color:var(--soft)}
+.sec p{margin:0 0 10px;max-width:70ch}
+.sec.intro h3{display:block;font-size:24px;line-height:1.3;color:var(--ink)}
+.sec.intro .isub{color:var(--soft);font-style:italic}
+.sec.intro .ilead{padding:12px 16px;background:var(--blueBg);border-radius:12px;max-width:none}
+.g{border-bottom:2px dotted var(--terra);cursor:help}
+.notes .g::after{content:"（" attr(data-zh) "）";font:500 14px "Noto Sans TC";color:var(--terra)}
+.sum{display:none;font:15px/1.6 "Noto Sans TC";color:var(--soft);border-left:3px solid var(--terra);padding:2px 0 2px 10px;margin:0 0 12px}
+.notes .sum{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.panel h4{font:700 17px Archivo,"Noto Sans TC";margin:0 0 10px;color:var(--blue)}
+.flow{display:grid;gap:8px}
+.flow .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.flow .box{border-radius:10px;padding:8px;text-align:center;font-size:15px;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.flow .box small{font:13px "Noto Sans TC";opacity:.85}
+.flow .a{background:var(--blueBg)}.flow .b{background:var(--terraBg)}
+.flow .lbl{font:600 14px "Noto Sans TC";color:var(--soft);margin-top:4px;text-align:center}
+.flow .row{border:2px solid var(--line);border-radius:14px;padding:8px}
+.flow .row:has(>.box.a){border-color:var(--blue)}.flow .row:has(>.box.b){border-color:var(--terra)}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:6px 0 6px 28px;position:relative;border-bottom:1px dashed var(--line);font-size:16px}
+ul.ck li:last-child{border:0}
+ul.ck li::before{content:"✓";position:absolute;left:4px;color:var(--blue);font-weight:800}
+ul.say li::before{content:"“";color:var(--terra);font-size:24px;line-height:1;top:6px}
+ul.ck li small{display:block;color:var(--soft);font:14px "Noto Sans TC"}
+.band{padding:28px 0;border-top:1px solid var(--line)}
+.band h3{font-size:24px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 14px "Noto Sans TC";color:var(--soft)}
+td.w{font-weight:700;color:var(--blue);white-space:nowrap}
+td.ipa{color:var(--soft);white-space:nowrap}
+.tag{font:600 12px "Noto Sans TC";padding:1px 7px;border-radius:999px;background:var(--blueBg);color:var(--blue);white-space:nowrap}
+.tag.b{background:var(--terraBg);color:var(--terra)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gram{border:1px solid var(--line);border-radius:12px;padding:14px}
+.gram b{color:var(--terra);font-family:Archivo}
+.gram p{margin:6px 0 0}
+.gram .zh{color:var(--soft);font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
+summary{cursor:text;font-weight:600;min-height:28px;list-style:none;display:flex;align-items:flex-start;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary .arr{flex:none;width:30px;height:30px;margin:-3px 0 -3px -4px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--blue);background:var(--blueBg);transition:transform .15s}
+summary .arr svg{width:12px;height:12px;fill:currentColor;pointer-events:none}
+details[open]>summary .arr{transform:rotate(90deg)}
+summary:focus-visible .arr{outline:3px solid var(--terra);outline-offset:2px}
+summary .qt{flex:1}
+@media(prefers-reduced-motion:reduce){summary .arr{transition:none}}
+summary small{font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+details p{margin:8px 0 0;color:var(--blue)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.challenge{background:var(--blueBg);border-radius:14px;padding:18px}
+.challenge ol{margin:8px 0 0;padding-left:22px}
+.tip{background:var(--terraBg);border-radius:14px;padding:16px 18px;margin-top:16px}
+.src{font-size:15px}.src li{margin-bottom:4px}
+.src a{color:var(--blue)}
+html{scroll-padding-top:140px}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;margin:28px 0 0;overflow:hidden;box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4))}
+.player .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:light-dark(#e1e1e1,#1d3442);padding:5px 16px}
+.player .hd b{font:700 19px Archivo,sans-serif;color:light-dark(#7d7d7d,#a9bcc6)}
+.player .hint{font-size:13px;color:var(--soft)}
+.player .row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.play{width:56px;height:56px;flex:none;border-radius:50%;border:0;background:#5240e0;display:grid;place-items:center;cursor:pointer;box-shadow:0 3px 8px rgba(82,64,224,.4)}
+.stopx{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.stopx[hidden]{display:none}
+.play:focus-visible,.stopx:focus-visible,.rate:focus-visible,.bar:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.tm{font:700 15px Archivo,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{flex:1;height:12px;border-radius:999px;background:light-dark(#e2e8ec,#26404d);position:relative;cursor:pointer}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;background:light-dark(#b8c4cc,#6d8796)}
+.rate{flex:none;min-height:44px;min-width:52px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font:700 15px Archivo,sans-serif;cursor:pointer}
+.vsel{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:6px;margin-left:auto}
+.vsel select{font:14px "Source Sans 3",sans-serif;max-width:220px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:2px 6px}
+.nospeech{padding:10px 16px;font-size:15px;color:var(--soft)}
+.rw.s-on,.sp.s-on{background:#fff35c;color:#13222b}
+.rw.w-on{background:#9d8de6;color:#fff}
+::highlight(tap){background-color:#9d8de6;color:#fff}
+.reading .rw{cursor:pointer}
+@media(max-width:600px){.player .row{gap:10px;padding:8px 12px}.play{width:48px;height:48px}.player .hint{display:none}}
+.pron{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 8px -4px 0;vertical-align:middle;border-radius:50%;border:0;background:#5240e0;cursor:pointer;position:relative}
+.pron::after{content:"";position:absolute;inset:-7px}
+.pron svg{width:14px;height:14px;fill:#fff;margin-left:2px}
+.pron.on{background:#9d8de6;box-shadow:0 0 0 4px light-dark(rgba(82,64,224,.18),rgba(157,141,230,.3))}
+.pron:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.mcq{display:grid;gap:16px}
+.qcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.qcard .qq{font-weight:700;font-size:18px;margin:0}
+.qcard .qz{display:none;font:15px "Noto Sans TC";color:var(--soft);margin:2px 0 0}
+.notes .qcard .qz{display:block}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;min-height:44px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.35 "Source Sans 3",sans-serif;cursor:pointer}
+.opt b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--blueBg);color:var(--blue);font-size:14px}
+.opt:hover:not([aria-disabled=true]){border-color:var(--blue)}
+.opt[aria-disabled=true]{cursor:default}
+.opt.ok{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826)}.opt.ok b{background:#2e9b5f;color:#fff}
+.opt.no{border-color:#d04b3a;background:light-dark(#fbe9e6,#3b1a15)}.opt.no b{background:#d04b3a;color:#fff}
+.fb{margin:10px 0 0;font-size:16px}.fb b{color:#2e9b5f}.fb b.x{color:#d04b3a}
+.fb .zh{display:block;color:var(--soft);font-size:15px}
+.qscore{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px;font-weight:700}
+.ghost{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--blue);background:transparent;color:var(--blue);font:600 15px "Noto Sans TC",sans-serif;cursor:pointer}
+.ghost:focus-visible,.opt:focus-visible,.mi:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+td .ex{display:block;margin-top:3px;font-style:italic;color:var(--soft)}
+.zhm{margin-left:.6em;font-family:"Noto Sans TC",sans-serif;font-weight:600}
+td .ex-zh{font:14px/1.5 "Noto Sans TC",sans-serif;font-style:normal;margin-top:1px}
+td .ex b{font-style:normal;color:var(--terra)}
+.match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mi{min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;font:16px/1.3 "Source Sans 3",sans-serif;cursor:pointer}
+#mw .mi{font-weight:700;color:var(--blue)}
+.mi.sel{border-color:#5240e0;box-shadow:0 0 0 3px rgba(82,64,224,.25)}
+.mi.done{border-color:#2e9b5f;background:light-dark(#e6f6ec,#123826);cursor:default}
+.mi.done small{display:block;font:14px "Noto Sans TC";color:var(--soft);font-weight:400}
+.mi.bad{animation:shake .35s;border-color:#d04b3a}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.match{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:8px}.mi{font-size:14px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){.mi.bad{animation:none}}
+body:not(.notes) .zh:not(.keep),body:not(.notes) .ck li small,body:not(.notes) .flow small,body:not(.notes) .ex-zh{display:none!important}
+.notes .en-only{display:none}
+.g{cursor:pointer;border-radius:3px}
+.g:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g.gon{background:light-dark(#fde7df,#4a2a20)}
+.gpop{position:absolute;z-index:30;width:max-content;max-width:min(320px,calc(100vw - 16px));background:light-dark(#13222b,#e8eef1);color:light-dark(#fff,#0c1a22);border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:15px;line-height:1.45}
+.gpop b{display:block;font:700 17px Archivo,sans-serif;color:light-dark(#9fd3ea,#0b4f6c)}
+.gpop .pe{display:block}
+.gpop .pz{display:block;font:500 15px "Noto Sans TC",sans-serif;color:light-dark(#ffd7c9,#b8452c);margin-top:2px}
+.gpop::after{content:"";position:absolute;left:var(--ax,50%);bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:light-dark(#13222b,#e8eef1)}
+.gpop.below::after{bottom:auto;top:-7px;border:7px solid transparent;border-top:0;border-bottom-color:light-dark(#13222b,#e8eef1)}
+td .ex .pron{width:24px;height:24px;margin:-3px 6px -3px 0}
+td .ex .pron svg{width:11px;height:11px}
+footer{padding:20px 0 40px;color:var(--soft);font-size:14px;border-top:3px solid var(--ink)}
+@media(max-width:860px){.grid,.hero{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.cols2{grid-template-columns:minmax(0,1fr)}.fig{min-height:230px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}td.w,td.ipa{white-space:normal}}
+@media(max-width:600px){#vocab .zhm{display:block;margin:2px 0 0}}
+@media(prefers-reduced-motion:no-preference){.drop{animation:sink 4s ease-in-out infinite alternate}}
+@keyframes sink{from{transform:translateY(0)}to{transform:translateY(6px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="top">
+    <h1><span class="zh">今日新知 · </span>Today's News</h1>
+    <div class="meta">Friday, 25 December 2026 · Space · Science · Technology</div>
+  </div>
+</header>
+
+<div class="controls" role="group" aria-label="Reading level">
+  <div class="seg">
+    <button id="bA" aria-pressed="true"><span class="zh keep-btn">小六版</span><span class="en-only">Grade 6</span></button>
+    <button id="bB" aria-pressed="false"><span class="zh keep-btn">國二版</span><span class="en-only">Grade 8</span></button>
+    <button id="bC" aria-pressed="false"><span class="zh keep-btn">進階版</span><span class="en-only">Advanced</span></button>
+  </div>
+  <button class="tog" id="bN" aria-pressed="false">中文註解：關</button>
+  <span class="lvl" id="lvl"></span>
+</div>
+
+
+<section class="hero">
+  <div>
+    <h2 id="hl">NASA’s Curiosity Rover Becomes the Longest-Working Robot on Another Planet</h2>
+    <p class="sub" id="sub">On 23 December, Curiosity reached its 5,112th day on Mars, one day more than the old record. More than 14 years after landing, it is still climbing a mountain and studying its rocks.</p>
+    <p class="subzh zh">NASA 的好奇號探測車，成為在其他星球上工作最久的機器人！12 月 23 日，好奇號在火星上度過第 5,112 個火星日，比舊紀錄多一天。降落 14 年多後，它仍在爬山、研究山上的岩石。</p>
+    <div class="lead" id="lead"></div>
+  </div>
+  <div class="fig" aria-label="Illustration: a six-wheeled rover with a tall camera mast on a red, rocky Martian plain, a large layered mountain behind it, a small pale Sun and a tiny blue dot for Earth in a pink-orange sky">
+    <svg viewBox="0 0 520 340" preserveAspectRatio="xMidYMid slice" role="img">
+      <defs>
+        <linearGradient id="svg-marsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c9a0"/><stop offset="1" stop-color="#e59a6b"/></linearGradient>
+        <linearGradient id="svg-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0603a"/><stop offset="1" stop-color="#7e3520"/></linearGradient>
+        <radialGradient id="svg-sunglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fffbea"/><stop offset=".5" stop-color="#ffe9b8" stop-opacity=".8"/><stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="520" height="340" fill="url(#svg-marsky)"/>
+      <circle cx="430" cy="62" r="34" fill="url(#svg-sunglow)"/>
+      <circle cx="430" cy="62" r="9" fill="#fffdf2"/>
+      <circle cx="362" cy="40" r="2.2" fill="#5aa9e6"/>
+      <path d="M40 230 L170 120 Q210 92 250 118 L300 150 Q330 140 360 160 L470 230 Z" fill="#b8694a"/>
+      <g stroke="#9a5137" stroke-width="3" fill="none" opacity=".8">
+        <path d="M95 200 Q200 180 330 196"/><path d="M130 172 Q210 150 300 170"/><path d="M165 145 Q215 125 265 140"/>
+      </g>
+      <rect y="225" width="520" height="115" fill="url(#svg-ground)"/>
+      <g fill="#6d2c18" opacity=".7"><ellipse cx="70" cy="300" rx="22" ry="7"/><ellipse cx="440" cy="285" rx="30" ry="8"/><ellipse cx="330" cy="318" rx="16" ry="5"/></g>
+      <g transform="translate(190 210)">
+        <rect x="0" y="40" width="120" height="34" rx="6" fill="#e9ecef" stroke="#55616b" stroke-width="2.5"/>
+        <rect x="10" y="30" width="58" height="14" rx="3" fill="#cfd5da" stroke="#55616b" stroke-width="2"/>
+        <rect x="96" y="-6" width="6" height="48" fill="#cfd5da" stroke="#55616b" stroke-width="2"/>
+        <rect x="86" y="-22" width="28" height="16" rx="3" fill="#e9ecef" stroke="#55616b" stroke-width="2"/>
+        <circle cx="94" cy="-14" r="3.2" fill="#2b3a44"/><circle cx="106" cy="-14" r="3.2" fill="#2b3a44"/>
+        <path d="M0 52 L-28 40 L-40 62" fill="none" stroke="#55616b" stroke-width="4" stroke-linecap="round"/>
+        <rect x="-48" y="60" width="14" height="10" rx="2" fill="#cfd5da" stroke="#55616b" stroke-width="2"/>
+        <path d="M6 74 L-4 92 M60 74 L60 92 M114 74 L124 92" stroke="#55616b" stroke-width="4"/>
+        <g fill="#3a4750" stroke="#1f2a31" stroke-width="2">
+          <circle cx="-4" cy="100" r="13"/><circle cx="60" cy="100" r="13"/><circle cx="124" cy="100" r="13"/>
+        </g>
+      </g>
+      <g stroke="#8a4329" stroke-width="2" stroke-dasharray="5 7" fill="none" opacity=".7"><path d="M20 330 Q120 318 186 312"/><path d="M24 342 Q130 330 190 326"/></g>
+      <rect x="14" y="300" width="110" height="26" rx="13" fill="#3b1a10" opacity=".85"/>
+      <text x="69" y="318" text-anchor="middle" fill="#fff" font-family="Source Sans 3,sans-serif" font-size="14">Illustration</text>
+    </svg>
+  </div>
+</section>
+
+<section class="facts" aria-label="Fact strip">
+  <div><b>5,112</b><span>sols (Martian days) Curiosity had worked by 23 December</span><span class="zh fzh">到 12 月 23 日為止，好奇號工作的火星日數</span><small>NASA · IFLScience</small></div>
+  <div><b>24 h 39 min</b><span>the length of one sol, a day on Mars</span><span class="zh fzh">一個火星日（sol）的長度</span><small>NASA</small></div>
+  <div><b>1 km</b><span>how high it has climbed up Mount Sharp, a mountain about 5 km tall</span><span class="zh fzh">它在約 5 公里高的夏普山上已經爬升的高度</span><small>NASA · IFLScience</small></div>
+  <div><b>57</b><span>pictures joined together to make its new selfie</span><span class="zh fzh">拼成新自拍照的照片張數</span><small>NASA</small></div>
+</section>
+
+
+<section class="band" id="warmup">
+  <h3>Warm Up <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">暖身：讀之前先猜猜看</span></h3>
+  <div id="warm" class="mcq"></div>
+</section>
+
+<section class="player" aria-label="Listen to the article">
+  <div class="hd"><b>Listen</b><span class="hint">Tap any English word to hear it · while reading, tap the article to read from there · ✕ stops reading<span class="zh">（點頁面上任何英文字都能聽發音，並跳出意思（中文註解關：本文的英文解釋；開：中文意思）；朗讀或暫停時點課文的字，就從那個字開始唸；按 ✕ 結束朗讀，回到點字發音）</span></span><label class="vsel keep">Voice<span class="zh">（聲音）</span> <select id="vs" aria-label="Voice"></select></label><span class="vsel keep" id="vlab" hidden></span></div>
+  <div class="row" id="prow">
+    <button class="play" id="pp" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#fff"/></svg></button>
+    <button class="stopx" id="px" aria-label="Stop reading" title="Stop" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></button>
+    <span class="tm" id="tc">0:00</span>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Reading position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div>
+    <span class="tm" id="tt">0:00</span>
+    <button class="rate" id="rt" aria-label="Reading speed">1×</button>
+  </div>
+</section>
+<div class="grid">
+  <main id="article"></main>
+  <aside>
+    <div class="panel">
+      <h4>Cause-and-Effect Map <span class="zh" style="font-weight:500;color:var(--soft)">因果關係圖</span></h4>
+      <div class="flow">
+        <div class="row">
+          <div class="box a">All of its science instruments still work<small>所有科學儀器都還能用</small></div>
+          <div class="box a">Engineers save the old arm for science work<small>工程師把老舊的手臂留給科學工作用</small></div>
+          <div class="box a">The team keeps planning each day carefully<small>團隊持續仔細規畫每一天</small></div>
+        </div>
+        <div class="lbl">↓ so<span class="zh"> 所以</span></div>
+        <div class="row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <div class="box b">Curiosity keeps working, year after year<small>好奇號年復一年持續工作</small></div>
+          <div class="box b">A new record: 5,112 sols on 23 December<small>新紀錄：12 月 23 日達到 5,112 個火星日</small></div>
+        </div>
+        <div class="lbl">↓ and next<span class="zh"> 接下來</span></div>
+        <div class="row" style="grid-template-columns:minmax(0,1fr)">
+          <div class="box a">It keeps climbing Mount Sharp and should reach wind-carved cliffs within about 18 months<small>它繼續爬夏普山，預計約 18 個月內抵達被風雕刻出的山崖</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Confirmed by several reports <span class="zh" style="font-weight:500;color:var(--soft)">多家媒體共同確認</span></h4>
+      <ul class="ck">
+        <li>Curiosity reached its 5,112th sol on Mars on 23 December 2026<small>好奇號在 2026 年 12 月 23 日達到第 5,112 個火星日</small></li>
+        <li>That is one sol more than Opportunity’s 5,111 sols of operation<small>比機會號的 5,111 個火星日運作時間多一天</small></li>
+        <li>Curiosity landed in Gale Crater in 2012 and is climbing Mount Sharp<small>好奇號 2012 年降落在蓋爾撞擊坑，正在爬夏普山</small></li>
+        <li>After 14 years, it is still in the lowest kilometre of the 5-kilometre mountain<small>14 年後，它仍在這座 5 公里高山的最下面一公里</small></li>
+        <li>It is expected to reach wind-carved cliffs called yardangs within about 18 months<small>預計約 18 個月內抵達叫做「雅丹」的風蝕山崖</small></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4>Claims to attribute <span class="zh" style="font-weight:500;color:var(--soft)">須註明是誰說的</span></h4>
+      <ul class="ck say">
+        <li><b>NASA:</b> Curiosity is now the longest-operating spacecraft on another world<small>NASA 表示：好奇號現在是在其他星球上運作最久的太空載具</small></li>
+        <li><b>Joseph Carsten, NASA JPL:</b> the record is “a testament to all the people who built and operated Curiosity”<small>NASA 噴射推進實驗室的 Joseph Carsten 表示：這項紀錄證明了所有打造和操作好奇號的人的努力</small></li>
+        <li><b>Ashwin Vasavada, to IFLScience:</b> all of the rover’s instruments still work<small>Ashwin Vasavada 告訴 IFLScience：探測車的所有儀器都還能用</small></li>
+        <li><b>Ashwin Vasavada:</b> Mars was “much more habitable and for a longer period of time than we could have ever hoped”<small>Ashwin Vasavada 表示：火星過去適合生命的程度和時間，都遠超過他們原本的期望</small></li>
+        <li><b>IFLScience:</b> Opportunity’s total was 5,352 sols, counting the months after its last message<small>IFLScience 表示：如果把最後一次訊息之後的幾個月也算進去，機會號總共是 5,352 個火星日</small></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<section class="band">
+  <h3>Key Vocabulary <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">關鍵單字</span></h3>
+  <table class="stack"><thead><tr><th>Word</th><th>Part</th><th>Sound</th><th>Meaning &amp; example</th><th>Level</th></tr></thead><tbody id="vocab"></tbody></table>
+</section>
+
+<section class="band">
+  <h3>Grammar in Context <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">文法活用</span></h3>
+  <div class="cols3" id="grammar"></div>
+</section>
+
+<section class="band">
+  <h3>Deep Reading <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">閱讀理解（點左邊箭頭看答案）</span></h3>
+  <div id="qs"></div>
+</section>
+
+<section class="band">
+  <h3>Quick Quiz <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">選擇題測驗</span></h3>
+  <div id="quiz" class="mcq"></div>
+  <div class="qscore"><span id="qsc"></span><button class="ghost" id="qreset">Try again<span class="zh">（重新作答）</span></button></div>
+</section>
+
+<section class="band">
+  <h3>Vocabulary Match <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">單字配對</span></h3>
+  <p style="color:var(--soft);margin:-6px 0 12px">Tap a word on the left, then its meaning on the right.<span class="zh">（先點左邊的單字，再點右邊正確的意思。配對成功會變綠色。）</span></p>
+  <div class="match"><div id="mw" class="mcol"></div><div id="mm" class="mcol"></div></div>
+  <div class="qscore"><span id="msc"></span><button class="ghost" id="mreset">Shuffle<span class="zh">（重新洗牌）</span></button></div>
+</section>
+
+<section class="band cols2">
+  <div>
+    <h3>Media Literacy <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">媒體素養</span></h3>
+    <ul class="ck">
+      <li><b>5,111 or 5,352?</b> NASA counts Opportunity’s working time up to its last message, sol 5,111. IFLScience gives 5,352 sols because it also counts the months after that. Always ask what a number is counting.<small>5,111 還是 5,352？NASA 把機會號的工作時間算到最後一次訊息（第 5,111 天）；IFLScience 寫 5,352，因為連之後的幾個月也算進去。看到數字時，要問它算的是什麼。</small></li>
+      <li><b>“Longest” is not “farthest”.</b> Curiosity holds the record for time. Perseverance holds the record for distance. A headline that says “record” should say which one.<small>「最久」不是「最遠」：好奇號是時間紀錄，毅力號是距離紀錄。標題寫「紀錄」時，應該說清楚是哪一種。</small></li>
+      <li><b>Sols or Earth days?</b> One report says 5,253 days, another says 5,112 sols. Both can be right, because a sol is 39 minutes longer than an Earth day.<small>火星日還是地球日？有報導寫 5,253 天，也有寫 5,112 個火星日。兩者都可能正確，因為一個火星日比地球日長 39 分鐘。</small></li>
+      <li><b>Who is telling the story?</b> Much of this news comes from NASA, the team that runs the rover. That is a good source for facts about the mission, but look for outside reporters too, and notice who is quoted.<small>是誰在說這個故事？很多消息來自操作探測車的 NASA。關於任務的事實它是好來源，但也要找其他媒體的報導，並注意引述的是誰。</small></li>
+    </ul>
+  </div>
+  <div>
+    <div class="challenge">
+      <h3>60-Second Speaking Challenge <span class="zh" style="font:500 16px 'Noto Sans TC';color:var(--soft)">60 秒口說挑戰</span></h3>
+      <p><b>Is it better to keep an old space robot working, or to spend the money on a new one? Why?</b><br><span class="zh" style="color:var(--soft)">讓老舊的太空機器人繼續工作比較好，還是把錢花在新的機器人上比較好？為什麼？</span></p>
+      <ol>
+        <li>One claim <span class="zh" style="color:var(--soft)">一個主張</span> — “I think…”</li>
+        <li>Two facts <span class="zh" style="color:var(--soft)">兩個事實</span> — “According to…”</li>
+        <li>One counterargument <span class="zh" style="color:var(--soft)">一個反方觀點</span> — “Some people say… but…”</li>
+        <li>One proposal <span class="zh" style="color:var(--soft)">一個提案</span> — “We should…”</li>
+      </ol>
+    </div>
+    <div class="tip">
+      <b>Small Fact<span class="zh"> · 小知識</span></b><br>
+      A sol is 24 hours and 39 minutes long. So Curiosity’s 5,112 sols are about 5,250 days on Earth. If you were born on the day it landed in August 2012, you would now be 14 years old!
+      <div class="zh" style="color:var(--soft);font-size:15px;margin-top:6px">一個火星日是 24 小時 39 分鐘，所以好奇號的 5,112 個火星日，大約等於地球上的 5,250 天。如果你在 2012 年 8 月它降落的那天出生，現在已經 14 歲了！</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <h3>Sources <span class="zh" style="font:500 17px 'Noto Sans TC';color:var(--soft)">資料來源</span></h3>
+  <ol class="src">
+    <li><a href="https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/">NASA — NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission (23 Dec 2026)</a></li>
+    <li><a href="https://www.iflscience.com/curiosity-mars-rover-beats-opportunitys-record-to-become-longest-serving-spacecraft-on-another-planet-85514">IFLScience — Curiosity Mars rover beats Opportunity’s record to become longest-serving spacecraft on another planet (22 Dec 2026)</a></li>
+    <li><a href="https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-mars-rovers-close-out-year-of-records-new-science/">NASA — NASA’s Mars Rovers Close Out Year of Records, New Science (8 Dec 2026)</a></li>
+    <li><a href="https://science.nasa.gov/mission/msl-curiosity/">NASA Science — Mars Science Laboratory: Curiosity Rover (mission page)</a></li>
+  </ol>
+</section>
+<footer><span class="zh">今日新知 · </span>Made for readers aged 11–16 · Grade 6 ≈ CEFR A2–B1 (KET–PET) · Grade 8 ≈ B1–B2 (PET–FCE) · Advanced ≈ B2–C1 (FCE–CAE) · The illustration is a drawing, not a news photo.</footer>
+</div>
+
+
+<script>
+{
+const G=s=>s.replace(/\[\[([^|\]]+)\|([^|\]]+)(?:\|([^\]]+))?\]\]/g,(m,w,z,e)=>'<span class="g" tabindex="0" role="button" data-zh="'+z+'" data-en="'+(e||'').replace(/"/g,'&quot;')+'">'+w+'</span>');
+const L={
+A:{name:'小六版 · A2–B1 · about 230 words',
+lead:'A NASA robot called Curiosity has now worked on Mars longer than any other machine. On 23 December, it reached its 5,112th day there.',
+secs:[
+['A robot on Mars','火星上的機器人',
+ 'Curiosity is a robot car on Mars. It is about the size of a small car, and it has six wheels, cameras and a long arm. NASA, the US space agency, sent it to Mars. It [[landed|降落|came down onto the ground from the sky]] in a big, old crater in August 2012. Its job is to study rocks and find out if tiny living things could live on Mars long ago.',
+ '好奇號是火星上的一台機器人車，大約是一台小汽車的大小，有六個輪子、好幾台相機和一隻長手臂。美國太空總署 NASA 把它送到火星，2012 年 8 月降落在一個又大又古老的撞擊坑裡。它的工作是研究岩石，找出很久以前火星上是否可能有微小的生物生活。'],
+['A new record','新紀錄',
+ 'A day on Mars is called a sol. It is 24 hours and 39 minutes long, a little longer than a day on Earth. On 23 December 2026, Curiosity worked its 5,112th sol on Mars. That is a new [[record|紀錄|the best or most that anyone has done]]! The old record was 5,111 sols. It belonged to another NASA rover called Opportunity. So Curiosity beat it by just one day.',
+ '火星上的一天叫做 sol（火星日），長 24 小時 39 分鐘，比地球上的一天長一點。2026 年 12 月 23 日，好奇號在火星上工作到第 5,112 個火星日，創下新紀錄！舊紀錄是 5,111 個火星日，屬於 NASA 另一台叫做機會號的探測車，所以好奇號只多了一天就打破紀錄。'],
+['The old champion','以前的冠軍',
+ 'Opportunity landed on Mars in 2004. It was [[planned|計畫的|decided before it happened]] to work for only 90 sols, but it kept going for many years. Then, in 2018, a huge dust [[storm|風暴|very bad weather with strong winds]] covered the whole of Mars. After that, Opportunity stopped sending messages to Earth. Now Curiosity has worked even longer than Opportunity.',
+ '機會號在 2004 年降落火星，原本只計畫工作 90 個火星日，但它持續工作了很多年。後來在 2018 年，一場巨大的沙塵暴覆蓋了整個火星，之後機會號就不再傳訊息回地球了。現在，好奇號工作的時間比機會號還要長。'],
+['Still climbing','還在往上爬',
+ 'Curiosity is now climbing a mountain called Mount Sharp. The mountain is about 5 kilometres tall. After more than 14 years, the rover has climbed about 1 kilometre, so it has a long way to go! This month, it took a new [[selfie|自拍照|a photo you take of yourself]] from 57 small pictures. “I had no idea we would be here almost 14 and a half years after landing,” said Ashwin Vasavada, a [[scientist|科學家|a person who studies the natural world]] on the team.',
+ '好奇號現在正在爬一座叫做夏普山的山，這座山大約 5 公里高。過了 14 年多，探測車大約爬了 1 公里，還有很長的路要走！這個月，它用 57 張小照片拼成一張新的自拍照。團隊的科學家 Ashwin Vasavada 說：「我完全沒想到，降落快 14 年半後我們還在這裡。」']],
+qs:[
+['What is Curiosity?','好奇號是什麼？','A robot car (rover) on Mars, sent by NASA. 一台 NASA 送到火星的機器人車（探測車）。'],
+['How long is a sol?','一個火星日有多長？','24 hours and 39 minutes. 24 小時 39 分鐘。'],
+['What did Curiosity do on 23 December 2026?','好奇號在 2026 年 12 月 23 日做了什麼？','It worked its 5,112th sol and set a new record. 它工作到第 5,112 個火星日，創下新紀錄。'],
+['What happened to Opportunity in 2018?','機會號在 2018 年發生了什麼事？','A huge dust storm covered Mars, and it stopped sending messages. 一場巨大的沙塵暴覆蓋火星，它就不再傳訊息了。'],
+['How tall is Mount Sharp?','夏普山有多高？','About 5 kilometres. 大約 5 公里。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A new toy car for children','A robot on Mars that has worked for a very long time','A car race in the desert','A new planet near the Sun'],a:1,why:'The headline says a NASA rover is the longest-working robot on another planet, and the picture shows a rover on Mars.',wzh:'標題說 NASA 的探測車是在其他星球上工作最久的機器人，圖片畫的是火星上的探測車。'},
+{q:'What colour is the planet Mars?',zh:'火星是什麼顏色？',o:['Blue','Green','Red','White'],a:2,why:'Mars is often called the Red Planet because its rocks and dust look red.',wzh:'火星常被叫做「紅色星球」，因為它的岩石和沙塵看起來是紅色的。'}],
+quiz:[
+{q:'When did Curiosity land on Mars?',zh:'好奇號什麼時候降落在火星？',o:['In 2004','In August 2012','In 2018','In December 2026'],a:1,why:'The article says it landed in August 2012.',wzh:'文章說它在 2012 年 8 月降落。'},
+{q:'How much longer is a sol than a day on Earth?',zh:'火星日比地球的一天長多少？',o:['It is 39 minutes longer','It is 2 hours longer','It is one week longer','It is the same'],a:0,why:'A sol is 24 hours and 39 minutes, so it is 39 minutes longer.',wzh:'火星日是 24 小時 39 分鐘，所以長 39 分鐘。'},
+{q:'How long was Opportunity planned to work?',zh:'機會號原本計畫工作多久？',o:['5,111 sols','14 years','Only 90 sols','One day'],a:2,why:'It was planned to work for only 90 sols, but it kept going for many years.',wzh:'它原本只計畫工作 90 個火星日，但持續工作了很多年。'},
+{q:'By how much did Curiosity beat the old record?',zh:'好奇號比舊紀錄多了多少？',o:['By 90 sols','By one year','By 57 days','By just one day'],a:3,why:'Curiosity worked 5,112 sols, and the old record was 5,111.',wzh:'好奇號工作了 5,112 個火星日，舊紀錄是 5,111。'},
+{q:'Why does the article say Curiosity “has a long way to go”?',zh:'文章為什麼說好奇號「還有很長的路要走」？',o:['It has climbed only about 1 km of a 5 km mountain','It is lost','It needs to drive back to Earth','Its wheels are broken'],a:0,why:'The mountain is about 5 km tall, and the rover has climbed only about 1 km.',wzh:'這座山大約 5 公里高，探測車只爬了大約 1 公里。'}]},
+B:{name:'國二版 · B1–B2 · about 400 words',
+lead:'NASA’s Curiosity rover has now operated on Mars for longer than any other spacecraft on another world. It passed the old record, held by the Opportunity rover, by a single Martian day.',
+secs:[
+['A record-breaking robot','打破紀錄的機器人',
+ 'On 23 December 2026, NASA’s Curiosity rover reached its 5,112th sol, or Martian day, on the [[surface|表面|the top or outside part of something]] of Mars. A sol lasts 24 hours and 39 minutes. With that, Curiosity became the longest-operating spacecraft on another world, NASA said. It beat the record of 5,111 sols set by an older NASA rover, Opportunity, by a single day.',
+ '2026 年 12 月 23 日，NASA 的好奇號探測車在火星表面達到第 5,112 個 sol，也就是火星日。一個火星日長 24 小時 39 分鐘。NASA 說，好奇號因此成為在其他星球上運作最久的太空載具，以一天之差打破 NASA 較早的探測車機會號所創下的 5,111 個火星日紀錄。'],
+['Rovers that kept going','一直撐下去的探測車',
+ 'Opportunity and its [[twin|雙胞胎|one of two things that are exactly alike]], Spirit, landed on Mars in 2004. Their missions were planned to last only 90 sols. Spirit [[eventually|最後|in the end, after a long time]] got stuck in soft sand, but Opportunity kept driving for years and covered about 45 kilometres. Its last message came in June 2018, during a dust storm that covered the whole planet. This year, NASA’s newer rover, Perseverance, passed Opportunity’s distance, so it is now the rover that has travelled farthest on another world.',
+ '機會號和它的雙胞胎精神號在 2004 年降落火星，任務原本只計畫 90 個火星日。精神號最後陷在鬆軟的沙子裡，但機會號開了好幾年，總共走了大約 45 公里。它最後一次傳回訊息是在 2018 年 6 月，當時一場沙塵暴覆蓋了整個火星。今年，NASA 較新的探測車毅力號超越了機會號的距離，成為在其他星球上走得最遠的探測車。'],
+['Climbing Mount Sharp','爬夏普山',
+ 'Curiosity is about the size of a small SUV and weighs about 900 kilograms. It landed in Gale Crater in 2012 to find out whether Mars once had conditions that could [[support|維持（生命）|give what is needed for something to live]] tiny forms of life. Two years after landing, it began climbing Mount Sharp, which rises about 5 kilometres above the crater floor. In August 2026, it reached 1 kilometre above where it started. Recently it drilled into a rock nicknamed Nazca and found tiny [[flakes|薄片|small, thin, flat pieces]] the size of rice grains, made of mud that had turned into crystals.',
+ '好奇號大約是一台小型休旅車的大小，重約 900 公斤。它 2012 年降落在蓋爾撞擊坑，要找出火星過去是否有能讓微小生命存活的環境。降落兩年後，它開始爬從坑底升起約 5 公里高的夏普山，2026 年 8 月爬到比起點高 1 公里的地方。最近它在一塊暱稱「納斯卡」的岩石上鑽孔，發現像米粒大小的薄片，是泥土變成晶體形成的。'],
+['Taking care of an old rover','照顧一台老探測車',
+ 'To celebrate, the team took a new selfie, the first in five years. Curiosity’s arm took 57 pictures on 11 December, and the team joined them together on Earth. Because the arm is old, [[engineers|工程師|people who design, build or fix machines]] planned the moves carefully so they would not wear out its brakes. “It’s a [[testament|證明|something that clearly shows that something is true or good]] to all the people who built and operated Curiosity,” said Joseph Carsten, a rover driver at NASA’s Jet Propulsion Laboratory. Project scientist Ashwin Vasavada told IFLScience that all of the rover’s instruments still work. In the next 18 months, Curiosity should reach wind-carved cliffs called yardangs.',
+ '為了慶祝，團隊拍了一張新自拍照，這是五年來第一張。好奇號的手臂在 12 月 11 日拍了 57 張照片，團隊在地球上把它們拼在一起。因為手臂已經老舊，工程師仔細規畫動作，免得把它的煞車磨壞。NASA 噴射推進實驗室的探測車駕駛 Joseph Carsten 說：「這證明了所有打造和操作好奇號的人的努力。」計畫科學家 Ashwin Vasavada 告訴 IFLScience，探測車的所有儀器都還能用。接下來 18 個月內，好奇號應該會抵達叫做「雅丹」的風蝕山崖。']],
+qs:[
+['What record did Curiosity set on 23 December 2026?','好奇號在 2026 年 12 月 23 日創下什麼紀錄？','It became the longest-operating spacecraft on another world, with 5,112 sols. 以 5,112 個火星日，成為在其他星球上運作最久的太空載具。'],
+['What happened to Spirit?','精神號發生了什麼事？','It eventually got stuck in soft sand. 它最後陷在鬆軟的沙子裡。'],
+['Which rover has travelled farthest on another world?','哪一台探測車在其他星球上走得最遠？','Perseverance. 毅力號。'],
+['Why did Curiosity go to Gale Crater?','好奇號為什麼去蓋爾撞擊坑？','To find out whether Mars once had conditions that could support tiny forms of life. 為了找出火星過去是否有能讓微小生命存活的環境。'],
+['Why did engineers plan the selfie moves carefully?','工程師為什麼要仔細規畫自拍的動作？','So they would not wear out the old arm’s brakes. 免得把老舊手臂的煞車磨壞。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A robot that set a record for working on Mars','A new rocket that flew to the Moon','A car that drove across a desert on Earth','A robot that cleans houses'],a:0,why:'The headline is about NASA’s Curiosity rover becoming the longest-working robot on another planet.',wzh:'標題講的是 NASA 的好奇號探測車成為在其他星球上工作最久的機器人。'},
+{q:'Why is it hard to fix a robot on Mars?',zh:'為什麼很難修理火星上的機器人？',o:['Mars is very close to Earth','No person is there to repair it','Robots on Mars never break','Mars has many repair shops'],a:1,why:'No astronaut has been to Mars, so a team on Earth must take care of the rover from very far away.',wzh:'沒有太空人去過火星，所以地球上的團隊必須從非常遠的地方照顧探測車。'}],
+quiz:[
+{q:'How many sols did Opportunity operate, according to NASA?',zh:'根據 NASA，機會號運作了多少個火星日？',o:['90','5,112','5,111','2,012'],a:2,why:'NASA says Curiosity beat Opportunity’s 5,111 sols by one day.',wzh:'NASA 說好奇號以一天之差超越機會號的 5,111 個火星日。'},
+{q:'Who said the record is “a testament to all the people who built and operated Curiosity”?',zh:'是誰說這項紀錄「證明了所有打造和操作好奇號的人的努力」？',o:['Ashwin Vasavada','Joseph Carsten','IFLScience','Opportunity’s team'],a:1,why:'Joseph Carsten, a rover driver at NASA’s Jet Propulsion Laboratory, said this.',wzh:'這是 NASA 噴射推進實驗室的探測車駕駛 Joseph Carsten 說的。'},
+{q:'What did Curiosity find in the rock nicknamed Nazca?',zh:'好奇號在暱稱「納斯卡」的岩石裡發現了什麼？',o:['Water','Tiny animals','Gold','Rice-grain-size flakes of crystals'],a:3,why:'It found tiny flakes the size of rice grains, made of mud that had turned into crystals.',wzh:'它發現米粒大小的薄片，是泥土變成晶體形成的。'},
+{q:'How was the new selfie made?',zh:'新的自拍照是怎麼做出來的？',o:['57 pictures were joined together on Earth','An astronaut took it','A satellite took it from space','It is a drawing'],a:0,why:'The arm took 57 pictures, and the team joined them together on Earth.',wzh:'手臂拍了 57 張照片，團隊在地球上把它們拼在一起。'},
+{q:'What can we infer from “all of the rover’s instruments still work”?',zh:'從「探測車的所有儀器都還能用」可以推論出什麼？',o:['The rover will stop next week','Curiosity can keep doing science','The rover needs new instruments from Earth','Only the wheels work'],a:1,why:'If all of its instruments work, Curiosity can keep studying Mars.',wzh:'如果所有儀器都能用，好奇號就能繼續研究火星。'}]},
+C:{name:'進階版 · B2–C1 · about 530 words',
+lead:'Having passed Opportunity’s total by a single sol, NASA’s Curiosity rover is now the longest-operating spacecraft on the surface of another world, and, more than 14 years after landing, it is still only at the foot of the mountain it came to study.',
+secs:[
+['One sol more','多一個火星日',
+ 'On 23 December 2026, NASA’s Curiosity rover reached its 5,112th sol, a Martian day lasting 24 hours and 39 minutes. In doing so, it became the longest-operating spacecraft on the surface of another world, edging past the 5,111 sols [[logged|記錄（累積）|recorded officially as done or used]] by NASA’s Opportunity rover. For the team, the moment came almost [[unnoticed|沒被注意到的|happening without people paying attention]]: project scientist Ashwin Vasavada told IFLScience that approaching the mark had “kind of snuck up on” him, adding that he had “no idea we would be here almost 14 and a half years after landing.”',
+ '2026 年 12 月 23 日，NASA 的好奇號探測車達到第 5,112 個火星日（一個火星日長 24 小時 39 分鐘），因此以些微差距超越 NASA 機會號累積的 5,111 個火星日，成為在其他星球表面運作最久的太空載具。對團隊來說，這一刻幾乎是不知不覺來到的：計畫科學家 Ashwin Vasavada 告訴 IFLScience，快接近紀錄這件事「有點悄悄就到了」，還說他「完全沒想到降落快 14 年半後我們還在這裡」。'],
+['How a record is counted','紀錄怎麼算',
+ 'The comparison depends on what is being counted. Opportunity, which landed in 2004 alongside its twin, Spirit, was designed for a 90-sol mission. It sent its last message on sol 5,111, in June 2018, as a planet-wide dust storm [[engulfed|吞沒|covered or surrounded something completely]] Mars. Some reports, such as IFLScience’s, give a longer total of 5,352 sols, which also counts the months after that last message. Measured by operating time, however, Curiosity is now ahead. The old rover’s records are, in effect, being shared out across a newer [[generation|世代|a group of things made at about the same time]]: in October, Perseverance’s odometer passed Opportunity’s 45.16 kilometres, making it the farthest-travelled vehicle on another world, according to NASA.',
+ '比較的結果要看算的是什麼。機會號 2004 年和雙胞胎精神號一起降落，設計任務只有 90 個火星日。它在 2018 年 6 月、第 5,111 個火星日傳回最後一則訊息，當時一場全球性的沙塵暴吞沒了火星。有些報導，例如 IFLScience，寫的是較長的 5,352 個火星日，因為連最後一則訊息之後的幾個月也算進去。不過以運作時間來算，好奇號現在領先。實際上，老探測車的紀錄正由新一代分別接手：根據 NASA，毅力號的里程在 10 月超越機會號的 45.16 公里，成為在其他星球上行駛最遠的載具。'],
+['Reading a mountain','讀一座山',
+ 'Curiosity’s mission is less about distance than about time. Having landed in Gale Crater in 2012, it began climbing the foothills of Mount Sharp two years later, studying the mountain’s rock layers, each of which records conditions on Mars at a different period. In August 2026, its climb reached 1 kilometre, yet, as Vasavada noted, the rover is “still in the bottom kilometer of a 5-kilometer mountain.” Its recent drilling at a site called Nazca, its 49th successful drill hole, turned up rice-grain-size flakes of crystallised sediment. Vasavada has described crystal forms found by the rover as the latest sign that the start of Mars’ drier era was “surprisingly wet,” and he told IFLScience that the team has found Mars “much more [[habitable|適合居住的|good enough for living things to live in]] and for a longer period of time than we could have ever hoped!”',
+ '好奇號的任務重點與其說是距離，不如說是時間。它 2012 年降落在蓋爾撞擊坑，兩年後開始爬夏普山的山麓，研究山上的岩層，每一層都記錄了火星不同時期的環境。2026 年 8 月，它爬升到 1 公里，但正如 Vasavada 所說，探測車「仍在這座 5 公里高山的最下面一公里」。它最近在名叫「納斯卡」的地點鑽了第 49 個成功的鑽孔，發現米粒大小、由沉積物結晶而成的薄片。Vasavada 曾說，探測車發現的晶體，是火星乾燥時期開始時「出乎意料地潮濕」的最新跡象；他也告訴 IFLScience，團隊發現火星過去適合生命的程度和時間，「遠遠超出我們原本的期望」。'],
+['Why it matters','為什麼重要',
+ '[[Longevity|長壽；持久|the ability to last or keep working for a long time]] on Mars does not happen by accident. Mission teams must [[ration|限量使用|use only a limited amount of something so that it lasts]] the wear on ageing hardware: engineers now save the robotic arm’s movements mainly for science, and rover driver Joseph Carsten [[choreographed|精心安排（動作）|planned each movement carefully, like steps in a dance]] the new selfie, stitched together from 57 images, so that it put no more demand on the arm’s brakes than a normal day of science. That kind of careful management is what turns an ageing machine into a long-term observatory. Within about 18 months, Curiosity is expected to reach the yardangs, wind-carved cliffs that may represent a gap in Mount Sharp’s rock record or a layer of volcanic ash. By then, the mission will be almost 18 years old, and every extra sol will add to its record.',
+ '在火星上長久工作不是碰巧發生的。任務團隊必須限量使用老化的硬體：工程師現在把機械手臂的動作主要留給科學工作；探測車駕駛 Joseph Carsten 精心安排了這張由 57 張照片拼成的新自拍照，讓它對手臂煞車的負擔不超過平常一天的科學工作。正是這種細心的管理，讓一台老化的機器變成長期的觀測站。大約 18 個月內，好奇號預計會抵達「雅丹」，也就是被風雕刻出的山崖，那裡可能代表夏普山岩層紀錄中的一段空白，或是一層火山灰。到時任務將近 18 歲，而每多一個火星日，都會讓它的紀錄更長。']],
+qs:[
+['How does Vasavada describe the way the record arrived?','Vasavada 怎麼形容紀錄到來的方式？','He said approaching it had “kind of snuck up on” him. 他說接近紀錄這件事「有點悄悄就到了」。'],
+['Why do some reports give Opportunity a total of 5,352 sols?','為什麼有些報導說機會號總共是 5,352 個火星日？','They also count the months after its last message, which came on sol 5,111. 它們把第 5,111 個火星日最後一則訊息之後的幾個月也算進去。'],
+['What does “the old rover’s records are being shared out across a newer generation” mean?','「老探測車的紀錄正由新一代分別接手」是什麼意思？','Curiosity now holds the time record and Perseverance holds the distance record. 好奇號拿下時間紀錄，毅力號拿下距離紀錄。'],
+['Why is Curiosity’s mission “less about distance than about time”?','為什麼說好奇號的任務「與其說是距離，不如說是時間」？','It studies rock layers that record conditions on Mars at different periods, so it reads Mars’ history rather than racing. 它研究記錄火星不同時期環境的岩層，重點是讀火星的歷史，而不是比賽跑多遠。'],
+['How did Carsten protect the arm when planning the selfie?','Carsten 規畫自拍時怎麼保護手臂？','He planned the moves so the selfie put no more demand on the brakes than a normal day of science. 他安排動作，讓自拍對煞車的負擔不超過平常一天的科學工作。']],
+warm:[
+{q:'Look at the headline and the picture. What do you think this article is about?',zh:'看標題和圖片，你覺得這篇文章在寫什麼？',o:['A plan to send people to Mars next year','A record for the longest time a robot has worked on another planet','A race between robots on Earth','A rover that got lost on the Moon'],a:1,why:'The headline says Curiosity is now the longest-working robot on another planet.',wzh:'標題說好奇號現在是在其他星球上工作最久的機器人。'},
+{q:'What do scientists hope to learn by studying layers of rock?',zh:'科學家希望從研究岩層中學到什麼？',o:['What the weather will be tomorrow','How to build faster rovers','What the place was like at different times in the past','How heavy the planet is'],a:2,why:'Rock layers form one on top of another over time, so each layer can show what conditions were like at a different period.',wzh:'岩層隨著時間一層層堆疊，所以每一層都能顯示不同時期的環境。'}],
+quiz:[
+{q:'Who said the rover is “still in the bottom kilometer of a 5-kilometer mountain”?',zh:'是誰說探測車「仍在這座 5 公里高山的最下面一公里」？',o:['Joseph Carsten','NASA’s Opportunity team','Ashwin Vasavada','IFLScience’s editor'],a:2,why:'Project scientist Ashwin Vasavada said this.',wzh:'這是計畫科學家 Ashwin Vasavada 說的。'},
+{q:'In section 4, “ration” is closest in meaning to…',zh:'第 4 段中，「ration」的意思最接近…',o:['waste','repair','sell','use carefully in limited amounts'],a:3,why:'To ration wear means to allow only a limited amount of it so the hardware lasts longer.',wzh:'ration 磨損就是只容許有限的磨損，讓硬體用得更久。'},
+{q:'Why does the writer mention both 5,111 and 5,352 sols?',zh:'作者為什麼同時提到 5,111 和 5,352 個火星日？',o:['To show that the record depends on how it is counted','To say NASA made a mistake','To prove Opportunity is still working','To compare Mars with Earth'],a:0,why:'The two totals count different things: operating time up to the last message, or the months after it too.',wzh:'兩個數字算的東西不同：一個算到最後一則訊息，另一個連之後的幾個月也算進去。'},
+{q:'Which record does Perseverance hold?',zh:'毅力號擁有哪一項紀錄？',o:['The longest time on Mars','The farthest distance travelled on another world','The first selfie on Mars','The deepest drill hole'],a:1,why:'NASA says Perseverance’s odometer passed Opportunity’s 45.16 km in October.',wzh:'NASA 說毅力號的里程在 10 月超越機會號的 45.16 公里。'},
+{q:'What is the writer’s main point in the last section?',zh:'最後一段作者主要想表達什麼？',o:['Curiosity will stop working soon','Selfies are bad for rovers','The yardangs are made of ice','Careful management keeps an ageing rover doing science'],a:3,why:'The writer says careful management is what turns an ageing machine into a long-term observatory.',wzh:'作者說，正是細心的管理讓老化的機器變成長期的觀測站。'}]}
+};
+const V=[
+['land','v.','/lænd/','to come down onto the ground from the sky','降落','A','It {landed} in a big, old crater in August 2012.','它在 2012 年 8 月{降落}在一個又大又古老的撞擊坑裡。'],
+['record','n.','/ˈrekɔːd/','the best or most that anyone has done','紀錄','A','That is a new {record}!','那是一項新{紀錄}！'],
+['plan','v.','/plæn/','to decide what you will do before it happens','計畫','A','It was {planned} to work for only 90 sols.','它原本只{計畫}工作 90 個火星日。'],
+['storm','n.','/stɔːm/','very bad weather with strong winds','風暴','A','A huge dust {storm} covered the whole of Mars.','一場巨大的沙塵{暴}覆蓋了整個火星。'],
+['selfie','n.','/ˈselfi/','a photo you take of yourself','自拍照','A','It took a new {selfie} from 57 small pictures.','它用 57 張小照片拼成一張新的{自拍照}。'],
+['scientist','n.','/ˈsaɪəntɪst/','a person who studies the natural world','科學家','A','Ashwin Vasavada is a {scientist} on the team.','Ashwin Vasavada 是團隊裡的{科學家}。'],
+['surface','n.','/ˈsɜːfɪs/','the top or outside part of something','表面','B','Curiosity reached its 5,112th sol on the {surface} of Mars.','好奇號在火星{表面}達到第 5,112 個火星日。'],
+['twin','n.','/twɪn/','one of two things that are exactly alike','雙胞胎','B','Opportunity and its {twin}, Spirit, landed on Mars in 2004.','機會號和它的{雙胞胎}精神號在 2004 年降落火星。'],
+['eventually','adv.','/ɪˈventʃuəli/','in the end, after a long time','最後','B','Spirit {eventually} got stuck in soft sand.','精神號{最後}陷在鬆軟的沙子裡。'],
+['support','v.','/səˈpɔːt/','to give what is needed for something to live','維持（生命）','B','Did Mars once have conditions that could {support} tiny forms of life?','火星過去是否有能{維持}微小生命的環境？'],
+['flake','n.','/fleɪk/','a small, thin, flat piece of something','薄片','B','It found tiny {flakes} the size of rice grains.','它發現米粒大小的{薄片}。'],
+['engineer','n.','/ˌendʒɪˈnɪə/','a person who designs, builds or fixes machines','工程師','B','{Engineers} planned the moves carefully.','{工程師}仔細規畫了動作。'],
+['engulf','v.','/ɪnˈɡʌlf/','to cover or surround something completely','吞沒','C','A planet-wide dust storm {engulfed} Mars.','一場全球性的沙塵暴{吞沒}了火星。'],
+['generation','n.','/ˌdʒenəˈreɪʃn/','a group of things made at about the same time','世代','C','The records are being shared out across a newer {generation}.','這些紀錄正由新一{代}分別接手。'],
+['habitable','adj.','/ˈhæbɪtəbl/','good enough for living things to live in','適合居住的','C','Mars was much more {habitable} than the team had hoped.','火星過去比團隊期望的更{適合生命居住}。'],
+['longevity','n.','/lɒnˈdʒevəti/','the ability to last or keep working for a long time','長久；持久','C','{Longevity} on Mars does not happen by accident.','在火星上{長久工作}不是碰巧發生的。'],
+['ration','v.','/ˈræʃn/','to use only a limited amount of something so that it lasts','限量使用','C','Mission teams must {ration} the wear on ageing hardware.','任務團隊必須{限量使用}老化的硬體，控制磨損。'],
+['choreograph','v.','/ˈkɒriəɡrɑːf/','to plan each movement carefully, like steps in a dance','精心安排（動作）','C','Joseph Carsten {choreographed} the new selfie.','Joseph Carsten {精心安排}了這張新自拍照的動作。']
+];
+const GR={
+A:[['Past simple','簡單過去式','It <b>landed</b> in a big, old crater in August 2012. Opportunity <b>stopped</b> sending messages.','已經發生的事用過去式：land → landed，stop → stopped。'],
+['Ordinal numbers','序數','Curiosity worked its <b>5,112th</b> sol on Mars.','表示「第幾個」時，數字後面加 -th（first、second、third 例外）。'],
+['so for results','用 so 表示結果','The rover has climbed about 1 kilometre, <b>so</b> it has a long way to go!','so 後面接結果：因為只爬了 1 公里，所以還有很長的路。']],
+B:[['Passive voice','被動語態','Their missions <b>were planned</b> to last only 90 sols.','be 動詞 + 過去分詞，重點放在「任務」被怎麼計畫，而不是誰計畫的。'],
+['Non-defining relative clause (which)','非限定關係子句（which）','It began climbing Mount Sharp, <b>which rises about 5 kilometres</b> above the crater floor.','逗號後面加 which 子句，補充說明前面的名詞。'],
+['so (that) for purpose','用 so (that) 表示目的','Engineers planned the moves carefully <b>so they would not wear out</b> its brakes.','so (that) + 子句，說明做某件事的目的；過去的事常用 would。']],
+C:[['Perfect participle phrase','完成式分詞片語','<b>Having landed</b> in Gale Crater in 2012, it began climbing the foothills of Mount Sharp two years later.','Having + 過去分詞放句首，表示這件事比主要子句的動作先發生。'],
+['less about … than about …','與其說是 A，不如說是 B','Curiosity’s mission is <b>less about</b> distance <b>than about</b> time.','less about A than about B 用來修正讀者的預期，把重點放在 B。'],
+['in effect','實際上；等於是','The old rover’s records are, <b>in effect</b>, being shared out across a newer generation.','in effect 用來說出一件事實際上代表的意思，常放在句中，用逗號隔開。']]};
+let lv='A',notes=false;
+const $=id=>document.getElementById(id);
+function render(){
+  if(typeof gClose==='function')gClose();
+  const d=L[lv];
+  $('lead').textContent=d.lead;
+  $('lvl').innerHTML='<span class="en-only">'+({A:'Grade 6',B:'Grade 8',C:'Advanced'})[lv]+'</span>'+zw(d.name);
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const t0=e=>esc(e.dataset.orig!=null?e.dataset.orig:e.textContent);
+  $('article').innerHTML=`<section class="sec intro"><h3 class="ihl">${t0($('hl'))}</h3><p class="isub">${t0($('sub'))}</p><p class="ilead">${esc(d.lead)}</p></section>`+d.secs.map((s,i)=>`<section class="sec"><h3><span class="n">${i+1}</span><span class="en">${s[0]}</span> <span class="t2 zh">${s[1]}</span></h3><p>${G(s[2])}</p><p class="sum">${s[3]}</p></section>`).join('');
+  $('vocab').innerHTML=V.map((v,k)=>[v,k]).filter(([v])=>({A:'A',B:'AB',C:'BC'})[lv].includes(v[5])).map(([v,k])=>`<tr><td class="w">${v[0]}</td><td>${v[1]}</td><td class="ipa">${v[2]}</td><td>${v[3]}<span class="zh keep zhm">${v[4]}</span><span class="ex">${v[6]?`<button class="pron" data-x="${k}" aria-label="Play example sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>`:''}${(v[6]||'').replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>${v[7]?`<span class="ex ex-zh">${v[7].replace(/\{([^}]+)\}/g,'<b>$1</b>')}</span>`:''}</td><td><span class="tag ${v[5]==='A'?'':'b'}"><span class="zh keep-tag">${({A:'小六',B:'國二',C:'進階'})[v[5]]}</span><span class="en-only">${({A:'G6',B:'G8',C:'Adv'})[v[5]]}</span></span></td></tr>`).join('');
+  $('grammar').innerHTML=GR[lv].map(g=>`<div class="gram"><b>${g[0]}</b> <span class="zh">${g[1]}</span><p>${g[2]}</p><p class="zh">${g[3]}</p></div>`).join('');
+  $('qs').innerHTML=d.qs.map((q,i)=>`<details><summary><span class="arr" title="Show or hide the answer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l7 5-7 5z"/></svg></span><span class="qt">${i+1}. ${q[0]} <small class="zh">${q[1]}</small></span></summary><p>${zw(q[2])}</p></details>`).join('');
+  $('bA').setAttribute('aria-pressed',lv==='A');$('bB').setAttribute('aria-pressed',lv==='B');$('bC').setAttribute('aria-pressed',lv==='C');
+  mcq('warm',d.warm||[],false);mcq('quiz',d.quiz||[],true);buildMatch();
+  setNotes();
+  build();
+}
+const ZH=/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef][\u3000-\u303f\u3400-\u9fff\uff00-\uffef0-9A-Za-z%.,\s–\-()（）「」]*)/g;
+const zw=t=>String(t).replace(ZH,m=>{const k=m.match(/^(.*?[\u3000-\u303f\u3400-\u9fff\uff00-\uffef])([^\u3000-\u303f\u3400-\u9fff\uff00-\uffef]*)$/);return k?'<span class="zh">'+k[1]+'</span>'+k[2]:'<span class="zh">'+m+'</span>'});
+const ABC='ABCD';
+let qState={};
+function mcq(id,items,scored){
+  const box=$(id);if(!box)return;
+  if(scored)qState={n:items.length,right:0,done:0};
+  box.innerHTML=items.map((it,i)=>`<div class="qcard" data-i="${i}"><p class="qq">${i+1}. ${it.q}</p><p class="qz">${it.zh||''}</p><div class="opts">${it.o.map((o,j)=>`<button class="opt" data-j="${j}"><b>${ABC[j]}</b><span>${o}</span></button>`).join('')}</div><div class="fb" hidden></div></div>`).join('');
+  box.onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.getAttribute('aria-disabled')==='true')return;
+    const card=b.closest('.qcard'),it=items[+card.dataset.i],j=+b.dataset.j,ok=j===it.a;
+    card.querySelectorAll('.opt').forEach((x,k)=>{x.setAttribute('aria-disabled','true');if(k===it.a)x.classList.add('ok')});
+    if(!ok)b.classList.add('no');
+    const fb=card.querySelector('.fb');fb.hidden=false;
+    fb.innerHTML=(ok?'<b>'+(scored?'Correct!':'Great guess!')+'</b> ':'<b class="x">'+(scored?'Not quite.':'Nice try!')+'</b> The answer is '+ABC[it.a]+'. ')+it.why+'<span class="zh">'+(it.wzh||'')+'</span>';
+    if(scored){qState.done++;if(ok)qState.right++;score()}
+  };
+  if(scored)score();
+}
+function score(){$('qsc').innerHTML=qState.done<qState.n?`Answered ${qState.done} / ${qState.n}<span class="zh">（已作答）</span>`:`Score: ${qState.right} / ${qState.n}<span class="zh">（得分）</span>`+(qState.right===qState.n?' 🎉 Perfect!<span class="zh">（全對！）</span>':'')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mSel=null,mDone=0,mTry=0,mN=0;
+function buildMatch(){
+  const ks=V.map((v,k)=>k).filter(k=>V[k][5]===lv);
+  mSel=null;mDone=0;mTry=0;mN=ks.length;
+  $('mw').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="w">${V[k][0]}</button>`).join('');
+  $('mm').innerHTML=shuffle(ks.slice()).map(k=>`<button class="mi" data-k="${k}" data-side="m">${V[k][3]}</button>`).join('');
+  mscore();
+}
+function mscore(){$('msc').innerHTML=mDone<mN?`Matched ${mDone} / ${mN} · Tries ${mTry}<span class="zh">（配對 ${mDone} / ${mN}，嘗試 ${mTry} 次）</span>`:`All matched! Tries: ${mTry}<span class="zh">（全部完成！共嘗試 ${mTry} 次）</span>`+(mTry===mN?' 🎉 Perfect!<span class="zh">（一次全對！）</span>':'')}
+function mClick(e){
+  const b=e.target.closest('.mi');if(!b||b.classList.contains('done'))return;
+  if(!mSel||mSel.dataset.side===b.dataset.side){
+    if(mSel)mSel.classList.remove('sel');
+    mSel=mSel===b?null:b;if(mSel)mSel.classList.add('sel');return;
+  }
+  mTry++;
+  if(mSel.dataset.k===b.dataset.k){
+    for(const x of [mSel,b]){x.classList.remove('sel');x.classList.add('done');x.setAttribute('aria-disabled','true')}
+    const m=mSel.dataset.side==='m'?mSel:b;m.insertAdjacentHTML('beforeend','<small>'+V[+m.dataset.k][4]+'</small>');
+    mDone++;mSel=null;
+  }else{
+    for(const x of [mSel,b]){x.classList.remove('bad');void x.offsetWidth;x.classList.add('bad')}
+    mSel.classList.remove('sel');mSel=null;
+  }
+  mscore();
+}
+$('mw').addEventListener('click',mClick);$('mm').addEventListener('click',mClick);
+$('qreset').addEventListener('click',()=>mcq('quiz',L[lv].quiz||[],true));
+$('mreset').addEventListener('click',buildMatch);
+function setNotes(){
+  document.body.classList.toggle('notes',notes);
+  $('bN').setAttribute('aria-pressed',notes);$('bN').textContent='中文註解：'+(notes?'開':'關');
+}
+
+/* ---- Listen: read the English text aloud, highlight sentence + word ---- */
+const synth=('speechSynthesis' in window)?window.speechSynthesis:null;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RATES=[1,0.85,0.7];
+let T=[],S=[],cur=0,playing=false,gen=0,rate=1,tmr=null,voice=null,total=0,lastS=-1,lastW=-1;
+let AUD=null,raf=0,bver=0,ART0=0;
+const DATE=(location.pathname.match(/(\d{4}-\d{2}-\d{2})\.html$/)||[])[1];
+function vScore(x){
+  let n=0;const nm=x.name;
+  if(/en[-_]GB/i.test(x.lang))n+=60;
+  if(/natural|neural|premium|enhanced/i.test(nm))n+=50;
+  if(/online/i.test(nm))n+=20;
+  if(/Google UK English/i.test(nm))n+=45;
+  if(/Sonia|Libby|Ryan|Maisie|Thomas|Bella|Hollie|Elliot|Daniel|Kate|Serena|Martha|Arthur|Stephanie|Oliver/i.test(nm))n+=25;
+  if(/Hazel|George|Susan|David|Zira|Mark|eSpeak|compact|Fred|Albert|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Eddy|Reed/i.test(nm))n-=60;
+  return n;
+}
+let VL=[];
+function pickVoice(){
+  if(!synth)return;
+  VL=synth.getVoices().filter(x=>/^en[-_]/i.test(x.lang)).sort((a,b)=>vScore(b)-vScore(a));
+  let saved=null;try{saved=localStorage.getItem('tn-voice')}catch(e){}
+  voice=VL.find(x=>x.name===saved)||VL[0]||null;
+  const sel=$('vs');if(!sel)return;
+  sel.innerHTML=VL.map((x,k)=>'<option value="'+k+'">'+x.name.replace(/[<>&"]/g,'').replace(/^Microsoft /,'').replace(/ - English.*$/,'')+' ('+x.lang+')</option>').join('');
+  sel.value=String(Math.max(0,VL.indexOf(voice)));
+  audioUI();
+}
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const cps=()=>14*rate;
+function wrap(el){
+  const tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.n,.t2,.sum,.zh')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(tw.nextNode())nodes.push(tw.currentNode);
+  for(const n of nodes){
+    const f=document.createDocumentFragment();
+    for(const p of n.nodeValue.split(/(\s+)/)){
+      if(!p)continue;
+      const sp=document.createElement('span');sp.textContent=p;
+      if(/^\s+$/.test(p))sp.className='sp';
+      else{sp.className='rw';sp.dataset.i=T.length;T.push({el:sp,text:p})}
+      f.appendChild(sp);
+    }
+    n.parentNode.replaceChild(f,n);
+  }
+}
+function build(){
+  stop();if(AUD){AUD.el.pause();AUD.el.removeAttribute('src');AUD=null}
+  T=[];S=[];total=0;cur=0;lastS=-1;lastW=-1;audioUI();
+  for(const id of ['hl','sub']){const e=$(id);if(e.dataset.orig==null)e.dataset.orig=e.textContent;e.textContent=e.dataset.orig}
+  const blocks=[...document.querySelectorAll('#article h3, #article p:not(.sum)')];
+  for(const b of blocks){
+    const a=T.length,s0=S.length;wrap(b);
+    let cs=[];
+    for(let k=a;k<T.length;k++){cs.push(k);if(/[.!?]["”’)]*$/.test(T[k].text)||k===T.length-1){S.push(cs);cs=[]}}
+    for(let si=s0;si<S.length;si++)for(const k of S[si]){T[k].s=si;T[k].el.dataset.s=si}
+    const list=[...b.querySelectorAll('.rw,.sp')];
+    list.forEach((e,k)=>{
+      if(!e.classList.contains('sp'))return;
+      let p=k-1;while(p>=0&&!list[p].classList.contains('rw'))p--;
+      let q=k+1;while(q<list.length&&!list[q].classList.contains('rw'))q++;
+      if(p>=0&&q<list.length&&list[p].dataset.s===list[q].dataset.s)e.dataset.s=list[p].dataset.s;
+    });
+  }
+  for(const t of T){t.off=total;total+=t.text.length+1}
+  ART0=Math.max(0,T.findIndex(t=>t.el.closest('#article')));
+  time();loadAudio(lv,++bver);
+}
+function time(){
+  if(!$('tc'))return;
+  if(AUD&&isFinite(AUD.el.duration)&&AUD.el.duration>0){
+    const D=AUD.el.duration,c=playing?AUD.el.currentTime:(T[cur]&&T[cur].a!=null?T[cur].a:AUD.el.currentTime),p=Math.min(100,c/D*100);
+    $('tc').textContent=fmt(c);$('tt').textContent=fmt(D);$('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));return;
+  }
+  const c=T[cur]?T[cur].off:0,p=total?c/total*100:0;
+  $('tc').textContent=fmt(c/cps());$('tt').textContent=fmt(total/cps());
+  $('fill').style.width=p+'%';$('bar').setAttribute('aria-valuenow',Math.round(p));
+}
+function setIcon(){
+  document.body.classList.toggle('reading',playing||lastW>=0);
+  if($('px'))$('px').hidden=!(playing||lastW>=0);
+  if(!$('ppi'))return;
+  $('ppi').setAttribute('d',playing?'M7 5h4v14H7zM13 5h4v14h-4z':'M8 5v14l11-7z');
+  $('pp').setAttribute('aria-label',playing?'Pause':'Play');
+}
+function clearMarks(){document.querySelectorAll('.s-on,.w-on').forEach(e=>e.classList.remove('s-on','w-on'));lastS=-1;lastW=-1}
+function mark(i){
+  if(!T[i])return;cur=i;
+  if(T[i].s!==lastS){
+    document.querySelectorAll('.s-on').forEach(e=>e.classList.remove('s-on'));
+    document.querySelectorAll('[data-s="'+T[i].s+'"]').forEach(e=>e.classList.add('s-on'));lastS=T[i].s;
+  }
+  if(T[lastW])T[lastW].el.classList.remove('w-on');
+  T[i].el.classList.add('w-on');lastW=i;time();
+  const r=T[i].el.getBoundingClientRect(),pr=document.querySelector('.player').getBoundingClientRect(),top=pr.top<=2?pr.bottom:0;
+  if(r.top<top+8||r.bottom>innerHeight-24)T[i].el.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});
+}
+function stop(){gen++;clearTimeout(tmr);cancelAnimationFrame(raf);if(AUD){AUD.el.pause();unmute()}if(synth)synth.cancel();playing=false;setIcon()}
+function done(){stop();clearMarks();cur=0;if(AUD)AUD.el.currentTime=0;time();setIcon()}
+let floorK=-1,unmuteAt=null,umT=0;
+function unmute(){unmuteAt=null;clearTimeout(umT);if(AUD)AUD.el.muted=false}
+function speakFrom(i){
+  if(!T.length)return;
+  tapOff();
+  if(vbtn){sayOff();if(VA)VA.el.pause()}
+  if(AUD){
+    gen++;clearTimeout(tmr);if(synth)synth.cancel();cancelAnimationFrame(raf);
+    AUD.el.playbackRate=rate;
+    if(T[i]&&T[i].a!=null){
+      // Phones start a seeked clip 0.1-0.2 s late, so start early. After a pause the
+      // lead-in is silence; mid-sentence it would replay the previous word, so it is
+      // muted until the audio reaches the tapped word.
+      const a=T[i].a,pe=i>0?T[i-1].e:0,gap=pe!=null?a-pe:0,quiet=i===0||gap>0.15;
+      AUD.el.currentTime=i===0?0:Math.max(0,a-(quiet?Math.min(0.3,gap-0.02):0.2));floorK=i;
+      clearTimeout(umT);
+      if(quiet){unmuteAt=null;AUD.el.muted=false}
+      else{unmuteAt=a-0.01;AUD.el.muted=true;umT=setTimeout(unmute,(0.2/rate)*1000+400)}
+    }
+    playing=true;setIcon();mark(i);
+    AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});
+    return;
+  }
+  if(!synth)return;
+  gen++;const g=gen;clearTimeout(tmr);synth.cancel();
+  playing=true;setIcon();mark(i);sayU(i,g);
+}
+const NB={};let CAL={};
+try{CAL=JSON.parse(localStorage.getItem('tn-cal')||'{}')||{}}catch(e){}
+function syl(w){
+  w=w.toLowerCase();
+  if(/\d/.test(w))return Math.max(2,w.replace(/\D/g,'').length*1.3)+(/[$€£%]/.test(w)?2:0)+(/bn$/.test(w)?2:0);
+  w=w.replace(/[^a-z]/g,'');if(!w)return 0.5;
+  const m=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'').match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+function wt(t){return syl(t)+0.35+(/[,;:—–]["”’)]*$/.test(t)?1.3:0)+(/[.!?]["”’)]*$/.test(t)?1.8:0)}
+function sayS(s,from,g){sayU(from,g)}
+function sayU(from,g){
+  const key=voice?voice.name:'default';
+  let ids=S[T[from].s].filter(k=>k>=from);
+  if(NB[key]){const c=ids.findIndex((k,j)=>j<ids.length-1&&/[,;:—–]["”’)]*$/.test(T[k].text));if(c>=0)ids=ids.slice(0,c+1)}
+  const st=[];let txt='';
+  for(const k of ids){st.push(txt.length);txt+=T[k].text+' '}
+  const W=ids.map(k=>wt(T[k].text)),cum=[];let acc=0;for(const w of W){acc+=w;cum.push(acc)}
+  const u=new SpeechSynthesisUtterance(txt.trim());
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=rate;
+  let got=false,pos=0,t0=0;mark(ids[0]);
+  const tick=()=>{
+    if(g!==gen||got)return;
+    const sp=(performance.now()-t0)/1000*(CAL[key]||4.2)*rate;
+    let p=0;while(p<ids.length-1&&cum[p]<=sp)p++;
+    if(p!==pos){pos=p;mark(ids[p])}
+    tmr=setTimeout(tick,40);
+  };
+  u.onstart=()=>{if(g!==gen)return;t0=performance.now();clearTimeout(tmr);tick()};
+  u.onboundary=e=>{
+    if(g!==gen||(e.name&&e.name!=='word'))return;
+    got=true;clearTimeout(tmr);
+    let p=0;while(p+1<st.length&&st[p+1]<=e.charIndex)p++;
+    pos=p;mark(ids[p]);
+  };
+  u.onend=()=>{
+    if(g!==gen)return;clearTimeout(tmr);
+    const el=t0?(performance.now()-t0)/1000:0;
+    if(!got&&el>0.4){
+      NB[key]=true;
+      const m=acc/el/rate;CAL[key]=CAL[key]?CAL[key]*0.6+m*0.4:m;
+      try{localStorage.setItem('tn-cal',JSON.stringify(CAL))}catch(e){}
+    }
+    const last=ids[ids.length-1];
+    if(last+1<T.length)sayU(last+1,g);else done();
+  };
+  u.onerror=e=>{if(g!==gen||e.error==='interrupted'||e.error==='canceled')return;clearTimeout(tmr);playing=false;setIcon()};
+  synth.speak(u);
+}
+function nz(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function align(words){
+  const W=words.map(w=>[nz(String(w[0])),+w[1],+w[2]]).filter(w=>w[0]);
+  let j=0;
+  for(const t of T){
+    t.a=null;t.e=null;const n=nz(t.text);if(!n)continue;
+    let hit=-1;
+    for(let d=0;d<10&&j+d<W.length&&hit<0;d++){
+      let cat='';
+      for(let m=0;m<5&&j+d+m<W.length;m++){
+        cat+=W[j+d+m][0];
+        if(cat===n){hit=j+d;t.a=W[hit][1];j=j+d+m+1;t.e=W[j-1][2];break}
+        if(cat.length>=n.length)break;
+      }
+      if(hit<0&&W[j+d][0].startsWith(n)&&n.length>1){hit=j+d;t.a=W[hit][1];j=j+d+1;t.e=W[j-1][2]}
+    }
+  }
+  let prev=-1;
+  for(let k=0;k<=T.length;k++){
+    if(k<T.length&&T[k].a==null)continue;
+    const a0=prev>=0?T[prev].a:0,a1=k<T.length?T[k].a:(W.length?W[W.length-1][2]:a0);
+    for(let q=prev+1;q<k;q++)T[q].a=a0+(a1-a0)*(q-prev)/(k-prev);
+    prev=k;
+  }
+  for(let k=1;k<T.length;k++)if(T[k].a<T[k-1].a)T[k].a=T[k-1].a;
+}
+function audioUI(){
+  const sel=$('vs')&&$('vs').parentElement,lab=$('vlab');if(!lab)return;
+  if(AUD){if(sel)sel.style.display='none';lab.hidden=false;lab.innerHTML='Voice: '+AUD.label+' · recorded<span class="zh">（預錄）</span>';}
+  else{lab.hidden=true;if(sel)sel.style.display=VL.length>1?'':'none'}
+}
+async function loadAudio(level,ver){
+  if(!DATE||location.protocol==='file:')return;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+level+'.json',{cache:'no-cache'});
+    if(!r.ok||ver!==bver)return;
+    const j=await r.json();if(ver!==bver||!Array.isArray(j.words)||!j.words.length)return;
+    if(playing)return;
+    align(j.words);
+    const el=new Audio('../audio/'+DATE+'-'+level+'.mp3');el.preload='auto';
+    if('preservesPitch' in el)el.preservesPitch=true;
+    el.addEventListener('ended',()=>{if(AUD&&AUD.el===el)done()});
+    el.addEventListener('loadedmetadata',()=>{if(AUD&&AUD.el===el)time()});
+    el.addEventListener('error',()=>{if(AUD&&AUD.el===el){AUD=null;stop();audioUI();time()}});
+    AUD={el,label:String(j.voice_label||'British voice').replace(/[<>&]/g,'')};
+    audioUI();time();
+  }catch(e){}
+}
+function loop(){
+  cancelAnimationFrame(raf);
+  if(!AUD||!playing)return;
+  if(unmuteAt!=null&&AUD.el.currentTime>=unmuteAt)unmute();
+  const t=AUD.el.currentTime+0.04;let lo=0,hi=T.length-1,k=0;
+  while(lo<=hi){const m=(lo+hi)>>1;if(T[m].a!=null&&T[m].a<=t){k=m;lo=m+1}else hi=m-1}
+  if(floorK>=0){if(k<floorK)k=floorK;else floorK=-1}
+  if(k!==lastW)mark(k);else time();
+  raf=requestAnimationFrame(loop);
+}
+/* ---- tap any English word on the page: browser voice, British female ---- */
+const FEM=/Sonia|Libby|Maisie|Hollie|Bella|Abbi|Kate|Serena|Martha|Stephanie|Fiona|Emma|Amy|Hazel|Susan|\bFemale\b/i;
+const MAL=/Ryan|Thomas|Daniel|Arthur|Oliver|George|Alfie|Elliot|Ethan|Noah|Rocko|Eddy|Reed|Grandpa|\bMale\b/i;
+const ODD=/eSpeak|compact|Bad News|Bells|Boing|Bubbles|Cellos|Jester|Organ|Trinoids|Whisper|Zarvox|Wobble|Superstar|Grandma|Shelley|Sandy|Flo\b/i;
+function tapVoice(){
+  if(!synth)return null;
+  let best=null,bs=-1e9;
+  for(const x of synth.getVoices()){
+    if(!/^en/i.test(x.lang))continue;
+    const nm=x.name;let n=0;
+    if(/en[-_]GB/i.test(x.lang))n+=100;
+    if(FEM.test(nm))n+=60;
+    if(MAL.test(nm))n-=120;
+    if(/natural|neural|premium|enhanced|online/i.test(nm))n+=20;
+    if(/Hazel|Susan/i.test(nm))n-=15;
+    if(ODD.test(nm))n-=200;
+    if(n>bs){bs=n;best=x}
+  }
+  return best;
+}
+const HL=(window.CSS&&CSS.highlights&&window.Highlight)?new Highlight():null;
+if(HL)CSS.highlights.set('tap',HL);
+function tapOff(){if(HL)HL.clear()}
+function wordAt(x,y){
+  let n=null,o=0;
+  if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}
+  else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}
+  if(!n||n.nodeType!==3)return null;
+  const s=n.nodeValue,W=/[A-Za-z0-9’'\-]/;
+  if(o>=s.length||!W.test(s[o])){if(o>0&&W.test(s[o-1]))o--;else return null}
+  let a=o,b=o+1;
+  while(a>0&&W.test(s[a-1]))a--;
+  while(b<s.length&&W.test(s[b]))b++;
+  while(a<b&&/[’'\-]/.test(s[a]))a++;
+  while(b>a&&/[’'\-]/.test(s[b-1]))b--;
+  const w=s.slice(a,b);if(!/[A-Za-z]/.test(w))return null;
+  const r=document.createRange();r.setStart(n,a);r.setEnd(n,b);
+  const hit=[...r.getClientRects()].some(q=>x>=q.left-2&&x<=q.right+2&&y>=q.top-2&&y<=q.bottom+2);
+  return hit?{w,r}:null;
+}
+let tapU=null;
+function sayText(t){
+  const u=new SpeechSynthesisUtterance(t),v=tapVoice();
+  u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=0.85;
+  tapU=u;u.onend=u.onerror=()=>{if(tapU===u){tapU=null;tapOff()}};
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>synth.speak(u),60)}
+  else synth.speak(u);
+}
+// Warm Up / Quick Quiz options and Vocabulary Match cells only speak once answered
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('.opt,.mi');e.tapLocked=!!k&&k.getAttribute('aria-disabled')!=='true'},true);
+function sayTap(e){
+  if(e.button||e.tapLocked)return;
+  const t=e.target;
+  if(!t.closest||t.closest('a,select,input,textarea,.controls,.player,.pron,.ghost,svg'))return;
+  const sel=window.getSelection&&getSelection();
+  if(sel&&!sel.isCollapsed&&String(sel).trim())return;
+  const g=t.closest('.g');let text,range;
+  if(g){text=g.textContent.replace(/\s+/g,' ').trim();range=document.createRange();range.selectNodeContents(g)}
+  else{const h=wordAt(e.clientX,e.clientY);if(!h)return;text=h.w;range=h.r}
+  if(playing)stop();
+  if(vbtn)sayOff();
+  tapOff();if(HL)HL.add(range);
+  if(synth)sayText(text);
+  if(!g&&!t.closest('.ipa')){if(notes)tOpen(range,text);else eOpen(range,text)}
+}
+/* ---- vocabulary word and example sentence pronunciation ---- */
+let VA=null,XA=null,vraf=0,vbtn=null;
+async function loadClip(kind){
+  if(!DATE||location.protocol==='file:')return null;
+  try{
+    const r=await fetch('../audio/'+DATE+'-'+kind+'.json',{cache:'no-cache'});if(!r.ok)return null;
+    const j=await r.json();if(!Array.isArray(j.blocks)||j.blocks.length!==V.length)return null;
+    const el=new Audio('../audio/'+DATE+'-'+kind+'.mp3');el.preload='auto';
+    const o={el,blocks:j.blocks};el.addEventListener('error',()=>{o.bad=true});return o;
+  }catch(e){return null}
+}
+async function loadVocab(){VA=await loadClip('vocab');XA=await loadClip('examples')}
+function sayOff(){cancelAnimationFrame(vraf);if(vbtn)vbtn.classList.remove('on');vbtn=null;for(const c of [VA,XA])if(c)c.el.pause()}
+function sayClip(kind,k,btn){
+  tapOff();
+  if(playing)stop();
+  sayOff();if(synth)synth.cancel();
+  vbtn=btn;btn.classList.add('on');
+  const C=kind==='x'?XA:VA,text=kind==='x'?String(V[k][6]||'').replace(/[{}]/g,''):V[k][0];
+  if(C&&!C.bad&&C.blocks[k]){
+    const [a,b]=C.blocks[k],el=C.el;
+    el.playbackRate=1;el.currentTime=a;
+    const watch=()=>{if(el.currentTime>=b||el.paused){el.pause();sayOff();return}vraf=requestAnimationFrame(watch)};
+    el.play().then(()=>{vraf=requestAnimationFrame(watch)}).catch(()=>{C.bad=true;sayClip(kind,k,btn)});
+    return;
+  }
+  if(!synth){sayOff();return}
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'en-GB';if(voice)u.voice=voice;u.rate=kind==='x'?0.95:0.85;
+  u.onend=u.onerror=()=>{if(vbtn===btn)sayOff()};
+  synth.speak(u);
+}
+function sayWord(k,btn){sayClip('w',k,btn)}
+$('vocab').addEventListener('click',e=>{
+  const b=e.target.closest('.pron');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.x!=null)sayClip('x',+b.dataset.x,b);else sayClip('w',+b.dataset.v,b);
+});
+loadVocab();
+
+/* ---- pop-up meaning box for underlined words ---- */
+let gp=null,gEl=null;
+function gClose(){if(gp){gp.remove();gp=null}if(gEl){gEl.classList.remove('gon');gEl=null}}
+function gOpen(el){
+  gClose();gEl=el;el.classList.add('gon');
+  const word=el.textContent.replace(/\s+/g,' ').trim();
+  const en=el.dataset.en||((V.find(v=>v[0].toLowerCase()===word.toLowerCase())||[])[3])||'';
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  gp.innerHTML='<b></b><span class="pe"></span><span class="pz"></span>';
+  gp.children[0].textContent=word;gp.children[1].textContent=en;gp.children[2].textContent=el.dataset.zh||'';
+  if(!en)gp.children[1].remove();
+  document.body.appendChild(gp);
+  const r=el.getBoundingClientRect(),w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+document.addEventListener('click',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g){e.preventDefault();if(g===gEl)gClose();else gOpen(g);return}
+  if(gp&&!(e.target.closest&&e.target.closest('.gpop')))gClose();
+},true);
+document.addEventListener('keydown',e=>{
+  const g=e.target.closest&&e.target.closest('.g');
+  if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(g===gEl)gClose();else gOpen(g)}
+  else if(e.key==='Escape')gClose();
+});
+addEventListener('scroll',()=>{if(gp)gClose()},{passive:true});
+addEventListener('resize',()=>{if(gp)gClose()});
+
+/* ---- tap translation: a tapped word also shows its meaning (Chinese notes on: Chinese dictionary; off: simple English, this article's sense) ---- */
+const DREQ={};let XREQ=null,tTok=0;
+const dGet=u=>fetch(u).then(r=>r.ok?r.json():{}).catch(()=>({}));
+async function dLook(k){
+  if(!XREQ)XREQ=dGet('../dict/extra.json');
+  const x=await XREQ;if(x[k]!=null)return x[k];
+  const f=/^[a-z]/.test(k)?k[0]:'_';
+  if(!DREQ[f])DREQ[f]=dGet('../dict/'+f+'.json');
+  const d=await DREQ[f];return d[k];
+}
+const SUF=[[/ies$/,'y'],[/ied$/,'y'],[/ves$/,'f'],[/es$/,''],[/s$/,''],[/([a-z])\1ed$/,'$1'],[/ed$/,'e'],[/ed$/,''],[/([a-z])\1ing$/,'$1'],[/ing$/,'e'],[/ing$/,''],[/ier$/,'y'],[/iest$/,'y'],[/er$/,''],[/est$/,''],[/ly$/,'']];
+function pageZh(k){
+  const v=V.find(x=>String(x[0]).toLowerCase()===k);if(v)return v[4];
+  for(const g of document.querySelectorAll('#article .g'))if(g.textContent.trim().toLowerCase()===k)return g.dataset.zh;
+  return '';
+}
+async function tFind(w){
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  let e=await dLook(k),key=k;
+  if(e==null)for(const [re,to] of SUF){if(!re.test(k))continue;const b=k.replace(re,to);if(b.length<2)continue;const eb=await dLook(b);if(eb!=null){e='@'+b+'||';break}}
+  if(e==null&&k.includes('-')){
+    const ps=k.split('-').filter(Boolean),gs=[];
+    for(const p of ps){const r=await tFind(p);if(r&&r.zh)gs.push(p+'：'+r.zh.split('\n')[0])}
+    return gs.length?{zh:gs.join('\n'),page:pageZh(k)}:{page:pageZh(k)};
+  }
+  const o={page:pageZh(k)};
+  if(e==null)return o;
+  if(e.charAt(0)==='@'){
+    const [lem,lab,own]=e.slice(1).split('|');
+    let le=await dLook(lem);if(le&&le.charAt(0)==='@')le=le.split('|')[2]||'';
+    o.lemma=lem;o.label=lab;o.zh=le||own||'';if(own&&le)o.also=own;
+    if(!o.page)o.page=pageZh(lem);
+  }else o.zh=e;
+  return o;
+}
+async function tOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const o=await tFind(word);
+  if(tok!==tTok||!notes)return;
+  const rows=[];
+  if(o.lemma)rows.push(['pe','→ '+o.lemma+(o.label?'（'+o.label+'）':'')]);
+  if(o.page)rows.push(['pz','本文：'+o.page]);
+  if(o.zh)rows.push(['pz',o.zh]);
+  if(o.also)rows.push(['pz','也作：'+o.also]);
+  if(!o.page&&!o.zh)rows.push(['pz','字典裡沒有這個字（可能是人名、地名或縮寫）']);
+  pBox(r,word,rows);
+}
+let EREQ=null;
+async function eFind(w){
+  if(!EREQ)EREQ=Promise.all([dGet('../gloss/'+DATE+'.json'),dGet('../gloss/common.json')]);
+  const [d,c]=await EREQ;
+  const k=w.replace(/’/g,"'").toLowerCase().replace(/'s$/,'').replace(/'$/,'');
+  return d[k]!=null?d[k]:c[k]!=null?c[k]:null;
+}
+async function eOpen(range,word){
+  const tok=++tTok;
+  const r=range.getBoundingClientRect();
+  const s=DATE?await eFind(word):null;
+  if(tok!==tTok||notes||!s)return;
+  const m=s.match(/^([a-z][a-z .\/-]*)\.\s+([\s\S]*)$/);
+  pBox(r,word,m?[['pe',m[2]],['pos',m[1]]]:[['pe',s]]);
+}
+function pBox(r,word,rows){
+  gClose();
+  gp=document.createElement('div');gp.className='gpop';gp.setAttribute('role','tooltip');
+  const b=document.createElement('b');b.textContent=word;gp.appendChild(b);
+  for(const [cls,txt] of rows){const s=document.createElement('span');s.className=cls;s.textContent=txt;s.style.whiteSpace='pre-line';if(cls==='pos'){s.style.cssText='display:block;font-size:13px;font-style:italic;opacity:.75;margin-top:2px';b.appendChild(document.createTextNode(' '));const i=document.createElement('i');i.textContent=txt;i.style.cssText='font:italic 400 14px "Source Sans 3",sans-serif;opacity:.8';b.appendChild(i);continue}gp.appendChild(s)}
+  document.body.appendChild(gp);
+  const w=gp.offsetWidth,h=gp.offsetHeight;
+  const pr=document.querySelector('.player').getBoundingClientRect(),cover=pr.top<=2?pr.bottom:0;
+  const cx=r.left+r.width/2,left=Math.min(Math.max(8,cx-w/2),innerWidth-w-8);
+  let top=r.top-h-10,below=false;
+  if(top<cover+6){top=r.bottom+10;below=true}
+  gp.style.left=(left+scrollX)+'px';gp.style.top=(top+scrollY)+'px';
+  gp.style.setProperty('--ax',Math.min(Math.max(14,cx-left),w-14)+'px');
+  gp.classList.toggle('below',below);
+}
+
+function seekFrac(f){
+  if(AUD&&isFinite(AUD.el.duration)){
+    const t=Math.min(Math.max(f,0),1)*AUD.el.duration;let i=0;
+    for(let k=0;k<T.length;k++){if(T[k].a!=null&&T[k].a<=t)i=k}
+    if(playing)speakFrom(i);else{AUD.el.currentTime=t;mark(i)}
+    return;
+  }
+  const target=Math.min(Math.max(f,0),1)*total;
+  let i=T.findIndex(t=>t.off+t.text.length>=target);if(i<0)i=T.length-1;
+  if(playing)speakFrom(i);else mark(i);
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice;addEventListener('pagehide',()=>synth.cancel())}
+else{const v=$('vs');if(v)v.parentElement.remove()}
+{
+  $('pp').addEventListener('click',()=>{
+    if(playing){stop();return}
+    tapOff();
+    if(vbtn){sayOff();if(VA)VA.el.pause()}
+    if(AUD&&lastW>=0){playing=true;setIcon();AUD.el.playbackRate=rate;AUD.el.play().then(loop).catch(()=>{playing=false;setIcon()});return}
+    speakFrom(lastW<0||cur>=T.length-1?ART0:cur);
+  });
+  $('px').addEventListener('click',()=>{done();tapOff()});
+  // Deep Reading opens and closes only from the arrow (or the keyboard), so tapping question words just says them
+  $('qs').addEventListener('click',e=>{const s=e.target.closest('summary');if(s&&e.detail!==0&&!e.target.closest('.arr'))e.preventDefault()});
+  $('bar').addEventListener('click',e=>{const r=$('bar').getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)});
+  $('bar').addEventListener('keydown',e=>{
+    if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+    const s=T[cur]?T[cur].s:0,n=Math.min(Math.max(s+(e.key==='ArrowRight'?1:-1),0),S.length-1);
+    if(playing)speakFrom(S[n][0]);else mark(S[n][0]);
+  });
+  if($('vs'))$('vs').addEventListener('change',e=>{
+    voice=VL[+e.target.value]||voice;try{localStorage.setItem('tn-voice',voice.name)}catch(err){}
+    if(playing)speakFrom(cur);
+  });
+  $('rt').addEventListener('click',()=>{
+    rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];$('rt').textContent=rate+'×';
+    if(AUD){AUD.el.playbackRate=rate;time()}
+    else if(playing)speakFrom(cur);else time();
+  });
+  document.addEventListener('click',e=>{
+    const w=e.target.closest&&e.target.closest('.rw');
+    if(w&&(playing||lastW>=0)){if(!w.closest('.g')){e.preventDefault();speakFrom(+w.dataset.i)}return}
+    sayTap(e);
+  });
+}
+
+function fromHash(){lv=location.hash==='#grade8'?'B':location.hash==='#advanced'?'C':'A';render()}
+$('bA').addEventListener('click',()=>{location.hash='grade6'});
+$('bB').addEventListener('click',()=>{location.hash='grade8'});
+$('bC').addEventListener('click',()=>{location.hash='advanced'});
+$('bN').addEventListener('click',()=>{notes=!notes;setNotes();if(!notes)gClose()});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+</body>
+</html>
